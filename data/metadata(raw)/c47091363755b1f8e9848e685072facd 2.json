@@ -1,0 +1,92 @@
+{
+  "basic_info": {
+    "party_a": "GigPeak, Inc.",
+    "party_b": "Integrated Device Technology, Inc.",
+    "effective_date": "2017-01-16",
+    "jurisdiction": "California, United States"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "GigPeak and Integrated Device Technology entered into this mutual nondisclosure agreement to exchange confidential technical and business information while evaluating a potential strategic business opportunity. The agreement governs confidentiality obligations, restrictions on use and disclosure of information, return or destruction of materials, employee non-solicitation, and standstill provisions related to GigPeak securities."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality_definition",
+      "playbook_match_id": "CI_DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential Information is defined to include written, oral, and tangible technical or business information disclosed by either party, including prototypes, documents, and data, provided such information is marked confidential or identified as confidential after oral disclosure. The clause also includes information reasonably expected to be confidential, aligning with CI_DEF_101."
+    },
+    {
+      "clause_type": "use_restriction",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "The recipient may use the discloser's Confidential Information solely to evaluate or engage in discussions concerning the potential strategic opportunity. This explicit limitation aligns with USE_100."
+    },
+    {
+      "clause_type": "disclosure_to_representatives",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "low",
+      "analysis_summary": "Disclosure is permitted only to employees or representatives who require access to evaluate the opportunity, and the recipient remains responsible for any breach by such individuals. This aligns with AFFL_101."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement excludes information that is publicly available, already in the recipient’s lawful possession, obtained from a third party without confidentiality obligations, or independently developed without reference to the confidential information. These standard carve-outs align with EXCL_101."
+    },
+    {
+      "clause_type": "compelled_disclosure",
+      "playbook_match_id": "COMP_DISC_100",
+      "risk_level": "low",
+      "analysis_summary": "If disclosure is legally compelled, the recipient must notify the disclosing party and assist in obtaining a protective order. Only the legally required portion of confidential information may be disclosed, aligning with COMP_DISC_100."
+    },
+    {
+      "clause_type": "return_or_destruction",
+      "playbook_match_id": "RETURN_101",
+      "risk_level": "medium",
+      "analysis_summary": "All confidential materials must be returned or destroyed upon termination of discussions or request from the disclosing party. However, certain retention is allowed where required by law or professional standards, aligning with RETURN_101."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_100",
+      "risk_level": "low",
+      "analysis_summary": "Confidentiality obligations remain in force until the disclosed information qualifies for one of the defined exceptions (such as becoming public). This indefinite confidentiality duration aligns with TERM_100."
+    },
+    {
+      "clause_type": "non_solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement includes a two-year restriction on soliciting or hiring employees of the other party if they became known during the evaluation process. Employment restrictions are outside the NDA confidentiality clause taxonomy."
+    },
+    {
+      "clause_type": "standstill",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement contains a standstill provision preventing the investor from acquiring additional voting securities, proposing transactions, or influencing corporate control of GigPeak for a defined period. Such takeover restrictions fall outside the NDA confidentiality taxonomy."
+    },
+    {
+      "clause_type": "export_control",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement requires compliance with export control laws for any technical information or software disclosed. Export control provisions regulate regulatory compliance rather than confidentiality structure."
+    },
+    {
+      "clause_type": "remedies",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement allows the disclosing party to seek injunctive relief and reimbursement of litigation costs if the confidentiality obligations are breached. Enforcement provisions fall outside the NDA playbook clause classification."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The agreement specifies that it is governed by the laws of the State of California and disputes must be resolved in California courts. Because California is not a preferred jurisdiction under the playbook compared to Delaware or New York, it triggers GOV_RF_01."
+    },
+    {
+      "clause_type": "boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes standard contractual provisions such as assignment restrictions, waiver provisions, severability, dispute resolution procedures, and execution mechanics. These administrative clauses fall outside the confidentiality clause taxonomy."
+    }
+  ]
+}

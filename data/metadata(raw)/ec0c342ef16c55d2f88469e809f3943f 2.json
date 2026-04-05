@@ -1,0 +1,131 @@
+{
+  "document_id": "sun_energy_solar_robert_fugerer_nda_2006",
+  "document_type": "Non-Disclosure Agreement (Individual Service Relationship)",
+  "basic_information": {
+    "party_a": "Sun Energy Solar, Inc. (now Sunovia Solar, Inc.)",
+    "party_b": "Robert Fugerer",
+    "effective_date": "2006-02-02",
+    "jurisdiction": "Florida, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "context_summary": "Unilateral NDA executed between Sun Energy Solar and an individual consultant/contractor (Robert Fugerer) to protect confidential business and technical information disclosed during discussions regarding potential services for the company."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "business_relationship_context",
+      "playbook_match_id": "TXN_110",
+      "risk_level": "low",
+      "analysis_summary": "Agreement governs disclosure of company information to an individual performing services for the company."
+    },
+    {
+      "clause_type": "confidential_information_definition",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "medium",
+      "analysis_summary": "Confidential Information broadly defined to include technical, financial, operational, business strategy and intellectual property information."
+    },
+    {
+      "clause_type": "confidentiality_obligation",
+      "playbook_match_id": "CONF_101",
+      "risk_level": "high",
+      "analysis_summary": "Recipient must keep all Confidential Information in strict confidence and may not disclose or use it except for the limited purpose of performing services."
+    },
+    {
+      "clause_type": "restricted_use_clause",
+      "playbook_match_id": "CONF_103",
+      "risk_level": "high",
+      "analysis_summary": "Information may only be used to implement the defined Limited Purpose and not for the recipient’s benefit or for third parties."
+    },
+    {
+      "clause_type": "representatives_access",
+      "playbook_match_id": "CONF_104",
+      "risk_level": "medium",
+      "analysis_summary": "Recipient may share confidential information only with Related Parties who need to know and are bound by equivalent confidentiality obligations."
+    },
+    {
+      "clause_type": "confidential_information_exceptions",
+      "playbook_match_id": "CONF_105",
+      "risk_level": "low",
+      "analysis_summary": "Excludes public information, previously known information, independently developed information and legally required disclosures."
+    },
+    {
+      "clause_type": "notice_of_breach",
+      "playbook_match_id": "CONF_201",
+      "risk_level": "medium",
+      "analysis_summary": "Recipient must promptly notify the company of unauthorized possession or disclosure of confidential information."
+    },
+    {
+      "clause_type": "confidentiality_duration",
+      "playbook_match_id": "CONF_107",
+      "risk_level": "medium",
+      "analysis_summary": "Confidentiality obligations remain in effect for five years after the last disclosure of confidential information, with trade secrets protected indefinitely."
+    },
+    {
+      "clause_type": "return_or_destruction_of_information",
+      "playbook_match_id": "CONF_108",
+      "risk_level": "low",
+      "analysis_summary": "Recipient must return or destroy confidential materials upon request or after completion of the purpose."
+    },
+    {
+      "clause_type": "ownership_and_ip_assignment",
+      "playbook_match_id": "IP_201",
+      "risk_level": "high",
+      "analysis_summary": "Company retains full ownership of all intellectual property in confidential information and any related developments; recipient assigns any rights that may arise."
+    },
+    {
+      "clause_type": "feedback_assignment",
+      "playbook_match_id": "IP_202",
+      "risk_level": "medium",
+      "analysis_summary": "Any feedback provided by the recipient becomes the company’s exclusive property with unrestricted usage rights."
+    },
+    {
+      "clause_type": "no_warranty_on_information",
+      "playbook_match_id": "REP_101",
+      "risk_level": "low",
+      "analysis_summary": "Company provides confidential information without representations or warranties regarding accuracy or completeness."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "REM_102",
+      "risk_level": "low",
+      "analysis_summary": "Company may seek injunctive relief without posting bond in case of breach."
+    },
+    {
+      "clause_type": "indemnification",
+      "playbook_match_id": "REM_201",
+      "risk_level": "high",
+      "analysis_summary": "Recipient must indemnify the company for damages arising from failure to comply with confidentiality obligations."
+    },
+    {
+      "clause_type": "assignment_restriction",
+      "playbook_match_id": "MISC_102",
+      "risk_level": "low",
+      "analysis_summary": "Recipient may not assign the agreement or related obligations without company consent."
+    },
+    {
+      "clause_type": "attorneys_fees",
+      "playbook_match_id": "REM_103",
+      "risk_level": "low",
+      "analysis_summary": "Prevailing party in enforcement actions may recover reasonable attorneys’ fees."
+    },
+    {
+      "clause_type": "governing_law_and_venue",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "Agreement governed by Florida law with venue in Sarasota County or applicable federal courts."
+    },
+    {
+      "clause_type": "entire_agreement",
+      "playbook_match_id": "MISC_103",
+      "risk_level": "low",
+      "analysis_summary": "Agreement represents the entire understanding regarding confidentiality between the parties."
+    }
+  ],
+  "notable_restrictions": {
+    "confidentiality_period": "5 years after last disclosure (trade secrets protected indefinitely)",
+    "permitted_use": "Limited to performing services for Sun Energy Solar",
+    "authorized_recipients": "Related Parties under equivalent confidentiality obligations",
+    "ip_rights_transfer": true,
+    "indemnification_required": true
+  }
+}

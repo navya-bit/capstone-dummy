@@ -1,0 +1,44 @@
+{
+    "basic_info": {
+        "party_a": "Pitney Bowes Inc. (PBI)",
+        "party_b": "Borderfree, Inc. (Borderfree)",
+        "effective_date": "2015-01-12",
+        "jurisdiction": "Delaware, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 395000000,
+        "outcome_summary": "Following this NDA, Pitney Bowes successfully acquired Borderfree in May 2015 for approximately $395 million in an all-cash tender offer. Borderfree was a leader in global ecommerce solutions, helping US retailers expand internationally. PBI utilized this 'Transaction' to pivot from its legacy physical mail business toward high-growth ecommerce logistics. The 'Customer Data' and 'Distribution Channels' protected in Section 1 were core assets that integrated into Pitney Bowes' Global Ecommerce segment."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "medium",
+            "analysis_summary": "Standard broad definition including 'know-how,' 'specifications,' and 'customer data.' Uniquely includes 'Transaction Information' (the fact that discussions are happening) as a protected category under Section 2."
+        },
+        {
+            "clause_type": "standstill",
+            "playbook_match_id": "STND_100",
+            "risk_level": "high",
+            "analysis_summary": "A 1-year standstill (Section 12) prohibiting hostile bids, stock acquisitions, or proxy contests. Includes a 'fall-away' provision that terminates the standstill if Borderfree announces a definitive agreement with a third party, allowing PBI to enter a bidding war."
+        },
+        {
+            "clause_type": "non_solicitation",
+            "playbook_match_id": "NON_SOL_100",
+            "risk_level": "medium",
+            "analysis_summary": "A 2-year non-solicit (Section 11) for officers and employees with whom the Receiving Party had 'substantial contact.' Standard carve-outs for general public advertisements and former employees are included."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 6 requires destruction of Confidential Information upon request. Pragmatic carve-outs exist for computer backup tapes, automated archiving, and one 'compliance copy' for the legal/records department."
+        },
+        {
+            "clause_type": "term",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement terminates 3 years from the Effective Date (Section 22). This is a hard sunset clause, meaning all confidentiality obligations disappear in 2018, regardless of whether the info is still sensitive."
+        }
+    ]
+}

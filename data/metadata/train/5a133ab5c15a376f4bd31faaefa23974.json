@@ -1,0 +1,86 @@
+{
+  "basic_info": {
+    "party_a": "Vocus, Inc.",
+    "party_b": "GTCR LLC",
+    "effective_date": "2013-12-20",
+    "jurisdiction": "Delaware"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 446000000,
+    "outcome_summary": "GTCR successfully utilized the Evaluation Material to assess Vocus, Inc.'s marketing software operations . Following the comprehensive diligence period governed by this Non-Disclosure Agreement, GTCR took Vocus private in a leveraged buyout, merging it with another portfolio company to create an industry-leading public relations platform."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 1 defines Evaluation Material broadly to encompass all information furnished concerning the Company, regardless of form or whether it is marked confidential. It also includes all derived materials such as notes and analyses. This comprehensive definition matches playbook standard CI_DEF_100, effectively mitigating the risk of unprotected disclosures by avoiding strict marking requirements."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 2 explicitly restricts the use of the Evaluation Material solely to considering, evaluating, and negotiating a Transaction. This language precisely matches playbook standard USE_100. By including the exclusivity modifier 'solely' and tying the use to a specific pre-deal transaction, the clause successfully prevents competitive or internal misuse of the proprietary data."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_RF_02",
+      "risk_level": "high",
+      "analysis_summary": "Section 1(d) includes an exclusion for information 'independently developed by you without reference to any confidential information disclosed by the Company'. While it requires independent development without reference to the confidential data, it fails to mandate any evidentiary burden (such as written proof) on the recipient to demonstrate this independence. This triggers the Weak Independent Development Language red flag (EXCL_RF_02), as it leaves the disclosing party vulnerable to unsubstantiated claims of independent creation."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_RF_02",
+      "risk_level": "high",
+      "analysis_summary": "Section 5 dictates that upon request, the recipient shall deliver to the Company or, at the recipient's option, destroy all Evaluation Material. Providing the recipient with the sole discretion to choose between return or destruction triggers the Recipient Sole Discretion red flag (RETURN_RF_02) as outlined in the disambiguation rules. This deprives the disclosing party of control over its sensitive materials, which could be problematic if physical return was preferred."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_02",
+      "risk_level": "high",
+      "analysis_summary": "Section 15(f) establishes that the agreement and its obligations terminate on the second anniversary of the effective date. While it includes a perpetual carve-out for trade secrets, the general confidentiality term of two years triggers the Short Duration less than 3 Years red flag (TERM_RF_02). A two-year term is often insufficient to protect strategic business plans and product roadmaps, which can remain sensitive long after this period expires."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 15(b) stipulates that the agreement is governed by the laws of the State of Delaware, and Section 15(c) establishes exclusive jurisdiction in the state or federal courts of Delaware. This perfectly aligns with playbook standard GOV_100. Delaware provides a highly sophisticated and predictable legal environment for corporate disputes, minimizing litigation risk."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "low",
+      "analysis_summary": "Section 2 permits the disclosure of Evaluation Material to Representatives (which includes affiliates) on a strict need-to-know basis for evaluating the transaction. It explicitly states that the recipient is responsible for any breach by its Representatives. This matches playbook fallback AFFL_101. It balances the practical realities of M&A diligence with robust joint liability for the receiving entity."
+    },
+    {
+      "clause_type": "Standstill",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 8 imposes an eighteen-month standstill period, heavily restricting the recipient's ability to acquire voting securities, initiate proxy solicitations, or propose extraordinary transactions without an invitation. This provision falls outside the standard scope of the NDA confidentiality playbook and maps to the Unrecognized Clause red flag (UNR_RF_01). It requires specialized review by M&A legal counsel to assess strategic implications."
+    },
+    {
+      "clause_type": "Non-Solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 11 prohibits the recipient from soliciting or hiring officers or employees of the Company for a period of one year, subject to standard carve-outs for general advertisements. As an aggressive restrictive covenant, it maps to the Unrecognized Clause red flag (UNR_RF_01). This requires manual escalation to evaluate its enforceability and operational scope."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 4 details the procedures for legally compelled disclosures, requiring prompt written notice to allow the Company to seek a protective order. Per strict playbook rules, compelled disclosure clauses must be mapped to the Unrecognized Clause red flag (UNR_RF_01). Legal counsel must manually review this to ensure the protective order framework is legally robust."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 13 acknowledges that money damages are insufficient and entitles the parties to equitable relief, including injunctions and specific performance, without the necessity of posting any bond. Following playbook directives, equitable relief provisions map to the Unrecognized Clause red flag (UNR_RF_01). This requires manual escalation to verify the scope of equitable remedies granted."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes standard administrative and M&A process clauses, specifically Section 3 (Transaction Information), Section 6 (Privileged Information), Section 7 (No Representation or Warranty), Section 9 (Effect of Agreement), Section 10 (Designated Contact Persons), Section 12 (Securities Law Compliance), Section 14 (Existing Portfolio Investments), Section 15(a) (Waivers and Amendments), Section 15(d) (Entire Agreement), and Section 15(e) (Construction). These provisions dictate standard engagement mechanics and present low substantive legal risk to the core confidentiality framework."
+    }
+  ]
+}

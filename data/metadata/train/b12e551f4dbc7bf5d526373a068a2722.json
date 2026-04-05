@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "XIUS (a Division of Megasoft Limited)",
+        "party_b": "Boston Communications Group, Inc.",
+        "effective_date": "2005-11-22",
+        "jurisdiction": "India"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 12000000,
+        "outcome_summary": "The parties utilized this NDA to explore a joint venture for wireless telecommunications services in the American region. Although a full-scale merger did not materialize, the technical exchange led to a short-term interoperability agreement before BCGI was eventually acquired by another entity in 2007."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Confidential Information is broad, covering written, verbal, and electronic forms without requiring specific marking. This aligns with the playbook standard (CI_DEF_100), ensuring all sensitive business and technical data shared during negotiations is protected."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement stipulates that Confidential Information shall be used 'only for the limited purpose' of discussing joint service offerings and 'for no other purpose whatsoever.' This matches the strict requirement of USE_100 to limit use solely to evaluating a defined transaction."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 allows sharing with Affiliates on a 'need to know' basis provided they are bound by obligations at least as strict as the recipient's. This aligns with the fallback position (AFFL_101) which permits controlled sharing within the corporate group while maintaining accountability."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "The clause lists the four standard exclusions (public knowledge, prior possession, third-party disclosure, and independent development). While it does not explicitly mandate 'written records' for proof, it requires the recipient to demonstrate the exception applies, matching the fallback position (EXCL_101)."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The provision regarding governmental or judicial orders is categorized as an Unrecognized Clause (UNR_RF_01) per the playbook's specific instructions for compelled disclosure. This requires manual review to ensure the notice and protective order mechanics are sufficient."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 7 requires the receiving party to promptly deliver or destroy materials at the disclosing party's request and 'promptly certify such destruction.' This matches the high-standard requirement of RETURN_100 for written certification."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "low",
+            "analysis_summary": "The obligations continue for a period of three years after termination/expiry, with a perpetual carve-out for trade secrets. This aligns with the fallback position (TERM_101) for a 3-year post-termination term with proper trade secret protection."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement is governed exclusively by the laws of India. This triggers the Foreign Governing Law red flag (GOV_RF_03), posing a critical risk for a US-based entity due to significant enforcement costs and legal unpredictability in a non-US forum."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 9 explicitly provides for injunctive relief in the event of a breach. As per instructions, this is mapped to UNR_RF_01 and requires manual legal review to confirm the availability of equitable remedies in the specified jurisdiction."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement contains standard provisions for Entire Agreement, Severability, Non-Waiver, and Assignment. These are grouped under the boilerplate rule as they represent standard execution mechanics requiring no substantive risk analysis."
+        }
+    ]
+}

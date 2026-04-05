@@ -1,0 +1,68 @@
+{
+    "basic_info": {
+        "party_a": "etrials Worldwide, Inc. (Company)",
+        "party_b": "Merge Healthcare Incorporated (Recipient)",
+        "effective_date": "2009-05-06",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 11400000,
+        "outcome_summary": "Following the execution of this NDA, Merge Healthcare entered into a competitive bidding process for etrials Worldwide. Merge eventually successfully acquired etrials in July 2009 for approximately $11.4 million in a cash-and-stock deal. The acquisition allowed Merge to integrate etrials' clinical trial software (eClinical) into its healthcare imaging and information system portfolio."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 defines 'Evaluation Material' broadly, including the existence of the agreement and the negotiations themselves. It covers all formats (oral, written, electronic) and matches the CI_DEF_100 standard."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 mandates that the information be used 'solely for the purpose of evaluating a Possible Transaction' and restricts disclosure to Representatives with a 'need to know'."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "The preamble includes standard exclusions for public information, information from other sources, and prior possession. While 'independent development' isn't explicitly listed in the numbered exclusions, the existing list is largely compliant."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "medium",
+            "analysis_summary": "Section 4 requires the return or destruction of all materials upon request. Notably, it lacks the common 'archival/backup' carve-outs seen in the Microsoft or American Land Lease agreements, representing a higher compliance burden for the Recipient."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement does not specify a terminal date for the confidentiality of the Evaluation Material itself. Under Delaware law, this is often interpreted as perpetual or until the info becomes public, meeting the 3-year minimum."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 8 designates Delaware law and venue, which is a primary preferred jurisdiction (GOV_100)."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 contains a 2-year standstill. Recipient is barred from acquiring more than 2% of the Company's stock or attempting to take control via board nominations without written consent. Mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Trading Prohibition",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 6 explicitly bars the Recipient from trading in the Company’s securities or derivatives until counsel confirms the material is no longer non-public. This is a standard but strict insider trading reinforcement."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 8 affirms the Company's right to seek equitable relief and injunctions for breaches, acknowledging that monetary damages would be insufficient."
+        }
+    ]
+}

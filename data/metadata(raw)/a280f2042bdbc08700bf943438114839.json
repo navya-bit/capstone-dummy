@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Martek Biosciences Corporation",
+        "party_b": "Koninklijke DSM N.V.",
+        "effective_date": "2009-12-08",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1087000000,
+        "outcome_summary": "Following the execution of this NDA and subsequent strategic discussions, DSM announced a definitive agreement to acquire Martek for $31.50 per share in cash. The deal, valued at approximately $1.1 billion, closed in early 2011, establishing DSM as a major player in the infant nutrition and polyunsaturated fatty acids market."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The clause requires all information to be marked 'confidential' and specifically mandates that oral disclosures be reduced to writing and marked within 30 days to receive protection. This triggers red flag CI_RF_01 (Strict Marking Requirement), creating a high risk that unmarked or purely verbal communications will lose protection."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Amendment No. 1 modified Section 3 to state that confidentiality obligations 'shall survive the expiration or termination of this Agreement' without a fixed end date. This constitutes an indefinite term for all information, matching red flag TERM_RF_01, which can lead to enforceability challenges in certain jurisdictions."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement restricts the use of Confidential Information solely to 'evaluating a potential business collaboration between the parties'. This aligns with standard position USE_100 as it limits use to a specific pre-deal evaluation purpose."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "The clause lists the four standard exclusions (prior knowledge, public availability, third-party disclosure, and independent development) and requires evidence such as 'written records or otherwise'. This matches standard position EXCL_101."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The Agreement allows sharing with Affiliates and Representatives on a need-to-know basis and explicitly holds the Receiving Party responsible for their compliance. This aligns with standard position AFFL_101."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_101",
+            "risk_level": "low",
+            "analysis_summary": "The clause allows the recipient to choose between return or destruction (with certification) and explicitly permits legal counsel to retain one copy for compliance monitoring. This matches the fallback position RETURN_101."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement specifies New York law and provides for exclusive jurisdiction in the state and federal courts of New York. This is a clean match for standard position GOV_101."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5(c) contains extensive standstill provisions restricting the acquisition of securities and attempts to influence management. These are outside the defined scope of the NDA playbook, triggering UNR_RF_01 and requiring manual review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 10 provides for equitable remedies and injunctive relief in the event of a breach. As per the task instructions, this is mapped to UNR_RF_01 for manual verification."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes standard provisions for Entire Agreement (Section 6), Third Party Beneficiaries (Section 7), Severability (Section 9), Waiver of Jury Trial (Section 11), and Counterparts (Section 12). These are standard execution mechanics."
+        }
+    ]
+}

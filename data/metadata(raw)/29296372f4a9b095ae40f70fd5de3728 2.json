@@ -1,0 +1,56 @@
+{
+    "basic_info": {
+        "party_a": "SunCoast Holdings, Inc. (Company)",
+        "party_b": "SunTrust Banks, Inc. (SunTrust)",
+        "effective_date": "2007-10-11",
+        "jurisdiction": "Florida, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": "Undisclosed (Insurance Sector)",
+        "outcome_summary": "This agreement focused on a potential opportunity involving SunTrust's subsidiary, Madison Insurance Company. At the time, SunTrust (now part of Truist Financial) was exploring strategic alternatives for its insurance arms. SunCoast Holdings, led by Steven M. Mariano, was active in the workers' compensation and specialized insurance markets. The deal highlights the high level of scrutiny applied to 'insurance risk management' data, including actuarial formulae and customer lists, which were central to the evaluation."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "Section I provides a massive, all-encompassing definition of Confidential Information. It specifically lists technical data like source code, algorithms, and formulae, alongside business data like procurement requirements and research experiments. This is standard for complex financial/insurance audits."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "medium",
+            "analysis_summary": "Section II(a) strictly limits use to 'evaluating and proposing' the Opportunity. It includes an explicit 'Non-Compete' restriction: the Recipient cannot use the information to directly or indirectly compete with the Discloser."
+        },
+        {
+            "clause_type": "indemnity",
+            "playbook_match_id": "IND_702",
+            "risk_level": "high",
+            "analysis_summary": "Section II(b) contains a high-risk clause: the Recipient must 'indemnify and hold the Disclosing Party harmless' from any breach of the agreement by its Representatives. This moves the agreement beyond typical NDA 'injunctive relief' into the realm of direct financial liability for third-party actions."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "medium",
+            "analysis_summary": "Section VIII requires the return or destruction of all materials upon demand. Crucially, it prohibits copying any info without written consent, except for the internal use of Representatives."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section IX states the entire obligation of secrecy expires just one (1) year from the date of the agreement. For insurance algorithms and proprietary business methods, a 12-month window is exceptionally short (TERM_RF_01)."
+        },
+        {
+            "clause_type": "Non-solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section VII includes a 12-month non-solicitation period for employees. It uses standard 'safe harbor' language for public advertisements and unsolicited approaches."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Governed by Florida law. Since SunCoast was based in Ft. Lauderdale, this provided them with 'home court' advantage for any litigation."
+        }
+    ]
+}

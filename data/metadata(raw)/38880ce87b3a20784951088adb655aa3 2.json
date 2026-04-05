@@ -1,0 +1,68 @@
+{
+    "basic_info": {
+        "party_a": "Walgreen Co.",
+        "party_b": "Option Care, Inc.",
+        "effective_date": "2007-02-14",
+        "jurisdiction": "Illinois"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 850000000,
+        "outcome_summary": "Shortly after this NDA was signed, Walgreens announced the acquisition of Option Care for approximately $850 million. The deal significantly expanded Walgreens' presence in the high-growth specialty pharmacy and home infusion services market. Option Care was subsequently integrated into Walgreens' health services division, though parts of the business were later divested to Madison Dearborn Partners in 2015."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.1 defines Confidential Information broadly to include oral, written, and visual information disclosed during the evaluation of Potential Opportunities. Matches CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.2(b) restricts use solely to the review of Potential Opportunities and expressly prohibits use for the Receiving Party's own benefit or that of any third party."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.3 includes standard exclusions for prior possession, public availability, independent development, and third-party disclosure. It also contains a standard mandatory legal disclosure provision."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 requires the return or destruction (with written certification) of all Confidential Information upon request or termination of discussions. Unlike the Microsoft or American Land Lease NDAs, it lacks a specific archival carve-out, making it more stringent."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 provides that the agreement is effective for 2 years, but the survival of confidentiality obligations is limited to only 1 year post-termination. This falls below the 3-year minimum threshold for robust protection."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 12 designates Illinois law. This is a GOV_RF_01 risk as it deviates from the preferred Delaware or New York jurisdictions."
+        },
+        {
+            "clause_type": "Non-solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5 imposes a two-year non-solicitation obligation regarding managerial or executive employees. It contains a standard carve-out for general advertisements and unsolicited contacts. Mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "No Commitment",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 clarifies that the NDA is not a commitment to a transaction and does not prevent either party from pursuing similar opportunities with third parties, provided no breach occurs."
+        },
+        {
+            "clause_type": "Publicity",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 9 prohibits disclosing the existence of the agreement or the discussions themselves without mutual approval. This is standard in M&A-related NDAs."
+        }
+    ]
+}

@@ -1,0 +1,125 @@
+{
+  "document_id": "colony_bankcorp_director_noncompete_nda_2018",
+  "document_type": "Non-Competition and Non-Disclosure Agreement (Director – Merger Related)",
+  "basic_information": {
+    "party_a": "Colony Bankcorp, Inc.",
+    "party_b": "Director (individual resident of Georgia)",
+    "effective_date": "2018-12-17",
+    "jurisdiction": "Georgia, USA"
+  },
+  "synthetic_business_context": {
+    "transaction_type": "Bank merger",
+    "related_entities": [
+      "Colony Bankcorp, Inc.",
+      "LBC Bancshares, Inc.",
+      "Calumet Bank",
+      "Colony Bank"
+    ],
+    "context_summary": "Agreement executed by a director of LBC Bancshares in connection with a merger into Colony Bankcorp. The director agrees to confidentiality, non-competition, customer non-solicitation, and employee non-solicitation obligations as a condition to completing the merger."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "transaction_condition",
+      "playbook_match_id": "TXN_201",
+      "risk_level": "low",
+      "analysis_summary": "Execution of this agreement is a prerequisite to the completion of the merger transaction."
+    },
+    {
+      "clause_type": "confidential_information_definition",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "medium",
+      "analysis_summary": "Confidential Information includes business data, customer information, financial projections, personnel information and trade secrets related to LBC and its subsidiaries."
+    },
+    {
+      "clause_type": "trade_secret_definition",
+      "playbook_match_id": "DEF_102",
+      "risk_level": "medium",
+      "analysis_summary": "Trade secrets defined broadly to include technical and business information that derives economic value from being confidential."
+    },
+    {
+      "clause_type": "confidentiality_obligation",
+      "playbook_match_id": "CONF_101",
+      "risk_level": "high",
+      "analysis_summary": "Director may not disclose or use confidential information or trade secrets for any purpose after the merger except where disclosure is required by law."
+    },
+    {
+      "clause_type": "legal_disclosure_procedure",
+      "playbook_match_id": "CONF_106",
+      "risk_level": "low",
+      "analysis_summary": "If disclosure is legally required, the director must notify CBAN and cooperate in obtaining a protective order."
+    },
+    {
+      "clause_type": "customer_non_solicitation",
+      "playbook_match_id": "NC_201",
+      "risk_level": "high",
+      "analysis_summary": "Director cannot solicit customers of CBAN, Colony Bank, LBC or Calumet Bank for competing services for two years following the merger."
+    },
+    {
+      "clause_type": "non_compete",
+      "playbook_match_id": "NC_101",
+      "risk_level": "high",
+      "analysis_summary": "Director cannot serve as director, officer or employee of a competing banking business operating within the restricted territory for two years."
+    },
+    {
+      "clause_type": "employee_non_solicitation",
+      "playbook_match_id": "NC_202",
+      "risk_level": "medium",
+      "analysis_summary": "Director may not recruit employees of any protected entity for two years, except through general advertisements not specifically targeting them."
+    },
+    {
+      "clause_type": "restricted_territory_definition",
+      "playbook_match_id": "NC_103",
+      "risk_level": "medium",
+      "analysis_summary": "Restricted territory includes counties where Calumet Bank operates and adjacent counties."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "REM_102",
+      "risk_level": "low",
+      "analysis_summary": "CBAN may obtain injunctive relief without proving damages or posting bond if restrictive covenants are breached."
+    },
+    {
+      "clause_type": "blue_pencil_clause",
+      "playbook_match_id": "REM_104",
+      "risk_level": "low",
+      "analysis_summary": "If restrictions exceed lawful limits, courts may modify them to the maximum enforceable extent."
+    },
+    {
+      "clause_type": "agreement_term",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "low",
+      "analysis_summary": "Restrictive covenants become effective only upon completion of the merger and last for two years afterward."
+    },
+    {
+      "clause_type": "governing_law_and_jurisdiction",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "Agreement governed by Georgia law with jurisdiction in courts located in Ben Hill County, Georgia."
+    },
+    {
+      "clause_type": "modification_and_waiver",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "Agreement may only be modified or waived through written consent of both parties."
+    },
+    {
+      "clause_type": "severability",
+      "playbook_match_id": "MISC_104",
+      "risk_level": "low",
+      "analysis_summary": "Invalid provisions may be severed without affecting the remainder of the agreement."
+    },
+    {
+      "clause_type": "entire_agreement",
+      "playbook_match_id": "MISC_103",
+      "risk_level": "low",
+      "analysis_summary": "Agreement represents the entire understanding regarding non-compete and confidentiality obligations."
+    }
+  ],
+  "notable_restrictions": {
+    "non_compete_duration": "2 years after merger effective time",
+    "customer_non_solicitation_duration": "2 years",
+    "employee_non_solicitation_duration": "2 years",
+    "restricted_territory": "Counties where Calumet Bank operates and contiguous counties in Georgia",
+    "confidentiality_duration": "Indefinite while information remains confidential or a trade secret"
+  }
+}

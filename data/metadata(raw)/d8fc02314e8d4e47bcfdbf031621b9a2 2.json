@@ -1,0 +1,80 @@
+{
+  "basic_info": {
+    "party_a": "J. Crew Group, Inc.",
+    "party_b": "Trish Donnelly (Employee)",
+    "effective_date": "2009-11-16",
+    "jurisdiction": "New York, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 50000,
+    "outcome_summary": "This agreement was executed in connection with the promotion of Trish Donnelly to Executive Vice President – Direct at J. Crew Group, Inc. The agreement establishes confidentiality obligations, non-solicitation and non-competition restrictions, and outlines compensation incentives including bonuses and restricted stock grants in exchange for the employee’s acceptance of restrictive covenants."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "definition_of_confidential_information",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement broadly defines confidential information to include trade secrets, financial information, vendor contracts, merchandising strategies, pricing strategies, employee lists, product designs, and other internal business information."
+    },
+    {
+      "clause_type": "use_and_disclosure_restrictions",
+      "playbook_match_id": "USE_101",
+      "risk_level": "medium",
+      "analysis_summary": "The employee must not disclose or use confidential information except in the course of employment and must return company materials upon termination."
+    },
+    {
+      "clause_type": "confidentiality_term",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "medium",
+      "analysis_summary": "The confidentiality obligation continues during employment and for three years following termination."
+    },
+    {
+      "clause_type": "non_compete",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The employee is prohibited for twelve months after termination from working for specified competitor companies listed in Schedule A, including major retail apparel brands."
+    },
+    {
+      "clause_type": "employee_non_solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The employee may not recruit or hire company employees or consultants for twelve months after termination."
+    },
+    {
+      "clause_type": "severance_and_compensation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement includes compensation provisions such as a $50,000 signing bonus, annual bonus eligibility, restricted stock grants, and severance payments upon termination without cause."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "REM_101",
+      "risk_level": "low",
+      "analysis_summary": "The company may seek injunctive relief and other equitable remedies for breach of confidentiality or non-compete obligations."
+    },
+    {
+      "clause_type": "severability",
+      "playbook_match_id": "BOIL_101",
+      "risk_level": "low",
+      "analysis_summary": "Invalid provisions may be limited or modified by courts to remain enforceable while preserving the remaining agreement."
+    },
+    {
+      "clause_type": "at_will_employment_clause",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement clarifies that the employment relationship remains at-will and does not guarantee continued employment."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement is governed by the laws of the State of New York."
+    },
+    {
+      "clause_type": "tax_compliance_section_409A",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes provisions addressing compliance with Section 409A of the Internal Revenue Code regarding deferred compensation."
+    }
+  ]
+}

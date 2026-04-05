@@ -1,0 +1,97 @@
+{
+  "document_id": "belcan_arc_noncompete_nda_2003",
+  "document_type": "Non-Competition and Non-Disclosure Agreement (Seller – Acquisition Related)",
+  "basic_information": {
+    "party_a": "Belcan Corporation",
+    "party_b": "ARC Communications, Inc.",
+    "effective_date": "2003-04-01",
+    "jurisdiction": "Ohio, USA"
+  },
+  "synthetic_business_context": {
+    "transaction_type": "Stock Purchase",
+    "related_agreement": "Stock Purchase Agreement dated April 1, 2003",
+    "industry": "Online medical training services",
+    "context_summary": "Agreement executed in connection with Belcan’s acquisition of shares of a company from ARC Communications. ARC agrees to confidentiality, non-solicitation, and non-compete obligations to protect the value of the acquired business."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "transaction_condition",
+      "playbook_match_id": "TXN_201",
+      "risk_level": "low",
+      "analysis_summary": "Execution of the agreement is a condition of the stock purchase transaction."
+    },
+    {
+      "clause_type": "confidential_information_definition",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "medium",
+      "analysis_summary": "Confidential information includes software, marketing strategies, pricing, customer lists, sales systems, and other proprietary operational information."
+    },
+    {
+      "clause_type": "confidentiality_obligation",
+      "playbook_match_id": "CONF_101",
+      "risk_level": "high",
+      "analysis_summary": "ARC is prohibited from disclosing the company’s confidential information except for enforcement of rights under the purchase agreement or where required by law."
+    },
+    {
+      "clause_type": "non_solicitation_employees",
+      "playbook_match_id": "NC_202",
+      "risk_level": "high",
+      "analysis_summary": "ARC may not solicit, hire, or interfere with employees of the company for five years."
+    },
+    {
+      "clause_type": "non_compete",
+      "playbook_match_id": "NC_101",
+      "risk_level": "high",
+      "analysis_summary": "ARC cannot own, start, or participate in any competing business in the United States for five years."
+    },
+    {
+      "clause_type": "customer_non_solicitation",
+      "playbook_match_id": "NC_201",
+      "risk_level": "high",
+      "analysis_summary": "ARC may not solicit customers or prospective customers of the company for competing business activities."
+    },
+    {
+      "clause_type": "confidential_information_return",
+      "playbook_match_id": "CONF_108",
+      "risk_level": "low",
+      "analysis_summary": "ARC must return all confidential information documents and materials to Belcan upon closing."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "REM_102",
+      "risk_level": "low",
+      "analysis_summary": "Belcan may obtain immediate injunctive relief and recover legal fees if ARC breaches the agreement."
+    },
+    {
+      "clause_type": "attorneys_fees",
+      "playbook_match_id": "REM_103",
+      "risk_level": "low",
+      "analysis_summary": "Belcan is entitled to recover legal costs and attorney fees resulting from enforcement actions."
+    },
+    {
+      "clause_type": "severability",
+      "playbook_match_id": "MISC_104",
+      "risk_level": "low",
+      "analysis_summary": "Invalid provisions may be modified to the maximum extent enforceable under applicable law."
+    },
+    {
+      "clause_type": "assignment",
+      "playbook_match_id": "MISC_102",
+      "risk_level": "low",
+      "analysis_summary": "Agreement binds Belcan and its successors and assigns."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "Agreement governed by the laws of the State of Ohio."
+    }
+  ],
+  "notable_restrictions": {
+    "non_compete_duration": "5 years",
+    "non_solicitation_duration": "5 years",
+    "geographic_scope": "United States",
+    "confidentiality_scope": "No geographic limitation; applies wherever ARC operates",
+    "customer_definition": "Customers known through ownership or contact within the 12 months prior to agreement"
+  }
+}

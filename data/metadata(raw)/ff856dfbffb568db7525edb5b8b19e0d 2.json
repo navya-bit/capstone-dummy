@@ -1,0 +1,86 @@
+{
+  "basic_info": {
+    "party_a": "California Micro Devices Corporation",
+    "party_b": "ON Semiconductor Corporation",
+    "effective_date": "2009-04-30",
+    "jurisdiction": "Delaware"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 125000000,
+    "outcome_summary": "The agreement was executed to facilitate confidential discussions between ON Semiconductor and California Micro Devices regarding a potential merger transaction in which ON Semiconductor would acquire California Micro Devices. The NDA enabled both parties to exchange evaluation materials, financial data, operational information, and strategic insights necessary to assess the feasibility of the acquisition while protecting sensitive corporate information."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement restricts the use of Evaluation Material strictly to evaluating a potential acquisition transaction. The permitted purpose is clearly defined as evaluating the proposed merger transaction. This aligns with USE_100 because the information may only be used to evaluate a specific transaction."
+    },
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_100",
+      "risk_level": "low",
+      "analysis_summary": "Evaluation Material is defined broadly to include information relating to the discloser and any derivative materials created from such information. Although the agreement suggests labeling information as confidential, it explicitly states that failure to label does not affect whether the information qualifies as confidential. Therefore the clause aligns with the standard CI_100 definition."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "low",
+      "analysis_summary": "Disclosure is permitted to representatives such as employees, directors, advisors, auditors, legal counsel, and other agents who need the information to evaluate the transaction. These representatives must abide by the confidentiality obligations and the recipient remains responsible for breaches. This aligns with AFFL_101."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement provides typical confidentiality exclusions including prior knowledge, independent development, information obtained lawfully from third parties, and publicly available information. These exclusions match the standard NDA exclusion structure reflected in EXCL_101."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_100",
+      "risk_level": "low",
+      "analysis_summary": "Upon termination or request, the recipient must return or destroy evaluation material and certify destruction through an officer certification. The agreement allows retention of archival and backup copies for compliance purposes. This structure matches the standard RETURN_100 clause."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement terminates after one year, while confidentiality obligations survive termination for three years from the agreement date. This creates a defined confidentiality survival period typical for NDAs. Therefore it aligns with TERM_101."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement specifies Delaware law and the Delaware Court of Chancery as the governing jurisdiction. Delaware law is one of the preferred jurisdictions under the playbook due to predictability in corporate and commercial matters. Therefore the clause aligns with GOV_100."
+    },
+    {
+      "clause_type": "compelled_disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement permits disclosure of evaluation material when legally compelled by court order, subpoena, or regulatory requirement, provided prior notice is given to the disclosing party and efforts are made to limit disclosure. Such compelled disclosure provisions are outside the NDA playbook classification framework and are categorized as UNR_RF_01."
+    },
+    {
+      "clause_type": "standstill",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement includes a standstill provision preventing either party from acquiring securities, initiating takeover attempts, or influencing control of the other party for a defined period. Standstill provisions regulate corporate control behavior rather than confidentiality obligations. Therefore this clause is categorized as UNR_RF_01."
+    },
+    {
+      "clause_type": "non_solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement prohibits solicitation of employees of the other party for one year following the agreement unless through general recruitment. These provisions regulate workforce movement rather than confidential information usage. Therefore they are categorized as UNR_RF_01."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement allows the disclosing party to seek injunctive or equitable relief in the event of unauthorized disclosure or misuse of confidential information. Remedy provisions are standard in NDAs but are outside the playbook classification structure and are therefore categorized as UNR_RF_01."
+    },
+    {
+      "clause_type": "boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes typical boilerplate provisions including assignment restrictions, waiver rules, entire agreement clauses, severability, notice procedures, export compliance, and attorney-client privilege protections. These administrative provisions are not core NDA risk clauses and are grouped under Boilerplate as UNR_RF_01."
+    }
+  ]
+}

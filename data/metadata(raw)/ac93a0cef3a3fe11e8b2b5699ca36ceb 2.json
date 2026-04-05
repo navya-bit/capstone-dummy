@@ -1,0 +1,44 @@
+{
+    "basic_info": {
+        "party_a": "Accurel Systems International Corporation (Seller) & Implant Sciences Corporation (Guarantor)",
+        "party_b": "Evans Analytical Group LLC (Buyer)",
+        "effective_date": "2007-04-30",
+        "jurisdiction": "Massachusetts, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 12000000,
+        "outcome_summary": "This agreement accompanied Evans Analytical Group's (EAG) acquisition of Accurel's assets for approximately $12 million. Accurel was a leader in microscopy and analytical services for the semiconductor industry. EAG integrated these assets to expand its footprint in Silicon Valley. The 5-year non-compete was essential because Accurel’s reputation and customer relationships were the primary value drivers of the acquisition. Following the deal, EAG solidified its position as a dominant global provider of material characterization and microelectronics failure analysis."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "medium",
+            "analysis_summary": "Defines Confidential Information very broadly to include customer lists, pricing, technical papers, and patents. Uniquely, the Buyer owns all 'Confidential Information' existing at the time of the deal, as it was a core part of the purchased assets."
+        },
+        {
+            "clause_type": "non_competition",
+            "playbook_match_id": "NON_COMP_101",
+            "risk_level": "high",
+            "analysis_summary": "Prohibits the Seller and Guarantor from competing with the 'Restricted Business' globally for 5 years. This includes managing, financing, or owning more than 5% of a competitor. The 'anywhere in the world' scope is aggressive but common in high-tech asset sales."
+        },
+        {
+            "clause_type": "non_solicitation",
+            "playbook_match_id": "NON_SOL_100",
+            "risk_level": "medium",
+            "analysis_summary": "A 5-year ban on soliciting or hiring any employees or sales representatives of the Buyer. There is a specific carve-out (Section 4) for Accurel employees who were not offered a job by the Buyer on the closing date."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "high",
+            "analysis_summary": "The 'Restricted Period' is 5 years. However, the confidentiality obligations (Section 3) explicitly 'survive any termination' of the agreement, effectively protecting trade secrets in perpetuity."
+        },
+        {
+            "clause_type": "remedy",
+            "playbook_match_id": "REMEDY_100",
+            "risk_level": "medium",
+            "analysis_summary": "Grants the Buyer the right to seek injunctive relief and specific performance without the need to prove actual monetary damages, acknowledging that a breach would cause 'irreparable harm' to the business value."
+        }
+    ]
+}

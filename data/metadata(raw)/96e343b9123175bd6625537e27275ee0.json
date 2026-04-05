@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "E2open, Inc.",
+        "party_b": "Insight Venture Partners, LLC",
+        "effective_date": "2014-11-26",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 273000000,
+        "outcome_summary": "Shortly after this agreement, Insight Venture Partners took E2open private in an all-cash transaction valued at approximately $273 million. E2open, a provider of cloud-based supply chain software, transitioned from a public company to a private entity under Insight's ownership."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Confidential Information is broad and inclusive of technology, know-how, and derivatives. It does not require specific marking for protection, which is the preferred standard (CI_DEF_100)."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(a) restricts the use of Confidential Information solely to the purpose of evaluating a possible negotiated transaction. This is a standard and safe limitation (USE_100)."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 13 contains the four standard exclusions: public domain, prior possession, third-party disclosure, and independent development. The language is standard and balanced (EXCL_100)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 15(i) sets a two-year term for the agreement. Crucially, it includes a specific carve-out ensuring that trade secrets are protected for as long as they remain trade secrets under law, which aligns with the preferred position (TERM_100)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 12 designates Delaware law and submits to the jurisdiction of Delaware courts, which is the preferred standard for high-level corporate transactions (GOV_100)."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Section 5 allows the Recipient to retain copies of Confidential Information to comply with law, regulation, professional standards, or for litigation purposes, and exempts archived back-ups from destruction. This triggers the red flag for failing to require total return or destruction (RETURN_RF_03)."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 15(a) defines Representatives to include subsidiaries and affiliates. Section 1 holds the Recipient liable for any breach by its Representatives, matching the fallback position (AFFL_101)."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 contains a comprehensive 12-month standstill provision. It includes a 'Fall-Away' provision (7c) that releases the restrictions if E2open enters into a deal with a third party. Flagged for manual review."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 6 includes a 12-month non-solicitation provision regarding E2open's employees, with a standard carve-out for general advertisements. Requires manual review."
+        },
+        {
+            "clause_type": "Co-Bidders & Financing",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 14 contains aggressive restrictions preventing Insight from 'clubbing' with other potential bidders or financing sources without E2open's written pre-approval. This is a highly restrictive M&A term."
+        },
+        {
+            "clause_type": "Equitable Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 10 grants the right to equitable relief and specific performance, explicitly waiving the bond requirement. Per instructions, remedy clauses are flagged as UNR_RF_01."
+        }
+    ]
+}

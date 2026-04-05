@@ -1,0 +1,98 @@
+{
+  "basic_info": {
+    "party_a": "Omrix Biopharmaceuticals, Inc.",
+    "party_b": "Ethicon, Inc.",
+    "effective_date": "2008-08-01",
+    "jurisdiction": "New York, United States"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "Omrix Biopharmaceuticals and Ethicon entered into this nondisclosure agreement to facilitate discussions regarding a potential strategic transaction or business relationship. The agreement governs the disclosure, protection, and permitted use of confidential scientific, technical, and commercial information shared during due diligence and negotiations."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality_definition",
+      "playbook_match_id": "CI_DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential Information includes proprietary scientific, technical, and commercial information such as chemical structures, synthesis methods, research projects, clinical activity, development, manufacturing, marketing, financing, and business partner data. The definition broadly captures company proprietary information and aligns with CI_DEF_101."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement excludes information already in the public domain, previously possessed by the recipient, lawfully obtained from third parties, or independently developed without reference to confidential information. These standard carve-outs align with EXCL_101."
+    },
+    {
+      "clause_type": "compelled_disclosure",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "Disclosure may occur if required by law, court order, or regulatory requirement, provided that the recipient gives prompt notice and attempts to allow the disclosing party to seek protective relief. This is a typical regulatory disclosure carve-out aligned with EXCL_101."
+    },
+    {
+      "clause_type": "permitted_use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "The recipient may use confidential information only to evaluate a potential business relationship or strategic transaction. This limited-purpose use restriction aligns with USE_100."
+    },
+    {
+      "clause_type": "confidentiality_obligation",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "The recipient must maintain confidential information in trust, avoid unauthorized disclosure, and may share it only with representatives or advisors who need the information to evaluate the opportunity and who are bound by similar confidentiality obligations."
+    },
+    {
+      "clause_type": "no_license_or_ip_transfer",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement clarifies that no intellectual property rights, licenses, or ownership interests are granted through disclosure of confidential information. Intellectual property clarification clauses fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "return_or_destruction",
+      "playbook_match_id": "RETURN_100",
+      "risk_level": "low",
+      "analysis_summary": "Upon request or when the information is no longer needed, the recipient must return or destroy confidential information and certify destruction. This aligns with RETURN_100."
+    },
+    {
+      "clause_type": "term_and_survival",
+      "playbook_match_id": "TERM_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement may be terminated with three business days’ notice, but confidentiality obligations survive termination for twelve months. This defined survival period aligns with TERM_100."
+    },
+    {
+      "clause_type": "standstill_or_securities_restriction",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement restricts the recipient from selling or acquiring the company’s securities during negotiations and for eighteen months thereafter without consent. Securities standstill provisions fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "non_disclosure_of_negotiations",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "Both parties agree not to disclose the existence of negotiations or discussions regarding the potential transaction. Confidentiality of negotiations provisions fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "warranty_disclaimer",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The disclosing party disclaims warranties regarding the accuracy or completeness of confidential information until a definitive agreement is executed. Warranty disclaimers fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The disclosing party may seek injunctive relief in the event of breach of confidentiality obligations in addition to other legal remedies. Enforcement provisions fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement is governed by the laws of the State of New York with jurisdiction in federal courts located in New York. New York is typically considered a preferred jurisdiction in many NDA playbooks."
+    },
+    {
+      "clause_type": "boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes standard provisions such as entire agreement, assignment restrictions, severability, counterpart execution, and modification requirements. These clauses govern contractual administration rather than confidentiality obligations."
+    }
+  ]
+}

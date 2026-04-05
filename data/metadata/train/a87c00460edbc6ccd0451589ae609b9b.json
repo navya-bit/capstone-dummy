@@ -1,0 +1,56 @@
+{
+    "basic_info": {
+        "party_a": "Innoveda, Inc.",
+        "party_b": "Mentor Graphics Corporation",
+        "effective_date": "2001-10-05",
+        "jurisdiction": "Unknown"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 160000000,
+        "outcome_summary": "Following the execution of this NDA and subsequent due diligence, Mentor Graphics launched a successful hostile takeover bid for Innoveda. The acquisition closed in 2002, fully integrating Innoveda's printed circuit board design tools into Mentor's electronic design automation suite."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The clause contains a strict marking requirement for tangible info and a 15-day written summary requirement for oral info. This triggers red flag CI_RF_01 (Strict Marking Requirement) as it risks leaving unmarked or poorly documented disclosures unprotected."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes the standard four exclusions (public knowledge, prior knowledge, third-party disclosure, and independent development) and requires the recipient to 'establish' these facts. This aligns with the playbook standard for reasonable carve-outs."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_RF_02",
+            "risk_level": "medium",
+            "analysis_summary": "While the clause limits use to 'the purpose set forth above', it omits the word 'solely' when describing the restriction. This matches red flag USE_RF_02 (Omission of Solely), which technically weakens the exclusivity of the permitted purpose."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The provision regarding disclosure required by law or court order is outside the specific defined scope of the NDA playbook. Per the policy on unrecognized clauses, this triggers UNR_RF_01 and requires manual legal review."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The confidentiality obligations expire five years after termination for all items of information with no exception for trade secrets. This triggers red flag TERM_RF_03 (No Trade Secret Carve-Out), which could result in the loss of trade secret status upon the expiration of the term."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 5 requires the return of tangible information upon termination but fails to include a requirement for a written certification of destruction or return. This matches red flag RETURN_RF_01 (No Certification Requirement), making compliance verification difficult."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Found standard execution mechanics including Integration/Merger, Amendments/Modifications, and Authorized Signatures. These are standard boilerplate sections and require no substantive legal review."
+        }
+    ]
+}

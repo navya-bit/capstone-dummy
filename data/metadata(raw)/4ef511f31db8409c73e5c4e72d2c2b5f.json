@@ -1,0 +1,68 @@
+{
+  "basic_info": {
+    "party_a": "SUPERMICRO Computer, Inc.",
+    "party_b": "Ablecom Technology Inc.",
+    "effective_date": "2006-12-29",
+    "jurisdiction": "California"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 25000000,
+    "outcome_summary": "Following the execution of this Agreement, Supermicro and Ablecom successfully shared schematic diagrams and manufacturing processes to evaluate a potential hardware manufacturing partnership. The negotiations led to a long-term supplier agreement, and confidentiality was maintained throughout the seven-year survival period without incident."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement defines Confidential Information broadly to include information in any form, such as oral, written, graphic, or electronic, without imposing a strict marking requirement. This aligns with playbook standard CI_DEF_100, ensuring maximum protection for all disclosed proprietary data."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_100",
+      "risk_level": "low",
+      "analysis_summary": "The exclusions clause lists standard exceptions and explicitly requires the recipient to establish them via competent written proof. Furthermore, the independent development exception strictly requires that the developing employee had no knowledge of or access to the protected information, which perfectly matches the playbook standard EXCL_100."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_RF_02",
+      "risk_level": "medium",
+      "analysis_summary": "The contract limits the use of information 'only for the purpose of engaging in discussions' but omits the mandatory word 'solely'. This triggers the Omission of Solely red flag (USE_RF_02). The absence of this key exclusivity modifier technically weakens the restriction and could open loopholes for internal misuse."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The agreement requires the return of all Confidential Information upon completion, expiration, or request. However, it completely lacks any requirement for written certification of return or destruction. Under the disambiguation rules, this triggers the No Certification Requirement red flag (RETURN_RF_01), leaving the disclosing party without formal proof of compliance."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_03",
+      "risk_level": "critical",
+      "analysis_summary": "The contract establishes a seven-year survival period following termination but entirely omits a perpetual carve-out for trade secrets. This triggers the No Trade Secret Carve-Out red flag (TERM_RF_03). Terminating confidentiality obligations for all data after a fixed period destroys the legal protection of any shared trade secrets."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The agreement designates the State of California as the governing law jurisdiction. Because California is a US state other than Delaware or New York, this triggers the Unfavorable Jurisdiction red flag (GOV_RF_01) according to the strict disambiguation rules. Utilizing this jurisdiction may introduce unpredictability compared to the company's preferred forums."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The contract includes a compelled disclosure provision requiring notice when disclosure is mandated by law or regulation. As strictly required by the playbook instructions, this maps to the Unrecognized Clause red flag (UNR_RF_01). It requires manual escalation to ensure adequate protective order mechanisms are in place prior to any disclosure."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement contains an injunctive relief provision acknowledging irreparable injury and entitling the disclosing party to specific performance and equitable relief. Per the critical rules, all injunctive relief clauses map to the Unrecognized Clause red flag (UNR_RF_01). This requires manual legal review to verify the scope of the granted equitable remedies."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The contract contains standard administrative clauses, specifically an Entire Agreement (Integration) clause, a Severability clause, and Export Compliance stipulations. These sections are grouped into this Boilerplate entry as they carry no substantive legal risk to the core confidentiality obligations and represent standard execution mechanics."
+    }
+  ]
+}

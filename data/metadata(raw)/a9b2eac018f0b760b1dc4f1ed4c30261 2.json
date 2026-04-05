@@ -1,0 +1,56 @@
+{
+    "basic_info": {
+        "party_a": "Webex Communications, Inc. (Company)",
+        "party_b": "Cisco Systems, Inc. (Cisco)",
+        "effective_date": "2007-03-04",
+        "jurisdiction": "Delaware, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 3200000000,
+        "outcome_summary": "This agreement preceded one of the most significant acquisitions in the history of collaborative software. On March 15, 2007—only 11 days after signing this NDA—Cisco announced it would acquire Webex for approximately $3.2 billion. The deal allowed Cisco to dominate the enterprise video conferencing market. The 'Residuals' and 'Independent Development' clauses in Section 1 were critical here, as both companies were already developing overlapping networking and communication technologies."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "Defines 'Information' broadly across all formats. Includes a 'Residuals' clause (Section 1) which allows parties to use information retained in the 'unaided memories' of their employees. This is a common but pro-recipient provision in tech deals where engineers may inadvertently recall general concepts."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Restricts use solely to evaluating the Transaction. It explicitly protects the Receiving Party’s right to continue independent development of competing products, provided they don't use the Disclosing Party’s specific confidential data."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Standard exclusions for public domain, prior knowledge, and independent development. The 'independently developed' exclusion is vital for Cisco, given their vast internal R&D roadmap."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Mandates return of all Information upon request. However, it allows for the destruction of 'analyses, compilations, and notes' prepared by the Receiving Party as an alternative to returning them (Section 4)."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "STND_100",
+            "risk_level": "high",
+            "analysis_summary": "A 12-month standstill preventing Cisco from making unsolicited bids for Webex. It contains a 'Fall-Away' provision (Significant Event), which terminates the standstill if Webex signs a merger deal with a third party, allowing Cisco to jump in with a superior offer."
+        },
+        {
+            "clause_type": "Non-solicitation",
+            "playbook_match_id": "NON_SOL_100",
+            "risk_level": "medium",
+            "analysis_summary": "A 12-month non-solicit (Section 9) limited to 'Specified Employees' (VP level and above). It allows for general public hiring/advertising, protecting both parties from high-level poaching during the sensitive transition period."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement terminates on the second anniversary of the effective date (Section 10.f). This is a standard timeframe for high-growth tech valuations."
+        }
+    ]
+}

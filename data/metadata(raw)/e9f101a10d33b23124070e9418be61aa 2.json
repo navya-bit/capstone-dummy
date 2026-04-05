@@ -1,0 +1,118 @@
+{
+  "document_id": "sinovac_biotech_nondisclosure_noncompetition_proprietary_information_agreement",
+  "document_type": "Non-Disclosure, Non-Competition and Proprietary Information Agreement",
+  "basic_information": {
+    "party_a": "Sinovac Biotech Co., Ltd.",
+    "party_b": "Employee (name unspecified in form)",
+    "effective_date": "Effective as of the commencement date of employment",
+    "jurisdiction": "People’s Republic of China"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "context_summary": "Employment-related agreement establishing confidentiality obligations, intellectual property ownership, and non-competition and non-solicitation restrictions between Sinovac Biotech and its employees."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality_obligation",
+      "playbook_match_id": "USE_101",
+      "risk_level": "medium",
+      "analysis_summary": "Employee must keep all company confidential information secret and may only use it to perform assigned employment duties."
+    },
+    {
+      "clause_type": "definition_confidential_information",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential Information includes technical, research, financial, marketing, operational, customer, supplier and proprietary business information."
+    },
+    {
+      "clause_type": "confidentiality_exceptions",
+      "playbook_match_id": "EXC_101",
+      "risk_level": "low",
+      "analysis_summary": "Information is excluded if it becomes publicly available without the employee’s fault."
+    },
+    {
+      "clause_type": "third_party_confidentiality_protection",
+      "playbook_match_id": "CONF_102",
+      "risk_level": "medium",
+      "analysis_summary": "Employee must protect confidential information of the company’s customers, vendors, and partners to the same degree as company information."
+    },
+    {
+      "clause_type": "non_compete_during_employment",
+      "playbook_match_id": "NON_102",
+      "risk_level": "high",
+      "analysis_summary": "Employee may not participate in or assist competing businesses during employment without company approval."
+    },
+    {
+      "clause_type": "conflict_of_interest_restriction",
+      "playbook_match_id": "NON_103",
+      "risk_level": "medium",
+      "analysis_summary": "Employee must devote full efforts to the company and may not work for suppliers, customers or competitors without authorization."
+    },
+    {
+      "clause_type": "employee_non_solicitation",
+      "playbook_match_id": "NON_101",
+      "risk_level": "medium",
+      "analysis_summary": "Employee may not solicit or induce company employees or contractors to leave the company during employment and for one year afterward."
+    },
+    {
+      "clause_type": "return_of_company_materials",
+      "playbook_match_id": "RET_101",
+      "risk_level": "low",
+      "analysis_summary": "Employee must return all materials containing confidential information upon termination of employment."
+    },
+    {
+      "clause_type": "intellectual_property_assignment",
+      "playbook_match_id": "IP_101",
+      "risk_level": "high",
+      "analysis_summary": "All inventions, designs, processes and other intellectual property created during employment belong exclusively to the company."
+    },
+    {
+      "clause_type": "work_made_for_hire",
+      "playbook_match_id": "IP_102",
+      "risk_level": "high",
+      "analysis_summary": "Employee-created inventions and works are considered works made for hire and must be assigned to the company."
+    },
+    {
+      "clause_type": "post_employment_assistance",
+      "playbook_match_id": "IP_103",
+      "risk_level": "medium",
+      "analysis_summary": "Employee must assist the company for four years after employment in securing intellectual property protections."
+    },
+    {
+      "clause_type": "no_conflicting_agreements",
+      "playbook_match_id": "EMP_103",
+      "risk_level": "low",
+      "analysis_summary": "Employee confirms they have no conflicting agreements and will not disclose prior employer confidential information."
+    },
+    {
+      "clause_type": "survival_of_obligations",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "medium",
+      "analysis_summary": "Confidentiality, non-competition and intellectual property obligations survive termination of employment."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "REM_101",
+      "risk_level": "medium",
+      "analysis_summary": "Company may seek injunctive relief for breach of the agreement due to potential irreparable harm."
+    },
+    {
+      "clause_type": "severability",
+      "playbook_match_id": "MISC_102",
+      "risk_level": "low",
+      "analysis_summary": "If any provision is unenforceable under PRC law, the remainder of the agreement remains valid."
+    },
+    {
+      "clause_type": "entire_agreement_modification",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "Agreement supersedes inconsistent terms and may only be modified by written agreement signed by both parties."
+    }
+  ],
+  "notable_restrictions": {
+    "confidentiality_duration": "During employment and after termination",
+    "employee_non_solicitation_period": "1 year after termination",
+    "ip_assistance_period": "4 years after termination",
+    "non_compete_scope": "Applies during employment to competing activities"
+  }
+}

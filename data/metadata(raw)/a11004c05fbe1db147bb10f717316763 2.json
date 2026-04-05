@@ -1,0 +1,50 @@
+{
+    "basic_info": {
+        "party_a": "CSR plc (CSR)",
+        "party_b": "QUALCOMM Incorporated (Qualcomm)",
+        "effective_date": "2014-09-03",
+        "jurisdiction": "England and Wales"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 2500000000,
+        "outcome_summary": "This agreement preceded Qualcomm's acquisition of CSR in 2015 for approximately $2.5 billion. CSR was a pioneer in Bluetooth and wireless audio technology. The 'Permitted Purpose' was explicitly the acquisition of CSR's entire share capital. Qualcomm sought to integrate CSR’s connectivity and imaging chips into its mobile and automotive platforms. The 'Insider Dealing' section was critical as CSR was a publicly traded company on the London Stock Exchange, and any leak of Qualcomm's interest would have caused massive market volatility."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "Standard broad definition including oral and written info. Uniquely references the 'UK Takeover Code Standard Form', which is high-discipline for public M&A."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Allows for return or destruction upon demand. Includes a modern 'IT Carve-out' (Section 2d) allowing for the retention of automatic electronic backups produced in the ordinary course of business."
+        },
+        {
+            "clause_type": "non_solicitation",
+            "playbook_match_id": "NON_SOL_100",
+            "risk_level": "medium",
+            "analysis_summary": "A 12-month non-solicitation clause specifically targeting employees introduced during the due diligence process (e.g., development engineers). Includes standard carve-outs for general job postings."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "STND_100",
+            "risk_level": "high",
+            "analysis_summary": "Extremely robust 12-month standstill. Prohibits acquiring securities, using derivatives, or initiating hostile proxy fights. Features a 'Fall-away' provision if a third party makes a 50%+ bid for CSR."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement lasts for 1 year, but the specific confidentiality obligations for any received data survive for 5 years."
+        },
+        {
+            "clause_type": "securities_law",
+            "playbook_match_id": "SEC_LAW_100",
+            "risk_level": "high",
+            "analysis_summary": "Detailed compliance requirements for the UK Criminal Justice Act 1993 and US Securities Acts. Explicitly acknowledges that Qualcomm is being made an 'Insider'."
+        }
+    ]
+}

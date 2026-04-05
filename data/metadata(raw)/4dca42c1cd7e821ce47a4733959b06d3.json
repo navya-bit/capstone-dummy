@@ -1,0 +1,74 @@
+{
+  "basic_info": {
+    "party_a": "AmerisourceBergen Specialty Group, Inc.",
+    "party_b": "Corcept Therapeutics, Inc.",
+    "effective_date": "2011-03-22",
+    "jurisdiction": "Texas"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 12000000,
+    "outcome_summary": "The parties successfully evaluated the warehousing and distribution venture over the one-year disclosure period. Following the initial assessments, they entered into a definitive commercial agreement that superseded this NDA. The partnership facilitated streamlined distribution channels and commercial services without any breaches of confidentiality."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "Clause 1 defines Confidential Information broadly to include information in any form, including oral disclosures and any analysis or study prepared by the recipient. This aligns perfectly with the playbook standard CI_DEF_100, as it secures protection for derived materials and avoids any strict marking burden. Such broad inclusion optimally protects the disclosing party's data."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "Clause 2 outlines the standard four exclusions from confidentiality and requires the recipient to establish or demonstrate that the exceptions apply, particularly noting that independent development must be without use of the confidential information. This matches playbook fallback EXCL_101. It avoids the risk of weak independent development language by clearly separating independently created data from the protected trade secrets."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_RF_02",
+      "risk_level": "medium",
+      "analysis_summary": "Clause 3 restricts the use of Confidential Information except as specifically permitted by the agreement to participate in evaluating the Venture. However, it fails to include the word 'solely', triggering the Omission of Solely red flag (USE_RF_02). Without this key exclusivity modifier, the restriction is slightly weakened, potentially allowing unintended secondary uses of the information."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "low",
+      "analysis_summary": "Clause 3 permits the recipient to share information with authorized representatives or affiliates who have a need to know to evaluate the Venture, provided the recipient assumes responsibility for their compliance. This aligns with playbook fallback AFFL_101, allowing sharing with need-to-know affiliates while keeping the recipient jointly liable. This maintains control over the information's spread across corporate structures."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_03",
+      "risk_level": "critical",
+      "analysis_summary": "Clause 9 imposes a strict three-year expiration on the recipient's obligation to protect the information from the Effective Date, entirely lacking any exception for trade secrets. This triggers the No Trade Secret Carve-Out red flag (TERM_RF_03). Ending all protection after a fixed term fundamentally destroys the legal status of any disclosed trade secrets."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_RF_02",
+      "risk_level": "high",
+      "analysis_summary": "Clause 6 dictates that upon request, the recipient will promptly deliver to the disclosing party or destroy the information, effectively giving the recipient the choice of method. This triggers the Recipient Sole Discretion red flag (RETURN_RF_02) as outlined in the disambiguation rules. Allowing the recipient to choose removes control from the disclosing party, meaning sensitive physical prototypes or specific files might be destroyed when their return was preferred."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "Clause 11 designates the internal law of the State of Texas and specifies jurisdiction in Collin County, Texas. As Texas is a US state other than Delaware or New York, this triggers the Unfavorable Jurisdiction red flag (GOV_RF_01). Litigating in an unpredictable or counterparty-friendly forum erodes legal certainty and complicates the enforcement of restrictive covenants."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Clause 8 addresses procedures for disclosures required by law, including notice requirements and efforts to obtain confidential treatment. Per the playbook's strict rules, compelled disclosure provisions mandate the Unrecognized Clause red flag (UNR_RF_01). This clause falls outside the automated NDA playbook parameters and requires manual review by legal counsel to ensure optimal protective order frameworks are in place."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Clause 7 stipulates that the disclosing party is entitled to seek specific performance and injunctive relief, including a waiver for the posting of any bond. According to the playbook directives, equitable relief clauses must be mapped to the Unrecognized Clause red flag (UNR_RF_01). This requires manual escalation to verify the legal implications of the bond waiver and the specific equitable remedies granted."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The contract includes several standard boilerplate provisions, specifically Clause 5 (No Representations or Warranties), Clause 10 (Subsequent Agreement), Clause 12 (Notices), and Clause 13 (Interpretation, Severability, Amendments, Waivers, Counterparts). These sections are grouped as they dictate standard execution mechanics and relationship disclaimers. They require no substantive review and present low risk to the core confidentiality obligations."
+    }
+  ]
+}

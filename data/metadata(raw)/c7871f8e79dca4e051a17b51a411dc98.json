@@ -1,0 +1,50 @@
+{
+    "basic_info": {
+        "party_a": "Hub City Industries, L.L.C.",
+        "party_b": "John M. Egle",
+        "effective_date": "2011-05-01",
+        "jurisdiction": "Louisiana"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1000000,
+        "outcome_summary": "John M. Egle successfully met the $1,000,000 international sales target during his first year, automatically triggering the second year of the employment agreement. He continued to expand the company's overseas revenue base substantially before mutually parting ways in 2015."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The contract includes a broad definition of Confidential Information that encompasses trade secrets, business affairs, and derived materials such as notes and analyses. It does not impose an administrative burden like strict marking requirements or exclude unsummarized oral information. This perfectly matches playbook standard CI_DEF_100, ensuring all disclosed data is protected regardless of its form."
+        },
+        {
+            "clause_type": "Employment Terms and Duties",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "This clause governs the term of employment, specific job duties, and required sales targets, which are entirely outside the scope of the AI's current knowledge base for NDAs. This triggers an Unrecognized Clause red flag. It requires your manual legal review as I cannot analyze its risk or suggest a replacement."
+        },
+        {
+            "clause_type": "Compensation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "This section outlines base salary, benefits, and international sales incentive compensation mechanics. Because this is an employment and compensation provision, it is outside the scope of the AI's current knowledge base for NDAs. This clause requires your manual legal review to assess employment law compliance and financial risk."
+        },
+        {
+            "clause_type": "Facilities and Expenses",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "This clause establishes rules for business expense reimbursements, automobile allowances, and liability insurance requirements for the employee. As an operational employment provision, it falls outside the NDA playbook scope and triggers an Unrecognized Clause red flag. This requires your manual legal review; please review it carefully."
+        },
+        {
+            "clause_type": "Vacations and Holidays",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "This section dictates paid time off and holiday policies for the employee. It is an internal HR/employment provision outside the scope of my current knowledge base for NDAs. This clause requires your manual legal review, as I cannot analyze its risk or suggest a replacement."
+        },
+        {
+            "clause_type": "Termination",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "This clause details the events triggering employment termination and specifically defines 'disability' using medical doctor determinations. Because these are employment termination mechanics rather than confidentiality terms, it is an Unrecognized Clause outside the NDA playbook. This requires your manual legal review to ensure it aligns with corporate employment standards."
+        }
+    ]
+}

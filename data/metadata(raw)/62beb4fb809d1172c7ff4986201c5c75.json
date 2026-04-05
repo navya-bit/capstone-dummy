@@ -1,0 +1,86 @@
+{
+    "basic_info": {
+        "party_a": "BioMarin Pharmaceutical Inc.",
+        "party_b": "Prosensa Holding N.V.",
+        "effective_date": "2014-07-31",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 680000000,
+        "outcome_summary": "Following this NDA, BioMarin acquired Prosensa for approximately $680 million in late 2014. The deal was centered on the rare disease drug candidate Drisapersen for Duchenne Muscular Dystrophy, though the drug ultimately failed to receive FDA approval in 2016."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 defines Confidential Information broadly, including technical, scientific, and business data in any form. It explicitly covers raw data, clinical protocols, and dosing regimes, which is critical for biotech deals. This matches the CI_DEF_100 standard by protecting all non-public info without marking requirements."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Section 3 provides a total protection period of six years (1-year term + 5-year survival). There is no perpetual carve-out for trade secrets. This triggers the TERM_RF_03 red flag; in life sciences, formulations and molecular techniques (mentioned in Section 2) often require protection far beyond 6 years to maintain competitive advantage."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4(a) restricts the use of Confidential Information 'solely for the Purpose' of evaluating a collaboration or acquisition. It specifically prohibits use in patent submissions or regulatory filings without permission, aligning with the USE_100 protective standard."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 4(a) allows disclosure to Affiliates, independent contractors, and advisors on a 'need to know' basis, provided they are bound by written obligations no less stringent than this Agreement. This matches the AFFL_101 fallback position."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 4(c) contains standard exclusions for prior possession, independent development, public availability, and third-party receipt. The independent development exclusion (ii) requires evidence by written records, which satisfies the EXCL_101 standard."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4(f) requires the return or destruction of materials upon request or termination. It mandates a certificate of destruction and includes a standard carve-out for historical IT backups, which aligns with the RETURN_100 standard."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 5(f) designates California law and the Northern District of California as the venue. While not the primary GOV_100 (DE/NY) choice, it is a sophisticated jurisdiction for tech/biotech and fits the GOV_101 fallback."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4(d) covers legally required disclosures. It requires 'best efforts' to limit scope and notification to the Discloser 'as soon as reasonably possible.' This is categorized as UNR_RF_01 and requires manual review to ensure the 'best efforts' standard is acceptable."
+        },
+        {
+            "clause_type": "Securities Law",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4(h) includes a standard acknowledgment regarding insider trading and material non-public information. This is an unrecognized clause (UNR_RF_01) requiring manual legal check for alignment with corporate compliance policies."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5(g) entitles the Discloser to seek injunctive relief for breaches. As an unrecognized clause in the basic playbook, it requires manual review to verify if specific performance is a preferred remedy for the company."
+        },
+        {
+            "clause_type": "Publicity",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 5(a) restricts the use of names and public announcements. This is standard for M&A-related NDAs and presents minimal risk, but is technically an unrecognized clause (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Includes standard provisions for No License (4g), Independence (5h), Entire Agreement (5i), and Counterparts (5j). These are administrative execution mechanics and present low risk."
+        }
+    ]
+}

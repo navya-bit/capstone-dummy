@@ -1,0 +1,86 @@
+{
+    "basic_info": {
+        "party_a": "Westway Group, Inc.",
+        "party_b": "EQT Infrastructure II Limited Partnership (acting through EQT Infrastructure II GP B.V.)",
+        "effective_date": "2012-10-30",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 419000000,
+        "outcome_summary": "Following this confidentiality agreement, EQT Infrastructure II acquired Westway Group, Inc. in a deal valued at approximately $419 million. The transaction led to the privatization of Westway, a leading global provider of bulk liquid storage and liquid animal feed supplements."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of 'Proprietary Information' is broad, covering all oral or written information about the Company's properties and operations. It explicitly includes derivative notes and the existence of negotiations. This aligns with the CI_DEF_100 standard by protecting all disclosed data without a mandatory marking requirement."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement does not specify a terminal expiration date for the confidentiality obligations regarding Proprietary Information. Under Delaware law, this may be interpreted as a 'reasonable' period or potentially perpetual, but the lack of an explicit carve-out for trade secrets triggers the TERM_RF_03 red flag. In technical industries, the absence of a defined perpetual obligation for trade secrets can jeopardize their legal status."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement restricts the use of Proprietary Information 'solely in connection with your evaluation of the Proposed Transaction' and explicitly prohibits its use for competition. This meets the USE_100 standard."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Disclosure is permitted to 'Representatives,' which includes affiliates, general partners, and investment partnerships under common control (specifically EQT's fund structure). The November 7 amendment explicitly added 'potential sources of debt financing' to this definition. This matches the AFFL_101 standard for fund-level transactions."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Standard exclusions apply (public domain, prior possession, third-party source). The exclusion for independent development (implicit in the lack of 'use' restriction in section c) is standard. This aligns with the EXCL_101 fallback."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "Upon request, the recipient must return or destroy Proprietary Information and provide a certification. However, there is a carve-out allowing the recipient to 'keep copies... if required in order for you to meet legal requirements and regulations.' This triggers the RETURN_RF_02 red flag because it creates a broad retention right not strictly limited to a single 'archival' copy."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement is governed by Delaware law, with exclusive jurisdiction in Delaware courts. This is the GOV_100 primary standard position."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement includes a two-year Non-Solicit Period for all employees known through the evaluation. Notably, it includes a 'Blacklist' (Exhibit A) of 28 specific executives and regional managers who cannot be hired under any circumstances, even via general solicitation. This is a high-impact commercial restriction (UNR_RF_01) requiring manual review."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "A one-year standstill provision prevents EQT from acquiring securities, soliciting proxies, or seeking to influence management. This is mapped to UNR_RF_01 as a standard but significant M&A restriction requiring manual oversight."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Provisions for legally required disclosures require prompt notice and consultation with the Discloser. This is categorized as UNR_RF_01 and requires manual review to ensure notice periods are acceptable to the legal team."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement provides for equitable relief and explicitly waives the requirement for posting a bond. This is categorized as UNR_RF_01 and should be verified against corporate litigation standards."
+        },
+        {
+            "clause_type": "Mutuality",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes a 'mutatis mutandis' clause on page 2, ensuring that if EQT provides its own confidential information to Westway, the same protections apply. This is a favorable 'Fairness' mechanic but is flagged as UNR_RF_01 for manual confirmation of its scope."
+        }
+    ]
+}

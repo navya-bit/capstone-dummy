@@ -1,0 +1,44 @@
+{
+    "basic_info": {
+        "party_a": "Can-Fite BioPharma, Ltd. (Disclosing Party)",
+        "party_b": "Fuji Techno Interface Ltd (Receiving Party)",
+        "effective_date": "2006-09-22",
+        "jurisdiction": "New York, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 15000000,
+        "outcome_summary": "This NDA facilitated a strategic advisory partnership where Fuji Techno Interface assisted Can-Fite (an Israeli biopharma firm) in high-stakes licensing negotiations with SKK (Sanwa Kagaku Kenkyusho) for the drug candidate CF101 (Piclidenoson). The agreement led to a successful multi-million dollar licensing deal for the Japanese market. The 12-year tail on confidentiality (7 years term + 5 years survival) was designed to protect Can-Fite’s proprietary clinical data and molecular 'Technology' during the long drug approval cycle in Japan."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "medium",
+            "analysis_summary": "Extremely broad definition covering everything from 'inventions' and 'protocols' to 'customer lists' and 'software.' It explicitly includes disclosures made by or to 'Affiliates,' ensuring the protection extends to subsidiary research groups."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "high",
+            "analysis_summary": "The agreement terminates at the later of 7 years or project completion. Crucially, the confidentiality obligation survives for an additional 5 years after termination. This creates a potential 12+ year liability for the Receiving Party."
+        },
+        {
+            "clause_type": "employee_liability",
+            "playbook_match_id": "EMP_LIAB_100",
+            "risk_level": "high",
+            "analysis_summary": "Section 3 includes a 'Joint and Several Liability' clause. Fuji Techno Interface is legally responsible for any leaks caused by its employees or *ex-employees* at any time, even after they leave the company."
+        },
+        {
+            "clause_type": "non_disclosure_of_relationship",
+            "playbook_match_id": "REL_NDA_101",
+            "risk_level": "medium",
+            "analysis_summary": "Section 6 and 10 prohibit the Receiving Party from even mentioning that they have a relationship with Can-Fite or are working on the 'Project' to any other customers or suppliers."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Requires the return of all tangible forms of info upon request. It allows for one 'archival copy' to be kept by the Receiving Party’s attorney—a standard legal safety valve for future conflict checks."
+        }
+    ]
+}

@@ -1,0 +1,62 @@
+{
+    "basic_info": {
+        "party_a": "Intel Corporation",
+        "party_b": "Xircom",
+        "effective_date": "1991-08-01",
+        "jurisdiction": "California, United States"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 2000000,
+        "outcome_summary": "Following execution of the NDA, Intel and Xircom exchanged technical and proprietary information related to networking and semiconductor technologies. The agreement enabled discussions around potential collaboration involving Intel hardware components and Xircom networking solutions. Although the NDA facilitated technical evaluation and product discussions, no major acquisition or long-term strategic partnership resulted directly from the agreement."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement defines Confidential Information as information specifically identified in a Confidential Information Transmittal Record (CITR) and marked with a 'confidential' or 'proprietary' legend. Information must also be transmitted in tangible form and referenced in the CITR prior to disclosure. This strict marking and documentation requirement triggers CI_RF_01 (Strict Marking Requirement), which risks leaving unmarked or informal disclosures unprotected."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement does not clearly restrict the receiving party’s use of Confidential Information to a defined transaction or specific evaluation purpose. Instead, it primarily focuses on preventing disclosure without establishing a clear purpose limitation for internal use. This omission creates ambiguity regarding permissible use and therefore triggers USE_RF_01 (Broad or Vague Purpose)."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "The NDA includes the typical confidentiality exclusions: information in the public domain, information received from third parties without restriction, information previously known, independently developed information, and information disclosed publicly by the disclosing party. These exclusions are standard and require the receiving party to demonstrate the conditions under which they apply. Accordingly, the clause aligns with EXCL_101."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement restricts disclosure of Confidential Information to employees of the receiving party who have a need to know for internal purposes. There is no provision broadly allowing disclosure to corporate affiliates or external entities without permission. This aligns with the stricter playbook standard AFFL_100 that prohibits sharing with affiliates without explicit consent."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Upon termination and at the request of the disclosing party, the receiving party must return or destroy all Confidential Information and provide certification that destruction has occurred. This structure ensures lifecycle control over the disclosed information and includes written confirmation of compliance. The clause therefore aligns with the playbook standard RETURN_100."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement states that the disclosing party will not assert confidentiality claims for disclosures occurring more than five years after the CITR disclosure date. However, the clause does not provide a carve-out for trade secrets that would require longer protection. This triggers TERM_RF_03 (No Trade Secret Carve-Out), creating a risk that highly sensitive technical information could lose protection after the fixed term."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement specifies that it will be governed by the laws of the State of California. Under the playbook, Delaware or New York jurisdictions are preferred for predictability and enforceability. Because California is neither of those jurisdictions, the clause triggers GOV_RF_01 (Unfavorable Jurisdiction)."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes typical boilerplate provisions such as entire agreement language, waiver of enforcement rights, clarification that no joint venture or license is created, and amendment requirements requiring written consent. These provisions relate to contract mechanics and execution rather than substantive confidentiality protections. As a result, they are grouped together under the Boilerplate category."
+        }
+    ]
+}

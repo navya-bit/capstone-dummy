@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "Lincare Holdings Inc.",
+        "party_b": "Linde AG",
+        "effective_date": "2011-04-15",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 4600000000,
+        "outcome_summary": "Following this agreement, Linde AG successfully acquired Lincare Holdings Inc. in mid-2012 for approximately $4.6 billion. This strategic acquisition allowed Linde to become a global leader in the home healthcare market, significantly expanding its presence in North America by integrating Lincare's extensive oxygen and respiratory therapy network."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of 'Evaluation Material' is broad, covering oral, written, and electronic information, as well as derived works. It explicitly protects information regardless of the medium, aligning with CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 strictly limits the use of Evaluation Material to the 'Permitted Purpose' (evaluating/pursuing the transaction) and expressly prohibits use for any other purpose, matching USE_100."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes standard exclusions for public information, non-confidential sources, and independent development. The independent development clause requires a showing through 'relevant records,' which is a reasonable evidentiary standard consistent with EXCL_100."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "Section 12 stipulates that all restrictions and covenants terminate on the two-year anniversary of the Agreement. This triggers red flag TERM_RF_02 as it is shorter than the playbook's 3-year minimum requirement."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement fails to provide perpetual protection for trade secrets. While Section 9 references trade secret law, the general expiration in Section 12 applies to all covenants. This triggers the critical red flag TERM_RF_03."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_03",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 allows the Potential Acquirer and its Representatives to retain copies of Evaluation Material for legal, regulatory, or policy requirements, including 'routine computer system back-up.' This creates a broad retention exception that triggers RETURN_RF_03."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 11 specifies Delaware law and exclusive jurisdiction in Delaware courts, which is a preferred jurisdiction according to the playbook (GOV_100)."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 14 explicitly binds any entity controlling, controlled by, or under common control with a party and holds the party liable for prohibited actions by such affiliates, consistent with AFFL_101."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5 contains a robust 18-month standstill provision with specific triggers and 'fall-away' conditions (e.g., if a third party makes a 50% bid). This is a specialized M&A restriction requiring manual review."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 6 prohibits the solicitation or hiring of senior officers or specific individuals contacted during the process for 18 months. This is a specialized restrictive covenant (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Specific Performance",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 9 allows for injunctive relief without proof of actual damages or the posting of a bond, which is a standard enforcement mechanism for NDAs (UNR_RF_01)."
+        }
+    ]
+}

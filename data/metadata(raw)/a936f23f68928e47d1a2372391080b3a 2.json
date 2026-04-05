@@ -1,0 +1,44 @@
+{
+    "basic_info": {
+        "party_a": "ADA-ES, Inc. (ADA)",
+        "party_b": "Industrial Furnace Company (Company)",
+        "effective_date": "2007-04-23",
+        "jurisdiction": "Colorado, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 15000000,
+        "outcome_summary": "This NDA supported a collaboration between ADA-ES (specialists in clean coal technology and mercury emission control) and Industrial Furnace Company. Following this agreement, the parties explored integrating ADA's proprietary chemical injection systems with the Company's furnace infrastructure. While not a full acquisition, it led to significant joint projects in the power generation sector aimed at meeting EPA air quality standards. The 'Reverse Engineering' ban in Section 1(d) was vital to protect ADA's proprietary chemical formulations and injection hardware logic."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "medium",
+            "analysis_summary": "Defines Confidential Information as materials labeled/marked confidential. This includes software, business plans, and 'representations' like summaries. It places a heavy emphasis on the 'proprietary trade secret' nature of the data."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Strictly limits usage to 'evaluating the Proposed Transaction.' Section 1(d) adds a 'Detriment Clause,' prohibiting any use that harms the Disclosing Party, regardless of whether the Receiving Party benefits."
+        },
+        {
+            "clause_type": "reverse_engineering",
+            "playbook_match_id": "REV_ENG_101",
+            "risk_level": "high",
+            "analysis_summary": "Explicitly prohibits reverse engineering, disassembling, or decompiling any Confidential Information. This is a critical technical safeguard for hardware and software-centric partnerships."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Provides the Receiving Party the option to either return or destroy the information. It specifically mandates the destruction of 'analyses, compilations, or studies' derived from the data."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement terminates upon the execution of a definitive deal or after two years, whichever comes first."
+        }
+    ]
+}

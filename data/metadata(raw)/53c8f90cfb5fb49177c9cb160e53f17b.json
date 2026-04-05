@@ -1,0 +1,86 @@
+{
+    "basic_info": {
+        "party_a": "SafeNet, Inc.",
+        "party_b": "Datakey, Inc.",
+        "effective_date": "2004-08-03",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 37000000,
+        "outcome_summary": "Shortly after this NDA was executed, SafeNet announced a definitive agreement to acquire Datakey for approximately $37 million in cash. The acquisition was completed in late 2004, integrating Datakey's hardware-based security tokens into SafeNet's identity and access management portfolio."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 provides a broad definition of Confidential Information, covering oral, written, and electronic disclosures. It includes specific mentions of trade secrets, technical info, and customer lists. This aligns with the CI_DEF_100 standard as it protects a wide range of proprietary data without requiring overly restrictive marking protocols."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Section 1 specifies that confidentiality and non-use obligations survive for only three (3) years from the effective date. This triggers the TERM_RF_03 (No Trade Secret Carve-Out) red flag. For a technical acquisition involving software and know-how, a 3-year limit is highly risky as trade secrets will lose protection while they may still hold significant economic value."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Sections 2(d) and 2(g) limit the use of Confidential Information 'solely for the purpose of discussing and evaluating the Transaction, and for no other purpose.' This strict purposeful use restriction matches the USE_100 standard, preventing the recipient from using shared data for competitive or other non-deal purposes."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(c) permits disclosure to employees, agents, and representatives necessary for the investigation. Section 2(f) holds the receiving party liable for any breach by these parties. This complies with the AFFL_101 fallback position of allowing disclosure to necessary internal/external parties while maintaining primary accountability."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(a-e) contains standard exclusions for public domain, prior knowledge, third-party disclosure, and independent development. The independent development clause (1e) requires contemporaneous documentation, which aligns with the EXCL_101 fallback standard."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2(e) requires the prompt delivery of all copies of documents upon termination of negotiations. However, it does not provide a clear mechanism for certifying destruction or specify the Discloser's right to demand destruction over return. This triggers the RETURN_RF_01 red flag for lack of a mandatory destruction/certification option."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 9 designates the laws of the State of Delaware. This matches the GOV_100 playbook standard, providing a predictable and business-friendly legal framework for any disputes arising from the agreement."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 1(f) addresses legally required disclosures. While it requires 'as soon as reasonably practicable' notice, it is categorized as an unrecognized clause (UNR_RF_01) outside the standard AI playbook scope, requiring manual legal review to ensure notice periods are sufficient."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5 imposes a one-year non-solicitation restriction on employees. This is a common but complex commercial restriction that falls under UNR_RF_01, necessitating human review to ensure the scope (only those about whom info was received) is acceptable to HR."
+        },
+        {
+            "clause_type": "Securities Law / Insider Trading",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 contains specific acknowledgments regarding material non-public information and US securities laws. This triggers the UNR_RF_01 red flag as it involves regulatory compliance outside the core confidentiality playbook."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 6 establishes the right to an injunction and mentions the 'posting of the minimum allowable bond.' This is mapped to UNR_RF_01 and requires manual review, specifically regarding the bond requirement which some parties prefer to waive entirely."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Sections 3 (No License), 7 (Binding Effect), and 8 (Modification/Waiver) represent standard administrative and protective clauses. While these are unrecognized by the specific playbook IDs, they are typical legal protections with low risk."
+        }
+    ]
+}

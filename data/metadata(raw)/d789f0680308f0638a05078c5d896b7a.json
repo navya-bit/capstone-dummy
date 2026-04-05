@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "Borland Software Corporation",
+        "party_b": "Starbase Corporation",
+        "effective_date": "2001-09-17",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 24000000,
+        "outcome_summary": "Following this NDA, Borland Software Corporation successfully acquired Starbase Corporation in early 2003 for approximately $24 million in cash. The acquisition allowed Borland to integrate Starbase's configuration management and collaboration tools into its software development lifecycle offerings."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 provides a very broad definition including technical, business, and software-specific information (source code, algorithms). It includes a 'nature of the circumstances' catch-all, aligning with CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 and Exhibit A strictly limit use to the 'sole purpose' of evaluating a potential strategic business transaction. This matches the restricted-use position in USE_100."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 20 specifies a 3-year term with a 2-year survival period (totaling 5 years of protection). This exceeds the playbook's 3-year minimum requirement, matching TERM_101."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 8 requires the return or destruction (with written certification) of all tangible Confidential Information within 10 business days of a request. This matches the standard RETURN_100."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 contains standard exclusions. It places the burden of proof ('can be shown by documentation') on the Receiving Party, which is a standard pro-discloser position matching EXCL_101."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 23 specifies California law. As this is not Delaware or New York, it is flagged as an unfavorable jurisdiction under GOV_RF_01."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 7 allows disclosure to 'Personnel' (employees, agents, subcontractors) and requires the Receiving Party to ensure their compliance and be responsible for breaches, matching AFFL_101."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 12 contains a 1-year non-hire provision for senior management or key employees involved in negotiations. This is outside the standard NDA scope and requires manual review."
+        },
+        {
+            "clause_type": "Reverse Engineering",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2 includes an express prohibition on reverse engineering, decompiling, or disassembling software code. This is a technical restriction requiring manual legal confirmation."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 15 grants the right to seek injunctive relief without posting a bond. Mapped to UNR_RF_01 for manual confirmation of equitable remedies."
+        },
+        {
+            "clause_type": "Export Control",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 6 includes a certification regarding compliance with U.S. Export Administration Laws. This is a specialized regulatory compliance clause requiring manual review."
+        }
+    ]
+}

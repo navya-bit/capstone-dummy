@@ -1,0 +1,86 @@
+{
+    "basic_info": {
+        "party_a": "SunPower Corporation",
+        "party_b": "Total Gas & Power Ventures SAS",
+        "effective_date": "2010-11-04",
+        "jurisdiction": "England"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1370000000,
+        "outcome_summary": "Following the evaluation phase governed by this NDA, Total Gas & Power Ventures successfully acquired a majority stake in SunPower Corporation. The resulting partnership provided Total with a massive footprint in the solar and renewable energy sector."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Evaluation Material covers all oral, written, tangible, and intangible information broadly without imposing a strict marking requirement. This aligns perfectly with playbook ID CI_DEF_100. It effectively protects all shared data and eliminates the business risk of unprotected verbal disclosures."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement restricts the use of Evaluation Material solely for the purpose of evaluating a Possible Transaction. This correctly matches playbook ID USE_100. By tightly restricting purpose exclusivity, it prevents the recipient from misusing shared intellectual property for internal or competitive advantages."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 3 explicitly contains a Residuals clause, permitting the unintentional use of Evaluation Material retained solely in an individual's memory. This triggers the Residuals Clause red flag under ID EXCL_RF_01. This essentially nullifies the NDA by providing an unaided memory loophole for employees to reuse trade secrets."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "The clause requires the receiving party to return or destroy all materials as directed by the disclosing party, with a requirement to confirm completion in writing upon request. This closely matches playbook ID RETURN_100. It grants the disclosing party full control over the data lifecycle and maintains accountability."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "While the contract specifies a longer survival period of eight years for intellectual property and trade secrets, it still imposes a hard expiration date instead of perpetual protection. This triggers the No Trade Secret Carve-Out red flag under ID TERM_RF_03. Consequently, the company's core trade secrets would lose legal protection entirely after 8 years."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement allows disclosure to Representatives (which includes affiliates) only if they need to know the information and imposes liability on the receiving party for any breach by those Representatives. This perfectly aligns with playbook ID AFFL_101. It permits necessary operational evaluations while safeguarding against unchecked data proliferation."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The contract explicitly names the substantive laws of England and mandates UNCITRAL arbitration in Geneva, Switzerland. This triggers the Foreign Governing Law red flag under ID GOV_RF_03. Relying on non-US law and international arbitration significantly increases enforcement complexity, cost, and legal risk for a US-based entity."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "This clause governs the procedures the recipient must follow if legally compelled to disclose confidential information. Per the critical rules, Compelled Disclosure provisions always trigger the Unrecognized Clause red flag under ID UNR_RF_01. This clause requires manual legal review as it falls outside the AI's core evaluation parameters."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 11 grants the disclosing party the right to seek equitable relief, including specific performance and injunctions, for any breaches. Under the strict critical rules, Injunctive Relief provisions map directly to the Unrecognized Clause red flag (ID UNR_RF_01). It requires a human legal review to determine enforceability."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5 restricts the solicitation and hiring of either party's employees for a two-year period. This clause triggers the Unrecognized Clause red flag under ID UNR_RF_01. This clause is outside my current knowledge base and requires manual legal review to ensure it does not run afoul of antitrust or employment laws."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 prevents Total from acquiring securities or engaging in certain proxy and takeover actions for 18 months. This triggers the Unrecognized Clause red flag under ID UNR_RF_01. This clause is outside the scope of my current knowledge base for NDAs and requires human counsel review."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "This groups several standard mechanical provisions found in the text, specifically Section 4 (Representations and Warranties), Section 8 (No Agreement), Section 10 (No Waiver), Section 13 (Entire Agreement), Section 14 (No Modification), Section 15 (Counterparts), and Section 16 (Severability). These govern fundamental execution and interpretation frameworks rather than substantive data rights, confirming they are standard mechanics requiring no substantive legal review."
+        }
+    ]
+}

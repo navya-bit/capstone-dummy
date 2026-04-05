@@ -1,0 +1,104 @@
+{
+  "basic_info": {
+    "party_a": "Nimble Storage, Inc.",
+    "party_b": "Hewlett Packard Enterprise Company",
+    "effective_date": "2016-11-17",
+    "jurisdiction": "Delaware"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 1090000000,
+    "outcome_summary": "Following the execution of this Mutual Nondisclosure Agreement, Hewlett Packard Enterprise (HPE) conducted extensive technical and financial due diligence on Nimble Storage's predictive flash arrays. This evaluation successfully culminated in HPE's acquisition of Nimble Storage in early 2017 for over $1 billion. The confidentiality provisions ensured that Nimble's proprietary storage algorithms remained secure during the highly scrutinized negotiation process."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement defines Confidential Information broadly to include information conveyed in writing or orally, as well as analyses and derived documents. It effectively aligns with the CI_DEF_100 standard position by omitting any strict marking requirements. This ensures comprehensive protection of the disclosing party's data without creating an administrative burden."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "While the contract contains standard carve-outs, Section 8 explicitly permits the receiving party's employees to use 'Residuals' retained in their unaided memory for any purpose. This triggers the critical EXCL_RF_01 (Residuals Clause) red flag. This provision essentially nullifies the NDA by providing a massive loophole for employees to recall and freely reuse proprietary data and trade secrets."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The permitted use provision technically limits use to preparing a proposal for a Transaction, but Section 9 explicitly allows HPE to use discovered product flaws to inform its internal purchasing decisions. This triggers the USE_RF_01 (Broad or Vague Purpose) red flag. Allowing such internal business use lets the recipient reuse the disclosing party's sensitive data for unrelated commercial advantages."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "low",
+      "analysis_summary": "The contract permits the sharing of information with Associates who are required to have it for evaluating the Transaction, provided they are bound by similar confidentiality terms. It explicitly holds the receiving party responsible for any breach by its Associates. This aligns with the AFFL_101 fallback position, mitigating the risk of uncontrolled downstream data exposure by establishing joint liability."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement contains a provision detailing procedures for situations where the receiving party is legally compelled to disclose confidential information. Following strict playbook instructions, Compelled Disclosure clauses must map to the UNR_RF_01 (Unrecognized Clause) red flag. This requires a manual legal review to ensure it aligns with corporate litigation strategies."
+    },
+    {
+      "clause_type": "No License",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement explicitly states that nothing is intended to grant any rights under any patent, copyright, trade secret, or other intellectual property right. Because intellectual property license reservations fall outside the mapped playbook scope, this triggers the UNR_RF_01 (Unrecognized Clause) red flag requiring manual review."
+    },
+    {
+      "clause_type": "Disclaimer",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The contract features a disclaimer explicitly stating that neither party makes any representation or warranty as to the accuracy or completeness of the Confidential Information. Warranty disclaimers are outside the mapped playbook scope, triggering the UNR_RF_01 (Unrecognized Clause) red flag. Manual escalation is necessary to evaluate the allocation of risk during the due diligence phase."
+    },
+    {
+      "clause_type": "No Obligation to Proceed",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement explicitly states that no contract providing a Transaction exists until a definitive agreement is executed, reserving the right to reject proposals and terminate discussions at any time. This procedural stipulation falls outside the recognized standard clauses of the current NDA playbook, triggering the UNR_RF_01 (Unrecognized Clause) red flag."
+    },
+    {
+      "clause_type": "Independent Development",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 7 explicitly allows the receiving party to independently develop, manufacture, or market similar or competing products without violating the agreement, provided Confidential Information is not used. Because independent development carve-outs that act as broad business disclaimers fall outside the standard defined playbook categories, this triggers the UNR_RF_01 (Unrecognized Clause) red flag."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_RF_03",
+      "risk_level": "critical",
+      "analysis_summary": "The return and destruction provision requires the receiving party to take reasonable steps to instruct persons to destroy information, but it explicitly allows the retention of Confidential Information pursuant to 'record retention policies'. According to the disambiguation rules, this broad carve-out triggers the RETURN_RF_03 (Broad Retention Rights) red flag. This allows highly sensitive data to persist indefinitely on the recipient's systems, severely compromising data control."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_03",
+      "risk_level": "critical",
+      "analysis_summary": "The agreement stipulates that the confidentiality and non-use commitments shall continue for a strict period of 18 months following the date of the agreement, completely failing to provide any perpetual carve-out for trade secrets. This omission triggers the critical TERM_RF_03 (No Trade Secret Carve-Out) red flag. As a result, the disclosing party's most highly sensitive trade secrets would be stripped of contractual protection after merely 1.5 years."
+    },
+    {
+      "clause_type": "Maintaining Privileges",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The contract explicitly outlines the protection of material subject to the attorney-client privilege and work product doctrine, invoking the joint defense doctrine to preserve immunity. Because privilege protections fall outside the scope of the predefined playbook, this triggers the UNR_RF_01 (Unrecognized Clause) red flag, requiring manual escalation to litigation counsel."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_02",
+      "risk_level": "high",
+      "analysis_summary": "The governing law clause designates the laws of the State of Delaware, but it only states that the parties consent to personal jurisdiction and venue in Delaware courts without declaring such jurisdiction to be exclusive. Based on the explicit disambiguation rules, this triggers the GOV_RF_02 (Non-Exclusive Jurisdiction) red flag. Permitting non-exclusive jurisdiction invites forum shopping and elevates the risk of facing litigation in unpredictable courts."
+    },
+    {
+      "clause_type": "Waiver of Jury Trial",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement contains an irrevocable mutual waiver of the right to a trial by jury in any legal proceeding arising out of the contract. Since jury trial waivers are not covered by the current NDA playbook parameters, this triggers the UNR_RF_01 (Unrecognized Clause) red flag. This procedural waiver requires manual legal review to assess its enforceability."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The contract contains standard execution mechanics grouped in the final sections, including Notices, Entire Agreement, and Counterparts. These represent routine administrative provisions requiring no substantive review. They carry no material legal risk and have been consolidated into a single boilerplate entry as mandated by the playbook grouping instructions."
+    }
+  ]
+}

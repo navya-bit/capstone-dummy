@@ -1,0 +1,83 @@
+{
+    "basic_info": {
+        "party_a": "Caribou Coffee Company, Inc.",
+        "party_b": "JAB Beech Inc.",
+        "additional_parties": [
+            "BDT Capital Partners LLC"
+        ],
+        "effective_date": "2012-12-07",
+        "jurisdiction": "Minnesota"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 340000000,
+        "outcome_summary": "This NDA facilitated the acquisition of Caribou Coffee by JAB Holding Company (via JAB Beech Inc.) for approximately $340 million. The transaction successfully closed in 2013, transitioning the company from a public entity to a private subsidiary within JAB's extensive global beverage portfolio."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of 'Evaluation Material' is broad and covers information in any form, including oral communications and derived analyses, without requiring a strict marking burden. This aligns with the CI_DEF_100 standard position, ensuring comprehensive protection of disclosed data."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The clause restricts the use of Evaluation Material solely for proposing, evaluating, negotiating, and consummating the Possible Transaction. This matches USE_100, which is the preferred standard for pre-deal evaluations to prevent competitive misuse of data."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes the four standard exclusions (public knowledge, prior possession, independent development, and third-party disclosure) and requires that the recipient's development be 'without violating any obligations.' This aligns with the EXCL_100 standard."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The 'Required Disclosure' section is a standard legal necessity but falls outside the specific NDA playbook scope. It requires manual review to ensure the notice and cooperation mechanics are acceptable to the Discloser."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "This clause prevents the recipient from engaging in hostile takeovers or proxy contests for two years. As a 'Standstill' provision, it is outside the current NDA knowledge base and requires a manual legal review by a specialist."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement includes a two-year ban on soliciting or hiring the Seller's employees. This is a non-solicitation provision which is not covered by the standard NDA playbook and requires human verification of the scope and duration."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_101",
+            "risk_level": "low",
+            "analysis_summary": "The clause allows for the destruction of materials with a written confirmation, while permitting legal counsel and automated backups to retain copies for compliance purposes. This aligns with the RETURN_101 fallback position."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The confidentiality obligations expire two years from the date of the agreement. Because there is no perpetual carve-out for trade secrets, this triggers the TERM_RF_03 Red Flag, risking the loss of trade secret protection after the short two-year window."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The contract specifies Minnesota law and jurisdiction in Hennepin County. As this is neither Delaware nor New York, it triggers the GOV_RF_01 Red Flag for Unfavorable Jurisdiction, potentially increasing legal uncertainty for the Discloser."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement allows sharing with Representatives (including affiliates) who need to know the information, provided the recipient remains responsible for any unauthorized disclosure. This is consistent with the AFFL_101 fallback position."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes standard boilerplate sections such as Severability, No Definitive Agreement, Assignment, Entire Agreement, and Counterparts. These are confirmed as standard execution mechanics requiring no substantive legal review."
+        }
+    ]
+}

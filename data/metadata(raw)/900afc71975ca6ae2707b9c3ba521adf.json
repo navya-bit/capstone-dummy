@@ -1,0 +1,62 @@
+{
+    "basic_info": {
+        "party_a": "Autodesk, Inc.",
+        "party_b": "Moldflow Corporation (“Company”)",
+        "effective_date": "2008-01-01",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 297000000,
+        "outcome_summary": "Signed four months before Autodesk announced its acquisition of Moldflow for approximately $297 million in May 2008. This NDA was critical for the exchange of Moldflow's specialized injection molding simulation source code and algorithms, which Autodesk integrated into its 'Digital Prototyping' strategy and became the foundation of the Autodesk Moldflow product line."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "medium",
+            "analysis_summary": "Section 1 requires information to be 'marked or designated' or 'clearly indicated' as confidential. This creates a risk for the Discloser if they fail to verbally or physically tag information during fast-paced technical exchanges (CI_DEF_101)."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Standard 'Business Purpose' restriction. Explicitly prohibits reverse engineering of Confidential Information (USE_100)."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Standard four-prong exclusions: public knowledge, prior possession, third-party disclosure, and independent development (EXCL_100)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "medium",
+            "analysis_summary": "Agreement term is 1 year, with confidentiality surviving for 2 years post-expiration (3 years total). For high-level software algorithms, this is a relatively short protection window (TERM_101)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Governed by California law. Standard for California-based tech entities like Autodesk (GOV_100)."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Requires return of tangible media upon request; items that cannot be returned must be destroyed and certified (RETURN_100)."
+        },
+        {
+            "clause_type": "warranty_indemnity",
+            "playbook_match_id": "INDEM_100",
+            "risk_level": "high",
+            "analysis_summary": "Section 8 contains an unusual and aggressive indemnity. The Discloser must indemnify the Recipient against third-party claims of IP infringement resulting from the Recipient's use of the shared data for evaluation. This is very pro-Recipient (INDEM_100)."
+        },
+        {
+            "clause_type": "Residuals",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 11 allows for the use of 'unaided human memory' (Residuals). This protects the Recipient (Autodesk) from claims of 'unconscious' contamination of their own future products (UNR_RF_01)."
+        }
+    ]
+}

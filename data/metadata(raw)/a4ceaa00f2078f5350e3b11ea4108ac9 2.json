@@ -1,0 +1,50 @@
+{
+    "basic_info": {
+        "party_a": "nStor Corporation, Inc. (nStor)",
+        "party_b": "Xyratex Technology Limited (Xyratex)",
+        "effective_date": "2004-09-02",
+        "jurisdiction": "California, USA / England (International Partnership)"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": "Undisclosed (Storage Systems OEM Partnership)",
+        "outcome_summary": "This agreement focused on a technical collaboration in the data storage sector. nStor, a provider of high-availability storage solutions, and Xyratex, an England-based leader in storage subsystem design, used this NDA to share proprietary 'bills of material' and 'manufacturing techniques.' Shortly after this period, Xyratex became a dominant OEM provider for companies like IBM and NetApp, while nStor was eventually acquired by Xyratex in 2005 for approximately $4.5 million, making this NDA the literal foundation for their merger."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 provides a very broad definition that specifically includes 'bills of material' and 'assembly drawings.' Unusually, it states that information does *not* need to be marked as confidential to be protected, though Section 3 clarifies that marking is still the 'intent' of the parties."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 6 limits use solely to fostering 'mutually beneficial business relationships.' It includes strict operational controls, mentioning 'numbered copies' and 'sign-out logs,' which is high-standard for physical document security."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "medium",
+            "analysis_summary": "Includes standard exclusions. However, Section 1(f) contains a '30-day rule' for oral disclosures: if information is shared verbally, it must be followed up in writing within 30 days to remain protected. This is a common trap for busy engineers."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 requires return or destruction within 30 days of a request. Destruction requires a formal certification 'to the satisfaction of the disclosing party.'"
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement term is 1 year (Section 2), but the confidentiality obligations survive for 3 years following the *last disclosure*. This 'rolling' window ensures protection during long-term R&D cycles."
+        },
+        {
+            "clause_type": "Arbitration",
+            "playbook_match_id": "ARB_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 8 mandates binding arbitration in San Diego, California, under AAA rules. This is a common way to resolve international disputes (USA vs. England) without entering a foreign court system."
+        }
+    ]
+}

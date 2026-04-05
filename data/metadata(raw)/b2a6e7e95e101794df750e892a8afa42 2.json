@@ -1,0 +1,44 @@
+{
+    "basic_info": {
+        "party_a": "BUCA, Inc. (Company)",
+        "party_b": "Bay Harbour Management, L.C. (Recipient)",
+        "effective_date": "2008-02-19",
+        "jurisdiction": "Minnesota, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 28500000,
+        "outcome_summary": "This agreement preceded the acquisition of BUCA, Inc. (owner of the Buca di Beppo restaurant chain) by Planet Hollywood International later in 2008. Bay Harbour, a hedge fund known for distressed debt and activist investing, was evaluating the chain during a period of financial instability. While Bay Harbour did not win the bid, this NDA protected the internal restaurant-level P&L data and lease agreements. BUCA ultimately went private via the Planet Hollywood merger for roughly $28.5 million."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "medium",
+            "analysis_summary": "Broadly defines 'Evaluation Material' to include any info provided by the investment bank (Piper Jaffray). Uniquely includes a provision in Section 1(b) that requires the Recipient to comply with any *third-party* confidentiality agreements the Company is already bound by, if they are more restrictive than this one."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "STND_100",
+            "risk_level": "high",
+            "analysis_summary": "An 18-month standstill (Section 4) preventing Bay Harbour from hostile takeovers, proxy solicitations, or joining 'groups' to influence control. It automatically terminates if the Company board approves a 50% acquisition by a third party, creating an 'even playing field' for the Recipient if a bidding war starts."
+        },
+        {
+            "clause_type": "non_solicitation",
+            "playbook_match_id": "NON_SOL_100",
+            "risk_level": "medium",
+            "analysis_summary": "18-month ban on recruiting or hiring employees, specifically mentioning store managers and regional managers. This is critical for a restaurant chain to prevent 'talent poaching' during a sale process."
+        },
+        {
+            "clause_type": "contact_restriction",
+            "playbook_match_id": "CONTACT_RESTR_101",
+            "risk_level": "high",
+            "analysis_summary": "Sections 1(c) and 11 strictly forbid any direct contact with Company employees, creditors, or suppliers. All communication MUST go through the investment bank, Piper Jaffray. This prevents the investor from spooking vendors or the workforce."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "medium",
+            "analysis_summary": "The overall confidentiality obligations terminate on the second anniversary (24 months) of the agreement (Section 11), though the standstill and non-solicit expire earlier (18 months)."
+        }
+    ]
+}

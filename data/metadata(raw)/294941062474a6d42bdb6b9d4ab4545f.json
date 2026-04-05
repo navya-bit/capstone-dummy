@@ -1,0 +1,86 @@
+{
+    "basic_info": {
+        "party_a": "TESARO, Inc.",
+        "party_b": "GlaxoSmithKline LLC",
+        "effective_date": "2018-11-15",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 5100000000,
+        "outcome_summary": "This 3-way NDA was a critical precursor to GlaxoSmithKline's (GSK) acquisition of TESARO. By allowing GSK to conduct technical due diligence directly with TESARO's manufacturing partner (ABPS) under protected terms, the parties reached a definitive merger agreement in December 2018, just weeks after this NDA was signed. GSK completed the acquisition for $5.1 billion in early 2019."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Confidential Information is broad, encompassing technology, product candidates, and manufacturing processes regardless of whether they are marked 'confidential.' It also protects the existence and status of the negotiations. This aligns with CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 restricts the use of Confidential Information strictly to the 'Stated Purpose' (due diligence for co-development). This matches USE_100 and ensures the parties cannot use shared data for independent research or competitive advantage."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes the standard five exclusions (public domain, subsequent public disclosure, prior possession, third-party disclosure, and independent development). Crucially, it requires the Receiving Party to establish these via 'written record' or 'contemporaneous records,' matching the strictness of EXCL_100."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 11 sets a 5-year confidentiality obligation following the expiration or termination of the 2-year agreement term. This 5-year protection meets the playbook's minimum 3-year requirement, aligning with TERM_100."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement lacks a perpetual carve-out for trade secrets, meaning all protection for high-value manufacturing 'know-how' and 'compound designs' expires after five years. This triggers the critical red flag TERM_RF_03."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Section 8 allows the Receiving Party to retain one copy for 'compliance' and exempts electronic back-up tapes from destruction. This creates an indefinite retention right for sensitive data, triggering the critical red flag RETURN_RF_03."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 8 requires the Receiving Party to provide confirmation of destruction upon request. This aligns with the verification requirements of RETURN_100, though the risk remains due to the retention carve-outs noted above."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement specifies Delaware law and exclusive jurisdiction in Delaware courts. This matches the playbook's primary standard position GOV_100."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Representatives (defined to include Affiliates) are permitted access to data provided they have a 'need to know' and are bound by similar confidentiality terms. The Receiving Party remains responsible for their conduct, matching AFFL_101."
+        },
+        {
+            "clause_type": "Independent Activities",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 10 (Independent Activities) is a non-standard 'Residuals' style clause that explicitly allows the parties to continue competing research and development as long as they don't use the Disclosing Party's data. This is an unrecognized clause type requiring manual specialist review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The 'Miscellaneous' section grants the right to seek equitable relief without the need for a bond. This is a specialized remedy clause mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 provides the protocol for disclosures required by law. As per instructions, this standard but distinct legal clause is mapped to UNR_RF_01 for manual verification."
+        }
+    ]
+}

@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "WMI Holdings Corp. (the Company)",
+        "party_b": "Director / Observer",
+        "effective_date": "2014-01-01",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 0,
+        "outcome_summary": "This Agreement was established to facilitate Kohlberg Kravis Roberts & Co. L.P. (KKR)'s oversight of its investment in WMI Holdings Corp (the successor to Washington Mutual). It allowed KKR-affiliated directors and observers to share sensitive board dynamics and financial data with KKR, balancing corporate governance with the information needs of a private equity sponsor. The relationship remained stable through WMI's subsequent acquisition of Nationstar Mortgage (Mr. Cooper) in 2018."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 defines 'Confidential Material' broadly, including oral information and board dynamics, and explicitly states it applies whether or not the material is marked as confidential. This aligns with the CI_DEF_100 standard."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 limits use 'solely for the purpose of fulfilling his or her board of director duties.' This is a specific, narrow use case that satisfies the restrictive intent of USE_101."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 includes the standard exclusions for public availability, prior possession, and third-party disclosure. It does not explicitly list 'independent development,' but given the fiduciary nature of a director's role, the provided exclusions are standard for this context (EXCL_101)."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3(i) permits disclosure to KKR and its affiliates provided KKR signs a secondary agreement and the Director remains responsible for ensuring the recipients understand the terms. The structure ensures the primary recipient (Director/KKR) remains liable for affiliate breaches per AFFL_101."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "Section 5 terminates the confidentiality obligations on the first anniversary of the Director/Observer ceasing their role. This is a high-risk violation (TERM_RF_02) as it is shorter than the 3-year minimum for business data and lacks a perpetual carve-out for trade secrets."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 requires the return or destruction of materials upon request and includes a written confirmation requirement. It provides reasonable carve-outs for legal/regulatory retention and archival electronic records, aligning with RETURN_100."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 selects New York law, which is one of the two preferred jurisdictions in the playbook (GOV_101)."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3(ii) contains highly detailed mechanics for legally required disclosures, specifically tailored for banking regulators and KKR's unique regulatory oversight. This is an unrecognized clause type that requires manual legal review."
+        },
+        {
+            "clause_type": "Resignation Clause",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3 includes a provision requiring the Director to tender their resignation upon a willful breach. This is a corporate governance mechanism outside the scope of a standard NDA and is flagged as an unrecognized clause."
+        },
+        {
+            "clause_type": "Residuals",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 2 allows retention for 'applicable legal and/or regulatory requirements' and excludes archival destruction where not 'reasonably practicable.' This is flagged as an unrecognized variation of the residuals/retention concept."
+        }
+    ]
+}

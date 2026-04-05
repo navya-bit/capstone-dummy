@@ -1,0 +1,80 @@
+{
+  "basic_info": {
+    "party_a": "Cardinal Health, Inc.",
+    "party_b": "Mark Parrish",
+    "effective_date": "2006-11-08",
+    "jurisdiction": "Ohio, United States"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "Cardinal Health entered into a Confidentiality and Business Protection Agreement with executive Mark Parrish in connection with his promotion to CEO of Healthcare Supply Chain Services. The agreement protects the company’s confidential information and business interests by imposing confidentiality obligations, restricting solicitation and competitive employment after termination, and assigning intellectual property created during employment to the company."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality_definition",
+      "playbook_match_id": "CI_DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential Information includes proprietary and non-public information related to the company’s processes, trade secrets, customer lists, business methods, operating procedures, research, and marketing programs. The definition broadly covers company information obtained during employment and aligns with CI_DEF_101."
+    },
+    {
+      "clause_type": "confidentiality_obligation",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "The executive must hold all confidential information in a fiduciary capacity for the benefit of the company and must not disclose or disseminate such information during or after employment without consent or legal requirement. This aligns with USE_100."
+    },
+    {
+      "clause_type": "return_of_materials",
+      "playbook_match_id": "RETURN_100",
+      "risk_level": "low",
+      "analysis_summary": "All records, files, memoranda, customer lists, and business documents obtained during employment remain company property and must be returned upon termination of employment. This aligns with RETURN_100."
+    },
+    {
+      "clause_type": "non_recruitment",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The executive is prohibited from recruiting, soliciting, or employing employees, officers, or representatives of the company during employment and for eighteen months following termination. Non-recruitment provisions fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "non_competition_customer_solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement prohibits the executive from soliciting or servicing the business of customers or prospective customers of the company on behalf of a competitor during the restricted period. Non-compete and business solicitation restrictions fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "non_competition_employment",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The executive is restricted from working with or advising any entity competing with the Cardinal Group during the restricted period except for minimal passive investment in publicly traded companies. Competitive employment restrictions fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "non_disparagement",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement requires both parties to refrain from making statements that could harm the reputation or goodwill of the executive or the company and its employees. Non-disparagement provisions fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "intellectual_property_assignment",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "All inventions, discoveries, and improvements related to the company’s business created during employment are assigned to the company. The executive must cooperate with patent, trademark, or copyright filings. IP assignment provisions fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The company may seek temporary or permanent injunctive relief without posting bond if the executive breaches confidentiality or non-compete obligations. Enforcement provisions fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The agreement specifies that it is governed by the laws of the State of Ohio and that disputes will be resolved in Ohio courts. Ohio is not typically among the preferred governing jurisdictions in many NDA playbooks compared with Delaware or New York, triggering GOV_RF_01."
+    },
+    {
+      "clause_type": "boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes standard provisions such as notice requirements, severability, waiver, entire agreement clauses, and amendment requirements. These provisions regulate contract administration rather than confidentiality obligations."
+    }
+  ]
+}

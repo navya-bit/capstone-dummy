@@ -1,0 +1,65 @@
+{
+    "basic_info": {
+        "party_a": "LIHIR MANAGEMENT COMPANY LIMITED",
+        "party_b": "TECHNOLOGICAL SERVICES PTY LIMITED",
+        "additional_parties": [
+            "LIHIR GOLD LIMITED"
+        ],
+        "effective_date": "2004-05-31",
+        "jurisdiction": "Victoria, Australia"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 15000000,
+        "outcome_summary": "Following the execution of this NDA, RTTS successfully completed the order-of-magnitude study defining the viability of identified processing methods. Lihir subsequently engaged RTTS for a broader engineering and technical services contract to develop the sub-economic resource."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement defines Confidential Information broadly, explicitly covering verbal communications, electronic data, and generated information without imposing a strict marking requirement. This aligns with the CI_DEF_100 standard position. It ensures comprehensive protection of all disclosed and generated proprietary data, regardless of its format or specific labeling."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "The clause outlines exceptions for public information and third-party disclosures, requiring that the recipient 'can provide' proof that the exclusion applies. Placing the burden on the recipient to demonstrate the exception aligns with the EXCL_101 fallback position. This prevents the recipient from exploiting loopholes while maintaining reasonable boundaries on what is considered confidential."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "The contract strictly limits the use of Confidential Information to the 'Express Purpose', which is defined as specific projects for which the recipient is engaged by Lihir. This aligns with the USE_101 standard position for carrying out obligations under an ongoing, defined relationship. It effectively mitigates the risk of the recipient leveraging the sensitive technical data for unauthorized or competitive purposes."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The clause mandates the return of all Confidential Information within 30 days of termination or notice but entirely omits any requirement for written certification. Under the disambiguation rules, this triggers the No Certification Requirement red flag (RETURN_RF_01). Without a written certificate, the disclosing party cannot effectively audit or verify compliance, leaving a critical security gap."
+        },
+        {
+            "clause_type": "Ownership of Intellectual Property Rights",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "This provision explicitly states that no intellectual property rights are conferred to the recipient through the disclosure of information. Because IP ownership and licensing terms fall outside the strict scope of the NDA playbook, this triggers the Unrecognized Clause red flag (UNR_RF_01). Manual legal review is necessary to ensure the company's core intellectual property is adequately safeguarded without unintended transfers."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "This entry consolidates the standard miscellaneous provisions found in Section 9, including severability, waiver, equitable principles, and binding of successors. These are standard execution mechanics that carry no substantive legal risk. They require no further substantive review from legal counsel."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement specifies that it shall be governed by the laws of the State of Victoria, Australia. Because this explicitly designates non-US law, it triggers the Foreign Governing Law red flag (GOV_RF_03). Subjecting a US-based technology company to a foreign jurisdiction severely increases enforcement risks, unpredictability, and litigation costs."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The contract establishes a flat ten-year term for all confidentiality obligations and fails to provide any perpetual carve-out for trade secrets. This triggers the No Trade Secret Carve-Out red flag (TERM_RF_03). Ending all protection after this fixed duration risks legally destroying the protected status of any trade secrets disclosed during the relationship."
+        }
+    ]
+}

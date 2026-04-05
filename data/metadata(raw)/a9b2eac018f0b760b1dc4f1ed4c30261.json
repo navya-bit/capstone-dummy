@@ -1,0 +1,86 @@
+{
+    "basic_info": {
+        "party_a": "Webex Communications, Inc.",
+        "party_b": "Cisco Systems, Inc.",
+        "effective_date": "2007-03-04",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 3200000000,
+        "outcome_summary": "Following this confidentiality agreement, Cisco Systems, Inc. announced its intent to acquire Webex Communications, Inc. in March 2007 for approximately $3.2 billion. The acquisition allowed Cisco to dominate the burgeoning web conferencing and collaboration market, integrating Webex into its newly formed Digital Media Software Group."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of 'Information' is broad, covering all non-public data regardless of format (written, oral, electronic). It does not require marking, which aligns with the protective standard of CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(ii) strictly limits the use of Information solely to the evaluation of the Transaction, matching the restrictive use case of USE_100."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 includes the four standard exclusions: public availability, non-confidential source, prior knowledge, and independent development. This aligns with EXCL_100."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "Section 10(f) terminates all obligations regarding Information on the second anniversary of the Agreement. This triggers red flag TERM_RF_02 as it falls below the playbook's 3-year minimum."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement lacks a perpetual survival clause for trade secrets. Under Section 10(f), all obligations expire after 2 years. This triggers critical red flag TERM_RF_03, as trade secrets lose protection prematurely."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 4 requires the return or destruction of materials but does not mandate a written certification of such actions. This triggers RETURN_RF_01 due to the lack of a formal verification mechanism."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 10(e) specifies Delaware law and jurisdiction, which is a preferred jurisdiction in the playbook (GOV_100)."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The preamble includes subsidiaries in the party definitions, and Section 1 holds the Receiving Party responsible for its Representatives (including affiliates), matching AFFL_101."
+        },
+        {
+            "clause_type": "Residuals",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 1 contains a 'residuals' clause allowing the use of non-tangible information retained in 'unaided memories' for any purpose. This is a high-risk provision that can lead to the loss of proprietary know-how and requires manual review."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 is a 12-month standstill provision prohibiting Cisco from hostile acquisitions or proxy solicitations. This is a specialized M&A clause mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 9 prohibits the solicitation of 'Specified Employees' (VP level and above) for 12 months. This specialized employment restriction falls under UNR_RF_01."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 outlines standard procedures for mandatory legal requests, including notice and cooperation. This is a specialized legal clause (UNR_RF_01)."
+        }
+    ]
+}

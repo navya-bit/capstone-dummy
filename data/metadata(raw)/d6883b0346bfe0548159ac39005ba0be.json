@@ -1,0 +1,81 @@
+{
+    "basic_info": {
+        "party_a": "LifeCell Corporation",
+        "party_b": "Kinetic Concepts, Inc. (KCI)",
+        "additional_parties": [],
+        "effective_date": "2008-02-04",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1700000000,
+        "outcome_summary": "Shortly after this agreement was signed, Kinetic Concepts, Inc. (KCI) announced a definitive agreement to acquire LifeCell Corporation for approximately $1.7 billion in cash. The deal closed in May 2008, combining KCI's vacuum-assisted closure technology with LifeCell's regenerative medicine products."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 defines 'Proprietary Information' broadly, including information learned during site visits and all derived analyses. It does not require 'Confidential' markings, aligning with CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3(b) restricts the use of information 'solely' for the purpose of evaluating a Transaction. This matches the standard restrictive use position in USE_100."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 establishes a 3-year confidentiality period from the date of the agreement. This meets the minimum 3-year requirement for commercial/M&A data as per TERM_101."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 6 requires prompt return or destruction of all materials and derived documents upon request. It specifically includes a 15-day window for written certification of compliance, meeting the RETURN_100 standard."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 contains standard exclusions but includes a 'reasonable inquiry' requirement for third-party sources and a 'written record' requirement for prior possession, which is a standard pro-discloser position matching EXCL_101."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 16 specifies New York law and jurisdiction, which is one of the two 'Golden' standards in the playbook (GOV_100)."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 stipulates that the Buyer is responsible and liable for any breach by its Representatives (defined in Section 2 to include affiliates). This aligns with AFFL_101."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 11 contains an 18-month standstill provision with 'fall-away' (fiduciary out) triggers if a third party acquires 40% of the company. This is a complex M&A-specific clause requiring manual review."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 10 imposes a 2-year non-solicitation obligation on both parties. This is outside the standard NDA scope and requires manual legal review."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 requires a written opinion from 'reputable and experienced outside counsel' before disclosing under legal compulsion. This is a high-threshold administrative requirement flagged for manual review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 14 acknowledges the unique nature of the information and grants the right to equitable relief. Mapped to UNR_RF_01 for manual confirmation of enforceability."
+        }
+    ]
+}

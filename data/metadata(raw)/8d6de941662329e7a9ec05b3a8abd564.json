@@ -1,0 +1,62 @@
+{
+  "basic_info": {
+    "party_a": "BELCAN CORPORATION",
+    "party_b": "ARC COMMUNICATIONS, INC.",
+    "effective_date": "2003-04-01",
+    "jurisdiction": "Ohio"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 35000000,
+    "outcome_summary": "Following the execution of this Non-Competition and Non-Disclosure Agreement, Belcan successfully finalized its acquisition of the Purchased Shares from ARC Communications. The transaction effectively integrated the medical online training business into Belcan's operational portfolio. The stringent non-competition and non-solicitation covenants ensured that ARC did not interfere with Belcan's newly acquired market share and client base post-closing."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement defines Confidential Information broadly to encompass software, marketing programs, pricing strategy, and trade secrets that provide a competitive advantage, without imposing any strict marking or summarization requirements. This directly aligns with the CI_DEF_100 standard position. It comprehensively protects the acquired company's proprietary data regardless of how it was originally shared or labeled."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The confidentiality obligations specified in Section 1 do not contain any temporal limitation, explicitly stating the covenant has no restriction or limitation, effectively creating a perpetual term for all information. This triggers the TERM_RF_01 (Indefinite Term for All Information) red flag. Over-breadth in the duration of non-trade secret information can be deemed unreasonable by courts, potentially rendering the non-disclosure covenant unenforceable."
+    },
+    {
+      "clause_type": "Non-Solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The contract strictly prohibits ARC Communications from soliciting, inducing, or hiring any employees of the Company for a period of five years. Since non-solicitation covenants fall outside the scope of the standard NDA playbook, this triggers the UNR_RF_01 (Unrecognized Clause) red flag. This requires manual legal escalation to assess its enforceability and compliance with state-specific employment laws."
+    },
+    {
+      "clause_type": "Non-Competition",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement contains a comprehensive non-competition provision restricting ARC from participating in any competing business or soliciting customers for five years. Because non-competition obligations are outside the predefined parameters of the NDA playbook, this triggers the UNR_RF_01 (Unrecognized Clause) red flag. Such provisions severely restrict business activities and mandate careful review by antitrust and corporate legal counsel."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The contract requires the immediate return of all copies and originals of Confidential Information upon Closing, but completely omits any requirement for a written certification of return or destruction. According to the disambiguation rules, this omission triggers the RETURN_RF_01 (No Certification Requirement) red flag. Without formal written certification, the acquiring party cannot effectively audit or verify that ARC has fully relinquished all sensitive data."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The contract includes a provision explicitly acknowledging irreparable injury and granting Belcan the right to seek an immediate restraining order and injunction without having to prove damages. Following the critical formatting rules, Injunctive Relief clauses are unconditionally mapped to the UNR_RF_01 (Unrecognized Clause) red flag. This requires manual escalation to guarantee the equitable remedies align with the company's broader litigation strategy."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The contract designates the laws of the State of Ohio as the governing law for the agreement. Per the disambiguation rules, selecting a US state jurisdiction that is neither Delaware nor New York triggers the GOV_RF_01 (Unfavorable Jurisdiction) red flag. Utilizing an unapproved local jurisdiction erodes legal predictability and introduces potential complications when enforcing the restrictive covenants."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The contract contains standard execution mechanics grouped at the end of the document, specifically covering Severability and Assignment. These represent routine administrative provisions requiring no substantive review. They carry no material legal risk and have been consolidated into a single boilerplate entry as mandated by the playbook grouping instructions."
+    }
+  ]
+}

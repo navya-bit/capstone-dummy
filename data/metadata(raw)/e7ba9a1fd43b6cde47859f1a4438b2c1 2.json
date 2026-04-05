@@ -1,0 +1,116 @@
+{
+  "basic_info": {
+    "party_a": "CSR plc",
+    "party_b": "Qualcomm Incorporated",
+    "effective_date": "2014-09-02",
+    "jurisdiction": "England and Wales, UK"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "CSR plc and Qualcomm entered into a non-disclosure agreement to allow Qualcomm to evaluate a potential acquisition of CSR by receiving confidential business and technology information while imposing confidentiality, non-solicitation and standstill obligations."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "definition_confidential_information",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential Information includes all information related to CSR's business and technology disclosed for the potential acquisition evaluation."
+    },
+    {
+      "clause_type": "confidentiality_obligation",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "Qualcomm must maintain confidentiality and only disclose information to authorized individuals with a need to know for the permitted purpose."
+    },
+    {
+      "clause_type": "permitted_use_restriction",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential information may only be used for evaluating a potential acquisition of CSR."
+    },
+    {
+      "clause_type": "return_or_destruction_of_information",
+      "playbook_match_id": "RET_101",
+      "risk_level": "low",
+      "analysis_summary": "Upon request, Qualcomm must return or destroy confidential materials except backup copies retained automatically in the ordinary course of business."
+    },
+    {
+      "clause_type": "non_disclosure_of_discussions",
+      "playbook_match_id": "CONF_101",
+      "risk_level": "medium",
+      "analysis_summary": "The receiving party must not disclose the existence or details of negotiations or discussions regarding the possible acquisition."
+    },
+    {
+      "clause_type": "confidentiality_exceptions",
+      "playbook_match_id": "EXC_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidentiality obligations do not apply to public information, information already known, lawfully obtained information, or legally compelled disclosures."
+    },
+    {
+      "clause_type": "reverse_engineering_restriction",
+      "playbook_match_id": "IP_101",
+      "risk_level": "medium",
+      "analysis_summary": "The receiving party may not reverse engineer or decompile prototypes or tangible objects containing confidential information."
+    },
+    {
+      "clause_type": "independent_development",
+      "playbook_match_id": "IP_102",
+      "risk_level": "low",
+      "analysis_summary": "Qualcomm may independently develop similar technologies provided that CSR’s confidential information is not used."
+    },
+    {
+      "clause_type": "no_representation_or_license",
+      "playbook_match_id": "IP_103",
+      "risk_level": "low",
+      "analysis_summary": "CSR provides no warranty regarding the accuracy of the information and no intellectual property license is granted."
+    },
+    {
+      "clause_type": "term_and_survival",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement remains effective for one year, while confidentiality obligations continue for five years after receipt of information."
+    },
+    {
+      "clause_type": "employee_non_solicitation",
+      "playbook_match_id": "NON_101",
+      "risk_level": "medium",
+      "analysis_summary": "Qualcomm may not solicit CSR employees introduced during the evaluation process for 12 months."
+    },
+    {
+      "clause_type": "insider_trading_restrictions",
+      "playbook_match_id": "SEC_101",
+      "risk_level": "high",
+      "analysis_summary": "Receiving party acknowledges potential possession of inside information and agrees to comply with securities and market abuse laws."
+    },
+    {
+      "clause_type": "export_control_compliance",
+      "playbook_match_id": "REG_101",
+      "risk_level": "medium",
+      "analysis_summary": "Confidential information may be subject to export control laws and must be handled in compliance with applicable regulations."
+    },
+    {
+      "clause_type": "standstill_provision",
+      "playbook_match_id": "STAND_101",
+      "risk_level": "high",
+      "analysis_summary": "Qualcomm is restricted from acquiring CSR securities, influencing management, or initiating takeover actions for 12 months without board approval."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "REM_101",
+      "risk_level": "low",
+      "analysis_summary": "CSR may seek injunctive or equitable relief for breach of confidentiality obligations."
+    },
+    {
+      "clause_type": "entire_agreement_and_assignment",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement constitutes the entire understanding between the parties and binds successors and assigns."
+    },
+    {
+      "clause_type": "governing_law_and_jurisdiction",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement is governed by English law and disputes are subject to the exclusive jurisdiction of English courts."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+    "basic_info": {
+        "party_a": "TXU Corp.",
+        "party_b": "Employee",
+        "effective_date": "2026-03-25",
+        "jurisdiction": "Texas"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 2500000,
+        "outcome_summary": "Following the execution of this agreement, the employee successfully contributed to the lignite power project development. Upon their eventual departure to a competitor, TXU Corp. successfully invoked the non-compete provisions to delay the employee's start date by six months."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition in Section 1(b) is broad and includes information known as a consequence of work, trade secrets, and matters conceived by the employee. It aligns with the standard position by protecting proprietary information without a strict marking requirement."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 2(a) states that confidentiality obligations cease only when the information becomes publicly known and continues after employment termination. This constitutes an indefinite term for all information, which may be viewed as over-broad by courts."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "While Section 2(b) requires the return of property and prohibits retention of electronic copies, it lacks a requirement for the employee to provide a written certification of compliance. This violates the playbook requirement for verifiable proof of destruction."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The non-solicitation provisions in Section 3(a)(ii) regarding customers and employees are outside the scope of the standard NDA playbook. These restrictive covenants require manual legal review to ensure enforceability under local labor laws."
+        },
+        {
+            "clause_type": "Non-Competition",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The non-competition covenant in Section 3(a)(i) restricts the employee's future employment for up to three years. This is a substantive restrictive covenant that is not covered by the NDA playbook and requires manual escalation."
+        },
+        {
+            "clause_type": "Work Product",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2(c) contains intellectual property assignment and work product ownership language. As an IP-related clause in an NDA context, it is unrecognized by the playbook and carries significant risk regarding employee invention rights."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement specifies Texas law in Section 6. Because the playbook mandates Delaware or New York law, Texas is considered an unfavorable/unpredictable jurisdiction for this US-based public technology company."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 9 provides for injunctive relief and specific performance. Per the critical rules, this is mapped to UNR_RF_01 as it is outside the substantive risk mapping of the playbook."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes standard boilerplate sections such as Notices (Section 4), Assignment (Section 5), Non-Waiver (Section 7), and Severability (Section 8). These are standard execution mechanics."
+        }
+    ]
+}

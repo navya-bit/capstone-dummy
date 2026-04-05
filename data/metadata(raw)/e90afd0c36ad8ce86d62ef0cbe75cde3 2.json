@@ -1,0 +1,125 @@
+{
+  "document_id": "magnetek_columbus_mckinnon_confidentiality_agreement_2015",
+  "document_type": "Confidentiality Agreement / Standstill Agreement",
+  "basic_information": {
+    "party_a": "Magnetek, Inc.",
+    "party_b": "Columbus McKinnon Corporation",
+    "effective_date": "2015-04-02",
+    "jurisdiction": "Delaware, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "context_summary": "Confidentiality and standstill agreement allowing Columbus McKinnon Corporation to evaluate a potential transaction involving Magnetek while restricting use of confidential information, employee solicitation, and takeover activities."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "definition_proprietary_information",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Proprietary Information includes all confidential operational, financial, and business information about Magnetek provided for evaluation of the potential transaction."
+    },
+    {
+      "clause_type": "confidentiality_obligation",
+      "playbook_match_id": "CONF_101",
+      "risk_level": "medium",
+      "analysis_summary": "Recipient must maintain confidentiality of Proprietary Information and disclose it only to authorized representatives participating in the transaction evaluation."
+    },
+    {
+      "clause_type": "permitted_use_restriction",
+      "playbook_match_id": "USE_101",
+      "risk_level": "medium",
+      "analysis_summary": "Information may only be used for evaluating or consummating the potential transaction and not for any competitive or unrelated business purpose."
+    },
+    {
+      "clause_type": "representatives_liability",
+      "playbook_match_id": "CONF_103",
+      "risk_level": "medium",
+      "analysis_summary": "Recipient is responsible for ensuring compliance by its representatives and is liable for their breaches."
+    },
+    {
+      "clause_type": "required_disclosure_procedure",
+      "playbook_match_id": "CONF_104",
+      "risk_level": "medium",
+      "analysis_summary": "If disclosure is legally required, recipient must notify the company to allow protective measures and disclose only what is required."
+    },
+    {
+      "clause_type": "privileged_information_protection",
+      "playbook_match_id": "CONF_106",
+      "risk_level": "low",
+      "analysis_summary": "Attorney-client privileged materials remain protected and disclosure does not constitute waiver of privilege."
+    },
+    {
+      "clause_type": "return_or_destruction_of_information",
+      "playbook_match_id": "RET_101",
+      "risk_level": "low",
+      "analysis_summary": "All proprietary materials must be returned, deleted, or destroyed upon request or if the transaction is not pursued."
+    },
+    {
+      "clause_type": "employee_non_solicitation",
+      "playbook_match_id": "NON_101",
+      "risk_level": "medium",
+      "analysis_summary": "Recipient may not solicit or hire company employees involved in the evaluation for two years, subject to limited exceptions."
+    },
+    {
+      "clause_type": "no_representation_or_warranty",
+      "playbook_match_id": "REP_101",
+      "risk_level": "low",
+      "analysis_summary": "Company provides no warranties regarding the accuracy or completeness of the proprietary information."
+    },
+    {
+      "clause_type": "no_binding_transaction",
+      "playbook_match_id": "TXN_101",
+      "risk_level": "low",
+      "analysis_summary": "No transaction obligation exists unless a final definitive agreement is executed."
+    },
+    {
+      "clause_type": "process_control_and_contact_restrictions",
+      "playbook_match_id": "PROC_101",
+      "risk_level": "medium",
+      "analysis_summary": "All communications about the transaction must go through designated advisors (Goldman Sachs contact)."
+    },
+    {
+      "clause_type": "securities_law_compliance",
+      "playbook_match_id": "REG_101",
+      "risk_level": "low",
+      "analysis_summary": "Recipient must comply with U.S. securities laws concerning trading based on material non-public information."
+    },
+    {
+      "clause_type": "standstill_restriction",
+      "playbook_match_id": "NON_201",
+      "risk_level": "high",
+      "analysis_summary": "Recipient and affiliates may not attempt to acquire the company, solicit proxies, influence management, or propose transactions for two years."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "REM_101",
+      "risk_level": "medium",
+      "analysis_summary": "Company may seek injunctive relief and specific performance for breaches of the agreement."
+    },
+    {
+      "clause_type": "governing_law_and_jurisdiction",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "Agreement governed by Delaware law with exclusive jurisdiction in the U.S. District Court for the District of Delaware."
+    },
+    {
+      "clause_type": "assignment_and_affiliate_binding",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "Agreement binds affiliates receiving the information and cannot be assigned without company consent."
+    },
+    {
+      "clause_type": "term_of_confidentiality",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "low",
+      "analysis_summary": "Agreement lasts three years, with trade secret obligations continuing as long as information qualifies as a trade secret."
+    }
+  ],
+  "notable_restrictions": {
+    "confidentiality_duration": "3 years (trade secrets indefinite)",
+    "employee_non_solicitation_period": "2 years",
+    "standstill_period": "2 years",
+    "information_use_limitation": "Only for evaluating potential transaction",
+    "communication_channel": "All due diligence and communications must go through designated advisor"
+  }
+}

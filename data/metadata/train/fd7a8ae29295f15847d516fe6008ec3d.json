@@ -1,0 +1,56 @@
+{
+    "basic_info": {
+        "party_a": "Calpine Corporation",
+        "party_b": "LS Power Equity Advisors, LLC",
+        "additional_parties": [
+            "Luminus Management, LLC",
+            "Luminus Energy Partners Master Fund, Ltd.",
+            "LS Power Partners, L.P.",
+            "LSP Cal Holdings I, LLC",
+            "LS Power Partners II, L.P.",
+            "LSP Cal Holdings II, LLC",
+            "Vega Energy GP, LLC",
+            "Vega Asset Partners, LP",
+            "Farrington Management, LLC",
+            "Farrington Capital, L.P."
+        ],
+        "effective_date": "2014-04-17",
+        "jurisdiction": "Not Specified in Amendment (Refer to Base Agreement)"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1570000000,
+        "outcome_summary": "This amendment coincided with LS Power's $1.57 billion acquisition of six power plants from Calpine. By expanding the definition of 'Representatives' to include lenders and potential purchasers, the parties facilitated the financing and eventual syndication of the asset portfolio while maintaining strict standstill and lock-up controls on Calpine's corporate stock."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 expands the definition of 'Representatives' to include limited partners, actual/potential lenders, and (post-closing) potential/actual purchasers. This is a common and necessary expansion for private equity transactions to allow for deal financing and syndication, adhering to the principle of shared responsibility for affiliate/representative conduct."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2 adds a 'Standstill; Lock-Up' provision. It prohibits both the purchase (Standstill) and the sale (Lock-Up) of Calpine's capital stock by LS Power and a specifically named list of its investment vehicles. This is a highly restrictive M&A covenant that falls outside standard NDA parameters and requires manual review for compliance with securities laws."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "low",
+            "analysis_summary": "The new Standstill/Lock-up provision in Section 2 has a defined duration: from the execution date until the earlier of the Closing Date or seven business days after termination of the Purchase and Sale Agreement. This specific, event-based duration is standard for deal-specific amendments."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "While not explicitly restated, Section 3(b) confirms that all other terms of the original Confidentiality Agreement (which would include the standard 'Purpose' and 'Use' restrictions) remain in full force and effect."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Includes Section 3 (Nature of Amendment), Section 4 (Captions), and Section 5 (Counterparts). These are standard administrative provisions ensuring the amendment integrates correctly with the base agreement."
+        }
+    ]
+}

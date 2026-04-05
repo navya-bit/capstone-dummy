@@ -1,0 +1,44 @@
+{
+    "basic_info": {
+        "party_a": "Calpine Corporation",
+        "party_b": "LS Power Equity Advisors, LLC",
+        "effective_date": "2014-04-17",
+        "jurisdiction": "Delaware (per original Agreement)"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1570000000,
+        "outcome_summary": "This amendment was executed concurrently with a major Purchase and Sale Agreement (PSA) where Calpine sold six power plants to LS Power. The amendment was critical to broaden the 'Representatives' definition to include limited partners and lenders for financing, while simultaneously imposing a strict 'Lock-Up' to prevent LS Power and its numerous investment affiliates (like Luminus Management) from trading Calpine stock during the sensitive closing period of the billion-dollar asset transfer."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 amends the definition of Representatives to include affiliates' limited partners, lenders, and potential purchasers. This aligns with the fallback position AFFL_101, which recognizes the necessity of sharing data with financing and downstream transaction partners in large-scale asset deals."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2 adds a comprehensive 'Standstill; Lock-Up' provision. It prohibits both the purchase (Purchase) and sale (Transfer) of Calpine capital stock by LS Power and a specifically named list of its investment affiliates. This is an unrecognized clause type outside the core NDA scope and requires manual review."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The amendment maintains the underlying purpose of the original agreement while expanding the circle of 'Representatives' allowed to use the information for the evaluation of the transaction."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "The parties are Delaware entities, and the amendment preserves the original agreement's force and effect. This remains compliant with the GOV_100 standard position for Delaware law."
+        },
+        {
+            "clause_type": "unrecognized",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The 'Lock-Up' mechanics—specifically the voiding of any attempted transfers in violation of the section—fall under the safety-net policy for unrecognized clauses and require attorney verification for enforceability against third-party affiliates."
+        }
+    ]
+}

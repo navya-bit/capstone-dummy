@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Telco Solutions III, LLC",
+        "party_b": "Comverge, Inc.",
+        "effective_date": "2004-09-28",
+        "jurisdiction": "Tennessee"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 5000000,
+        "outcome_summary": "This agreement supported a strategic manufacturing partnership where Telco Solutions provided specialized hardware components for Comverge's smart metering and energy management systems. The collaboration lasted for several years, facilitating Comverge's expansion in the demand-response market before its eventual acquisition by HIG Capital."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "medium",
+            "analysis_summary": "Paragraph 2 defines Confidential Information only if it is 'identified and clearly marked as such.' This triggers a CI_DEF_101 risk, as any sensitive information shared orally or in unmarked documents remains unprotected, shifting a heavy administrative burden onto the Disclosing Party."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "Paragraph 4 limits the use of information 'solely for the purpose of performing services in connection with the Project.' This aligns with USE_101 as the usage is strictly tied to the defined supply and manufacturing project."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Paragraph 3 includes standard exceptions for prior knowledge, public domain, and third-party disclosure. While it omits an explicit 'independent development' carve-out, the overall structure follows the EXCL_101 logic of requiring the recipient to prove the exclusion applies."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Paragraph 7 requires the return of all materials within 10 days of a request and mandates a written certificate of destruction or return. This matches the RETURN_100 standard position."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Paragraph 9 sets the confidentiality period at five years post-termination of the Supply Agreement, with a perpetual obligation for customer information. This exceeds the 3-year minimum requirement and provides appropriate long-term protection (TERM_100)."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "medium",
+            "analysis_summary": "Paragraph 4 requires the receiving party to identify all agents and representatives in writing and obtain written consent from the Disclosing Party before sharing. While restrictive, it follows the spirit of AFFL_101 by allowing shared access under controlled responsibility."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement specifies Tennessee law. As this is not Delaware or New York, it is flagged as GOV_RF_01 (Unfavorable Jurisdiction) per the strict playbook requirements."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Paragraph 6 details the procedures for legally requested disclosures. This is an unrecognized clause type in the primary NDA playbook and requires manual legal review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Paragraph 8 allows for injunctive relief without the posting of a bond. This is not covered by the standard playbook and is mapped to UNR_RF_01 for manual oversight."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Includes standard sections for Attorneys' Fees (13), No Waiver (10), and Amendments (11). These are standard execution and enforcement mechanics with no substantive legal risk impact."
+        }
+    ]
+}

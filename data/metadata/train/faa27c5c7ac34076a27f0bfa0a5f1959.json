@@ -1,0 +1,75 @@
+{
+    "basic_info": {
+        "party_a": "Kite Pharma, Inc.",
+        "party_b": "Gilead Sciences, Inc.",
+        "additional_parties": [],
+        "effective_date": "2017-02-10",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 11900000000,
+        "outcome_summary": "Following the execution of this NDA and subsequent due diligence, Gilead Sciences acquired Kite Pharma for approximately $11.9 billion in August 2017. This landmark transaction allowed Gilead to establish a major presence in cell therapy, specifically CAR-T technology."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Confidential Information is broad and covers all data disclosed regardless of form. It specifically excludes chemical structures and sequences unless requested in writing, which is a standard industry carve-out for biotech to prevent inadvertent 'tainting.' It does not require marking, aligning with the CI_DEF_100 standard."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2.1 limits the use of information strictly to the 'Purpose' (evaluating a business transaction). This matches the USE_100 standard position, ensuring that sensitive oncology research data cannot be used for the recipient's internal R&D or competitive commercialization."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes the four standard exclusions but requires prior knowledge and independent development to be 'documented by written evidence.' This evidentiary requirement aligns with the EXCL_101 fallback position, providing higher protection for the discloser."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Confidentiality obligations survive for seven years from the Effective Date. This exceeds the 3-year minimum requirement of the playbook, aligning with the TERM_100 standard position for robust protection of high-value life sciences data."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The confidentiality duty expires after a fixed seven-year period without any perpetual carve-out for trade secrets. This triggers the TERM_RF_03 red flag, as the loss of trade secret protection after 7 years could be catastrophic for manufacturing processes or proprietary formulas."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "While Section 3.6 mandates the return or destruction of materials, it lacks a requirement for the Receiving Party to provide a written certification of such destruction. This triggers the RETURN_RF_01 red flag, leaving the Discloser with no formal verification of compliance."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "The agreement is governed by California law but fails to specify an exclusive jurisdiction or venue. This triggers the GOV_RF_02 red flag, as it allows for the possibility of litigation in multiple or inconvenient forums."
+        },
+        {
+            "clause_type": "Attorney-Client Privilege",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2.4 contains detailed language regarding the preservation of attorney-client privilege and the common interest doctrine. As this is not a standard clause type in the primary NDA playbook, it is flagged as UNR_RF_01 for manual legal review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5.7 provides for injunctive relief without the requirement of a bond. This is an unrecognized clause type (UNR_RF_01) requiring manual verification of its enforceability in the selected jurisdiction."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Includes standard provisions such as No Warranty (Section 3.4), No Future Obligations (Section 5.1), and Assignment (Section 5.2). These are administrative mechanics requiring no substantive risk review."
+        }
+    ]
+}

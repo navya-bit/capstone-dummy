@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Innotrac Corporation",
+        "party_b": "Dynamic Response Group, Inc",
+        "effective_date": "2008-07-09",
+        "jurisdiction": "Georgia"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 15000000,
+        "outcome_summary": "Following this NDA, the parties entered into a multi-year Fulfillment Services Agreement. Innotrac managed the logistics and supply chain operations for Dynamic Response Group's regional distribution network until the contract's natural expiration."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition in Section 2 is broad, covering technical and business information that is either identified as confidential or reasonably understood to be so. This aligns with CI_DEF_100 as it protects information without imposing a strict, document-only marking burden."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 and 3 restrict use to a 'new business outsourcing relationship.' This matches USE_101 because the purpose is tied to carrying out obligations under a specifically defined ongoing relationship rather than a pre-deal transaction evaluation."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 includes standard carve-outs for third-party knowledge, public domain, and independent development. It requires the receiving party to 'clearly establish' these via written evidence, which aligns with the recipient-demonstration requirement of EXCL_101."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 explicitly prohibits disclosure to 'any third party (including any affiliates of itself)'. This aligns with the restrictive standard of AFFL_100, which prevents sharing with affiliates without prior written consent."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The end of Section 3 contains mechanics for disclosures required by law. As per the task instructions, this is an unrecognized clause type outside the NDA playbook scope, requiring manual review."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Section 5 sets a duration of the underlying agreement plus two years. This violates the playbook (TERM_RF_03) because it fails to provide a perpetual carve-out for trade secrets, meaning high-value proprietary data loses protection after the fixed term."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 6 allows for certification of destruction but does not strictly *require* it in all instances where return is not chosen, nor does it provide the specific certification mechanics preferred. More critically, it lacks the explicit mandatory certification language for all destroyed materials found in RETURN_100."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 11 grants the right to seek injunctive relief. Per the critical rules, this is mapped to UNR_RF_01 as it is outside the substantive analytical scope of the provided NDA playbook."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 11 selects Georgia law and jurisdiction. This triggers GOV_RF_01 as it is a US jurisdiction other than Delaware or New York, which is considered unfavorable/unpredictable by the risk-averse company model."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "This entry groups Section 4 (Marking/Legends), Section 8 (No License), Section 9 (Non-Disclosure of Agreement), Section 10 (Assignment), Section 12 (Entire Agreement), Section 13 (Notices), and Section 14 (Publicity). These are standard execution mechanics."
+        }
+    ]
+}

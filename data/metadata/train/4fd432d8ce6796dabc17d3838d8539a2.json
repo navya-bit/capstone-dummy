@@ -1,0 +1,86 @@
+{
+  "basic_info": {
+    "party_a": "Somanetics Corporation",
+    "party_b": "TYCO HEALTHCARE GROUP LP d/b/a COVIDIEN",
+    "effective_date": "2010-03-16",
+    "jurisdiction": "The Commonwealth of Massachusetts"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 250000000,
+    "outcome_summary": " Covidien successfully evaluated Somanetics' proprietary noninvasive tissue oximetry technology during the diligence phase. The rigorous standstill provisions protected Somanetics' market position until a formal acquisition agreement was reached, ultimately expanding Covidien's patient monitoring portfolio."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "The contract defines Information broadly to include all non-public, confidential, or proprietary information furnished, along with any derived analyses. This aligns with playbook standard CI_DEF_100 by protecting all disclosed data without imposing any burdensome marking or summarization requirements."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_02",
+      "risk_level": "high",
+      "analysis_summary": "Section 5 establishes a confidentiality period of exactly two years for general information, despite including an indefinite carve-out for algorithms and source code. This triggers the Short Duration less than 3 Years red flag (TERM_RF_02). Two years is an insufficient timeframe to protect business plans and product roadmaps, which often remain highly sensitive for significantly longer periods."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 1 mandates that the information shall not be used other than to determine whether the recipient wishes to enter into the defined transaction. This matches playbook standard USE_100. It effectively restricts the counterparty from utilizing the shared diligence materials for competitive or internal purposes outside the M&A context."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_RF_02",
+      "risk_level": "high",
+      "analysis_summary": "Section 4 includes an independent development exclusion but only requires that it be developed 'without violating any obligations under this Agreement'. It crucially omits the requirement that development occurs without use of or reference to the confidential info. This triggers the Weak Independent Development Language red flag (EXCL_RF_02), creating a loophole for claims of independent creation."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "Section 3 requires the prompt return or destruction of information upon request or a decision not to proceed. However, it entirely lacks any mandate for a written certification of this process. This triggers the No Certification Requirement red flag (RETURN_RF_01), leaving the disclosing party without verifiable proof that their data has been properly purged."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "Section 15 specifies that the agreement is governed by the laws of The Commonwealth of Massachusetts. Because this is a US state other than Delaware or New York, it triggers the Unfavorable Jurisdiction red flag (GOV_RF_01) according to disambiguation rules. This introduces potential enforcement unpredictability for a company preferring standardized commercial jurisdictions."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "low",
+      "analysis_summary": "Section 1 permits the disclosure of information to affiliates, agents, and advisors purely on a need-to-know basis, while explicitly stating that the recipient is responsible for any breach by these parties. This aligns with playbook fallback AFFL_101, balancing the realities of corporate diligence with strict joint liability."
+    },
+    {
+      "clause_type": "Standstill",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 10 imposes a comprehensive one-year standstill preventing the recipient from acquiring voting securities, initiating hostile takeovers, or influencing the board. This maps to the Unrecognized Clause red flag (UNR_RF_01). It is an aggressive M&A provision outside standard data protection scopes and requires specialized legal review."
+    },
+    {
+      "clause_type": "Non-Solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 7 restricts the recipient from soliciting employees of the Company for one year, subject to standard carve-outs for general advertisements. This maps to the Unrecognized Clause red flag (UNR_RF_01). It requires manual escalation to evaluate its enforceability and operational implications outside standard confidentiality terms."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 6 details the procedures for legally compelled disclosures, requiring prompt notice to seek a protective order. Per strict playbook rules, this must map to the Unrecognized Clause red flag (UNR_RF_01). Legal counsel must manually review this to ensure the protective order framework is legally robust."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 12 acknowledges irreparable harm and entitles the Company to specific performance and injunctive relief, along with attorneys' fees. Following playbook directives, equitable relief provisions map to the Unrecognized Clause red flag (UNR_RF_01). This requires manual escalation to verify the scope of equitable remedies granted."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes standard administrative clauses, including Section 2 (Disclosure of Negotiations), Section 8 (No Representation or Warranty), Section 9 (Process and No Legal Obligation), Section 11 (Designated Contacts), Section 13 (Assignment), and Section 14 (Severability). These provisions dictate standard engagement mechanics and present low substantive legal risk to the core confidentiality framework."
+    }
+  ]
+}

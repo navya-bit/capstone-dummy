@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "BJ’s Wholesale, Inc.",
+        "party_b": "Leonard Green & Partners, L.P.",
+        "effective_date": "2011-03-21",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 2800000000,
+        "outcome_summary": "This NDA paved the way for the acquisition of BJ's Wholesale Club by Leonard Green & Partners and CVC Capital Partners for approximately $2.8 billion. The deal was finalized in late 2011, taking the warehouse club operator private."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Evaluation Material is broad and inclusive of all forms of communication, including derived analyses. It does not require a marking burden, aligning with the standard CI_DEF_100 position."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Usage is strictly limited to evaluating a possible negotiated transaction, which matches the standard USE_100 restrictive covenant."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Includes the standard four exclusions (public domain, prior possession, third-party disclosure, and independent development) with the necessary 'without use of Evaluation Material' qualifier."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement contains detailed requirements for notice and cooperation in the event of legal compulsion. As these specific procedural mechanics are not in the core NDA playbook, they require manual review."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Includes a one-year non-solicitation and non-hire provision for executive officers. This behavioral restriction is outside the NDA playbook scope and must be verified manually."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement features a complex one-year standstill with a 'Most Favored Nation' (MFN) clause (the 'Standstill Period' may be amended if a third party gets better terms). This is an unrecognized clause type that requires human legal assessment."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_101",
+            "risk_level": "low",
+            "analysis_summary": "Allows for return or destruction within five business days and includes a reasonable exception for latent data and standard backups. This aligns with the RETURN_101 fallback."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "The overall agreement terminates in 18 months. Since this is less than 3 years and lacks a perpetual carve-out for trade secrets, it triggers the TERM_RF_02 Red Flag."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Specifies Delaware law, which is the preferred standard jurisdiction (GOV_100)."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The Recipient is responsible for breaches by its Representatives, and controlled affiliates are only bound if they receive information. This matches the AFFL_101 fallback."
+        },
+        {
+            "clause_type": "Conflict Waiver",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement includes a specific conflict of interest waiver for the law firms WilmerHale and Potter Anderson. This is highly unusual for a standard NDA and requires immediate manual legal review."
+        }
+    ]
+}

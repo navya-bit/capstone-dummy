@@ -1,0 +1,86 @@
+{
+    "basic_info": {
+        "party_a": "Chordiant Software, Inc.",
+        "party_b": "Pegasystems Inc.",
+        "effective_date": "2009-02-16",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 161500000,
+        "outcome_summary": "Following these confidentiality agreements and highly controlled 'Clean Team' protocols for sensitive data, Pegasystems successfully acquired Chordiant Software in April 2010 for approximately $161.5 million in cash. The detailed amendments provided in the text reflect the transition from general evaluation to intensive, sensitive due diligence."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 12 defines Confidential Information broadly, covering technical, financial, and business data provided in any manner. It includes notes and summaries and specifically protects the existence of the agreement and negotiations (CI_DEF_100)."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 12 includes standard exclusions for public information, prior possession, third-party disclosure, and independent development. It requires that the recipient not know the third-party source is bound by confidentiality (EXCL_101)."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(a) restricts the use of Confidential Information strictly to the specific purpose of considering, evaluating, and negotiating a possible transaction between the parties (USE_100)."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 13(a) defines Representatives to include subsidiaries and controlled affiliates. Section 1 holds the Recipient liable for any breach by its Representatives, consistent with AFFL_101."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 5 requires the return or destruction of materials upon request. Notably, it includes the requirement for a certificate confirming destruction, which satisfies the standard protection for the Disclosing Party (RETURN_100)."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4(c) handles legal requirements to disclose. It requires immediate notice and cooperation to seek a protective order. As an uncategorized mandatory disclosure clause, it is flagged for manual review (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 10 explicitly permits equitable relief, including injunctions and specific performance, acknowledging that money damages would be insufficient. Flagged as UNR_RF_01 for manual validation of specific performance terms."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 13(i) provides a tiered duration: general termination after 2 years, but a 5-year term for trade secrets and technical info. While not perpetual, the 5-year window for technical data is generally acceptable (TERM_100)."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 6 includes a one-year non-solicitation covenant for 'Covered Persons' (VP level or above or those in deal discussions). Flagged as UNR_RF_01 as an ancillary covenant requiring review for local law compliance."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 contains a detailed one-year standstill provision preventing hostile takeovers, with specific 'fall-away' triggers if a third party announces a Change of Control. Flagged as UNR_RF_01."
+        },
+        {
+            "clause_type": "Clean Room / Highly Confidential",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The March 16 Amendment adds Sections 14 and 15, creating 'Financial Clean Teams' and 'Non-Financial Clean Teams' to handle ultra-sensitive data. This is a high-risk operational provision (UNR_RF_01)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 11 selects Delaware law and Delaware courts for jurisdiction, which is the standard preferred position (GOV_100)."
+        }
+    ]
+}

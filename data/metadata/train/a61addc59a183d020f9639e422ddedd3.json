@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "SRI/Surgical Express, Inc.",
+        "party_b": "Synergy Health plc",
+        "effective_date": "2011-10-10",
+        "jurisdiction": "Florida"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 25000000,
+        "outcome_summary": "This NDA paved the way for Synergy Health plc's acquisition of SRI/Surgical Express, Inc. in 2012. The transaction allowed Synergy to significantly expand its footprint in the North American market for hospital sterilization and linen services, integrating SRI's specialized surgical device reprocessing capabilities."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Confidential Information is comprehensive, covering business, operational, and technical data. It explicitly protects information regardless of whether it is marked as confidential, meeting the standard of CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 mandates that Confidential Information be used 'solely for the purpose of evaluating the Opportunity, and for no other purpose,' which aligns with the restrictive requirement of USE_100."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 includes the standard exceptions for public domain, prior knowledge, and third-party disclosure. While 'independent development' is not explicitly listed in the exclusions paragraph, the non-compete section acknowledges the parties' right to conduct competing businesses (EXCL_100)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 10 sets the duration of confidentiality at five years following the termination of discussions. This exceeds the playbook's minimum 3-year requirement (TERM_100)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement lacks a perpetual survival clause for trade secrets. Because all confidentiality obligations expire after five years under Section 10, protection for trade secrets would terminate at that point, triggering TERM_RF_03."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 6 requires the Counterparty to return or destroy all Confidential Information upon request and provides for a written certification of compliance, matching the standard of RETURN_100."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement is governed by Florida law and designates Florida courts for exclusive jurisdiction. This triggers GOV_RF_01 as it deviates from the mandatory New York or Delaware requirement."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Representatives includes subsidiaries and affiliates, and Section 2 holds the Counterparty responsible for their compliance, consistent with AFFL_101."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3 contains a robust three-year standstill provision preventing the Counterparty from acquiring securities, assets, or engaging in proxy solicitations without board approval. This is a specialized M&A restriction (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 prohibits the solicitation or hiring of any Company employee known through the Opportunity for one year. This is a specialized restrictive covenant (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Attorneys' Fees",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 13 includes a prevailing party clause for the recovery of attorneys' fees and costs. This is a specialized legal remedy provision (UNR_RF_01)."
+        }
+    ]
+}

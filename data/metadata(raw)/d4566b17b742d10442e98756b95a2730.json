@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "nStor Corporation, Inc.",
+        "party_b": "Xyratex Technology Limited",
+        "effective_date": "2004-09-02",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 15000000,
+        "outcome_summary": "This agreement facilitated a strategic partnership in the enterprise storage sector. Shortly after execution, nStor and Xyratex collaborated on high-density storage enclosures, leading to a multi-year OEM supply agreement. nStor's subsequent acquisition by Seagate in 2005 was eased by the clear intellectual property boundaries established in Section 5 of this NDA."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition is broad and explicitly states information does not need to be marked. It covers technical, business, and financial data including manufacturing processes and customer lists, aligning with CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 6 restricts use 'solely' for the purpose of fostering mutually beneficial business relationships. This clear, restrictive purpose matches the USE_100 standard."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 provides a 1-year agreement term with a 3-year survival period for confidentiality obligations following the last disclosure. This meets the minimum 3-year requirement of TERM_101."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 requires prompt return or certified destruction of all information and copies within 30 days of a request. This matches the RETURN_100 'Golden' standard."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(a-e) and Section 6(c) include standard exclusions for public domain, prior knowledge, third-party receipt, and independent development. It does not impose unreasonable burdens on the recipient, matching EXCL_100."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 10(a) specifies California law. Per the playbook, this is an unfavorable jurisdiction compared to Delaware or New York (GOV_RF_01)."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 6(b) allows disclosure to employees and 'other parties' (agents/representatives) on a need-to-know basis, and Section 2 holds the Receiving Party responsible for ensuring these parties meet the same strictness of terms, aligning with AFFL_101."
+        },
+        {
+            "clause_type": "Oral Disclosure Procedure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 1(f) creates a '30-day rule' where oral disclosures must be reduced to writing to maintain protection. This adds an administrative burden on the Discloser and is flagged for manual review."
+        },
+        {
+            "clause_type": "Arbitration",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 8(a) mandates binding arbitration in San Diego under AAA rules. This is a significant deviation from standard court-based NDAs and requires manual legal review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 8(b) stipulates the right to seek an injunction without bond. As a non-standard provision, it is mapped to UNR_RF_01 for manual verification of local court enforceability."
+        },
+        {
+            "clause_type": "No License",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 5 explicitly clarifies that no IP rights or licenses are granted through this disclosure. This is a standard protective measure."
+        }
+    ]
+}

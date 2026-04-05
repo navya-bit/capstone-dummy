@@ -1,0 +1,86 @@
+{
+    "basic_info": {
+        "party_a": "Omnicare, Inc. / Nectarine Acquisition Corp.",
+        "party_b": "NeighborCare, Inc.",
+        "effective_date": "2005-07-01",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1800000000,
+        "outcome_summary": "This NDA was a pivotal step in the resolution of a highly publicized hostile takeover battle. After NeighborCare initially resisted Omnicare's advances for over a year, this agreement allowed for the due diligence that ultimately led to NeighborCare's acquisition by Omnicare for approximately $1.8 billion (including debt) in July 2005."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of 'Evaluation Material' is broad, covering business, financial, and operational data in any form, including derivative notes and facility tours. This matches CI_DEF_100 as it protects all non-public information without a strict marking requirement."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement does not specify an expiration date for the confidentiality obligations regarding Evaluation Material, except for specific one-year terms for non-solicitation and standstill. Under New York law, an NDA without a term may be interpreted as lasting for a 'reasonable' period or potentially indefinitely, but it lacks a perpetual carve-out for trade secrets. This triggers the TERM_RF_03 red flag for lack of explicit trade secret protection."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 explicitly restricts the use of Evaluation Material 'solely for the purpose of evaluating a Possible Transaction and for no other purpose.' This aligns with USE_100 by preventing the Recipient from using shared data for competitive or unauthorized activities."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Disclosure is permitted to Representatives (defined to include affiliates and advisors) on a 'need to know' basis. The Receiving Party accepts liability for any breach by its Representatives, which is the standard fallback position in AFFL_101."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes standard exclusions for information that is public, previously known, independently developed, or received from a third party. The independent development exclusion (iii) specifically requires that such development occur 'without use, directly or indirectly, of any Evaluation Material,' matching EXCL_101."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "The Disclosing Party can request the return or destruction of Evaluation Material. The Recipient must provide written confirmation of destruction, and a standard archival copy for legal counsel is permitted. This satisfies the RETURN_100 standard."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 6 designates the laws of the State of New York and provides for exclusive jurisdiction in New York courts. This is a primary standard position (GOV_100)."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement includes a one-year non-solicitation provision for officers and contacted employees. This is an unrecognized clause (UNR_RF_01) outside the core confidentiality scope that requires manual review to ensure it doesn't stifle standard recruitment."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "A highly detailed one-year standstill provision is included, which notably features a 'Most Favored Nation' (MFN) clause. If the Company gives another bidder a less restrictive standstill, Omnicare’s standstill is automatically loosened. This is a complex M&A provision (UNR_RF_01) requiring manual legal oversight."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Provisions regarding legal requirements to disclose Evaluation Material (notice to Discloser, seeking protective orders) are categorized as UNR_RF_01 and require manual review to ensure the notice period and cooperation terms are sufficient."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement includes a waiver for the requirement of posting a bond when seeking an injunction. This is categorized as UNR_RF_01 and should be reviewed against company litigation policy."
+        },
+        {
+            "clause_type": "Clean Team / Restricted Access",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The NDA specifies that pricing and customer data may be restricted to outside advisors or non-competitive employees. This 'Clean Room' provision is a specialized M&A mechanic (UNR_RF_01) that requires manual review for operational feasibility."
+        }
+    ]
+}

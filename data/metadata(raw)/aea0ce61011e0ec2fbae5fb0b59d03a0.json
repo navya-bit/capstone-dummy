@@ -1,0 +1,68 @@
+{
+    "basic_info": {
+        "party_a": "ACUMED, INC.",
+        "party_b": "O.J.I. SURGICAL, INC.",
+        "effective_date": "1996-06-01",
+        "jurisdiction": "Oregon"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1500000,
+        "outcome_summary": "The parties utilized this NDA to explore a specialized surgical instrument distribution partnership. Although a formal long-term merger did not materialize, the agreement protected Acumed's proprietary pricing structures during the initial pilot phase of their commercial relationship."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Confidential Information is specifically limited to 'information relating to Acumed Products and Pricing'. While narrower than the preferred broad definition, it functions as a defined category that does not require strict marking of every document, aligning with the intent of CI_DEF_101."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement specifies the purpose is for 'pursuing the establishment of a business relationship or negotiating any contract'. This aligns with USE_100 as it restricts use to evaluating or consummating a transaction and expressly forbids the Receiving Party from using information for its own benefit in Paragraph 2."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Paragraph 3 allows disclosure to officers, directors, and employees (representatives) who 'clearly need such access'. The Receiving Party warrants it will advise these persons of the restrictions and remains liable for breaches, matching the risk profile of AFFL_101."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Paragraph 5 states the agreement shall continue in effect 'indefinitely'. This triggers the Red Flag for Indefinite Term for All Information (TERM_RF_01), which can lead to enforceability challenges in many jurisdictions as courts often prefer reasonable time limits for non-trade secret information."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "The only exclusion provided is for information in the 'public domain'. It fails to include standard exceptions for independently developed info, prior knowledge, or third-party disclosures, and lacks robust 'without use of' language, triggering EXCL_RF_02."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Paragraph 6 provides the right to seek an order restraining disclosure and acknowledges irreparable harm. As an 'Injunctive Relief' clause, it is mapped to UNR_RF_01 per the instructions for manual legal review."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Paragraph 7 requires the return of materials upon request but completely lacks a requirement for the Receiving Party to certify such return or destruction in writing. This triggers the critical Red Flag RETURN_RF_01 as compliance cannot be formally verified."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement is governed by the laws of Oregon. Since this is a US jurisdiction other than Delaware or New York, it is flagged as an Unfavorable Jurisdiction (GOV_RF_01) according to the playbook's strict criteria."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UN_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Includes standard provisions for Binding Effect (8), Attorney's Fees (10), Entire Agreement (11), and Amendments (11). These are standard execution mechanics and do not require substantive legal review."
+        }
+    ]
+}

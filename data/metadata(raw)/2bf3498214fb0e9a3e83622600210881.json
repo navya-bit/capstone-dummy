@@ -1,0 +1,86 @@
+{
+  "basic_info": {
+    "party_a": "Electronic Arts",
+    "party_b": "Microsoft Corporation",
+    "effective_date": "2005-07-15",
+    "jurisdiction": "Washington"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 50000000,
+    "outcome_summary": "Following the execution of this NDA, Electronic Arts and Microsoft successfully collaborated on game development initiatives for the Xbox 360 console ecosystem. The mutual exchange of proprietary hardware schematics and unreleased software code led to optimized game performance and successful launch titles."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 1(a) defines Confidential Information broadly, covering nonpublic information designated or reasonably understood to be confidential under the circumstances. This aligns precisely with the playbook's CI_DEF_100 standard position. It protects verbal, visual, and electronic disclosures without creating administrative marking traps for employees."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 1(a) broadly defines both parties to include all of their respective Affiliates and allows sharing with them as long as an internal written agreement is in place, without requiring prior written consent from the disclosing party. This triggers the Broad Affiliate Rights (AFFL_RF_01) high red flag. It inappropriately expands the exposure profile to numerous corporate entities that the disclosing party cannot effectively monitor or enforce against."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "Section 4(d) explicitly permits the receiving party to freely use 'residuals' or information retained in the unaided memory of its personnel for any purpose. This triggers the critical Residuals Clause (EXCL_RF_01) red flag. This language essentially nullifies the NDA by providing a broad loophole for employees to recall and competitively reuse sensitive trade secrets and proprietary data."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_03",
+      "risk_level": "critical",
+      "analysis_summary": "Section 2(a)(i) limits the non-disclosure obligation to exactly five years from the date of first disclosure, and contains no separate survival period for trade secrets. This triggers the critical No Trade Secret Carve-Out (TERM_RF_03) red flag. By imposing a hard expiration on all data categories, the disclosing party could permanently forfeit its statutory trade secret rights after five years."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "Section 2(a)(iii) restricts the use of Confidential Information merely to the 'pursuance of Receiving Party's business relationship with Disclosing Party'. This triggers the Broad or Vague Purpose (USE_RF_01) critical red flag. The lack of a narrowly defined transaction allows the recipient to potentially reuse the data across broader, unrelated business contexts or for competitive development."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 2(b) governs disclosures made pursuant to a judicial or governmental order. As instructed by the playbook, Compelled Disclosure clauses strictly map to the Unrecognized Clause (UNR_RF_01) red flag. A legal professional must manually review the required notice periods and protective order mechanics to ensure they adequately protect the company's defensive legal interests."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "Section 2(e) requires the receiving party to return or certify destruction of materials at the disclosing party's request, but critically fails to mandate that the certification be executed in writing. This triggers the No Certification Requirement (RETURN_RF_01) critical red flag. Without a written certification requirement, the disclosing party lacks verifiable proof that sensitive materials have been successfully purged from the recipient's systems."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 3 grants the disclosing party the right to seek injunctive or equitable relief for unauthorized disclosures. According to strict playbook rules, Injunctive Relief provisions always map to the Unrecognized Clause (UNR_RF_01) red flag. This section requires manual escalation to confirm whether the equitable remedies align with the chosen governing law."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "Section 4(f) designates the laws of the State of Washington and exclusive jurisdiction in King County, Washington. Because this specifies a US state that is neither Delaware nor New York, it triggers the Unfavorable Jurisdiction (GOV_RF_01) red flag. Litigating in a non-standard forum reduces legal predictability and increases enforcement risks."
+    },
+    {
+      "clause_type": "Feedback",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 5 dictates that any Feedback provided regarding the confidential information is given voluntarily and without confidentiality obligations, granting broad usage rights to the receiver. As intellectual property and feedback clauses fall outside the core NDA scope defined in the playbook, this triggers the Unrecognized Clause (UNR_RF_01) red flag. It requires manual review to ensure it does not inadvertently license proprietary technology."
+    },
+    {
+      "clause_type": "Export Compliance",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 4(c) mandates compliance with international and national export laws, including the U.S. Export Administration Regulations. Because regulatory export compliance clauses fall outside the specified scope of the current NDA playbook, this maps to the Unrecognized Clause (UNR_RF_01) red flag. It requires an off-system manual review to confirm alignment with broader corporate trade compliance policies."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement contains standard execution mechanics across Section 4(e) Waiver, Section 4(g) Assignment, Section 4(h) Severability, Section 4(i) Termination, and Section 4(k) Entire Agreement. These standard provisions have been grouped together as they govern routine contract administration. They do not pose substantive legal risks requiring individual manual review."
+    }
+  ]
+}

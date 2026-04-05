@@ -1,0 +1,86 @@
+{
+    "basic_info": {
+        "party_a": "Veramark Technologies, Inc.",
+        "party_b": "Clearlake Capital Group, L.P.",
+        "effective_date": "2013-05-08",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 15000000,
+        "outcome_summary": "Following the execution of this NDA and a period of due diligence, Clearlake Capital Group successfully completed the acquisition of Veramark Technologies, Inc. in a take-private transaction later in 2013. The standstill and non-solicitation provisions were critical in managing the pre-acquisition environment."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Confidential Information includes information reasonably understood as confidential but also mentions marking and oral identification procedures. This aligns with the CI_DEF_101 fallback position, providing a balanced approach to information protection without being exclusively tied to strict marking."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement stipulates that the recipient will use Confidential Information solely for the purpose of evaluating or undertaking a possible mutually-agreeable financial or other transaction. This matches the USE_100 standard position, ensuring the information is not leveraged for competitive or extraneous business activities."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "The duty to protect Confidential Information expires two years from the date of disclosure. This triggers the TERM_RF_02 red flag because the duration is less than the playbook's 3-year minimum standard, potentially leaving sensitive strategic data unprotected while it still carries commercial value."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The confidentiality obligations expire after a fixed two-year term with no mention of a perpetual carve-out for trade secrets. This triggers the TERM_RF_03 red flag, as it could result in the loss of trade secret protection once the term ends, which is a critical risk for a technology company."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "The clause requires the recipient to return or destroy materials at their election but explicitly mandates a written certification to the Company. This aligns with the RETURN_100 standard position, providing the Discloser with verified proof of compliance."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes the four standard exclusions (possession prior to receipt, public availability, third-party disclosure, and independent development) and requires the recipient to demonstrate the exception. This matches the EXCL_100 standard position."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 9 contains a complex 'Standstill' provision restricting the Participant from acquiring more than 2% of the Company's securities or participating in proxy solicitations for four months. As this is outside the standard NDA scope, it is flagged as UNR_RF_01 and requires manual review to ensure it meets corporate governance requirements."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 15 prohibits the solicitation of the Company's employees for one year, subject to standard carve-outs for general advertisements. This is an unrecognized clause type for this NDA playbook, triggered as UNR_RF_01, necessitating human legal oversight."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement is governed by Delaware law. While it does not explicitly use the word 'exclusive' for jurisdiction in Section 18, the selection of Delaware law for a Delaware-referenced agreement aligns with the GOV_100 standard position for predictability."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 10 contains a 'Compelled Disclosure' provision regarding requirements by government bodies or courts. This is outside the specific clause types defined in the playbook and is flagged as UNR_RF_01 for manual verification of the notice and 'limit disclosure' requirements."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 16 acknowledges that a breach may cause irreparable harm and entitles the injured party to seek equitable relief. This is mapped to UNR_RF_01 as an unrecognized clause requiring manual review."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "This entry groups Sections 11 (Right to Disclose), 13 (Export Compliance), 19 (Severability), 20 (Consent/Signatures), and 21 (Headings). These represent standard execution mechanics and legal disclaimers that require no substantive risk review."
+        }
+    ]
+}

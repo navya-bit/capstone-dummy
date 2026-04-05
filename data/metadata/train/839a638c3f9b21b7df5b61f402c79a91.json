@@ -1,0 +1,56 @@
+{
+    "basic_info": {
+        "party_a": "Kikkoman Corporation (“Kikkoman”)",
+        "party_b": "Allergy Research Group, Inc. (“Company”)",
+        "effective_date": "2008-03-12",
+        "jurisdiction": "California (Alameda County)"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 25000000,
+        "outcome_summary": "Following this NDA, Kikkoman Corporation (primarily known for soy sauce but possessing a large life sciences division) acquired Allergy Research Group for approximately $25 million in cash in late 2008. The acquisition allowed Kikkoman to expand its presence in the U.S. dietary supplement market and leverage ARG's distribution channels for its own functional ingredients."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Extremely broad definition including product formulations, test data, and intellectual property. Crucially, it protects information whether marked 'Confidential' or not, which reduces the administrative burden on the Disclosing Party (CI_DEF_100)."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Restricts use solely to the 'Business Relationship.' Includes a specific prohibition against reverse engineering, dissecting, or chemical analysis of physical product samples (USE_100)."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Standard exclusions for public knowledge, prior knowledge, third-party disclosure, and independent development (EXCL_100)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement term is 3 years, but obligations survive for 2 years from the *date of disclosure*. This creates a staggered expiration for different pieces of information, which can be difficult to track (TERM_100)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "Governed by California law (Alameda County). Includes a 'Prevailing Party' attorneys' fees clause, which discourages frivolous litigation (GOV_101)."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Requires prompt return of all tangible material upon expiration, termination of dealings, or written request. Does not explicitly mention destruction as an alternative in the primary text (RETURN_100)."
+        },
+        {
+            "clause_type": "Securities Compliance",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Explicitly references SEC Regulation FD and prohibits trading in the Disclosing Party's stock until information is public or immaterial (UNR_RF_01)."
+        }
+    ]
+}

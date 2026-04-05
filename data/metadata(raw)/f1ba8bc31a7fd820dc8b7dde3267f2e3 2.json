@@ -1,0 +1,62 @@
+{
+    "basic_info": {
+        "party_a": "Argo Medical Technologies Ltd.",
+        "party_b": "Yaskawa Electric Corporation",
+        "effective_date": "2013-09-24",
+        "jurisdiction": "Israel"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 120000000,
+        "outcome_summary": "The NDA was executed as part of a strategic investment and partnership between Yaskawa Electric Corporation and Argo Medical Technologies. Following execution of the Share Purchase Agreement and related strategic alliance and distribution agreements, Yaskawa invested in Argo and collaborated on the commercialization and distribution of Argo’s robotic exoskeleton medical technology. The confidentiality framework supported ongoing technology sharing during the strategic alliance."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The definition of Confidential Information requires that tangible disclosures be clearly marked 'CONFIDENTIAL' and that intangible disclosures be confirmed in writing within 30 days. This imposes a strict marking and documentation requirement that conditions protection on compliance with administrative formalities. Under the playbook this triggers CI_RF_01 (Strict Marking Requirement) because unmarked disclosures may fall outside protection, creating a risk that sensitive information could lose confidentiality protection."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement restricts the Recipient to using Confidential Information solely for the defined 'Purpose,' which includes performing obligations under the Share Purchase Agreement, Distribution Agreement, Alliance Agreement, and any related agreements. Because the permitted use relates to carrying out obligations under defined ongoing business relationships rather than purely evaluating a transaction, the clause aligns with playbook position USE_101. The limitation ensures the information cannot be used for unrelated commercial activities."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "The NDA includes the four standard confidentiality exclusions: information already known, publicly available information, information obtained from third parties without confidentiality obligations, and independently developed information. The clause also requires the recipient to demonstrate that such conditions apply. This matches the playbook’s standard EXCL_100 position, which recognizes these common exclusions while requiring evidentiary support."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement allows disclosure of Confidential Information to employees and subsidiaries necessary for the stated Purpose. However, the clause broadly permits sharing within subsidiaries without explicit prior written consent from the disclosing party and does not impose explicit joint liability language. This triggers AFFL_RF_01 because it creates broad affiliate disclosure rights that could expand the exposure of confidential information across a corporate group."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The NDA requires the Recipient to return all copies of Confidential Information upon request but does not require written certification confirming destruction or return of materials. Under the playbook, absence of a certification requirement constitutes RETURN_RF_01. This is a critical risk because without certification the disclosing party cannot verify compliance or ensure that sensitive materials have been fully removed from the recipient’s systems."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The confidentiality obligations apply for five years following disclosure but do not include a carve-out providing perpetual protection for trade secrets. Under the playbook this triggers TERM_RF_03 because trade secret protection should continue as long as the information qualifies as a trade secret. Without such a carve-out, sensitive technical or proprietary information could lose protection prematurely after the five-year period."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement specifies that it is governed by the laws of the State of Israel with exclusive jurisdiction in Israeli courts. Because the playbook strongly prefers U.S. jurisdictions (specifically Delaware or New York), the selection of a foreign legal system triggers GOV_RF_03. This represents a critical risk for a U.S.-based company because enforcement may become more complex, costly, and uncertain under foreign law."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes standard boilerplate provisions such as non-license statements, no obligation to enter future business relationships, severability, termination of prior agreements, and execution formalities. These provisions regulate contract mechanics rather than substantive confidentiality obligations. Consistent with the playbook grouping rule, they are consolidated under a single Boilerplate entry and do not present substantive legal risk requiring escalation."
+        }
+    ]
+}

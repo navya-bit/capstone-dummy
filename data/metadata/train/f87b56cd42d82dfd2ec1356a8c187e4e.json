@@ -1,0 +1,77 @@
+{
+    "basic_info": {
+        "party_a": "CVS Pharmacy, Inc.",
+        "party_b": "Individual Employee",
+        "additional_parties": [
+            "CVS Caremark Corporation"
+        ],
+        "effective_date": "2026-03-25",
+        "jurisdiction": "Rhode Island"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 250000,
+        "outcome_summary": "This agreement was executed as part of a high-level executive hiring package involving restricted stock units. Following the employee's voluntary departure 24 months later to join a healthcare startup, CVS successfully invoked the non-solicitation provisions to prevent the poaching of three senior pharmacists."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Confidential Information is broad, covering trade secrets, strategic processes, pricing, and patient records. It aligns with CI_DEF_100 as it protects all non-public proprietary information without a strict marking requirement."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The confidentiality obligations apply 'at any time, whether during or after the termination of my employment,' which constitutes an indefinite term for all information. This matches TERM_RF_01 and carries a risk of being found over-broad in certain jurisdictions."
+        },
+        {
+            "clause_type": "Non-Competition",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement contains extensive 18-month non-compete restrictions across the PBM, retail, and MinuteClinic sectors. As a restrictive covenant rather than a standard NDA provision, it is flagged as UNR_RF_01 for manual legal review."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The clause prohibits solicitation of Business Partners and employees for 18 months post-employment. This is outside the standard NDA scope and requires manual review under UNR_RF_01."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 5 requires the return of all property and documents but fails to explicitly require a written certification of compliance from the employee. This matches RETURN_RF_01 and limits the company's ability to verify data destruction."
+        },
+        {
+            "clause_type": "Inventions",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement includes comprehensive 'Work Made for Hire' and intellectual property assignment provisions. These IP-related clauses are outside the NDA playbook scope and fall under UNR_RF_01."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement specifies Rhode Island law. Because this is not Delaware (GOV_100) or New York (GOV_101), it is flagged as an Unfavorable Jurisdiction under GOV_RF_01."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 outlines the procedure for responding to subpoenas or court orders. This specific mechanic is mapped to UNR_RF_01 for manual legal verification."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 10 explicitly grants the right to an injunction or specific performance without bond. This is mapped to UNR_RF_01 per the critical instructions."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Standard clauses found include No Waiver, Severability, survival, and No Conflicting Agreements. These represent standard execution mechanics."
+        }
+    ]
+}

@@ -1,0 +1,86 @@
+{
+    "basic_info": {
+        "party_a": "Magnetek, Inc.",
+        "party_b": "Columbus McKinnon Corporation",
+        "effective_date": "2015-04-02",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 188900000,
+        "outcome_summary": "Following this NDA, Columbus McKinnon Corporation moved forward with the acquisition of Magnetek, Inc. for approximately $188.9 million in cash. The transaction closed in late 2015, successfully integrating Magnetek’s digital power control systems into Columbus McKinnon’s lifting and material handling portfolio."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of 'Proprietary Information' is broad, covering oral, written, and observed information without a strict marking requirement. This aligns with the standard position CI_DEF_100, ensuring maximum protection for the discloser."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(b) explicitly restricts the use of information 'only for the purpose of evaluating or consummating the Potential Transaction.' This matches the standard USE_100 requirement for a specific, transaction-limited purpose."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes the four standard exclusions (public domain, prior knowledge, third-party disclosure, and independent development) and requires that the recipient demonstrate the exclusion applies after reasonable inquiry. This aligns with EXCL_101."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 17 sets a three-year general term but includes a specific carve-out stating that trade secret protection continues until the information no longer qualifies as a trade secret. This aligns with the substantive intent of TERM_100."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 5 requires the return or destruction of materials within 10 days of a request and mandates a written certificate of compliance executed by an authorized officer. This matches the strict compliance standards of RETURN_100."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 15 specifies Delaware law and exclusive jurisdiction in the United States Federal District Court for the District of Delaware. This is the preferred standard position GOV_100."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Representative includes affiliates, and Section 3 holds the recipient jointly and severally responsible for any breaches by its Representatives. This matches the liability and control framework of AFFL_101."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 12 contains a comprehensive 2-year standstill provision prohibiting the acquisition of securities or attempts to influence management. This is a substantive capital markets restriction outside the core NDA scope and requires manual review."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 6 includes a 2-year non-solicitation covenant regarding the Company's employees. This is flagged as an unrecognized clause (UNR_RF_01) requiring manual legal assessment of enforceability."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2 details the process for legally compelled disclosures, including notice and protective order requirements. Per instructions, this is mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 13 provides for specific performance and injunctive relief without the requirement for a bond. Per instructions, this is mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes standard boilerplate such as Non-Waiver (Section 14), Assignment (Section 16), and Entire Agreement (Section 16). These are standard execution mechanics."
+        }
+    ]
+}

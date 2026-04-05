@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Ikonics Corporation",
+        "party_b": "Joseph R. Nerges",
+        "effective_date": "2013-03-11",
+        "jurisdiction": "Minnesota"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 15000000,
+        "outcome_summary": "Following the execution of this NDA, the Company shared its 2013 strategic plan and budget with the Shareholder. The Shareholder retained their investment position and did not trade during the restricted periods. The relationship continued amicably without any unauthorized public disclosures of the confidential information."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The clause defines Confidential Information broadly, covering written, electronic, and oral forms without imposing a strict marking requirement. This aligns with the playbook standard (CI_DEF_100). The business impact is positive as it ensures comprehensive protection for all disclosed data regardless of its format."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "The independent development exclusion states that information is excluded if developed 'without violating any of its obligations under this Agreement,' which triggers the Weak Independent Development Language red flag (EXCL_RF_02). It fails to explicitly require that development occurs without use of or reference to the confidential information. This creates a high risk that the recipient could claim independent creation even after being exposed to trade secrets."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "The permitted use is restricted exclusively to analyzing the Shareholder’s investment in the Company, which applies to an already-defined ongoing relationship. This aligns with the playbook standard (USE_101) for post-deal or ongoing relationship obligations. It effectively mitigates the risk of the recipient utilizing the information for competing purposes."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement strictly forbids the Shareholder from disclosing the information to any person, which implicitly includes Representatives and Affiliates. This aligns with the playbook standard (AFFL_100) prohibiting sharing with affiliates without prior written consent. The business impact is secure, preventing the uncontrolled lateral spread of sensitive data."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "This clause handles exceptions for legally required disclosures and protective orders. Per strict playbook routing rules, compelled disclosure clauses must be flagged as an Unrecognized Clause (UNR_RF_01). This clause is outside the AI's current knowledge base and requires manual legal review to ensure no unintended risks."
+        },
+        {
+            "clause_type": "No Representations or Warranties",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "This section disclaims liability for the accuracy or completeness of the disclosed information. Since it falls outside the core scope of the defined NDA playbook, it triggers the Unrecognized Clause red flag (UNR_RF_01). It must be escalated to a human lawyer for manual review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The clause specifies equitable remedies including specific performance and injunctive relief for breaches. According to explicit instructions, injunctive relief clauses must always be mapped to the Unrecognized Clause category (UNR_RF_01). This requires manual escalation to ensure the remedies are appropriate and enforceable."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement designates the State of Minnesota as the governing jurisdiction. Because this is a US state other than the playbook's approved jurisdictions of Delaware or New York, it triggers the Unfavorable Jurisdiction red flag (GOV_RF_01). This poses a critical risk by potentially subjecting the company to an unpredictable forum and eroding legal certainty."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The clause dictates that confidentiality obligations survive termination indefinitely for all furnished information. This triggers the Indefinite Term for All Information red flag (TERM_RF_01) because it lacks a standard expiration period. Such over-breadth carries a medium risk of rendering the NDA unenforceable in certain courts."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "This entry groups the Miscellaneous section, which includes an Entire Agreement/Integration clause and an Anti-Assignment provision. These sections were found and confirm standard execution mechanics. They carry no substantive legal risk and require no further substantive review."
+        }
+    ]
+}

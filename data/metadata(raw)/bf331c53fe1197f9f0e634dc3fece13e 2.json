@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "ABC",
+        "party_b": "AeroGrow International, Inc.",
+        "effective_date": "UNKNOWN",
+        "jurisdiction": "Colorado, United States"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 5000000,
+        "outcome_summary": "Following execution of the NDA, the parties exchanged business, technical, and commercial information to evaluate a potential strategic relationship involving AeroGrow’s indoor gardening technology. Due diligence and discussions proceeded regarding a potential partnership or investment structure. Ultimately the evaluation did not result in a finalized transaction, but the NDA enabled protected information exchange during the exploratory stage."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement defines Confidential Information broadly to include technical, financial, marketing, operational and customer information as well as analyses and materials derived from such information. The definition covers both oral and written disclosures and includes materials prepared by the receiving party based on the confidential information. This aligns with the playbook’s preferred CI_DEF_100 standard because the definition is expansive and protects derived information without imposing a strict marking requirement."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement provides standard exclusions for information that becomes public, is obtained from a third party with the right to disclose it, or was already in the possession of the receiving party without an obligation of confidentiality. The recipient must rely on documented possession or lawful sources to rely on these exclusions. This matches the playbook fallback standard EXCL_101 where the recipient must demonstrate that an exclusion applies."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The receiving party may use Confidential Information solely for evaluating a Possible Transaction between the parties. The agreement explicitly restricts disclosure and use of the information outside the evaluation of that defined transaction. Because the clause limits use exclusively to evaluating a defined deal context, it matches the playbook’s standard permitted use clause USE_100."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement permits disclosure of Confidential Information to a broad group of representatives including shareholders, members, affiliates, agents and advisors. While those representatives must keep the information confidential, the definition of representatives is extremely expansive and includes affiliates without meaningful restriction. This creates expanded exposure and triggers AFFL_RF_01 (Broad Affiliate Rights) under the playbook."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Upon termination of discussions or a business relationship, the receiving party must return all confidential materials and destroy all copies, notes and analyses derived from them. The clause also requires a written certification from an authorized officer confirming that destruction and return obligations have been completed. This structure aligns with the playbook’s preferred RETURN_100 standard requiring certification."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement states that confidentiality obligations survive for three years from the date of the agreement and further provides that confidentiality protections continue as long as the information remains confidential. The three-year survival period aligns with the fallback standard in the playbook. Accordingly, the clause matches TERM_101 (3-year term with trade-secret-like ongoing protection)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement specifies that it will be governed by the laws of the State of Colorado and requires disputes to be brought in courts located in Denver County, Colorado. Under the playbook, Delaware or New York are preferred jurisdictions. Because Colorado is neither Delaware nor New York, the clause triggers GOV_RF_01 (Unfavorable Jurisdiction), which may introduce increased legal uncertainty for enforcement."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement contains a clause allowing disclosure of Confidential Information when required by subpoena or other legal process, subject to prior notice and cooperation to seek protective orders. While common in NDAs, compelled disclosure provisions are outside the playbook’s defined clause categories. Accordingly, the clause must be classified as UNR_RF_01 and escalated for manual legal review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement provides that the disclosing party may seek injunctive relief or specific performance for breaches because monetary damages may be inadequate. Injunctive relief provisions are standard enforcement mechanisms but fall outside the NDA playbook taxonomy. As required by the playbook, the clause must therefore be labeled UNR_RF_01 and flagged for manual review."
+        },
+        {
+            "clause_type": "IP Assignment",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement contains a clause stating that inventions, developments, or ideas created by the receiving party using the disclosing party’s confidential information become the sole property of the disclosing party and must be assigned upon demand. Intellectual property assignment provisions fall outside the scope of the NDA playbook framework. Therefore the clause must be categorized as UNR_RF_01 and escalated for manual legal review."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes typical boilerplate provisions including entire agreement, severability, fee shifting in litigation, modification requirements, and forum selection mechanics. These provisions govern procedural and administrative aspects of the contract rather than substantive confidentiality obligations. Under the playbook rules, they are grouped together as a single Boilerplate entry requiring no substantive review."
+        }
+    ]
+}

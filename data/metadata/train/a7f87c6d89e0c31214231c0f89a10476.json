@@ -1,0 +1,86 @@
+{
+    "basic_info": {
+        "party_a": "Jeanne Jackson",
+        "party_b": "NIKE, Inc.",
+        "effective_date": "2009-03-04",
+        "jurisdiction": "Oregon"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 2500000,
+        "outcome_summary": "This agreement governed the high-level employment of Jeanne Jackson as a senior executive at NIKE. It established rigorous post-employment restrictions to protect NIKE's global market position in athletic apparel and footwear. The non-compete was structured with a specific 'pay-to-play' provision, ensuring the executive received significant base salary percentages during the restricted period."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of 'Protected Information' is exceptionally broad, covering all internal information and third-party data. It explicitly protects information regardless of whether it is 'designated as confidential or unmarked,' which aligns with the protective standard of CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3(c) restricts the use of Protected Information strictly to the scope of employment and prohibits any commercial use without prior written consent. This matches the standard restrictive position USE_100."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement excludes information in the public domain. Notably, it includes a carve-out for the employee's original artwork/designs (subject to approval), but places a high 'clear and convincing' burden of proof on the employee, consistent with the strict nature of EXCL_100."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "Section 3(c) limits the protection of Protected Information to a period of two years after employment. This triggers red flag TERM_RF_02 as it falls below the playbook's 3-year minimum requirement for general confidentiality."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement lacks a perpetual survival clause for trade secrets. Since all confidentiality obligations expire two years post-employment, NIKE's trade secrets (specifically mentioned in 3(a)) would lose contractual protection at that point. This triggers critical red flag TERM_RF_03."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "While Section 4 mandates the immediate return of all Protected Information upon termination, it fails to require a written certification of destruction or return. This triggers RETURN_RF_01 due to the lack of a formal verification mechanism."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement is governed by Oregon law and designates Oregon courts for exclusive jurisdiction. This triggers GOV_RF_01 as it deviates from the mandatory New York/Delaware requirement."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement explicitly includes NIKE's parent, divisions, subsidiaries, and affiliates as part of the protected entity group, which is consistent with the intent of AFFL_101."
+        },
+        {
+            "clause_type": "Non-Compete",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 1 contains a 1-year global non-compete clause with a 'pay-to-enforce' mechanism (100% salary for involuntary termination, 50% for voluntary). This is a highly specialized employment restriction requiring manual legal specialist review."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 6 prohibits the solicitation or hiring of any NIKE employee or contractor for one year post-employment. This falls under UNR_RF_01 as a specialized restrictive covenant."
+        },
+        {
+            "clause_type": "Accounting of Profits",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 7 entitles NIKE to an 'accounting and repayment of all profits' realized by the employee as a result of a breach. This is a severe and non-standard financial penalty clause requiring immediate legal review."
+        },
+        {
+            "clause_type": "Tolling Provision",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 1(b) includes a 'tolling' provision where the restriction period is extended by the duration of any breach. This is a specialized enforcement mechanic (UNR_RF_01)."
+        }
+    ]
+}

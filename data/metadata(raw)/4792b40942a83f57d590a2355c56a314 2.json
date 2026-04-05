@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Protection One, Inc.",
+        "party_b": "GTCR Golder Rauner II, LLC",
+        "effective_date": "2010-01-25",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 828000000,
+        "outcome_summary": "Following this agreement, GTCR conducted deep due diligence into Protection One's security monitoring operations. This ultimately led to a successful acquisition of the company for approximately $828 million, including the assumption of debt, marks a significant private equity exit for the prior owners."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Evaluation Material is broad and specifically includes information 'whether it is labeled or otherwise identified as confidential.' This aligns with CI_DEF_100 by protecting all shared data without requiring a strict marking process."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(a) restricts the use of Evaluation Material 'solely for the purpose of evaluating and negotiating the possible Transaction.' This meets the USE_100 standard for pre-deal transactional evaluation."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(a)-(c) outlines the four standard exclusions, including public availability and independent development. It matches EXCL_100 as it requires the information to be acquired without violating obligations under the agreement."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(g) requires the Recipient to destroy or deliver materials at the Discloser's request and provide an officer's written certification of compliance. This is a direct match for the RETURN_100 standard position."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 21 sets a three-year term for the obligations under the agreement. While the playbook prefers five years, it accepts three years as a standard fallback (TERM_101) or a reasonable fixed term, and it does not contain a trade secret expiration red flag."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 13 designates Delaware law and exclusive jurisdiction in Wilmington. This is the primary preferred position (GOV_100) according to the company playbook."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5 contains a detailed two-year non-solicitation and non-hire provision for employees. As this is outside the scope of the standard NDA confidentiality terms, it is flagged for manual review under UNR_RF_01."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 6 includes a two-year standstill provision preventing the acquisition of securities or attempts to control management. This is an unrecognized clause type that must be reviewed manually."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 stipulates that Protection One is entitled to seek equitable relief and specific performance. Per the task instructions, this is mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Found standard provisions for Waivers (11), Notices (12), Severability (14), Successors and Assigns (18), and Entire Agreement (20). These are standard execution mechanics requiring no substantive review."
+        }
+    ]
+}

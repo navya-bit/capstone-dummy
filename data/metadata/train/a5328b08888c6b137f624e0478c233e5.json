@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Cytori Therapeutics, Inc.",
+        "party_b": "Bimini Technologies LLC",
+        "effective_date": "2013-07-29",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 12500000,
+        "outcome_summary": "This Mutual NDA was executed alongside a Sale and Exclusive License / Supply Agreement (SLSA). Following this exchange, Bimini acquired certain assets related to Cytori’s Puregraft product line. The confidentiality protections allowed for the transfer of highly sensitive manufacturing technology and source codes, facilitating Bimini's transition into a primary supplier for adipose tissue processing products."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.1 includes a broad catch-all for information 'reasonably understood to be confidential' regardless of marking. While it suggests marking for oral disclosures, the inclusion of part (b) prevents the strict loss of protection for unmarked items, aligning with CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "The purpose is tied directly to the performance of the Sale and Exclusive License / Supply Agreement (SLSA). This is a standard risk-averse position for defined business relationships, matching USE_101."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3.1 includes the standard four exclusions and requires the Receiving Party to 'demonstrate' (provide evidence of) the exclusion. This aligns with standard position EXCL_101."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3.1(e) handles disclosures required by judicial or administrative orders. As this is not a primary category in the NDA playbook, it is flagged as an unrecognized clause for manual review (UNR_RF_01)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2.2 provides a 7-year survival period post-termination and explicitly protects Trade Secrets in perpetuity. This exceeds the playbook's 3-year minimum and follows the best practice for trade secret carve-outs, matching TERM_100."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 5 requires the return or destruction of information upon request but fails to mandate a written certification of such destruction. This triggers red flag RETURN_RF_01."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2.1 and Section 4 allow sharing with Affiliates and Representatives, provided they are bound by written confidentiality obligations. The Receiving Party remains responsible for compliance, matching AFFL_101."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 11 designates the laws of the State of New York. This is a preferred jurisdiction under the playbook, matching GOV_101."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 grants the Disclosing Party the right to seek injunctive relief without posting a bond. This is an unrecognized clause type requiring manual verification (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Contains standard provisions for Entire Understanding (Section 10), Severability (Section 9), and No Other Rights (Section 6). These are standard administrative mechanics."
+        }
+    ]
+}

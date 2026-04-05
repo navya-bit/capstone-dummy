@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Williams Controls, Inc.",
+        "party_b": "Curtiss-Wright Controls, Inc.",
+        "effective_date": "2012-07-05",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 92000000,
+        "outcome_summary": "Following the execution of this confidentiality agreement, Curtiss-Wright Corporation successfully completed the acquisition of Williams Controls, Inc. in late 2012 for approximately $92 million in cash. The deal integrated Williams Controls' electronic throttle control technology into Curtiss-Wright’s industrial segment, expanding its footprint in the commercial vehicle market. The standstill and non-solicitation protections in this agreement ensured a stable environment for the high-level negotiations that led to the final merger agreement."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.1 defines Evaluation Material broadly, including all forms of information regardless of whether they are marked as confidential. This matches the CI_DEF_100 standard by ensuring protection for all shared data during the M&A evaluation process."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2.8 sets a three-year expiration for the confidentiality obligations. This falls within the preferred three-to-five-year window (TERM_100) for transaction-related data, providing a clear sunset date for the restrictions."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2.1(i) explicitly mandates that Evaluation Material be used 'solely for the purpose' of evaluating a possible transaction. This restrictive language aligns with USE_100, preventing the recipient from using technical or financial data for competitive purposes."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.1 includes standard carve-outs for public information, prior possession, and independent development. The requirement for 'dated materials' or 'written records' to prove these exclusions aligns with the Discloser-favorable standard (EXCL_100)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 6.7 designates Delaware law and venue. This is the gold standard for corporate transactions (GOV_100), providing high predictability and specialized courts for resolving potential disputes."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2.5 requires the return or destruction of materials upon request and, notably, requires an officer's certificate of compliance. This high-standard protection for the Discloser matches the RETURN_100 position."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Representatives in Section 1.2 includes affiliates, and Section 2.1 holds the recipient responsible for their compliance. This satisfies AFFL_101 by ensuring that the parent company is accountable for any data leaks within its corporate group."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3 imposes a two-year non-solicitation and non-hire covenant for officers, employees, and contractors. This is a significant restrictive covenant outside the scope of a standard NDA and is flagged as UNR_RF_01 for manual review."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 4.1 contains a robust two-year standstill, prohibiting the acquisition of securities or attempts to influence management. This is a fundamental M&A protection but is categorized as UNR_RF_01 (Unrecognized) within the basic NDA playbook, requiring strategic legal review."
+        },
+        {
+            "clause_type": "Non-Partnering / Exclusive Financing",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Sections 5.1 and 5.2 prohibit Curtiss-Wright from entering into 'exclusive' financing or partnering arrangements with third parties. These prevent 'locking up' the market for the Company's sale and are flagged as UNR_RF_01 for specialized review."
+        }
+    ]
+}

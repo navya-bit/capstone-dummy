@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "Webex Communications, Inc.",
+        "party_b": "Cisco Systems, Inc.",
+        "effective_date": "2007-03-04",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 3200000000,
+        "outcome_summary": "Signed just weeks before the official announcement, this NDA paved the way for Cisco's $3.2 billion acquisition of Webex. The agreement allowed Cisco to conduct deep due diligence into Webex's cloud-based collaboration architecture, which subsequently became the cornerstone of Cisco's collaboration software suite."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of 'Information' is broad and covers all confidential, proprietary, or non-public information furnished in any form. It does not impose a strict marking requirement, providing comprehensive protection consistent with CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(ii) restricts the use of Information 'solely in connection with its consideration of the Transaction.' This is a standard, risk-averse position matching USE_100."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 includes the standard four exclusions (publicly available, third-party disclosure, prior knowledge, and independent development). It places the burden of knowledge on the Receiving Party, aligning with EXCL_101."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3 details the process for mandatory requests from governmental agencies. Since this is a specific procedural clause not categorized in the core playbook, it is flagged as UNR_RF_01."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "Section 10(f) states that obligations terminate on the second anniversary of the Agreement. This 2-year term is shorter than the playbook's 3-year minimum standard, triggering red flag TERM_RF_02."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 4 allows for the return or destruction of materials but does not require the Receiving Party to provide a written certification of destruction. This is a critical omission under RETURN_RF_01."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 10(e) designates Delaware law and submits the parties to the exclusive jurisdiction of Delaware courts. This is a preferred jurisdiction matching GOV_101."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The definition of 'Representative' in Section 1 includes affiliates, and the Receiving Party is held responsible for ensuring their compliance with the NDA terms, consistent with AFFL_101."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 contains a 12-month standstill provision for Cisco, restricting the acquisition of Webex securities or involvement in proxy solicitations. This is flagged for manual review under UNR_RF_01."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 9 includes a 12-month non-solicitation agreement regarding 'Specified Employees' (senior executives). This restrictive covenant is flagged as UNR_RF_01."
+        },
+        {
+            "clause_type": "Residuals",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 1 allows for the use of information in 'non-tangible form' retained in 'unaided memories' (Residuals). This is a high-risk provision for the Disclosing Party and is flagged as UNR_RF_01."
+        }
+    ]
+}

@@ -1,0 +1,86 @@
+{
+  "basic_info": {
+    "party_a": "General Electric Company",
+    "party_b": "Clarient, Inc.",
+    "effective_date": "2010-06-06",
+    "jurisdiction": "New York, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "General Electric Company and Clarient, Inc. entered into this confidentiality agreement while evaluating a potential business relationship or transaction. The agreement governs the use, disclosure, and protection of evaluation materials exchanged between the parties during transaction discussions."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "definition_of_confidential_information",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement defines 'Evaluation Material' broadly to include all information shared by either party regarding its business and properties, as well as notes, summaries, analyses, and derived materials."
+    },
+    {
+      "clause_type": "use_limitation",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "The receiving party may use evaluation materials solely for evaluating a potential transaction and must ensure its representatives understand and comply with confidentiality obligations."
+    },
+    {
+      "clause_type": "restricted_disclosure",
+      "playbook_match_id": "USE_102",
+      "risk_level": "low",
+      "analysis_summary": "Disclosure of evaluation materials is limited to representatives who need the information to assist with transaction evaluation and who are bound by confidentiality obligations."
+    },
+    {
+      "clause_type": "transaction_confidentiality",
+      "playbook_match_id": "USE_103",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement restricts disclosure of the existence of the evaluation materials, the possible transaction, or negotiations between the parties."
+    },
+    {
+      "clause_type": "no_representations_or_warranties",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The disclosing party provides evaluation materials without representations or warranties regarding accuracy or completeness until a definitive transaction agreement is executed."
+    },
+    {
+      "clause_type": "return_or_destruction_of_information",
+      "playbook_match_id": "RET_101",
+      "risk_level": "low",
+      "analysis_summary": "Upon request or termination of discussions, the receiving party must return or destroy evaluation materials, with limited retention allowed for legal compliance."
+    },
+    {
+      "clause_type": "exclusions_from_confidential_information",
+      "playbook_match_id": "EXCL_100",
+      "risk_level": "low",
+      "analysis_summary": "Information is excluded from confidentiality obligations if it becomes public, was previously known, is received from a third party without breach, or is independently developed."
+    },
+    {
+      "clause_type": "compelled_disclosure",
+      "playbook_match_id": "USE_104",
+      "risk_level": "low",
+      "analysis_summary": "If disclosure is legally required, the receiving party must notify the disclosing party and may disclose only what is legally necessary after attempting to obtain protective relief."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement is governed by the internal substantive laws of the State of New York."
+    },
+    {
+      "clause_type": "dispute_resolution_mediation",
+      "playbook_match_id": "DIS_101",
+      "risk_level": "low",
+      "analysis_summary": "Disputes must first undergo non-binding mediation in New York before legal proceedings may begin."
+    },
+    {
+      "clause_type": "arbitration_clause",
+      "playbook_match_id": "DIS_102",
+      "risk_level": "medium",
+      "analysis_summary": "If mediation fails, disputes must be resolved through binding arbitration conducted in New York under American Arbitration Association rules."
+    },
+    {
+      "clause_type": "entire_agreement",
+      "playbook_match_id": "BOIL_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement states that it represents the entire agreement between the parties and supersedes prior discussions or agreements."
+    }
+  ]
+}

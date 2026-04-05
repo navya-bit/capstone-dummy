@@ -1,0 +1,44 @@
+{
+    "basic_info": {
+        "party_a": "Jabil, Inc. (Counter Party / Manufacturer)",
+        "party_b": "iRobot Corporation (iRobot)",
+        "effective_date": "2009-06-23",
+        "jurisdiction": "Massachusetts, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": "N/A (Schedule to Manufacturing Services Agreement)",
+        "outcome_summary": "This Mutual NDA served as Schedule 4 to a larger Manufacturing Services Agreement (MSA) where Jabil acted as the contract manufacturer for iRobot's consumer robotics (like the Roomba). At this time, iRobot was scaling global production and needed to share highly sensitive mechanical designs and firmware with Jabil. The agreement protected iRobot's hardware IP from being repurposed by Jabil for other robotic vacuum competitors. The partnership was highly successful, with Jabil remaining a primary manufacturing partner for iRobot for over a decade."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "medium",
+            "analysis_summary": "Defines 'Proprietary Information' with a 'marking' requirement, but creates a significant exception for business plans and 'prototypes/mockups' observed on-site, which are protected automatically (Section 1.1.1 and 1.1.2). This is critical for hardware manufacturing where physical designs are exposed on factory floors."
+        },
+        {
+            "clause_type": "reverse_engineering",
+            "playbook_match_id": "REV_ENG_100",
+            "risk_level": "extreme",
+            "analysis_summary": "Section 3.4 explicitly prohibits reverse-engineering, decompiling, or disassembling any software or firmware. This is a hard technical barrier designed to protect the 'black box' logic of iRobot's navigation and mapping algorithms."
+        },
+        {
+            "clause_type": "use_restrictions",
+            "playbook_match_id": "USE_REST_101",
+            "risk_level": "high",
+            "analysis_summary": "Section 2.2 contains a strict 'anti-embodiment' clause. The Receiving Party cannot embody any Proprietary Information into their own products or services. For a contract manufacturer like Jabil, this prevents them from using iRobot's design innovations to improve their own generic robotics platforms."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "medium",
+            "analysis_summary": "Section 6.2 requires prompt return or destruction upon termination or when information is no longer needed. Unlike previous exhibits, this lacks specific carve-outs for electronic backups, making it a more 'pro-discloser' clause."
+        },
+        {
+            "clause_type": "term_survival",
+            "playbook_match_id": "TERM_SURV_101",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement can be terminated with 30 days' notice, but confidentiality obligations survive for a period that was redacted in the filing ([*]). In a manufacturing context, survival typically lasts 3–5 years."
+        }
+    ]
+}

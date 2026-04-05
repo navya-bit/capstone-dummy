@@ -1,0 +1,86 @@
+{
+  "basic_info": {
+    "party_a": "Mattel Canada Inc.",
+    "party_b": "Power Photo Kiosk Inc.",
+    "effective_date": "2000-09-18",
+    "jurisdiction": null
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "Mattel Canada Inc. and Power Photo Kiosk Inc. entered into a teaming and non-disclosure agreement to collaborate on the Mattel Retail Kiosk Delivery System pilot project for deployment in Wal-Mart stores. The agreement outlines project responsibilities, intellectual property ownership, confidentiality obligations, revenue arrangements for the pilot, and rollout plans if the pilot project proves successful."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "definition_of_confidential_information",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement requires parties to treat information obtained during collaboration as confidential, covering technical, product, and business materials shared during the project. This aligns with the standard DEF_101 clause defining confidential information."
+    },
+    {
+      "clause_type": "confidentiality_obligation",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "Each teaming partner agrees to keep confidential information obtained from the other partners confidential and not disclose it to third parties. The obligation applies to employees and subcontractors involved in the project."
+    },
+    {
+      "clause_type": "exclusions_from_confidential_information",
+      "playbook_match_id": "EXCL_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement excludes information that is publicly available, independently developed, already known to the recipient, or disclosed pursuant to law or court order. These are standard exclusions consistent with EXCL_100."
+    },
+    {
+      "clause_type": "compelled_disclosure",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "Disclosure is permitted if required by law or court order, provided reasonable notice is given to the disclosing party beforehand. This aligns with EXCL_101."
+    },
+    {
+      "clause_type": "intellectual_property_ownership",
+      "playbook_match_id": "IP_100",
+      "risk_level": "low",
+      "analysis_summary": "Existing intellectual property rights remain with the original owners, and any IP developed individually by a partner remains the property of that partner unless otherwise agreed. This corresponds to standard IP ownership protections."
+    },
+    {
+      "clause_type": "non_use_of_partner_names",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement restricts use of another partner’s name in marketing or publicity without prior written approval. Publicity and name-use clauses fall outside the standard NDA clause taxonomy."
+    },
+    {
+      "clause_type": "indemnification",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The parties agree to indemnify each other for losses arising from inconsistent representations made to third parties regarding products or services. Indemnification provisions are not part of the standard NDA clause taxonomy."
+    },
+    {
+      "clause_type": "project_management_and_responsibilities",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement defines operational roles for each partner in the kiosk project, including project coordination, marketing contributions, hardware manufacturing, and deployment responsibilities. These operational provisions fall outside typical NDA confidentiality clauses."
+    },
+    {
+      "clause_type": "revenue_allocation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "Pilot project revenues from advertising or photo sales are allocated to Power Photo as partial recovery for financing the project. Financial allocation provisions are not part of the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "term_and_project_phases",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement establishes project phases including pilot deployment, analysis, and potential rollout to Wal-Mart stores in Canada and the United States. Project phase planning provisions are operational and outside standard NDA clauses."
+    },
+    {
+      "clause_type": "independent_contractor_relationship",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The parties agree that the agreement does not create a partnership or joint venture relationship and that each party acts as an independent contractor."
+    },
+    {
+      "clause_type": "entire_agreement",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement contains a standard entire agreement clause stating that it supersedes prior communications and can only be modified through written agreement by all parties."
+    }
+  ]
+}

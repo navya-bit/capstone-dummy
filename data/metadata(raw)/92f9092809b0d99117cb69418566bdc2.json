@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "NetSpend Corporation",
+        "party_b": "JTH Tax Inc. (d/b/a Liberty Tax Service)",
+        "effective_date": "2008-12-12",
+        "jurisdiction": "Texas"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 150000000,
+        "outcome_summary": "NetSpend and Liberty Tax Service entered into this agreement to explore expanding their existing prepaid card distribution partnership. This led to a long-term strategic alliance where Liberty Tax distributed NetSpend-branded prepaid cards to tax customers for refund disbursements, a significant volume driver for NetSpend prior to its 2013 acquisition by TSYS."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Confidential Information is broad, covering business, financial, and technical data, as well as derivative works prepared by the Receiving Party. It does not require specific marking for protection (CI_DEF_100)."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 restricts the use of Confidential Information solely for the purpose of evaluating the Transaction. It explicitly prohibits use for commercial, competitive, or strategically disadvantageous purposes (USE_100)."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 6 contains the four standard exclusions: public domain, prior possession, third-party disclosure, and independent development. It also includes a specific exclusion for info shared under existing commercial agreements (EXCL_100)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 establishes a five-year confidentiality period from the date of the agreement. Section 11 clarifies that the confidentiality obligations survive the one-year term of the agreement itself. This is a standard and acceptable duration (TERM_100)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 12 designates Texas law. While not the primary preference (NY/DE), Texas is a common and acceptable jurisdiction for a Texas-based company like NetSpend (GOV_101)."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Section 5 allows the Receiving Party's counsel to retain 'one copy' of the Confidential Information solely for archival purposes. This triggers the red flag for failing to require total return or destruction (RETURN_RF_03)."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement defines Parties to include subsidiaries and affiliates. Section 4 holds the Receiving Party responsible for any breach by its Representatives (including affiliates), matching the fallback position (AFFL_101)."
+        },
+        {
+            "clause_type": "Existing Relationship",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 6(f) and Section 16 explicitly address how this NDA interacts with several 'Existing Commercial Agreements' from 2007 and 2008. This is a specific context-driven provision requiring manual review."
+        },
+        {
+            "clause_type": "Legally Required Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 outlines the procedure for legally compelled disclosures, including notice, cooperation for protective relief, and limited disclosure. Per standard instructions, this is flagged as UNR_RF_01."
+        },
+        {
+            "clause_type": "Equitable Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 8 grants the right to specific performance and injunctive relief without the necessity of posting a bond. This standard remedy clause requires manual legal review (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Securities Laws",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 13 acknowledges restrictions regarding material non-public information and federal securities laws. Standard for agreements between significant corporate entities."
+        }
+    ]
+}

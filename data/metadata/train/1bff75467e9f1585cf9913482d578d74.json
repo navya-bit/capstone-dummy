@@ -1,0 +1,86 @@
+{
+  "basic_info": {
+    "party_a": "Vocus, Inc.",
+    "party_b": "GTCR LLC",
+    "effective_date": "2013-12-20",
+    "jurisdiction": "Delaware"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 446000000,
+    "outcome_summary": "Following the execution of this Non-Disclosure Agreement, GTCR LLC successfully completed its due diligence and acquired Vocus, Inc. in a take-private leveraged buyout. The transaction enabled GTCR to merge Vocus with its existing portfolio company, Cision, creating a dominant global player in the public relations and earned media software market."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement defines Evaluation Material very broadly to include all information furnished, whether or not marked as confidential, as well as derived notes and analyses. This aligns precisely with the playbook standard (CI_DEF_100). It ensures comprehensive protection without imposing an administrative marking burden on the disclosing party."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "Section 1 outlines the four standard exclusions from confidentiality, including independent development without reference to the confidential information, and does not include any residuals clauses. This matches the playbook's acceptable fallback position (EXCL_101). It safely protects public and independently created information."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 2 explicitly restricts the use of Evaluation Material strictly to considering, evaluating, and negotiating a Transaction, explicitly forbidding competitive use or the diversion of business. This aligns perfectly with the playbook standard (USE_100) for a pre-deal evaluation. It strongly protects the disclosing party against misuse of its proprietary data."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "low",
+      "analysis_summary": "Section 15(f) states the agreement terminates on the second anniversary of the date but includes a specific carve-out stating that any Evaluation Material that is a trade secret shall remain confidential for so long as it is considered a trade secret under applicable law. This aligns with the playbook's fallback standard (TERM_101). It successfully prevents the legal destruction of trade secrets that would occur with a hard expiration date."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_RF_03",
+      "risk_level": "critical",
+      "analysis_summary": "Section 5 mandates the return or destruction of Evaluation Material upon request but grants the receiving party the explicit right to retain one complete copy in electronic archival storage in accordance with document retention laws, as well as a copy for legal counsel. This triggers the 'Broad Retention Rights' red flag (RETURN_RF_03). Allowing such retention creates lasting security vulnerabilities by permitting sensitive data to persist indefinitely on the recipient's systems."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement permits disclosure to Representatives (which includes affiliates) who 'need to know' the information to advise on the Transaction, provided they are directed to keep it confidential. Section 2 holds the receiving party responsible for any breaches by these Representatives. This matches the playbook's acceptable fallback position (AFFL_101)."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 15(b) and (c) designate the internal laws of the State of Delaware and establish exclusive jurisdiction in the state or federal courts of Delaware. This strictly adheres to the playbook's standard position (GOV_100). It ensures predictable and sophisticated legal enforcement for corporate matters."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 4 details the procedures for Legally Compelled Disclosure, requiring prompt notice to allow the disclosing party to seek a protective order. Compelled disclosure mechanisms fall outside the core defined scope of this NDA playbook, triggering the Unrecognized Clause policy (UNR_RF_01). Manual review by legal counsel is required to ensure these provisions do not impede lawful SEC whistleblower reporting."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 13 acknowledges that money damages are insufficient and grants the right to seek equitable relief, including injunctions and specific performance, without posting a bond. Remedies and injunctive relief clauses are outside the core playbook parameters, mapping to an Unrecognized Clause (UNR_RF_01). Manual escalation is necessary to confirm alignment with the company's litigation strategy."
+    },
+    {
+      "clause_type": "Standstill",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 8 contains a comprehensive 18-month Standstill provision restricting GTCR from acquiring voting securities, launching tender offers, or forming groups to influence management, complete with specific fall-away conditions. Standstill agreements fall outside the strict scope of this NDA playbook, triggering the Unrecognized Clause policy (UNR_RF_01). Manual review by an M&A specialist is required to evaluate the standstill parameters."
+    },
+    {
+      "clause_type": "Non-Solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 11 includes a one-year non-solicitation restriction preventing GTCR from soliciting the Company's officers or employees. Restrictive covenants such as non-solicits are outside the core scope of this NDA playbook, triggering the Unrecognized Clause policy (UNR_RF_01). This requires manual legal review to verify enforceability under applicable state law and ensure appropriate carve-outs are present."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "This entry groups the standard execution mechanics and miscellaneous provisions found in the contract, including Privileged Information, No Representation or Warranty, Effect of Agreement, Designated Contact Persons, Existing Portfolio Investments, Waivers and Amendments, Entire Agreement, and Construction. These clauses carry no substantive legal risk under the playbook (UNR_RF_01) and require no active negotiation."
+    }
+  ]
+}

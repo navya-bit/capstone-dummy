@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "ARMO Biosciences, Inc.",
+        "party_b": "Eli Lilly and Company",
+        "effective_date": "2018-03-19",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1600000000,
+        "outcome_summary": "Following the execution of this NDA, Eli Lilly and Company successfully acquired ARMO Biosciences in May 2018 for approximately $1.6 billion in cash. The acquisition allowed Lilly to add ARMO’s lead product candidate, pegilodecakin, to its immuno-oncology portfolio."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Confidential Information in Section 12 is broad, covering technical, business, and financial data regardless of form. It specifically includes the existence of discussions and the Agreement itself, aligning with standard protective requirements."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 12 includes standard exclusions for public domain, prior possession, third-party disclosure, and independent development. It requires that the Recipient's prior possession or third-party receipt be from sources not known to be bound by confidentiality obligations."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 strictly limits the use of Confidential Information to the specific purpose of considering, evaluating, and negotiating a Transaction between the Parties. This is a narrow, protective use restriction."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 13(g) sets a three-year confidentiality term from the effective date but crucially includes a perpetual carve-out for trade secrets. This ensures trade secret protection is not lost upon the expiration of the general term, matching the preferred playbook position."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 5 provides for the return or destruction of materials upon request, including a destruction certificate. It includes a standard and acceptable carve-out for automatic archiving and back-up procedures."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 11 specifies Delaware law and exclusive jurisdiction in Delaware state and federal courts. This is a top-tier preferred jurisdiction for legal certainty."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 6 imposes a 12-month non-solicitation obligation on employees. While it contains standard exceptions for general advertisements, it is a restrictive covenant that requires manual review by legal counsel."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 contains a detailed 12-month standstill provision preventing Buyer from acquiring Seller's securities or assets without consent. It includes 'fall-away' provisions for third-party offers. This is a complex M&A provision requiring manual review."
+        },
+        {
+            "clause_type": "Common Interest / Privilege",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 13(e) establishes a common interest and joint defense doctrine to preserve attorney-client privilege. This is a specialized legal provision flagged for manual review."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4(c) details the requirements for notice and cooperation in the event of legally compelled disclosure. This is an unrecognized clause requiring manual evaluation of the procedural safeguards."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Provisions regarding No Representations (Section 3), No Obligation to Pursue (Section 8), and Export Controls (Section 13(h)) are included. These are standard mechanics and risk-balancing measures."
+        }
+    ]
+}

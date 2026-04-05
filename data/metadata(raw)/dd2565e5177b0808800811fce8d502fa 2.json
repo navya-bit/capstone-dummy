@@ -1,0 +1,146 @@
+{
+  "basic_info": {
+    "party_a": "COMVERGE, Inc.",
+    "party_b": "H.I.G. Middle Market, LLC",
+    "effective_date": "2011-11-15",
+    "jurisdiction": "Georgia, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "COMVERGE entered into a non-disclosure agreement with H.I.G. Middle Market to facilitate the sharing of confidential financial and strategic information while H.I.G. evaluated a potential investment transaction in COMVERGE."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "definition_of_confidential_information",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential Information includes non-public financial data, strategic plans, budgets, software platform details and all derivative analyses relating to the potential investment transaction."
+    },
+    {
+      "clause_type": "exceptions_to_confidential_information",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "Information already known, publicly available, independently developed or received from third parties without restrictions is excluded from confidentiality obligations."
+    },
+    {
+      "clause_type": "restricted_use_and_disclosure",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "H.I.G. may use Confidential Information only for evaluating, negotiating and potentially consummating the investment transaction."
+    },
+    {
+      "clause_type": "representatives_access",
+      "playbook_match_id": "USE_102",
+      "risk_level": "low",
+      "analysis_summary": "Disclosure is permitted only to representatives who need the information for transaction evaluation and who are bound by confidentiality obligations."
+    },
+    {
+      "clause_type": "transaction_confidentiality",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The existence of negotiations, the sharing of information and the status of discussions must remain confidential."
+    },
+    {
+      "clause_type": "export_control",
+      "playbook_match_id": "REG_101",
+      "risk_level": "medium",
+      "analysis_summary": "H.I.G. must comply with U.S. export control regulations and cannot export confidential information without proper authorization."
+    },
+    {
+      "clause_type": "standard_of_care",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "H.I.G. must protect confidential information using reasonable care at least equal to the protection applied to its own confidential data."
+    },
+    {
+      "clause_type": "compelled_disclosure",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "medium",
+      "analysis_summary": "If disclosure is legally required, H.I.G. must notify COMVERGE and allow it to seek a protective order before disclosure."
+    },
+    {
+      "clause_type": "ownership_and_return_of_information",
+      "playbook_match_id": "RET_101",
+      "risk_level": "low",
+      "analysis_summary": "All confidential information remains the property of COMVERGE and must be returned or destroyed within ten business days upon request."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "REM_101",
+      "risk_level": "low",
+      "analysis_summary": "The originating party may seek injunctive or equitable relief in case of breach of confidentiality obligations."
+    },
+    {
+      "clause_type": "standstill",
+      "playbook_match_id": "NON_102",
+      "risk_level": "high",
+      "analysis_summary": "For one year, H.I.G. cannot acquire securities, influence management or pursue control transactions involving COMVERGE without board consent."
+    },
+    {
+      "clause_type": "non_solicitation",
+      "playbook_match_id": "NON_101",
+      "risk_level": "medium",
+      "analysis_summary": "H.I.G. agrees not to solicit COMVERGE employees for two years, subject to exceptions such as public advertisements or unsolicited interest."
+    },
+    {
+      "clause_type": "term_and_duration",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "low",
+      "analysis_summary": "The confidentiality agreement remains in effect for two years from the execution date."
+    },
+    {
+      "clause_type": "other_business_activities",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "medium",
+      "analysis_summary": "H.I.G. may evaluate or invest in competitors of COMVERGE and engage in securities transactions as long as securities laws are followed."
+    },
+    {
+      "clause_type": "affiliates_and_related_parties",
+      "playbook_match_id": "DEF_102",
+      "risk_level": "low",
+      "analysis_summary": "Confidential information disclosed by COMVERGE affiliates or consortium participants is treated the same as information provided by COMVERGE."
+    },
+    {
+      "clause_type": "attorneys_fees",
+      "playbook_match_id": "REM_101",
+      "risk_level": "medium",
+      "analysis_summary": "The losing party in litigation relating to the agreement must reimburse the prevailing party’s reasonable legal fees and costs."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement is governed by the laws of the State of Georgia."
+    },
+    {
+      "clause_type": "relationship_disclaimer",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement does not create a partnership, joint venture or obligation to transact."
+    },
+    {
+      "clause_type": "severability",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "If any provision is invalid or unenforceable, the remaining provisions remain in effect."
+    },
+    {
+      "clause_type": "breach_notification",
+      "playbook_match_id": "REM_101",
+      "risk_level": "low",
+      "analysis_summary": "H.I.G. must notify COMVERGE promptly of any unauthorized disclosure or breach of confidentiality."
+    },
+    {
+      "clause_type": "no_warranty",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "Confidential information is provided without any express or implied warranties."
+    },
+    {
+      "clause_type": "entire_agreement",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement represents the entire understanding between the parties regarding confidentiality and supersedes prior agreements."
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+    "basic_info": {
+        "party_a": "DigiPath, Inc.",
+        "party_b": "W-Net, Inc.",
+        "effective_date": "2014-12-09",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 25000000,
+        "outcome_summary": "Following the execution of this NDA, DigiPath and W-Net engaged in extensive technical evaluations to explore a potential strategic partnership. The negotiations ultimately stalled over intellectual property valuation differences, leading both parties to abandon the prospective transaction after four months."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The clause requires tangible information to be explicitly marked as confidential and mandates that oral disclosures be summarized in writing within 30 days. This triggers the Strict Marking Requirement red flag (CI_RF_01), which is a critical deviation from the playbook. Because employees frequently share sensitive data verbally or in unmarked documents, this strict condition risks leaving valuable business information completely unprotected."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "This clause outlines the standard exceptions to confidentiality and appropriately requires a written record to prove independent development. It maps cleanly to the EXCL_100 standard position in the playbook. By successfully blocking unaided memory or residuals loopholes, it ensures the NDA remains reasonable while adequately protecting the disclosing party's proprietary data."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The permitted use of confidential information is restricted exclusively to conducting the predefined 'Strategic Discussions', which represents a pre-deal evaluation phase. This aligns with the USE_100 standard position. By limiting the use to this specific evaluation purpose, it prevents the counterparty from leveraging the shared materials to develop competing products."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "This section outlines the procedures for handling legally mandated disclosures, a topic that falls outside the predefined scope of the NDA playbook. Per the established rules, it triggers the Unrecognized Clause red flag (UNR_RF_01). Manual legal review is required to ensure the required notice periods and protective order mechanics sufficiently guard the company's interests."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The clause mandates the prompt return of all materials upon request or termination but entirely omits any requirement for the recipient to provide written certification of this action. This triggers the No Certification Requirement red flag (RETURN_RF_01). Without a mandated written certification, the disclosing party cannot effectively verify compliance, creating a significant security gap at the end of the information lifecycle."
+        },
+        {
+            "clause_type": "No License Granted",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "This clause asserts that no intellectual property licenses are granted and includes a prohibition on reverse engineering. Because intellectual property ownership and licensing terms fall outside the core confidentiality playbook, this triggers the Unrecognized Clause red flag (UNR_RF_01). It requires manual escalation to ensure the company's IP rights are not inadvertently compromised."
+        },
+        {
+            "clause_type": "No Representations",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "This clause disclaims any warranties regarding the accuracy or completeness of the shared confidential information, providing it 'as is.' As disclaimers of liability and warranty are outside the AI's current NDA scope, this triggers the Unrecognized Clause red flag (UNR_RF_01). Counsel must manually review the clause to confirm it aligns with the company's risk tolerance."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement stipulates that all confidentiality obligations expire on the first anniversary of the Effective Date, with no perpetual carve-out explicitly stated for trade secrets. This triggers the No Trade Secret Carve-Out red flag (TERM_RF_03). Terminating all protection after such a brief, fixed period poses a critical risk, as it could legally destroy the protected status of any disclosed trade secrets."
+        },
+        {
+            "clause_type": "Publicity",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "This provision restricts either party from publicly disclosing the existence of the NDA or the nature of the strategic discussions. Since publicity and non-disparagement covenants are not covered in the standard playbook, this triggers the Unrecognized Clause red flag (UNR_RF_01). Manual legal review is necessary to ensure these restrictions do not conflict with SEC EDGAR filing requirements or other mandatory disclosures."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "This entry consolidates the standard miscellaneous provisions found in Section 11, including successors and assigns, severability, entire agreement, amendments, and execution by counterparts. These provisions have been grouped together because they are standard execution mechanics that carry no substantive legal risk. They require no further substantive review from legal counsel."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The contract designates the internal law of the State of California and grants exclusive jurisdiction to California state and federal courts. Because this selects a US state jurisdiction other than the preferred Delaware or New York venues, it triggers the Unfavorable Jurisdiction red flag (GOV_RF_01). Litigating in an unfavorable or less predictable forum significantly erodes legal certainty and increases enforcement risks."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "This clause stipulates that the disclosing party is entitled to seek equitable and injunctive relief without the necessity of proving actual damages or posting a bond. Following strict playbook instructions, equitable relief terms trigger the Unrecognized Clause red flag (UNR_RF_01). This requires manual review by a human lawyer to assess the jurisdictional enforceability of waiving the bond requirement."
+        }
+    ]
+}

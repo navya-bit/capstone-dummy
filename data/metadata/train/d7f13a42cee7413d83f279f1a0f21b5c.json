@@ -1,0 +1,62 @@
+{
+    "basic_info": {
+        "party_a": "Disclosing Party (Likely Georgia Power/SNC)",
+        "party_b": "Recipient (Contractor/Vendor)",
+        "effective_date": "Undated (Form Template)",
+        "jurisdiction": "Georgia"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 30000000000,
+        "outcome_summary": "This specific Form of Confidentiality Agreement (Exhibit S) was a critical component of the 2017 Construction Completion Agreement for the Vogtle 3 & 4 nuclear project. Following the bankruptcy of Westinghouse (the original lead), Georgia Power and Southern Nuclear took over project management, bringing in Bechtel to finish construction. This NDA was designed to protect a massive web of intellectual property belonging to the Owners, Bechtel, Westinghouse, and WECTEC, ensuring that the thousands of contractors required to finish the first new nuclear units in the US for decades could access sensitive technical data without compromising IP rights."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "medium",
+            "analysis_summary": "The definition is 'semi-strict.' It covers information marked confidential OR information where the recipient should 'reasonably be expected to ascertain' its nature. This is slightly narrower than a blanket 'all information' clause but remains robust for technical environments (CI_DEF_100)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement contains no expiration date or survival term. In the context of nuclear energy, some information (trade secrets) may warrant indefinite protection, but for general commercial data, this creates an indefinite tail flagged as TERM_RF_01."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 defines a highly specific 'Purpose' related to the Vogtle 3&4 project (construction, testing, decommissioning, etc.). Use is strictly limited to this scope, aligning with the highest standards of USE_100."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 5 lists public knowledge, prior possession, and third-party disclosure. Notably, it omits 'Independent Development,' which is a standard exclusion. This omission increases risk for the Recipient (EXCL_RF_01)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 15 designates Georgia law. While appropriate for a project located in Waynesboro, GA, it is flagged as GOV_RF_01 as it deviates from the playbook's preferred DE/NY jurisdictions."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 provides for return or destruction upon request with written certification. It includes a standard 'single copy' carve-out for legal archives, meeting the RETURN_100 standard."
+        },
+        {
+            "clause_type": "third_party_beneficiary",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 12 explicitly states that the Agreement is enforceable by third parties (Bechtel, Westinghouse, WECTEC). This is a 'hub-and-spoke' protection model common in multi-party infrastructure projects."
+        },
+        {
+            "clause_type": "patent_restriction",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 11 prohibits the Recipient from filing any patent applications derived from the Confidential Information. This is an aggressive IP protection clause (UNR_RF_01) intended to prevent 'follow-on' innovation by contractors based on the primary IP."
+        }
+    ]
+}

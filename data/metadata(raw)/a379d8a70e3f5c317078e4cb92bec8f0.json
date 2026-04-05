@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "AIRBUS S.A.S.",
+        "party_b": "Delta Air Lines, Inc.",
+        "effective_date": "2017-12-15",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 12700000000,
+        "outcome_summary": "This NDA was executed concurrently with a massive purchase agreement for 100 Airbus A321neo aircraft. The confidential exchange of technical specifications allowed Delta to begin fleet integration planning and pilot training protocols well ahead of the first deliveries in 2022."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition is broad, covering proprietary commercial and technical information in any connected way to the project. It explicitly includes all versions of Airbus specifications and does not impose a strict marking requirement, aligning with CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "The purpose is tied to the support of operations and network planning related to the Aircraft Purchase Agreement. This matches USE_101 as it concerns carrying out obligations under a specifically defined ongoing relationship."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Article 3.1 contains the standard four exclusions (public domain, prior possession, third party, and independent development) and requires the Receiving Party to provide 'evidence' or 'proof'. This is a clean match for EXCL_100."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The provision in Article 3.2(a) regarding governmental or judicial orders is outside the primary scope of the NDA playbook. Per instructions, this unrecognized clause is flagged for manual review under UNR_RF_01."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Article 7(a) states that notwithstanding termination, all disclosed information shall 'remain confidential' without specifying a survival limit (e.g., 5 years). This effectively creates an indefinite term for all info, triggering TERM_RF_01."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "While Articles 5(a) and 7(b) require the return or destruction of information upon request, there is no requirement for the Receiving Party to provide a written certification of such action. This violates the playbook via RETURN_RF_01."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The preamble and definitions allow free circulation among 'Airbus Companies' (affiliates). The Receiving Party is also permitted to disseminate to Employees/Agents on a need-to-know basis, consistent with AFFL_101."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "Article 9 selects New York law and exclusive jurisdiction in the courts of Manhattan. This is a standard fallback position matching GOV_101."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Article 5(c) explicitly mentions the entitlement to seek injunctions. This is categorized as an unrecognized clause per the specific task instructions (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Found standard execution and administrative clauses including No Waiver (Art 6), Severability (Art 8b), Assignment (Art 10), and Counterparts (Art 10). These are standard mechanics requiring no substantive review."
+        }
+    ]
+}

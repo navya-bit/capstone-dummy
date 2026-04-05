@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "J. Crew Group, Inc.",
+        "party_b": "Joan Durkin (SVP – Chief Accounting Officer)",
+        "effective_date": "2013-01-22",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 450000,
+        "outcome_summary": "This agreement was established to protect J. Crew's proprietary merchandising and design strategies during a period of intense retail competition. Following the executive's departure two years later, the Company exercised its discretion under Section 3 to waive the non-compete restriction to avoid paying the six-month salary continuation, allowing the executive to join a non-competitor immediately."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 provides a very broad definition of Confidential Information including trade secrets, financial projections, and merchandising strategies. It explicitly states the restriction applies regardless of whether information is marked 'confidential', aligning with the broad protections of CI_DEF_100."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "low",
+            "analysis_summary": "The confidentiality obligations last for the duration of employment plus three years thereafter. While it does not explicitly use the words 'trade secret carve-out' in the duration sentence, the inclusion of trade secrets in the definition and the structure of the 3-year post-termination term aligns with the fallback position TERM_101."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 restricts the use of information except in performing duties as an employee or agent. This aligns with USE_101 as the purpose is limited to carrying out obligations under the specific employment relationship."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 1 requires the delivery of all materials to the Company upon termination or request. However, it fails to require a written certification of destruction or return, triggering RED FLAG RETURN_RF_01, which prevents verified compliance."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 9 specifies that the agreement is governed by the laws of the State of New York. This matches the standard fallback position GOV_101 for a predictable US legal forum."
+        },
+        {
+            "clause_type": "Non-Competition",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2(a) and Schedule A detail a strict non-competition covenant for six months post-employment. This is a substantive restrictive covenant outside the standard NDA playbook scope and requires manual review."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2(b) contains a twelve-month non-solicitation and non-hire restriction regarding employees and consultants. This is outside the scope of the NDA playbook and requires human oversight."
+        },
+        {
+            "clause_type": "Mandatory Arbitration",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 6(a) requires mandatory arbitration through AAA for all disputes. Dispute resolution mechanisms beyond simple jurisdiction are outside the standard NDA scope and trigger UNR_RF_01."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 6(b) explicitly allows for temporary and preliminary injunctive relief in court. Per the instructions, this is an unrecognized clause type for the AI and is flagged for manual review."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Includes standard Boilerplate found in Section 7 (Severability) and Section 8 (Entire Agreement). These cover execution mechanics and do not represent substantive legal risk."
+        }
+    ]
+}

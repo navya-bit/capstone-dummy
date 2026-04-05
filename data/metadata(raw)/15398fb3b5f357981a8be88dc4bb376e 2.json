@@ -1,0 +1,68 @@
+{
+    "basic_info": {
+        "party_a": "L. B. Foster Company",
+        "party_b": "Legion Partners Asset Management, LLC",
+        "effective_date": "2016-02-12",
+        "jurisdiction": "Pennsylvania"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": "N/A (Strategic Board Appointment)",
+        "outcome_summary": "This agreement was part of a settlement between L.B. Foster and activist investor Legion Partners. It allowed Bradley S. Vizi (Legion's Managing Director) to join the L.B. Foster board while permitting him to share confidential board information back to Legion Partners under strict controls. This structure is common in activist settlements to ensure the investor group remains informed while the director fulfills their fiduciary duties."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of 'Evaluation Material' in Section 1 is broad, covering non-public, confidential, or proprietary information obtained by the New Director during board service. It includes derived works (notes, models, etc.), aligning with standard corporate governance protections."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(a) restricts the use of Evaluation Material solely for the purpose of advising on the investment in the Company. It explicitly prohibits the New Director from sharing privileged legal advice or attorney work product that could waive the Company’s privilege."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 lists standard industry exclusions: public availability, prior possession on a non-confidential basis, third-party disclosure without breach, and independent development. Consistent with EXCL_100."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 9 mandates the return or destruction of materials upon request, but includes a standard 'archival/backup' carve-out for compliance with document retention policies and automatic electronic backups (RETURN_101)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 22 stipulates that confidentiality obligations remain in effect for as long as the information remains 'Evaluation Material' (i.e., until it becomes public). This perpetual protection for non-public board information meets the 3-year minimum requirement."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 15 designates Pennsylvania law and exclusive venue in Pittsburgh. This triggers the GOV_RF_01 red flag as it deviates from the preferred Delaware or New York jurisdictions."
+        },
+        {
+            "clause_type": "Representative Undertaking",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement requires any Legion representative receiving info to sign a 'Representative Undertaking' (Exhibit A) which binds them not only to this NDA but also to the 'Standstill' provisions of the separate Board Composition Agreement. This is a high-risk compliance burden."
+        },
+        {
+            "clause_type": "Proxy Solicitation Restriction",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 contains a critical restriction: Evaluation Material cannot be used or disclosed (even privately to the SEC) in connection with any proxy solicitation under Regulation 14A. Mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Anti-Slapp / Drafting Waiver",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 24 waives the rule of 'contra proferentem,' meaning any ambiguities cannot be construed against the drafter since both parties participated in preparation. Mapped to UNR_RF_01."
+        }
+    ]
+}

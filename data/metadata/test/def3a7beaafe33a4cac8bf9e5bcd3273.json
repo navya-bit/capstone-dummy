@@ -1,0 +1,87 @@
+{
+    "basic_info": {
+        "party_a": "Parallel Petroleum Corporation",
+        "party_b": "Apollo Management VII, L.P. (Buyer)",
+        "additional_parties": [],
+        "effective_date": "2009-06-30",
+        "jurisdiction": "Texas"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 483000000,
+        "outcome_summary": "In late 2009, shortly after this agreement, Apollo Global Management acquired Parallel Petroleum for approximately $483 million. The transaction took the Midland-based oil and gas company private, leveraging Apollo's natural resources fund to expand Parallel's Permian Basin operations."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of 'Evaluation Material' in Section 1 is broad, covering all info furnished by the Company or its Representatives, including derived analyses. It correctly focuses on the nature of the info rather than marking requirements, aligning with CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 explicitly states that Evaluation Material will be used 'solely for the purpose of evaluating the Transaction and related actions.' This matches the standard USE_100 restrictive use case."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(i)-(iii) contains standard exclusions for prior possession, public availability, and independent development. The requirement for the source to be 'not known or reasonably suspected' to be bound by confidentiality is a standard discloser-friendly qualification (EXCL_101)."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The definition of 'Representatives' in Section 1 includes affiliates, lenders, and potential financing sources. The Buyer remains responsible for any breach by these parties, consistent with the fallback position AFFL_101."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3 provides detailed procedures for legally required disclosures, including notice to the Company and a requirement to consult on narrowing the request. As this is not in the core NDA playbook, it is flagged as UNR_RF_01."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 includes a one-year non-solicitation and non-hire provision for Company employees. This is a substantive restrictive covenant outside the confidentiality playbook scope (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5 contains a one-year standstill provision that prevents the Buyer from acquiring more than 5% of voting equity or any debt instruments. This is a common but high-risk M&A clause (UNR_RF_01)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Section 8(c) states that all obligations terminate on the first anniversary of the date hereof. This is a critical risk (TERM_RF_03) as it lacks a perpetual carve-out for trade secrets, meaning all technical and strategic data loses protection after only one year."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 4 requires destruction of material upon request but notably lacks a requirement for a formal written certification of destruction by an officer. This violates the playbook standard (RETURN_RF_01)."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 8(i) entitles the Company to seek equitable relief, including injunctions and specific performance, and also requires the breaching party to pay legal fees. This is flagged as UNR_RF_01."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 8(g) selects Texas law. Since this is not Delaware or New York, it is flagged as a red flag (GOV_RF_01) due to potential unpredictability in high-stakes corporate litigation."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Groups Section 8(a) (No Obligation), 8(d) (No Warranty), and 8(f) (Entire Agreement). These are standard administrative provisions."
+        }
+    ]
+}

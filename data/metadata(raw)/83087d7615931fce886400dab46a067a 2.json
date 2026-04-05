@@ -1,0 +1,62 @@
+{
+    "basic_info": {
+        "party_a": "Cyberlux Corporation",
+        "party_b": "International Consolidated Technologies (ICT)",
+        "effective_date": "2001-11-30",
+        "jurisdiction": "North Carolina"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 500000,
+        "outcome_summary": "This agreement initiated a technical partnership where ICT provided specialized engineering and tooling services to support Cyberlux’s early development of solid-state lighting and portable power systems for military and commercial applications. The collaboration allowed Cyberlux to prototype advanced LED lighting arrays before their significant expansion into the defense sector in the mid-2000s."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "medium",
+            "analysis_summary": "Section 1 defines 'Proprietary Information' to include written, documentary, or oral info designated as proprietary. Notably, it specifically includes hardware models and tools, reflecting the engineering nature of the deal."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(b) prohibits use for the receiving party's own benefit, limiting use strictly to the 'joint project' or business relationship evaluation."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(i-vi) lists standard exclusions: public availability, prior knowledge, third-party disclosure, independent development, and legal compulsion. It is comprehensive and aligns with EXCL_100."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "medium",
+            "analysis_summary": "Section 2(f) requires the prompt return of all materials upon written request. It does not explicitly mention 'destruction' as an alternative or provide archival carve-outs, which is a slightly more rigid requirement for the recipient."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(a) sets a confidentiality period of three (3) years from the date of disclosure. This meets the minimum threshold for standard technical service agreements."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 5(b) designates North Carolina law. This is a GOV_RF_01 risk flag as it deviates from the preferred Delaware or New York jurisdictions."
+        },
+        {
+            "clause_type": "No Licenses",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 clarifies that no patent or trade secret licenses are granted or implied by the disclosure of information. This is standard for protective engineering partnerships."
+        },
+        {
+            "clause_type": "Equitable Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 acknowledges that money damages are inadequate and grants the disclosing party the right to seek injunctive relief to prevent breaches."
+        }
+    ]
+}

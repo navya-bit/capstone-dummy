@@ -1,0 +1,86 @@
+{
+    "basic_info": {
+        "party_a": "VNUS Medical Technologies, Inc.",
+        "party_b": "Tyco Healthcare Group LP, d/b/a Covidien",
+        "effective_date": "2009-02-03",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 250000000,
+        "outcome_summary": "Following the execution of this Confidentiality and Standstill Agreement, the parties engaged in detailed due diligence regarding a potential business combination. Tyco Healthcare Group ultimately acquired VNUS Medical Technologies, integrating its product lines into Covidien's portfolio. The strict standstill and non-solicitation provisions successfully prevented premature market disruption during the negotiation phase."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The clause defines Evaluation Material broadly to include written and unwritten information without imposing a strict marking requirement. This matches the playbook standard for the Broad definition of Confidential Information (CI_DEF_100). The business impact is positive, ensuring that all disclosed data remains comprehensively protected regardless of its format."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The permitted use is strictly limited solely to evaluating a Transaction between the Company and the recipient. This aligns with the playbook standard (USE_100) restricting use solely to evaluating or consummating a defined transaction. This effectively mitigates the risk of the recipient utilizing the information to develop competitive products."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "The exclusions clause provides the standard four carve-outs and requires independent development to be without use of the Evaluation Material, but it lacks an explicit requirement for the recipient to prove exceptions via written records. It aligns with the playbook fallback position (EXCL_101). The business risk is mitigated as the core protections remain intact without enabling residuals or weak independent development loopholes."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The contract includes a compelled disclosure provision detailing the process for legally required disclosures and protective orders. Per the strict playbook rules, compelled disclosure clauses fall outside the standard NDA review scope and trigger the Unrecognized Clause red flag (UNR_RF_01). This clause requires manual legal review to ensure the company's rights are adequately protected during legal proceedings."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "This clause specifies that money damages are insufficient and that the Company is entitled to specific performance and injunctive relief in the event of a breach. As per the playbook instructions, injunctive relief clauses must be mapped to the Unrecognized Clause red flag (UNR_RF_01). It requires manual escalation to a human lawyer to evaluate the enforceability of these equitable remedies."
+        },
+        {
+            "clause_type": "No Representations or Warranties",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The contract explicitly disclaims any representations or warranties regarding the accuracy or completeness of the Evaluation Material unless detailed in a definitive agreement. This concept is outside the core scope of the defined NDA playbook, triggering the Unrecognized Clause red flag (UNR_RF_01). Manual review by a legal professional is required to ensure no unintended liability."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "The clause states the recipient will 'return to the Company... or destroy all Evaluation Material', allowing the recipient to choose the method of termination. This triggers the Recipient's Sole Discretion red flag (RETURN_RF_02). This poses a high business risk as the Discloser loses control over the specific method of data termination, which is problematic for highly sensitive physical prototypes."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement specifies that confidentiality obligations remain in effect for a period of two years with no exception made for trade secrets. This triggers the No Trade Secret Carve-Out red flag (TERM_RF_03) alongside a short duration. This presents a critical business risk, as it effectively destroys trade-secret protection for highly sensitive intellectual property once the two-year term expires."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The contract includes a restrictive covenant preventing the recipient from soliciting or hiring company employees for a period of one year. This provision is outside the defined scope of the NDA playbook, triggering the Unrecognized Clause red flag (UNR_RF_01). It must be manually reviewed by legal counsel to ensure compliance with relevant employment laws."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement contains a comprehensive Standstill provision restricting the recipient from acquiring securities or seeking control of the Company for a specified period. This is an M&A-specific clause that falls entirely outside the standard NDA playbook, triggering the Unrecognized Clause red flag (UNR_RF_01). This requires manual legal escalation to ensure alignment with corporate defense strategy."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "The contract designates the internal laws of the State of Delaware as governing, but it completely fails to establish an exclusive jurisdiction or venue for disputes. According to the disambiguation rules, this triggers the Non-Exclusive Jurisdiction red flag (GOV_RF_02). This creates a high business risk by allowing potential forum shopping and increasing litigation unpredictability."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "This entry groups the standard miscellaneous clauses found at the end of the agreement, including the amendment and waiver provisions. These sections establish standard execution mechanics and trigger the Unrecognized Clause (UNR_RF_01) flag under the boilerplate grouping rule. They carry no substantive legal risk and require no further substantive review."
+        }
+    ]
+}

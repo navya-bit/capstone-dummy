@@ -1,0 +1,56 @@
+{
+    "basic_info": {
+        "party_a": "J. Crew Group, Inc. (and affiliates)",
+        "party_b": "Trish Donnelly (EVP – Direct)",
+        "effective_date": "2009-11-16",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1250000,
+        "outcome_summary": "This agreement was executed as part of a high-level promotion for Trish Donnelly, who later became a prominent figure in retail (eventually serving as CEO of PVH Americas and J.Crew Group). The contract reflects a 'pay-for-restriction' model: Donnelly received a $50,000 signing bonus and restricted stock in exchange for a strict 12-month non-compete. This specifically protected J. Crew’s 'direct' (e-commerce) strategies during a period of massive digital growth for the brand."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 provides an exhaustive definition of Confidential Information, specifically tailoring it to retail (merchandising, fabrication, fit information, and pricing strategies). It includes a 3-year post-employment survival period, which is standard for high-level executive roles."
+        },
+        {
+            "clause_type": "non_compete",
+            "playbook_match_id": "NC_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 2(a) prohibits the employee from working for specific competitors listed in 'Schedule A' (e.g., Gap, Ralph Lauren, Abercrombie) for 12 months. This is a highly restrictive covenant. While standard for EVPs, it is flagged as NC_RF_01 due to its significant impact on future employment and the 'Schedule A' update mechanism."
+        },
+        {
+            "clause_type": "non_solicitation",
+            "playbook_match_id": "NS_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(b) contains a 12-month non-solicitation of employees and consultants. This is a standard 'no-poach' provision designed to protect the Company's internal talent pool after an executive departs."
+        },
+        {
+            "clause_type": "severance_condition",
+            "playbook_match_id": "SEV_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 links 12 months of salary continuation to the enforcement of the non-compete. Crucially, the Company can 'waive' the restriction to avoid paying severance. This 'pay-to-play' model is common in executive contracts but represents a high financial contingency risk (SEV_RF_01)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 10 designates New York law. This is a favorable jurisdiction for the Company as NY courts generally enforce narrowly tailored non-competes for high-level executives possessing trade secrets."
+        },
+        {
+            "clause_type": "at_will_employment",
+            "playbook_match_id": "AW_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 9 explicitly clarifies that the agreement does not change the 'at-will' status of the employment. This ensures the Company maintains the right to terminate the relationship at any time, a core protective standard (AW_100)."
+        },
+        {
+            "clause_type": "tax_compliance",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 11 includes complex provisions regarding IRS Section 409A. This is an 'unrecognized' but necessary provision in executive NDAs to manage the timing of severance payments and avoid significant tax penalties for the employee."
+        }
+    ]
+}

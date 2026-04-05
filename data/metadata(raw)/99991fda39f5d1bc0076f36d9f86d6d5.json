@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "The KeyW Holding Corporation",
+        "party_b": "Jacobs Engineering Group Inc.",
+        "effective_date": "2019-02-14",
+        "jurisdiction": "Maryland"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 815000000,
+        "outcome_summary": "Following the evaluation of materials under this NDA, Jacobs Engineering Group Inc. successfully acquired The KeyW Holding Corporation for approximately $815 million in an all-cash transaction. The deal significantly enhanced Jacobs' capabilities in intelligence, surveillance, and reconnaissance (ISR) and cyber security for the U.S. government."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Confidential Information is broad, covering all material disclosed orally or in writing, as well as derived notes and studies. It protects data regardless of marking, aligning with the CI_DEF_100 standard."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2.4 restricts the use of Confidential Information solely to evaluate and engage in discussions regarding the Transaction. This strictly limited purpose matches the standard position of USE_100."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 includes the four standard exceptions: public availability, prior possession, third-party disclosure, and independent development. The requirement for the Recipient to show the source was not bound by confidentiality follows the EXCL_101 framework."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 4 requires the return or destruction of materials but fails to mandate a written certification of compliance. This triggers the RETURN_RF_01 red flag as the Disclosing Party lacks verified proof that the data has been purged."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "Section 15 sets the total term of the agreement at two years. This triggers TERM_RF_02 because the duration of the confidentiality obligation is less than the playbook's 3-year minimum requirement for general business data."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2.4 allows sharing with directors, officers, employees, and advisors (Representatives) on a need-to-know basis. The Recipient accepts responsibility for breaches by its Representatives, aligning with AFFL_101."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 14 specifies Maryland law and jurisdiction in Baltimore. Since this is not Delaware or New York, it is flagged as GOV_RF_01 (Unfavorable Jurisdiction)."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 6 contains an extensive one-year standstill provision. As standstill clauses are not recognized in the standard NDA playbook, this requires manual legal review (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Non-solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3 prohibits the solicitation or hiring of Company employees for 18 months. This is an unrecognized clause type in the NDA playbook, triggering UNR_RF_01."
+        },
+        {
+            "clause_type": "Indemnification",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 8 requires the Recipient to indemnify the Company for any losses arising from a breach. Indemnity provisions are unusual in NDAs and require manual review under UNR_RF_01."
+        },
+        {
+            "clause_type": "Anti-Clubbing",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5 prevents the Recipient from acting as a joint bidder or sharing information with financing sources without consent. This is an unrecognized clause type mapped to UNR_RF_01."
+        }
+    ]
+}

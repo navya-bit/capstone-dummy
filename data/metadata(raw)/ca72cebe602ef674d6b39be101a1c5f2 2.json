@@ -1,0 +1,86 @@
+{
+  "basic_info": {
+    "party_a": "CVS Caremark Corporation",
+    "party_b": "Longs Drug Stores Corporation",
+    "effective_date": "2008-07-08",
+    "jurisdiction": "New York, United States"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "CVS Caremark and Longs Drug Stores entered into this non-disclosure and confidentiality agreement to exchange sensitive business and operational information while evaluating a potential strategic transaction between the companies. The agreement governs the handling of confidential information, restricts disclosure and use during the evaluation process, and includes employee non-solicitation obligations to protect both parties during negotiations."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality_definition",
+      "playbook_match_id": "CI_DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential Information is broadly defined to include business, operational and strategic information shared in any form, including derivative analyses and materials created by the receiving party. This comprehensive definition aligns with CI_DEF_101."
+    },
+    {
+      "clause_type": "use_restriction",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "The receiving party may use the Confidential Information solely to evaluate a potential transaction between the parties and may not use it for any other purpose. This explicit limitation aligns with USE_100."
+    },
+    {
+      "clause_type": "disclosure_to_representatives",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "low",
+      "analysis_summary": "Disclosure of Confidential Information is permitted only to representatives who need the information to evaluate the potential transaction and who are bound by confidentiality obligations. The receiving party is responsible for breaches by its representatives, aligning with AFFL_101."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement excludes information that is publicly available, already possessed by the receiving party on a non-confidential basis, or obtained from a third party not bound by confidentiality obligations. These exclusions align with EXCL_101."
+    },
+    {
+      "clause_type": "compelled_disclosure",
+      "playbook_match_id": "COMP_DISC_100",
+      "risk_level": "low",
+      "analysis_summary": "If disclosure is legally required by subpoena or legal process, the receiving party must notify the disclosing party, allow the opportunity to obtain a protective order, and disclose only the legally required portion. This aligns with COMP_DISC_100."
+    },
+    {
+      "clause_type": "return_or_destruction",
+      "playbook_match_id": "RETURN_101",
+      "risk_level": "medium",
+      "analysis_summary": "Upon request or termination of transaction discussions, the receiving party must return or destroy all confidential information, with limited retention allowed for legal or compliance purposes. This aligns with RETURN_101."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement provides that confidentiality obligations remain in effect until the third anniversary of the agreement’s execution. This defined confidentiality duration aligns with TERM_101."
+    },
+    {
+      "clause_type": "non_solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement restricts both parties from soliciting or hiring management-level employees of the other party for a period of eighteen months, subject to certain exceptions. Employment solicitation restrictions fall outside the NDA confidentiality clause taxonomy."
+    },
+    {
+      "clause_type": "no_representations",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes a disclaimer stating that neither the company nor its representatives make representations or warranties regarding the accuracy or completeness of the confidential information. Such liability disclaimers fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement allows the non-breaching party to seek injunctive relief and specific performance in the event of a breach of confidentiality obligations. These enforcement provisions fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_00",
+      "risk_level": "low",
+      "analysis_summary": "The agreement specifies that it is governed by the laws of the State of New York. New York is commonly considered a preferred jurisdiction in commercial confidentiality agreements, aligning with GOV_RF_00."
+    },
+    {
+      "clause_type": "boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes standard administrative provisions such as modification requirements, assignment restrictions, severability clauses, and signature procedures. These provisions regulate contract mechanics rather than confidentiality obligations."
+    }
+  ]
+}

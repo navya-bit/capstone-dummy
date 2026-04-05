@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "InterTrust Technologies Corporation",
+        "party_b": "Sony Corporation of America",
+        "effective_date": "2002-05-16",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 75000000,
+        "outcome_summary": "Following the execution of this mutual NDA, Sony Corporation evaluated InterTrust's digital rights management (DRM) technologies. The stringent standstill provisions effectively prevented any hostile acquisition maneuvers during the strategic discussions, ultimately paving the way for a subsequent structured licensing agreement between the entities."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement explicitly restricts Confidential Information to information that is conspicuously marked as 'Confidential' in writing or identified as such orally at the time of disclosure. This triggers the Strict Marking Requirement red flag (CI_RF_01), creating a critical risk that unmarked documents or casual verbal disclosures will be left entirely unprotected."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "The clause outlines the four standard exclusions from confidentiality and requires the recipient to demonstrate prior possession or independent development. While it lacks a strict written proof requirement, it explicitly states independent development must be without use of the Discloser's information, matching the EXCL_101 fallback position."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The contract strictly limits the use of Confidential Information solely to evaluating a potential business relationship or strategic transaction. This language perfectly aligns with the USE_100 standard position, mitigating the risk of competitive misuse."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2(a) and 2(c) contain provisions addressing how disclosures required by judicial or governmental requests should be handled. According to strict playbook rules, Compelled Disclosure clauses fall outside standard automated processing and trigger UNR_RF_01 for manual legal review."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement allows the Company to share information with its parent, majority-owned subsidiaries, or Affiliates, provided they agree to be bound by the agreement and the Company remains responsible for any breaches. This meets the criteria for the AFFL_101 fallback position by ensuring joint liability."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2(b) introduces a comprehensive one-year standstill provision prohibiting the acquisition of securities, proxy solicitations, and hostile combinations. As this M&A-specific clause is outside the core NDA playbook knowledge base, it triggers UNR_RF_01 and must be escalated for human review."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The recipient's duty to protect the information expires exactly three years from the date of disclosure, with absolutely no carve-out for trade secrets. This triggers the No Trade Secret Carve-Out red flag (TERM_RF_03), posing a critical risk as it legally destroys the protection of highly sensitive proprietary data upon expiration."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 7 mandates the return of tangible information upon request and destruction if incorporated into the recipient's materials, but it entirely omits a written certification requirement. This triggers RETURN_RF_01, creating a critical risk as the disclosing party cannot formally verify compliance with data destruction."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement designates the laws of the State of California and sets jurisdiction in California courts. Because this specifies a US state jurisdiction that is neither Delaware nor New York, it triggers the Unfavorable Jurisdiction red flag (GOV_RF_01), which can erode legal certainty."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Identified standard boilerplate provisions including Ownership (Section 3), Independent Development acknowledgment (Section 5), No Warranty (Section 6), No Export (Section 8), and Entire Agreement/Governing Law integration (Section 9). These sections establish standard execution mechanics and disclaimers that require no substantive legal review."
+        }
+    ]
+}

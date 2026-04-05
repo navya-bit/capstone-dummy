@@ -1,0 +1,86 @@
+{
+    "basic_info": {
+        "party_a": "Third Wave Technologies, Inc.",
+        "party_b": "Hologic, Inc.",
+        "effective_date": "2008-03-28",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 580000000,
+        "outcome_summary": "Following the execution of this NDA, Hologic, Inc. successfully evaluated and acquired Third Wave Technologies. The strict confidentiality, non-solicitation, and standstill provisions maintained tight control over TWT's sensitive operational data and market positioning during the high-stakes negotiation process."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The clause broadly defines Evaluation Material to include oral, written, and derived information without imposing a strict marking requirement. This aligns perfectly with the CI_DEF_100 standard position, ensuring all disclosed data is protected regardless of its form."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes the four standard exclusions from confidentiality and requires written records to prove prior possession or non-confidential third-party sources. This meets the EXCL_100 standard, making the NDA reasonable while blocking loopholes like unaided memory."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The recipient is restricted to using the information solely for the purpose of evaluating a possible transaction. This strict limitation complies with the USE_100 standard, preventing the counterparty from leveraging the shared data to develop competing offerings."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The contract outlines a detailed Compelled Disclosure procedure in the event the recipient is legally forced to share information. Per the strict playbook guidelines, this clause falls outside the standard review scope and triggers UNR_RF_01 for manual legal review."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "The clause allows the recipient Company to choose whether to redeliver or certify destruction of the Evaluation Material, rather than leaving this election to the Discloser. This triggers RED FLAG RETURN_RF_02 (Recipient Sole Discretion), meaning the Discloser loses critical control over the disposition of its sensitive materials."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The contract permits the sharing of information with Representatives, including Affiliates, provided they are informed of the confidentiality obligations and the recipient remains responsible for any breaches. This matches the AFFL_101 fallback position, ensuring the recipient is jointly liable."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement contains a 12-month Non-Solicitation clause restricting the hiring of the disclosing party's employees. This clause is outside the current scope of the NDA playbook and triggers UNR_RF_01, requiring manual review by counsel."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "A 12-month Standstill provision is included, restricting the Company from acquiring stock, soliciting proxies, or initiating an extraordinary transaction without board authorization. As this falls outside the AI's core NDA knowledge base, it triggers UNR_RF_01 and must be escalated for human review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "An Injunctive Relief clause is present, establishing the right to specific performance and equitable remedies in the event of a breach. As mandated by playbook rules, this is mapped to UNR_RF_01 and flagged for manual legal evaluation."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "The contract designates Delaware law but completely fails to establish an exclusive jurisdiction or forum for resolving disputes. This triggers RED FLAG GOV_RF_02 for Non-Exclusive Jurisdiction, which enables forum shopping and can significantly increase litigation costs."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The confidentiality obligations terminate 24 months after the agreement date or the return of materials, with no carve-out for trade secrets. This triggers RED FLAG TERM_RF_03, representing a critical risk that would completely destroy trade-secret protection once the term expires."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Found standard boilerplate clauses including Entire Agreement (Section 11), Amendments and Waivers (Section 12), Severability (Section 13), Counterparts (Section 17), and Assignment (Section 18). These are standard execution mechanics that require no substantive review."
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "basic_info": {
+        "party_a": "AIRBUS S.A.S. (Airbus)",
+        "party_b": "Delta Air Lines, Inc. (Company)",
+        "effective_date": "2017-12-15",
+        "jurisdiction": "New York, USA (Borough of Manhattan)"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 12700000000,
+        "outcome_summary": "This NDA was executed alongside Delta's massive 2017 order for 100 Airbus A321neo aircraft (plus 100 options), a deal valued at approximately $12.7 billion at list prices. The redacted portions [***] likely refer to sensitive performance guarantees, engine maintenance data, and fleet network planning tools provided by Airbus. This partnership was a major blow to Boeing at the time, as Delta was a long-time customer of the 737 and 757 lines. The NDA allowed Delta to integrate Airbus's proprietary 'A321neo specifications' into their global network simulation models."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "Defines Confidential Information broadly as any proprietary commercial or technical data connected to the project. Crucially, it specifies that all versions of 'Airbus specifications' are inherently confidential."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Restricts Delta to using the data solely for 'support of its own operations and network planning activities.' This prevents Delta from sharing performance data with other carriers or third-party consultants without Airbus's written consent."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "medium",
+            "analysis_summary": "In the event of a breach or termination, Delta must return or destroy all copies. Unlike some other agreements, it does not explicitly provide for a 'legal retention copy,' making it quite strict for a long-term fleet relationship."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "high",
+            "analysis_summary": "While the specific term is redacted [***], Section 7(a) specifies that even after termination, all information disclosed prior remains confidential indefinitely, unless it falls into public domain exceptions. This is common for aircraft specs which have a 20+ year lifecycle."
+        },
+        {
+            "clause_type": "assignment",
+            "playbook_match_id": "ASSIGN_100",
+            "risk_level": "low",
+            "analysis_summary": "General assignment requires consent, but Airbus retains a unilateral right to assign the NDA to any company it controls (Airbus Companies), reflecting its complex internal corporate structure (e.g., Airbus Operations, Airbus Helicopters)."
+        }
+    ]
+}

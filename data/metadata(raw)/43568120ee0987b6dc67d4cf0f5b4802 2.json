@@ -1,0 +1,56 @@
+{
+    "basic_info": {
+        "party_a": "Penumbra, Inc. (Penumbra)",
+        "party_b": "[Blank] (Recipient)",
+        "effective_date": "September [Blank], 2015",
+        "jurisdiction": "California, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": "Undisclosed (Neuro/Vascular Medical Tech)",
+        "outcome_summary": "This agreement is a standard 'onboarding' NDA for Penumbra, a major player in innovative medical devices for stroke and vascular health. In 2015, Penumbra was undergoing its IPO (Initial Public Offering). This form was likely used to vet potential manufacturing partners or clinical research organizations (CROs) to expand their catheter and thrombectomy product lines. The document's structure emphasizes protecting 'clinical trials' and 'manufacturing techniques' which are the lifeblood of FDA-regulated medical device companies."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 defines Confidential Information broadly, including 'inspection or observation' of facilities. It includes a 'Reasonably should be apparent' clause, which protects Penumbra even if they forget to mark a document as confidential."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(c) limits use solely for evaluating or performing a business relationship. It explicitly forbids the Recipient from 'exploiting' the information for their own benefit or a third party's benefit."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Standard exclusions (public domain, prior possession, third-party disclosure, independent development). Section 3 explicitly places the 'burden of establishing' these exclusions on the Recipient."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 9 allows for return or destruction at Penumbra's option. It includes modern, high-quality carve-outs for archival copies, legal requirements, and 'automatic archiving and backup' (cloud/server backups), which is a very tech-friendly provision."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 8 creates a 'rolling' term. The agreement lasts 2 years from the start, OR 2 years from the end of any business relationship. Crucially, the confidentiality obligations (Section 1) survive 'indefinitely,' making this a very strong protection for Penumbra's trade secrets."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Governed by California law with jurisdiction in CA courts. This is typical for a Silicon Valley-based med-tech company."
+        },
+        {
+            "clause_type": "Non-solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "N/A",
+            "analysis_summary": "This agreement does NOT contain an employee non-solicitation or standstill clause. It is purely focused on information flow."
+        }
+    ]
+}

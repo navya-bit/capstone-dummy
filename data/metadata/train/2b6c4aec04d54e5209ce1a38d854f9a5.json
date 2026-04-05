@@ -1,0 +1,86 @@
+{
+  "basic_info": {
+    "party_a": "MModal Inc.",
+    "party_b": "One Equity Partners IV, L.P.",
+    "effective_date": "2012-04-11",
+    "jurisdiction": "New York"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 1100000000,
+    "outcome_summary": "Following the execution of this Confidentiality Agreement, One Equity Partners completed its due diligence and successfully acquired MModal Inc. in a take-private leveraged buyout. The agreement facilitated the sharing of highly sensitive financial and operational data while protecting MModal's business during the negotiation phase."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement provides a broad definition of Evaluation Material that includes oral, written, and electronic information without imposing a strict marking requirement. This matches the playbook standard (CI_DEF_100). It ensures comprehensive protection of MModal's proprietary data without creating a burdensome administrative process."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "Section 1(a) outlines standard exclusions from confidentiality, including information that was independently developed without use of or reference to the Evaluation Material. This aligns with the playbook's acceptable fallback position (EXCL_101). It safely mitigates the risk of protecting publicly available information without relying on dangerous residuals clauses."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 1(a) explicitly limits the use of the Evaluation Material solely for the purpose of evaluating or consummating a possible Transaction. This matches the playbook standard (USE_100) for pre-deal scenarios. It prevents the receiving party from leveraging the proprietary data for competitive or unrelated internal operations."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_03",
+      "risk_level": "critical",
+      "analysis_summary": "Section 9(a) establishes that obligations under the agreement expire completely 18 months after the date of the agreement. This triggers the 'No Trade Secret Carve-Out' red flag (TERM_RF_03). Establishing a hard expiration date for all protected information risks legally destroying the status of any shared trade secrets once the 18-month term concludes."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_RF_03",
+      "risk_level": "critical",
+      "analysis_summary": "Section 1(e) mandates the return or destruction of materials but explicitly allows the recipient to retain Evaluation Material in accordance with their bona fide document retention policies. This triggers the 'Broad Retention Rights' red flag (RETURN_RF_03). Allowing retention based on general internal policies provides a loophole that permits sensitive data to persist indefinitely on the recipient's systems."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement permits disclosure to Representatives, including individuals at affiliates, who need to know the information for the transaction evaluation. The receiving party is held responsible for breaches by these Representatives. This matches the playbook's acceptable fallback position (AFFL_101)."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_101",
+      "risk_level": "low",
+      "analysis_summary": "Section 9(e) and 9(f) designate the internal laws of the State of New York as the governing law and stipulate exclusive jurisdiction in New York state or federal courts. This aligns perfectly with the playbook's fallback standard (GOV_101). It guarantees that disputes will be handled in a sophisticated and predictable commercial legal forum."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 1(d) outlines the procedures for handling legally required disclosures via subpoenas or legal proceedings. As instructed by the playbook, compelled disclosure provisions fall outside the core defined scope and trigger the Unrecognized Clause policy (UNR_RF_01). Manual review by legal counsel is required to ensure compliance with SEC whistleblower rules."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 7 grants the Company the right to seek equitable relief, including injunctions and specific performance, without posting a bond. Remedies and injunctive relief clauses are outside the core playbook parameters, mapping to an Unrecognized Clause (UNR_RF_01). Manual escalation is necessary to confirm alignment with internal litigation strategy."
+    },
+    {
+      "clause_type": "Standstill",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 3 contains a one-year Standstill provision restricting One Equity Partners from acquiring securities, influencing management, or launching tender offers. Standstill agreements fall outside the strict scope of this NDA playbook, triggering the Unrecognized Clause policy (UNR_RF_01). Manual review by an M&A specialist is required to properly evaluate the terms and strategic implications."
+    },
+    {
+      "clause_type": "Non-Solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 4 includes a non-solicitation and no-hire covenant restricting the hiring of MModal's officers or employees during the Standstill Period. Restrictive covenants such as non-solicits are outside the core scope of this NDA playbook, triggering the Unrecognized Clause policy (UNR_RF_01). This requires manual legal review to verify enforceability under applicable state law."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "This entry groups the standard execution mechanics and miscellaneous provisions found in the contract, including No Other Discussions, No Representations or Warranties, No Obligation, Compliance with Law, Severability, Entire Agreement, and Counterparts. These clauses carry no substantive legal risk under the playbook (UNR_RF_01) and require no active negotiation."
+    }
+  ]
+}

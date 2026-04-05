@@ -1,0 +1,86 @@
+{
+    "basic_info": {
+        "party_a": "CSR plc",
+        "party_b": "QUALCOMM Incorporated",
+        "effective_date": "2014-09-03",
+        "jurisdiction": "England and Wales"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 2500000000,
+        "outcome_summary": "Following the execution of this NDA, Qualcomm entered into formal negotiations and eventually reached an agreement to acquire CSR plc. The acquisition, valued at approximately $2.5 billion, closed in 2015. This allowed Qualcomm to integrate CSR's leading Bluetooth and GPS technologies into its Snapdragon mobile platform."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 provides a comprehensive definition of Confidential Information including oral, written, and tangible forms (prototypes, samples). It does not require a strict 'confidential' label for protection, aligning with CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(b) mandates that information be used 'only for the Permitted Purpose' (evaluating the acquisition). This restricted use-case matches the standard position USE_100."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 contains standard exclusions for public domain, prior possession, third-party disclosure, and independent development. Notably, Section 3(e) clarifies that the Receiving Party is not required to inquire about third-party duties, matching the fallback position EXCL_101."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3(f) addresses disclosures required by court order or law. As this falls outside the primary scope of the NDA playbook categories, it is flagged as an unrecognized clause (UNR_RF_01) for manual review."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 7 specifies that confidentiality obligations continue for five years from receipt of any Confidential Information. This exceeds the playbook's 3-year minimum requirement, matching standard position TERM_100."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 2(d) requires the return or destruction of materials but does not explicitly mandate a written certification of destruction. This triggers red flag RETURN_RF_01."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 15 designates the laws and courts of England and Wales. As this is neither New York nor Delaware, it is flagged as an unfavorable/non-standard jurisdiction under the playbook (GOV_RF_01)."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The preamble and Section 2(b) allow sharing with Affiliates and Disclosees (directors, officers, employees, advisors) on a need-to-know basis, holding the Receiving Party responsible for compliance. This matches AFFL_101."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 8 contains a twelve-month non-solicitation provision regarding employees. Since non-solicit clauses are not covered by the core NDA playbook, this is flagged for manual review under UNR_RF_01."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 11 includes a twelve-month standstill provision preventing hostile actions or unauthorized share acquisitions. This is flagged as an unrecognized clause type (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Equitable Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 13 grants the Disclosing Party the right to seek injunctions and specific performance. This is categorized as UNR_RF_01 for manual assessment."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Found standard provisions for Insider Dealing (Section 9), Export Control (Section 10), Entire Agreement (Section 14), and Variation/Waiver (Section 12). These are typical for large-scale cross-border M&A transactions."
+        }
+    ]
+}

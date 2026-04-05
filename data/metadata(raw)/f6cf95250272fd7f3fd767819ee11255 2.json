@@ -1,0 +1,68 @@
+{
+    "basic_info": {
+        "party_a": "Ctrip.com International, Ltd.",
+        "party_b": "Qi Ji",
+        "effective_date": "2003-09-10",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 5000000,
+        "outcome_summary": "The agreement was executed between Ctrip.com and one of its directors, Qi Ji, to protect the company’s proprietary information and prevent competitive activities related to its online travel services business. The restrictions were implemented to safeguard company relationships, employees, and strategic information while Qi Ji maintained board and shareholder involvement with related Chinese entities. The agreement supported governance protections during Ctrip’s early expansion period."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement defines Confidential Information broadly to include trade secrets, marketing information, pricing policies, financial information, technical data, and other proprietary information relating to the company’s business. The definition covers information known or reasonably understood to be confidential without requiring strict marking. This aligns with playbook standard CI_DEF_100 because it protects a broad range of information regardless of form."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "The Director is prohibited from using confidential information for personal advantage or for the benefit of third parties and may only use it in connection with the Director’s role with the Company. This reflects a use restriction tied to an ongoing corporate relationship rather than evaluating a transaction. Accordingly, the clause aligns with USE_101 because it restricts use to fulfilling obligations within an existing relationship."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement excludes disclosures authorized by the company or required by law from the confidentiality restrictions. While fewer exclusions are listed than the standard four categories, the clause still provides lawful disclosure exceptions consistent with common NDA practice. This most closely aligns with EXCL_101, where the recipient must demonstrate that the exclusion applies."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement states that it remains in full force until both parties agree in writing to terminate it, creating an effectively indefinite duration for confidentiality obligations. Under the playbook, this triggers TERM_RF_01 because indefinite confidentiality for all information may be considered overbroad and potentially unenforceable by courts. A fixed term with a trade secret carve-out would normally be preferred."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement specifies that it is governed by the laws of the State of New York. New York is one of the preferred jurisdictions in the company NDA playbook because of its strong commercial law framework and predictable contract enforcement. Therefore the clause aligns with GOV_101."
+        },
+        {
+            "clause_type": "Non-Competition",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement contains extensive non-compete provisions restricting the director from engaging in businesses competing with the company in China for a defined period and while holding interests in related entities. Non-compete clauses regulate employment and competition rather than confidentiality obligations. Because they fall outside the NDA playbook scope, they are flagged as UNR_RF_01 for manual legal review."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement prohibits the director from soliciting customers, suppliers, or employees of the company for a specified period. These restrictions relate to employment and commercial relationships rather than the protection of confidential information. As such, the clause falls outside the NDA playbook scope and is mapped to UNR_RF_01 requiring manual legal review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement provides remedies for breach including damages and enforcement actions, which could include injunctive relief under applicable law. While common in confidentiality agreements, remedy provisions are not part of the NDA playbook clause taxonomy. Therefore the clause must be mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes standard boilerplate provisions such as binding effect, severability, entire agreement, notice provisions, amendment requirements, headings, and counterpart execution mechanics. These clauses govern contract administration and execution rather than confidentiality obligations. Under the playbook rules they are grouped into a single Boilerplate entry."
+        }
+    ]
+}

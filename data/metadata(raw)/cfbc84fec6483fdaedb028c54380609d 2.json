@@ -1,0 +1,104 @@
+{
+  "basic_info": {
+    "party_a": "BioMarin Pharmaceutical Inc.",
+    "party_b": "Prosensa Holding N.V.",
+    "effective_date": "2014-07-31",
+    "jurisdiction": "California, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "BioMarin Pharmaceutical Inc. and Prosensa Holding N.V. entered into this Mutual Non-Disclosure Agreement to facilitate the exchange of confidential scientific, clinical, and business information while evaluating a potential collaboration involving Prosensa’s drug candidates, including Drisapersen."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "definition_of_confidential_information",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential Information is broadly defined to include technical, clinical, financial, and business information disclosed in any form, including derivative analyses prepared by the receiving party. This aligns with the standard DEF_101 definition of confidential information."
+    },
+    {
+      "clause_type": "confidentiality_of_negotiations",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement explicitly treats the existence of negotiations and the agreement itself as confidential information. These provisions fall outside the standard NDA clause taxonomy and are categorized under UNR_RF_01."
+    },
+    {
+      "clause_type": "use_restriction",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "Receiving Party may use Confidential Information solely to evaluate the potential collaboration or business opportunity between the parties. This aligns with USE_100 restrictions on permitted use."
+    },
+    {
+      "clause_type": "limited_disclosure_to_representatives",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "Disclosure of Confidential Information is permitted only to employees, contractors, advisors, or affiliates on a need-to-know basis, provided they are bound by confidentiality obligations no less stringent than the agreement. This matches USE_101."
+    },
+    {
+      "clause_type": "standard_of_care",
+      "playbook_match_id": "CARE_101",
+      "risk_level": "low",
+      "analysis_summary": "Receiving Party must protect Confidential Information using at least the same level of care it uses to protect its own confidential information, and no less than a reasonable standard of care. This aligns with CARE_101."
+    },
+    {
+      "clause_type": "exclusions_from_confidential_information",
+      "playbook_match_id": "EXCL_100",
+      "risk_level": "low",
+      "analysis_summary": "Standard exclusions apply for information already known, independently developed, publicly available, or lawfully received from a third party without confidentiality obligations. This matches EXCL_100."
+    },
+    {
+      "clause_type": "compelled_disclosure",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement allows disclosure when required by law or court order, provided reasonable efforts are made to notify the disclosing party and limit disclosure. This aligns with EXCL_101."
+    },
+    {
+      "clause_type": "return_or_destruction_of_information",
+      "playbook_match_id": "RET_100",
+      "risk_level": "low",
+      "analysis_summary": "Upon termination or request, the receiving party must return or destroy all confidential materials and certify destruction if applicable, with limited retention in backup systems. This corresponds to RET_100."
+    },
+    {
+      "clause_type": "term_and_survival",
+      "playbook_match_id": "TERM_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement lasts one year, with confidentiality obligations surviving for five years after expiration or termination. This aligns with TERM_100."
+    },
+    {
+      "clause_type": "no_license_or_transfer_of_ip",
+      "playbook_match_id": "IP_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement clarifies that no intellectual property rights or licenses are granted to the receiving party by virtue of the disclosure of confidential information. This matches IP_101."
+    },
+    {
+      "clause_type": "securities_law_notice",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement contains provisions acknowledging insider trading restrictions under securities laws due to exposure to material non-public information. These provisions are not part of the standard NDA clause taxonomy."
+    },
+    {
+      "clause_type": "publicity_restrictions",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement restricts public announcements or statements regarding the agreement without prior consent. Publicity restrictions fall outside the core NDA clause taxonomy."
+    },
+    {
+      "clause_type": "governing_law_and_jurisdiction",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement is governed by California law and disputes may be brought in courts located in the Northern District of California. This aligns with GOV_100."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "REM_101",
+      "risk_level": "low",
+      "analysis_summary": "The disclosing party may seek injunctive relief in case of unauthorized disclosure or threatened breach, in addition to other remedies. This corresponds to REM_101."
+    },
+    {
+      "clause_type": "boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "Administrative clauses such as severability, waiver, assignment, notices, independence of parties, and entire agreement are included to govern the interpretation and operation of the contract."
+    }
+  ]
+}

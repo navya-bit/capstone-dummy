@@ -1,0 +1,44 @@
+{
+    "basic_info": {
+        "party_a": "Fujian Grand Chip Investment Fund Partnership (FGC)",
+        "party_b": "AIXTRON SE",
+        "effective_date": "2016-03-30",
+        "jurisdiction": "Germany (Arbitration in Düsseldorf)"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 750000000,
+        "outcome_summary": "This NDA initiated a high-profile cross-border acquisition attempt of the German semiconductor equipment maker AIXTRON by FGC (backed by Chinese investors). While the deal was initially agreed upon at roughly €670 million, it became a landmark case in global tech trade when the U.S. President (Obama) blocked the sale of AIXTRON’s U.S. subsidiary on national security grounds due to the strategic importance of Gallium Nitride (GaN) technology. FGC ultimately withdrew the offer in late 2016."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "medium",
+            "analysis_summary": "Covers all info regarding the companies and the fact that discussions are occurring. Uniquely includes a 'Letter of Adherence' (Annex 2.2) requiring specific individuals to sign on before receiving data."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "STND_100",
+            "risk_level": "high",
+            "analysis_summary": "A 24-month standstill (Section 6) preventing FGC from purchasing shares, launching tender offers, or forming 'groups' to influence AIXTRON. This is a robust protection against hostile takeovers common in German public company deals."
+        },
+        {
+            "clause_type": "non_solicitation",
+            "playbook_match_id": "NON_SOL_100",
+            "risk_level": "medium",
+            "analysis_summary": "A 2-year ban on soliciting or hiring employees. It also explicitly forbids 'enticing' customers or suppliers away using Confidential Information."
+        },
+        {
+            "clause_type": "insider_trading",
+            "playbook_match_id": "INSIDER_101",
+            "risk_level": "high",
+            "analysis_summary": "Section 6.4 explicitly references the German Securities Trading Act (WpHG). It warns the Receiving Party that they will likely handle 'insider information' and are subject to criminal bans on trading."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "medium",
+            "analysis_summary": "Requires destruction of all tangible and electronic data. Section 3.2 provides a carve-out for automatic backups but prohibits any attempt to 'extract' that info after the deal ends."
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "basic_info": {
+        "party_a": "USANA Health Sciences, Inc.",
+        "party_b": "Roy Truett",
+        "effective_date": "2012-12-21",
+        "jurisdiction": "Utah"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 190000,
+        "outcome_summary": "This amendment finalized the separation terms for a high-level executive, ensuring post-employment compliance through a structured buyout of non-compete obligations. The agreement successfully prevented the executive from joining competing multi-level marketing firms during the critical six-month transition period following their departure."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "Non-Competition",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The amendment introduces a strict six-month non-compete restriction against direct sales and multi-level marketing companies. As non-compete covenants are outside the specific scope of the NDA playbook, this requires manual legal review to ensure enforceability under Utah law."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "The specific non-competition restrictions remain in effect for only 6 months following termination. This triggers TERM_RF_02 for a duration of less than 3 years, which is considered a high risk for protecting long-term business interests and distributor networks."
+        },
+        {
+            "clause_type": "Non-Disparagement",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 9 introduces a clawback provision tied to criticism or disparagement of the company. This is a behavioral covenant not covered by the NDA playbook and must be reviewed to ensure it does not impede lawful reporting or protected speech."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement is governed by the laws of Utah, which is neither Delaware nor New York. This triggers the GOV_RF_01 Red Flag for Unfavorable Jurisdiction, potentially leading to unpredictable enforcement of the restrictive covenants."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The amendment includes standard Entire Agreement and Supersedes clauses. These are standard execution mechanics that ensure the written document represents the final agreement between the parties."
+        }
+    ]
+}

@@ -1,0 +1,65 @@
+{
+    "basic_info": {
+        "party_a": "Ctrip.com International, Ltd. (the “Company”)",
+        "party_b": "Ms. Jie Sun (the “Employee”)",
+        "additional_parties": [
+            "Ctrip Computer Technology (Shanghai) Limited"
+        ],
+        "effective_date": "2005-12-01",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1000000,
+        "outcome_summary": "This agreement appointed Jie Sun as CFO of Ctrip.com (now Trip.com Group). It was a pivotal hire for the company following its 2003 NASDAQ IPO. Under this contract and its subsequent extensions, Jie Sun eventually transitioned from CFO to COO and then to CEO in 2016, overseeing Ctrip's transformation into one of the world's largest online travel agencies."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Article 5.4 provides a broad definition of Confidential Information including trade secrets, pricing, and financial data. It covers information the Employee 'ought reasonably to have known' is confidential, which aligns with CI_DEF_100 by avoiding a strict requirement for physical marking or 'confidential' stamps."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Article 5.1 mandates confidentiality 'at any time (whether during the Term or thereafter).' This creates a perpetual obligation. This triggers the TERM_RF_01 Indefinite Term red flag, as it lacks the 5-year post-termination limit preferred for general business information."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "Article 5.1 prohibits the use of information for the Employee's 'own or any third party's advantage.' This effectively limits the use of data to the Company's business purposes, matching the intent of USE_101."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Article 5.5 and 7.3 require the Employee to 'deliver forthwith' all documents and property. There is no exception for automated IT backups or legal/compliance copies, which triggers the RETURN_RF_01 red flag for operational non-compliance with modern data management."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "Article 9.1 selects the laws of New York. This is a standard and highly predictable jurisdiction for international commercial contracts, aligning with the GOV_101 'Gold Standard'."
+        },
+        {
+            "clause_type": "Non-Competition",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Article 6.1(b) imposes a 2-year post-termination non-compete. This is a very restrictive commercial covenant that is fundamentally outside the scope of a standard NDA, triggering the UNR_RF_01 Unrecognized Clause red flag."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Articles 6.1(a) and (c) prohibit the solicitation of clients and employees for 2 years post-termination. This is an Unrecognized Clause (UNR_RF_01) that places significant constraints on the Employee's future career movement."
+        },
+        {
+            "clause_type": "Damages for Breach",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Article 5.2 explicitly holds the Employee liable for 'all damages (direct or consequential)' resulting from a breach of confidentiality. Standard NDAs often seek to exclude consequential damages, making this an Unrecognized Clause (UNR_RF_01) of higher risk to the Employee."
+        }
+    ]
+}

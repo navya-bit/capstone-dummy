@@ -1,0 +1,86 @@
+{
+  "basic_info": {
+    "party_a": "LaCrosse Footwear, Inc.",
+    "party_b": "ABC-Mart, Inc.",
+    "effective_date": "2011-02-28",
+    "jurisdiction": "Delaware"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 138000000,
+    "outcome_summary": "Following the execution of this agreement, ABC-Mart, Inc. successfully acquired LaCrosse Footwear, Inc. for approximately $138 million in 2012. This acquisition marked a significant expansion for the Tokyo-based ABC-Mart into the North American high-performance footwear market."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "The definition of 'Information' is broad and covers both oral and written disclosures. It includes data furnished before the agreement date, providing retro-active protection for early-stage discussions."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 1(ii) strictly limits the use of Information solely to the 'Transaction.' It includes a specific tax disclosure carve-out required by US regulations while maintaining protection for identifying commercial information."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_100",
+      "risk_level": "low",
+      "analysis_summary": "Standard exclusions for public availability, prior knowledge, third-party sources, and independent development are included. No residuals clause is present, preventing the recipient from using remembered information competitively."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 4 requires return or destruction of materials upon request, with written confirmation. It includes a standard carve-out for legal/regulatory retention and one archival copy for the General Counsel's office."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 7 sets a three-year term for confidentiality if no definitive agreement is signed. While it doesn't explicitly mention perpetual trade secret protection, three years is market-standard for retail/apparel sector data."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "low",
+      "analysis_summary": "Section 1 holds ABC-Mart responsible for any breach by its Representatives. This is a standard and necessary provision for protecting the disclosing party during multi-representative due diligence."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "Governed by Delaware law (standard) with venue in Oregon (LaCrosse's headquarters). This split is common in cross-border or out-of-state acquisitions."
+    },
+    {
+      "clause_type": "Non-Solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 9 contains a three-year no-hire and non-solicitation provision for all employees. It also restricts contact with suppliers and customers. This is an Unrecognized Clause requiring manual review for competitive restraint impact."
+    },
+    {
+      "clause_type": "Standstill",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 8 includes a two-year standstill with a detailed 'Derivative Securities' definition (anti-hedging). Section 11 includes 'Fall-away' provisions (e.g., if a third party bids). This is an Unrecognized Clause requiring M&A legal review."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 3 outlines procedures for legally required disclosures. This is an Unrecognized Clause requiring attorney review to ensure the notice periods and cooperation obligations are enforceable."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 12 provides for specific performance and a waiver of bond requirements. Per the playbook, this is an Unrecognized Clause requiring review for local jurisdictional enforceability."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "Sections 5 (No Warranty), 6 (Securities Laws), 10 (Process Control), 13 (No Waiver), and 16 (Entire Agreement) are standard procedural terms."
+    }
+  ]
+}

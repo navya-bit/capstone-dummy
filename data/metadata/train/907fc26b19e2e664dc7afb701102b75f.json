@@ -1,0 +1,56 @@
+{
+    "basic_info": {
+        "party_a": "The Pep Boys – Manny, Moe & Jack (“Pep Boys”)",
+        "party_b": "Icahn Enterprises L.P. (“Interested Party”)",
+        "effective_date": "2015-12-08",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1000000000,
+        "outcome_summary": "This NDA was a pivotal document in one of the most famous bidding wars in retail history. At the time of signing, Pep Boys was already under contract to be acquired by Bridgestone. This 'Acceptable Confidentiality Agreement' allowed Carl Icahn to conduct due diligence to formalize his superior offer. Following a month of aggressive counter-bidding, Icahn eventually triumphed, acquiring Pep Boys for approximately $1.03 billion ($18.50 per share) in early 2016."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Broad definition covering trade secrets, financials, and real estate data. Includes a 'Reasonably should have known' standard for unmarked information, which is protective for the Discloser (CI_DEF_100)."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Strictly limits use to considering a potential transaction. Explicitly permits Pep Boys to share the fact of these discussions with Bridgestone (the existing merger partner) to comply with fiduciary duties (USE_100)."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Standard exclusions for public domain, prior possession, third-party disclosure, and independent development (EXCL_100)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement and confidentiality obligations expire on July 31, 2017 (roughly 19 months). This is relatively short for a retail entity with significant real estate and operational data, likely reflecting the fast-paced nature of the bidding war (TERM_101)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "New York law and venue. Standard choice for Icahn-led transactions and large-cap M&A (GOV_100)."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 10 contains a 'Standstill' until January 31, 2017. However, it is heavily modified to allow Icahn to continue making offers to the Board. It also contains a 'Most Favored Nation' style clause in Section 13, stating if the Bridgestone NDA is less restrictive, this one must be amended to match (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Non-Solicitation / Non-Hire",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 11 prohibits both solicitation and hiring of management-level employees (VP and above) until Jan 31, 2017. This is more restrictive than a simple non-solicit but limited to high-level staff (UNR_RF_01)."
+        }
+    ]
+}

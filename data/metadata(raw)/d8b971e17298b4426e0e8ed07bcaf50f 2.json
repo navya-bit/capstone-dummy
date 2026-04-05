@@ -1,0 +1,92 @@
+{
+  "basic_info": {
+    "party_a": "Motorola, Inc.",
+    "party_b": "Iridium Satellite LLC",
+    "effective_date": "2010",
+    "jurisdiction": "Illinois, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "Motorola, Inc. and Iridium Satellite LLC executed this non-disclosure agreement to govern the treatment of proprietary information exchanged under several intellectual property agreements relating to satellite system technologies and subscriber equipment development. The agreement ensures that proprietary technical and business information shared under those agreements remains confidential and is used only for purposes permitted by the related IP agreements."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "definition_of_confidential_information",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement defines 'Proprietary Information' as information disclosed under related intellectual property agreements that is marked confidential or reasonably understood to be confidential."
+    },
+    {
+      "clause_type": "use_limitation",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "Proprietary information may only be used for purposes allowed under the referenced IP agreements governing satellite system technology and subscriber equipment development."
+    },
+    {
+      "clause_type": "restricted_disclosure",
+      "playbook_match_id": "USE_102",
+      "risk_level": "low",
+      "analysis_summary": "Disclosure of proprietary information is restricted to employees, contractors, agents, customers, and sublicensees who need the information for permitted activities and who agree to confidentiality obligations."
+    },
+    {
+      "clause_type": "confidentiality_term",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "medium",
+      "analysis_summary": "Confidentiality obligations continue for ten years following termination of the IP agreement under which the proprietary information was disclosed."
+    },
+    {
+      "clause_type": "exclusions_from_confidential_information",
+      "playbook_match_id": "EXCL_100",
+      "risk_level": "low",
+      "analysis_summary": "Confidentiality obligations do not apply to information that becomes public, is received from a third party without restriction, is independently developed, or is approved in writing for release."
+    },
+    {
+      "clause_type": "legally_required_disclosure",
+      "playbook_match_id": "USE_104",
+      "risk_level": "low",
+      "analysis_summary": "Disclosure required by law or regulation is permitted if the receiving party notifies the disclosing party and cooperates to limit or challenge the disclosure where possible."
+    },
+    {
+      "clause_type": "intellectual_property_rights_preservation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement explicitly states that disclosure of proprietary information does not grant ownership rights or licenses to intellectual property unless expressly provided in the related IP agreements."
+    },
+    {
+      "clause_type": "export_control_compliance",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The recipient must comply with U.S. export control laws and obtain necessary government approvals before exporting proprietary information."
+    },
+    {
+      "clause_type": "no_warranty",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "Proprietary information is provided 'as is' without warranties regarding accuracy or completeness, except as otherwise specified in the IP agreements."
+    },
+    {
+      "clause_type": "assignment_restriction",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "Neither party may assign or transfer the agreement without prior written consent except as permitted under the IP agreements."
+    },
+    {
+      "clause_type": "no_business_relationship",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement clarifies that it does not create a joint venture, partnership, or other formal business relationship."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement is governed by the laws of the State of Illinois."
+    },
+    {
+      "clause_type": "entire_agreement",
+      "playbook_match_id": "BOIL_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement states that it represents the entire understanding between the parties concerning protection of proprietary information and supersedes prior communications."
+    }
+  ]
+}

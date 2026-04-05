@@ -1,0 +1,81 @@
+{
+  "basic_info": {
+    "party_a": "Cardinal Health, Inc.",
+    "party_b": "Mark Parrish",
+    "effective_date": "2006-11-08",
+    "jurisdiction": "Ohio"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 15000000,
+    "outcome_summary": "Mark Parrish served as CEO of Healthcare Supply Chain Services following this promotion. The restrictive covenants remained in effect through his transition out of the role in 2008, ensuring that proprietary supply chain methodologies remained within the Cardinal Group during a period of significant market consolidation."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 2 defines Confidential Information broadly to include all non-public knowledge, trade secrets, and business methods obtained during employment. It explicitly states that information is not deemed public just because individual features are available, aligning with the CI_DEF_100 standard for broad protection without marking burdens."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "Section 2 stipulates that the Executive shall not disseminate Confidential Information 'at any time during or after' employment. This constitutes an indefinite term for all confidential information (TERM_RF_01), which may be viewed as over-broad by certain courts compared to a fixed term for non-trade secret data."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement requires the Executive to hold information in a 'fiduciary capacity for the benefit of the Company.' This restricts use to the carrying out of professional obligations under the employment relationship, matching the USE_101 standard for ongoing business relationships."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_RF_02",
+      "risk_level": "high",
+      "analysis_summary": "Section 2 only explicitly excludes information that is 'public knowledge.' It fails to include standard carve-outs for information rightfully known prior to disclosure, received from third parties, or independently developed without reference to the data, triggering EXCL_RF_02."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "Section 9(a) designates Ohio law and exclusive jurisdiction in Ohio courts. As the playbook specifically mandates Delaware or New York for predictable enforcement, this is flagged as GOV_RF_01 (Unfavorable Jurisdiction)."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "Section 2 requires all records and documents to be 'turned over' upon termination but lacks a requirement for the Executive to provide a written certification of compliance. This omission of formal verification triggers the RETURN_RF_01 red flag."
+    },
+    {
+      "clause_type": "Non-Solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 3 contains an 18-month post-termination restriction on recruiting employees or inducing them to leave the Cardinal Group. This is a substantive restrictive covenant outside the scope of standard NDA analysis and requires manual review."
+    },
+    {
+      "clause_type": "Non-Competition",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Sections 4 and 5 prohibit the solicitation of customers and employment by competitors for an 18-month Restricted Period. These clauses are flagged as UNR_RF_01 as they involve complex non-compete law beyond basic non-disclosure obligations."
+    },
+    {
+      "clause_type": "Inventions",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 7 includes a comprehensive intellectual property assignment for all plans, discoveries, and improvements devised by the Executive. This is flagged as UNR_RF_01 for manual review by IP counsel."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 8 explicitly grants the Company the right to seek injunctive relief without the necessity of posting a bond. This is mapped to UNR_RF_01 per the playbook policy for specific procedural remedies."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "Section 9 contains standard boilerplate provisions including Severability, Notices, and Non-waiver. These were found to be standard execution mechanics requiring no substantive risk modification."
+    }
+  ]
+}
+

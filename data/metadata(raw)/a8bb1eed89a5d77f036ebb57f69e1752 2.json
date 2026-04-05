@@ -1,0 +1,50 @@
+{
+    "basic_info": {
+        "party_a": "Arch Coal, Inc. (Arch)",
+        "party_b": "International Coal Group, Inc. (ICG)",
+        "effective_date": "2011-02-25",
+        "jurisdiction": "Delaware, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 3400000000,
+        "outcome_summary": "Following this NDA, Arch Coal successfully acquired ICG in May 2011 for approximately $3.4 billion. The deal made Arch the second-largest metallurgical coal producer in the U.S. at the time. This agreement was particularly vital because the due diligence involved sensitive mining permit data, reserve estimates, and complex environmental liability forecasts across the Appalachian region. Arch's acquisition was a major bet on global steel demand which, in hindsight, faced significant market headwinds shortly after the deal closed."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "Defines 'Confidential Information' to include all analysis, forecasts, and studies based on the disclosed data. It uniquely protects the 'opinion or view' of either party regarding the other, which is crucial in high-stakes mining evaluations."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Restricts use solely to assessing, negotiating, and documenting the Transaction. It mandates a 'reasonable degree of care' and requires immediate written notification upon discovery of any prohibited disclosure."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Standard exclusions for public domain, prior knowledge, third-party disclosure, and independent development. The independent development exclusion (1.b.iv) strictly requires 'no reference to or reliance on' the Disclosing Party’s data."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "medium",
+            "analysis_summary": "Requires permanent deletion from computer records upon request. However, Section 2.d contains broad carve-outs allowing the legal and tax departments to retain records for professional standards or board record-keeping, which is more lenient than some medical or tech NDAs."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement and its obligations remain in effect for exactly two years (Section 6). This is a relatively standard term for commodities-based M&A where the value of reserves and contracts is updated frequently."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Governed by Delaware law. It specifically waives the requirement to post a bond when seeking injunctive relief (Section 7.c), streamlining the process for stopping a leak."
+        }
+    ]
+}

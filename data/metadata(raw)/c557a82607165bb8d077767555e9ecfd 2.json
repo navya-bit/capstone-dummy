@@ -1,0 +1,56 @@
+{
+  "basic_info": {
+    "party_a": "NewPage Group, Inc.",
+    "party_b": "Charles E. Long",
+    "effective_date": "2008-01-22",
+    "jurisdiction": "United States"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 100000,
+    "outcome_summary": "This agreement governs the confidentiality obligations of Charles E. Long in his capacity as a director of NewPage Group, Inc. The agreement ensures that sensitive corporate information—including financial data, strategic plans, manufacturing processes and customer relationships—shared with the director during board service remains confidential and is used solely for fulfilling board responsibilities."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement defines Confidential Information broadly to include written, electronic, oral and visual information relating to the company's business, financial results, operations, customers, suppliers, competitors, products and manufacturing processes. The definition also includes materials derived from such information, such as notes and analyses prepared by the director. Because the clause provides a comprehensive definition without restrictive marking requirements, it aligns with CI_DEF_100."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "The director agrees to use Confidential Information solely for purposes related to performing duties as a member of the Board of Directors. Disclosure outside the company is prohibited unless necessary for director responsibilities. This explicit limitation of use aligns with USE_100, which restricts use of confidential information to the defined business purpose."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement contains standard exclusions from confidential information including information that becomes public through no fault of the director, information previously possessed by the director, and information disclosed by the company to others without confidentiality restrictions. These typical carve-outs align with EXCL_101."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement restricts disclosure of Confidential Information outside NewPage except where required to perform board duties. It specifically prohibits disclosure to Stora Enso Oyj without board or officer approval. Because the clause limits disclosure and requires explicit authorization for sharing with external entities, it aligns with AFFL_100."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement does not specify a defined duration for confidentiality obligations, implying that the duty to maintain confidentiality applies indefinitely. While indefinite protection is acceptable for trade secrets, applying it broadly to all confidential information may present enforceability concerns. Therefore the clause triggers TERM_RF_01 (Indefinite Term for All Information)."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement does not explicitly specify a governing law clause. Because the governing law provision is absent and cannot be mapped to the NDA playbook jurisdiction preferences, it is categorized as UNR_RF_01 for manual review."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes minimal administrative language related to execution and acknowledgement of obligations by the director. Since these provisions relate to contract execution rather than confidentiality protections, they are grouped under the Boilerplate category."
+    }
+  ]
+}

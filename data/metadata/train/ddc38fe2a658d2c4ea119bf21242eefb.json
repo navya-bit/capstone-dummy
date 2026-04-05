@@ -1,0 +1,87 @@
+{
+    "basic_info": {
+        "party_a": "XIUS, a Division of Megasoft Limited",
+        "party_b": "Boston Communications Group, Inc. (BCGI)",
+        "additional_parties": [],
+        "effective_date": "2005-11-22",
+        "jurisdiction": "India"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 15000000,
+        "outcome_summary": "The parties entered this agreement to explore joint service offerings for mobile operators in the Americas. While the partnership allowed for technical integration of their respective real-time charging and wireless telecommunications platforms, it remained a strategic collaboration rather than a full acquisition."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 defines Confidential Information broadly to include all forms of information relating to business, operations, or financial condition. It specifically includes information 'reasonably presumed' to be proprietary, aligning with CI_DEF_100 by not requiring strict marking."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 limits the use of information to the 'limited purpose of the parties discussing the possibility of offering the services jointly to the carriers/operators in the American region.' This matches the restricted evaluation use in USE_100."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 includes the standard five exclusions (public knowledge, independent source, prior knowledge, independent development, and legal requirement). It requires the recipient to prove these states, consistent with EXCL_101."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 allows sharing with Affiliates, directors, and advisors on a 'need to know' basis, provided they are bound by similar strict obligations. This aligns with the fallback position AFFL_101."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 1(v) covers disclosures required by governmental or judicial order. As an unrecognized clause type in the playbook, it is flagged for manual review."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 14 provides that the agreement is valid for 3 years, with confidentiality obligations surviving for an additional 3 years post-termination. Crucially, it includes a perpetual survival for trade secrets, matching the preferred position TERM_100."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 7 requires the return of information and the destruction of derived notes upon request or termination, along with a prompt certification of such destruction. This fulfills the requirements of RETURN_100."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 9 explicitly entitles the non-breaching party to injunctive relief. Per the mandatory instructions for this clause type, it is mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 12 selects the laws of India and jurisdiction in Hyderabad. This triggers GOV_RF_01 as it deviates from the required Delaware or New York forums, introducing significant jurisdictional risk for a US-based entity like BCGI."
+        },
+        {
+            "clause_type": "Arbitration",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 11 mandates arbitration under the Indian Arbitration and Conciliation Act, 1995 in Hyderabad. This is a substantive dispute resolution mechanism not covered by the core NDA playbook (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Indemnification",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 6 requires mutual indemnification for losses resulting from a breach. Indemnity is a substantive liability-shifting clause flagged for manual review under UNR_RF_01."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Groups Section 5 (Warranty), Section 8 (Competitive Advantage), Section 13 (Assignment), and Section 17 (Entire Agreement). These are standard administrative and liability-limiting provisions."
+        }
+    ]
+}

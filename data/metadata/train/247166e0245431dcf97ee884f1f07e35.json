@@ -1,0 +1,68 @@
+{
+    "basic_info": {
+        "party_a": "Elaine P. Wynn",
+        "party_b": "Wynn Resorts, Limited",
+        "effective_date": "2018-04-20",
+        "jurisdiction": "Nevada"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 175000000,
+        "outcome_summary": "Following the execution of this NDA and the subsequent inspection of records, the Requesting Stockholder initiated a proxy contest regarding the composition of the Board of Directors. The parties eventually reached a settlement agreement prior to the 2018 Annual Meeting."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 defines 'Records' broadly based on the Demand made under Nevada law and requires strict confidence. This aligns with CI_DEF_100 as it covers the proprietary information disclosed for the specific inspection request without an onerous marking burden."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 expressly limits the use of the Records solely for the 'Permitted Purpose' defined in the Stockholder's Demand. This matches USE_100 as it restricts the recipient to using the information only for the specifically defined evaluative transaction (the records inspection)."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 contains standard carve-outs for prior possession, subsequent proper possession, and public availability. It matches EXCL_101 as the burden effectively falls on the recipient to show the information meets these criteria to be excluded from protection."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 allows disclosure to 'Representatives', which includes affiliates and associates, on a need-to-know basis. It aligns with AFFL_101 because the Requesting Stockholder remains responsible for any breach of the agreement by these representatives."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3(b) addresses disclosures required by law, regulation, or legal process. As a compelled disclosure provision, it is outside the standard NDA playbook scope and requires manual legal review per the UNR_RF_01 protocol."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 4 requires the destruction of records within ten business days of the 2018 annual meeting but fails to require a written certification of such destruction. This triggers RETURN_RF_01, creating a risk where the Discloser cannot verify compliance through formal documentation."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5 details the availability of equitable relief and the prevailing party's right to fees. This is categorized as UNR_RF_01 as it falls outside the substantive confidentiality risk parameters defined in the playbook."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 6 designates Nevada law and Nevada courts as the exclusive jurisdiction. Under the playbook, this is an unfavorable jurisdiction (GOV_RF_01) because it deviates from the preferred Delaware or New York forums, potentially reducing legal predictability for the company."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes standard boilerplate sections such as Captions/Headings, Amendments, Severability, Counterparts, and Electronic Delivery. These are standard execution mechanics and do not require substantive risk review."
+        }
+    ]
+}

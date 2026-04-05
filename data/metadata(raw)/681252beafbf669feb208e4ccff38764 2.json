@@ -1,0 +1,62 @@
+{
+    "basic_info": {
+        "party_a": "Endo Pharmaceuticals Inc. (Endo)",
+        "party_b": "HealthTronics, Inc. (HealthTronics)",
+        "effective_date": "2010-03-02",
+        "jurisdiction": "Pennsylvania"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 223000000,
+        "outcome_summary": "Two months after signing this NDA, Endo Pharmaceuticals announced a definitive agreement to acquire HealthTronics for approximately $223 million. This strategic move allowed Endo to diversify beyond specialty pharmaceuticals into urological medical devices and services, leveraging HealthTronics' position as a leading provider of lithotripsy and prostate cancer treatments."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 defines Confidential Information broadly to include technical info, clinical data, and product development plans. It explicitly covers derivative materials (notes, extracts) in Section 5, meeting the CI_DEF_101 benchmark."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 restricts use strictly to evaluating or carrying out a potential business relationship. This is a standard functional constraint for M&A and partnership evaluations."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(a-e) lists five standard exclusions: public domain, prior knowledge, third-party disclosure, independent development, and legal compulsion. This aligns with the EXCL_100 standard."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 5 requires prompt return or destruction of information upon request. It includes a standard archival carve-out allowing legal counsel to retain one copy for record-keeping purposes."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 7 sets a 5-year survival period for confidentiality obligations after disclosure. This is a robust term that exceeds the 3-year minimum preference."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 11 designates Pennsylvania law. This is a GOV_RF_01 risk flag as it deviates from the preferred Delaware or New York jurisdictions commonly used in larger transactions."
+        },
+        {
+            "clause_type": "Equitable Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 9 explicitly grants the right to seek injunctive relief, acknowledging that a breach would cause irreparable harm that money damages alone cannot fix."
+        },
+        {
+            "clause_type": "No Obligation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 8 clarifies that the NDA does not force either party into a final deal, preserving the freedom to walk away during the evaluation phase."
+        }
+    ]
+}

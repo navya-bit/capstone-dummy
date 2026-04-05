@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Mattel Canada Inc.",
+        "party_b": "Power Photo Kiosk Inc.",
+        "effective_date": "2000-09-18",
+        "jurisdiction": "Ontario, Canada (implied by party addresses and project scope)"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1500000,
+        "outcome_summary": "Following the execution of this Teaming Agreement, Power Photo successfully developed and deployed 14 pilot kiosks at select Wal-Mart Canada locations and Mattel headquarters by early 2001. After analyzing the 90-day trial data, the pilot was deemed successful, leading to the Phase 2 storewide rollout across Wal-Mart Canada. Mattel's control over imagery and email data collection strengthened its direct-to-consumer marketing, while Power Photo generated the anticipated advertising revenue."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The Non-Disclosure section provides a broad definition, protecting 'confidential information and materials' that employees may be exposed to during performance. This aligns with CI_DEF_100 as it does not require strict marking to enforce protection, which is suitable for an ongoing development project."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement fails to specify a duration for the confidentiality obligations. Under the playbook, an infinite duration for general confidential information is flagged as TERM_RF_01 (Indefinite Term for All Information), as courts may find it over-broad and unenforceable if not limited to trade secrets."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_RF_02",
+            "risk_level": "medium",
+            "analysis_summary": "The Non-Disclosure section requires information to be 'kept confidential and not disclosed,' but omits the critical word 'solely' when defining the permitted use. This matches USE_RF_02 (Omission of 'Solely'), which creates an ambiguity that could allow the receiving party to argue for uses beyond the immediate Teaming Agreement scope."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "The Non-Disclosure section includes standard exclusions for public information, independent development, prior knowledge, and legal compulsion. The language requires that items 'will not be considered' confidential if these apply, effectively matching the Recipient-focused demonstration standard of EXCL_101."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement does not contain a Governing Law clause. However, as both parties are Canadian entities based in Ontario, Canadian/Ontario law would logically apply. This represents a critical red flag as GOV_RF_03 (Foreign Governing Law), which introduces significant risk and enforcement complexity for a US-based public company."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "There is no provision requiring the return or destruction of confidential information upon termination of the agreement. The lack of a written certification requirement triggers the RETURN_RF_01 red flag, leaving the disclosing party with no formal mechanism to ensure data is purged from the receiving partner's systems."
+        },
+        {
+            "clause_type": "Intellectual Property",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The 'Rights and Ownership's of Other Related Technology' clause establishes complex rules for background IP and solely developed foreground IP. This is distinct from standard NDA confidentiality terms and is flagged as UNR_RF_01 for manual review by an IP specialist."
+        },
+        {
+            "clause_type": "Revenue Share / Exclusivity",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Clauses regarding revenue share, financing of the pilot by Power Photo, and the 'right of first refusal' are material business terms that go far beyond non-disclosure. These are flagged as UNR_RF_01 for critical manual review to ensure they align with Mattel's strategic goals."
+        },
+        {
+            "clause_type": "Teaming / Non-Compete",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The second paragraph under Teaming Partners Responsibilities enforces an exclusivity arrangement where partners agree to team 'ONLY' with the named group for this project. This functions as a restrictive covenant and is flagged as UNR_RF_01 requiring detailed manual review for antitrust and commercial suitability."
+        },
+        {
+            "clause_type": "Indemnification",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement includes a mutual indemnification clause regarding representations made to third parties about hardware/software. As this is not a standard NDA provision, it is mapped to UNR_RF_01 and requires manual legal review to assess potential liability exposure."
+        }
+    ]
+}

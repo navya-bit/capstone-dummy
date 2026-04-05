@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "BioClinica, Inc. (\"Furnishing Party\")",
+        "party_b": "JLL Partners, Inc. (\"Receiving Party\")",
+        "effective_date": "2012-10-15",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 123000000,
+        "outcome_summary": "Following this NDA, JLL Partners (a private equity firm) partnered with Water Street Healthcare Partners to acquire BioClinica in a take-private transaction for $7.25 per share. The deal, completed in early 2013, merged BioClinica with CoreLab Partners to create a leading provider of medical imaging and clinical trial services."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of 'Review Material' is broad and inclusive of derivative works (notes, analyses). It does not require 'confidential' marking to receive protection, which is the preferred standard (CI_DEF_100)."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(b) restricts use solely to 'evaluating, negotiating and implementing the Potential Transaction.' This is a standard and safe restrictive use clause (USE_100)."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 contains the standard four exclusions: public domain, prior possession, third-party disclosure, and independent development (EXCL_100)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Section 4 sets a flat term of 18 months for the entire agreement. This is extremely short for an M&A context and contains no survival language for trade secrets, meaning all protection vanishes after 1.5 years (TERM_RF_03)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 13 designates Delaware law and exclusive jurisdiction. This is the primary preferred choice for corporate agreements (GOV_100)."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Section 4 allows the Receiving Party to retain material for 'record retention policies' and 'legal/regulatory requirements.' This creates a broad archival exception that essentially allows permanent retention of the data (RETURN_RF_03)."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 includes affiliates in the definition of Representatives and Section 2(b) holds the Receiving Party responsible for breaches by their Representatives (AFFL_101)."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 contains an extensive 12-month standstill. It is highly detailed, covering public announcements, stock purchases (with a 2.5% carve-out), and proxy contests. It includes a specific 'tender offer' fall-away if a third party bids for the company at a lower price (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 9 prohibits the solicitation of senior-level officers or employees for 18 months. Standard carve-outs for general advertisements are included. Requires manual review (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Antitrust / Debt Trees",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 2(c) includes an interesting provision regarding debt financing sources, permitting the use of 'trees' (internal firewalls) so that the same bank can finance multiple bidders without violating the NDA."
+        }
+    ]
+}

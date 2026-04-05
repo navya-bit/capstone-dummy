@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "ICx Technologies, Inc.",
+        "party_b": "FLIR Systems, Inc.",
+        "effective_date": "2010-03-17",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 274000000,
+        "outcome_summary": "This agreement served as the foundational confidentiality framework for FLIR's strategic evaluation of ICx Technologies. Following the due diligence period enabled by this NDA, FLIR Systems successfully acquired ICx Technologies in late 2010 to bolster its detection and surveillance capabilities."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of 'Evaluation Material' is broad and inclusive of all information regarding the company's business, technology, and the transaction itself, regardless of form. This aligns with CI_DEF_100 as it protects all proprietary information shared without requiring specific markings."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement strictly limits the use of Evaluation Material solely for the purpose of evaluating a possible Transaction. This is a direct match for USE_100, ensuring data is not used for competitive purposes."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Standard exclusions for public knowledge and information available on a non-confidential basis from other sources are included. This aligns with EXCL_101, placing the burden of non-violation on the receiving party."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Disclosure is permitted to Representatives (including debt financing sources) who need to know, provided they are informed of the NDA's terms. FLIR remains responsible for any breaches by these parties, matching the AFFL_101 risk allocation."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The 'Compelled Disclosure' section details specific notice and consultation requirements if FLIR is legally required to disclose info. This is an Unrecognized Clause (UNR_RF_01) outside the standard playbook scope."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement contains a non-solicitation clause for employees lasting up to two years. This is flagged as UNR_RF_01 as non-solicitation is not covered by the current risk assessment playbook."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "A two-year standstill provision prevents FLIR from acquiring ICx securities or influencing management without Board consent. This is a significant M&A-specific restriction mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Upon request or termination of the deal, FLIR must return or destroy all Evaluation Material and certify the destruction in writing. This is a standard match for RETURN_100."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement expires two years after the date of execution. This defined term for the confidentiality obligations matches the standard TERM_100 position."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement is governed by New York law and designates New York courts for jurisdiction. This is a preferred jurisdiction according to GOV_101."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The 'Legal Remedy' section explicitly grants the right to specific performance and injunctive relief. This enforcement clause is outside the core playbook and mapped to UNR_RF_01."
+        }
+    ]
+}

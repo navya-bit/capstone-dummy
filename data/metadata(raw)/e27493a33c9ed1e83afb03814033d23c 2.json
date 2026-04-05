@@ -1,0 +1,119 @@
+{
+  "document_id": "skyworks_richard_williams_noncompete_nonsolicit_confidentiality_2011",
+  "document_type": "Non-Competition, Non-Solicitation and Confidentiality Agreement",
+  "basic_information": {
+    "party_a": "Skyworks Solutions, Inc.",
+    "party_b": "Richard K. Williams",
+    "effective_date": "2011-05-26",
+    "jurisdiction": "California, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "context_summary": "Agreement executed in connection with Skyworks Solutions' acquisition of Advanced Analogic Technologies through a merger. The agreement restricts a key stockholder and executive from competing, soliciting employees or customers, or disclosing confidential information following the transaction."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "transaction_context_m&a",
+      "playbook_match_id": "TXN_101",
+      "risk_level": "low",
+      "analysis_summary": "Agreement executed alongside a merger in which Skyworks acquires Advanced Analogic Technologies."
+    },
+    {
+      "clause_type": "confidential_information_definition",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential Information includes proprietary business information such as strategies, systems, trade secrets, customer lists, supplier information, and operational data."
+    },
+    {
+      "clause_type": "non_compete_restriction",
+      "playbook_match_id": "NON_102",
+      "risk_level": "high",
+      "analysis_summary": "Stockholder may not engage directly or indirectly in any business competing with the company’s power management semiconductor business."
+    },
+    {
+      "clause_type": "non_compete_duration",
+      "playbook_match_id": "NON_103",
+      "risk_level": "high",
+      "analysis_summary": "Non-compete restriction applies during the Restricted Period ending 24 months after the merger’s effective time."
+    },
+    {
+      "clause_type": "geographic_scope_noncompete",
+      "playbook_match_id": "NON_104",
+      "risk_level": "high",
+      "analysis_summary": "Non-compete applies globally due to the worldwide nature of the semiconductor business."
+    },
+    {
+      "clause_type": "passive_investment_exception",
+      "playbook_match_id": "NON_105",
+      "risk_level": "low",
+      "analysis_summary": "Stockholder may hold limited passive investments in competing businesses below defined ownership thresholds."
+    },
+    {
+      "clause_type": "employee_non_solicitation",
+      "playbook_match_id": "NON_101",
+      "risk_level": "medium",
+      "analysis_summary": "Stockholder may not solicit employees of the buyer or its subsidiaries to leave their employment."
+    },
+    {
+      "clause_type": "customer_non_solicitation",
+      "playbook_match_id": "NON_101",
+      "risk_level": "medium",
+      "analysis_summary": "Stockholder may not solicit, divert, or take away the business of Company Customers during the restricted period."
+    },
+    {
+      "clause_type": "confidentiality_obligation",
+      "playbook_match_id": "CONF_101",
+      "risk_level": "medium",
+      "analysis_summary": "Stockholder must maintain confidentiality of company trade secrets and business information unless disclosure is legally required."
+    },
+    {
+      "clause_type": "legal_compelled_disclosure",
+      "playbook_match_id": "CONF_106",
+      "risk_level": "low",
+      "analysis_summary": "If legally required to disclose confidential information, the stockholder must notify the company and seek protective remedies."
+    },
+    {
+      "clause_type": "equitable_relief",
+      "playbook_match_id": "REM_101",
+      "risk_level": "medium",
+      "analysis_summary": "Buyer may obtain injunctive relief and other equitable remedies for breach of the agreement."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "Agreement governed by California law."
+    },
+    {
+      "clause_type": "dispute_resolution",
+      "playbook_match_id": "DISP_101",
+      "risk_level": "low",
+      "analysis_summary": "Disputes may be resolved in California courts or through arbitration under AAA rules."
+    },
+    {
+      "clause_type": "jury_trial_waiver",
+      "playbook_match_id": "DISP_102",
+      "risk_level": "medium",
+      "analysis_summary": "Both parties waive the right to a jury trial for disputes arising under the agreement."
+    },
+    {
+      "clause_type": "assignment",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "Agreement binds successors and assigns but cannot be assigned by the stockholder."
+    },
+    {
+      "clause_type": "entire_agreement",
+      "playbook_match_id": "MISC_103",
+      "risk_level": "low",
+      "analysis_summary": "Agreement represents the complete understanding between the parties regarding restrictive covenants."
+    }
+  ],
+  "notable_restrictions": {
+    "non_compete_period": "24 months after merger effective time",
+    "geographic_scope": "Worldwide",
+    "employee_non_solicitation_period": "24 months",
+    "customer_non_solicitation_period": "24 months",
+    "passive_investment_limit": "Up to 2% equity ownership in competing businesses"
+  }
+}

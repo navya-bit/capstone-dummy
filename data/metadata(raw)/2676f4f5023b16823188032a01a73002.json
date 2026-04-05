@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Maxwell Shoe Company Inc.",
+        "party_b": "Jones Apparel Group, Inc.",
+        "effective_date": "2004-06-08",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 350000000,
+        "outcome_summary": "Shortly after the execution of this mutual NDA, Jones Apparel Group successfully completed a cash tender offer to acquire Maxwell Shoe Company for approximately $350 million. The acquisition allowed Jones Apparel to significantly expand its footwear portfolio, integrating brands like Sam & Libby and Dockers footwear."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of 'Evaluation Material' is broad and covers all information provided regardless of form, including notes and analyses derived from the original data. This aligns with the CI_DEF_100 standard position by avoiding a strict marking requirement and protecting derived works, which is essential for complex M&A due diligence."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement restricts the use of Evaluation Material 'solely for the purpose of evaluating a Transaction.' This matches the USE_100 standard position, ensuring that sensitive financial and operational data cannot be used for competitive purposes or any other unauthorized business activity."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "The clause contains the standard four exclusions (publicly known, prior possession, third-party source, and a specific existing license carve-out). It places the burden on the recipient to ensure the source was not bound by a confidentiality obligation, aligning with the EXCL_101 fallback position."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Paragraph 4 details the procedure for legally required disclosures, including prompt notice and cooperation for protective orders. As this is not one of the specific clause types defined in the primary playbook, it is flagged as UNR_RF_01 for manual verification by counsel."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement requires the return or destruction of materials upon request and explicitly mandates that compliance be confirmed in writing upon the disclosing party's request. This aligns with the RETURN_100 standard position, providing the necessary audit trail for data disposal."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Paragraph 7 contains a two-year non-solicitation covenant regarding employees. Since non-solicitation is outside the core confidentiality-focused playbook, it is flagged as UNR_RF_01, requiring a human lawyer to assess its impact on hiring flexibility."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "While the agreement correctly selects New York law (a preferred forum), it explicitly grants 'non-exclusive jurisdiction' in Paragraph 13. This triggers the GOV_RF_02 red flag, as it allows for potential suits in other unpredictable forums, increasing litigation risk and potential costs."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Paragraph 14 sets a three-year expiration for the entire agreement with no perpetual carve-out for trade secrets. This triggers the TERM_RF_03 red flag, as it would cause all protection—even for proprietary manufacturing processes or designs—to lapse after three years, potentially destroying trade secret status."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Paragraph 10 acknowledges that money damages are inadequate and entitles parties to equitable relief without a bond. This is an unrecognized clause type (UNR_RF_01) and must be manually reviewed for jurisdictional enforceability."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "This entry groups Paragraphs 6 (No Warranty), 8 (No Obligation), 11 (Entire Agreement/Severability), 12 (Successors/Assigns), and 15 (Counterparts). These represent standard legal mechanics and liability disclaimers that do not require substantive risk review."
+        }
+    ]
+}

@@ -1,0 +1,62 @@
+{
+    "basic_info": {
+        "party_a": "L. B. Foster Company",
+        "party_b": "Legion Partners Asset Management, LLC",
+        "effective_date": "2016-02-12",
+        "jurisdiction": "Pennsylvania"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 250000000,
+        "outcome_summary": "Following the execution of this NDA and the associated Board Composition Agreement, the New Director was appointed to the Board. Legion Partners maintained its investment position for several years, utilizing the shared information to inform its shareholder engagement strategy without triggering a public proxy contest during the standstill period."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition is broad and includes information in any format (written, electronic, oral, or visual) as well as derived materials like notes and analyses. This aligns with the standard position CI_DEF_100 by protecting all disclosed data regardless of form without imposing a strict marking burden."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "The contract includes the four standard exclusions (public domain, prior possession, third-party disclosure, and independent development) and requires the recipient to demonstrate independent development. This matches EXCL_101 as it places the burden of proof on the recipient to show the exclusion applies."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Paragraph 2 restricts the use of Evaluation Material 'for the sole purpose of advising you on your investment in the Company'. This meets the USE_100 standard of limiting use solely to evaluating a defined transaction or investment context."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement allows sharing with Representatives (which includes Affiliates) on a need-to-know basis, provided they execute a Representative Undertaking, and holds the primary party responsible for any violations. This aligns with the fallback position AFFL_101."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The contract identifies the Company as a Pennsylvania corporation and references Pennsylvania law (specifically regarding the Board). Because it does not specify the preferred Delaware or New York law, it triggers GOV_RF_01 for Unfavorable Jurisdiction."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Paragraph 4 details the procedures for disclosures required by law or regulatory process. Per the instructions, this is an unrecognized clause type within the NDA playbook scope and requires manual review under ID UNR_RF_01."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Paragraph 5 addresses the Company's right to seek specific performance and equitable relief in the event of a breach. As per the task instructions, this is mapped to UNR_RF_01 for manual legal oversight."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Includes standard execution mechanics such as notice provisions (Paragraph 17) and definitions of capitalized terms. These are standard administrative sections that carry no substantive legal risk."
+        }
+    ]
+}

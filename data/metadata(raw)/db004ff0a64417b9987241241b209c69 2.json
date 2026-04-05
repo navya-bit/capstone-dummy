@@ -1,0 +1,110 @@
+{
+  "basic_info": {
+    "party_a": "Potbelly Corporation",
+    "party_b": "Joseph Boehm (Director), Ancora Advisors, LLC, Ancora Parties",
+    "effective_date": "2017-10-02",
+    "jurisdiction": "Delaware, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "Potbelly Corporation entered into a non-disclosure agreement with Joseph Boehm, Ancora Advisors and related parties in connection with a settlement agreement and board representation arrangement. The agreement governs the confidentiality and use of company information disclosed to the director and affiliated investment parties."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "definition_of_confidential_information",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential Information includes governance, strategy, operational, financial and third-party confidential information disclosed to the director in connection with board service."
+    },
+    {
+      "clause_type": "restricted_use_and_disclosure",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "The director may use confidential information only for purposes related to serving as a director of the company."
+    },
+    {
+      "clause_type": "representative_access_control",
+      "playbook_match_id": "USE_102",
+      "risk_level": "medium",
+      "analysis_summary": "Disclosure is permitted to legal counsel, company officers, accountants and specific Ancora representatives who need access for advisory purposes."
+    },
+    {
+      "clause_type": "responsibility_for_affiliates",
+      "playbook_match_id": "USE_102",
+      "risk_level": "medium",
+      "analysis_summary": "The director, Ancora Advisors and related parties are responsible for breaches committed by representatives or affiliates."
+    },
+    {
+      "clause_type": "exceptions_to_confidential_information",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "Public information, previously known information, information received lawfully from third parties, and independently developed information are excluded from confidentiality obligations."
+    },
+    {
+      "clause_type": "securities_law_compliance",
+      "playbook_match_id": "REG_101",
+      "risk_level": "medium",
+      "analysis_summary": "The parties acknowledge that confidential information may constitute material non-public information and must comply with U.S. securities laws regarding insider trading."
+    },
+    {
+      "clause_type": "compelled_disclosure",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "If disclosure is legally required, the company must be notified so that it can seek a protective order."
+    },
+    {
+      "clause_type": "no_warranty",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The company provides confidential information without representations or warranties regarding accuracy or completeness."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "REM_101",
+      "risk_level": "low",
+      "analysis_summary": "The company may seek injunctive relief and equitable remedies if confidentiality obligations are breached."
+    },
+    {
+      "clause_type": "litigation_costs",
+      "playbook_match_id": "REM_101",
+      "risk_level": "medium",
+      "analysis_summary": "The breaching party must reimburse reasonable legal fees and litigation costs incurred by the non-breaching party."
+    },
+    {
+      "clause_type": "jurisdiction_and_venue",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "Disputes must be resolved in Delaware courts with jurisdiction consented to by the parties."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement is governed by the laws of the State of Delaware."
+    },
+    {
+      "clause_type": "term_and_survival",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "medium",
+      "analysis_summary": "Confidentiality obligations terminate two years after the director ceases serving on the board."
+    },
+    {
+      "clause_type": "ownership_of_information",
+      "playbook_match_id": "IP_101",
+      "risk_level": "low",
+      "analysis_summary": "All confidential information remains the property of the company and no intellectual property rights are transferred."
+    },
+    {
+      "clause_type": "return_or_destruction_of_information",
+      "playbook_match_id": "RET_101",
+      "risk_level": "low",
+      "analysis_summary": "Upon request after the director leaves the board, confidential information must be returned or destroyed, subject to limited retention for legal compliance."
+    },
+    {
+      "clause_type": "amendment_and_waiver",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement may only be amended through written consent of all parties."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+    "basic_info": {
+        "party_a": "Myogen, Inc.",
+        "party_b": "Gilead Sciences, Inc.",
+        "effective_date": "2006-05-19",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 2500000000,
+        "outcome_summary": "This Mutual NDA was the gateway for Gilead's acquisition of Myogen for approximately $2.5 billion in late 2006. The deal was driven by Gilead's desire to diversify beyond HIV treatments into the cardiovascular space, specifically acquiring Myogen's late-stage drug candidate for pulmonary arterial hypertension, which eventually became Letairis."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 defines Confidential Information broadly, including oral and tangible forms, and uses a 'reasonableness' standard for identification. This protects the Discloser even without formal marking, aligning with the fallback position CI_DEF_101."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3(a) strictly limits the use of Confidential Information to the 'Purpose' (evaluation and negotiation of a business transaction). This is the standard restrictive use clause (USE_100)."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 includes standard exclusions but adds a rigorous requirement that prior knowledge or independent development must be demonstrated by 'written records' (contemporaneous or predating disclosure). This evidentiary burden is highly protective for the Discloser, matching EXCL_101."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 sets a fixed expiration of five years from the Effective Date for all obligations. This 5-year term is a common standard in biotech but triggers TERM_RF_02 because it lacks a carve-out for trade secrets, which could lose protection prematurely."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 5 requires the Recipient to return or destroy all materials upon request and provide a written certification. It allows for one copy in legal archives for monitoring purposes, which is a standard and acceptable carve-out (RETURN_100)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 10 designates California law. While California is a major tech hub, the playbook views any jurisdiction outside of DE/NY as a red flag (GOV_RF_01) due to potential local statutory nuances regarding non-competes or trade secret misappropriation."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_100",
+            "risk_level": "low",
+            "analysis_summary": "The preamble includes 'affiliates and subsidiaries' in the definition of Gilead, and Section 3(b) allows disclosure to employees and agents under binding obligations. This is a comprehensive affiliate sharing structure (AFFL_100)."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 8 stipulates that the Discloser is not required to demonstrate irreparable harm to seek injunctive relief. While categorized as UNR_RF_01 for manual review, this is a standard pro-Discloser provision."
+        }
+    ]
+}

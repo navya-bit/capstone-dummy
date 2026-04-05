@@ -1,0 +1,63 @@
+{
+    "basic_info": {
+        "party_a": "Richard A. Montoni (Executive)",
+        "party_b": "MAXIMUS, Inc.",
+        "additional_parties": [],
+        "effective_date": "Not specified (May 1, 2006 Deadline)",
+        "jurisdiction": "Virginia"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1500000,
+        "outcome_summary": "This agreement secured Richard Montoni as CEO of Maximus, Inc. with a comprehensive compensation package totaling over $1.5M in year-one cash and equity targets. It notably provided a $500k indemnity to protect the Executive against potential litigation from his previous employer, effectively neutralizing a high-stakes transition risk."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 provides a broad definition of Confidential Information including trade secrets, proposals, and client lists. It aligns with CI_DEF_100 by protecting non-public information without requiring a strict 'marking' requirement, ensuring the Corporation is protected throughout the Executive's tenure and thereafter."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 3 provides that confidentiality obligations apply 'either during the term of this Agreement or after the termination hereof' without a specific expiration date. This triggers the TERM_RF_01 Indefinite Term red flag, as it exceeds the 5-year post-termination preference."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 limits use of information to 'furtherance of the Corporation’s business' or as required by law. This restricts the Executive from personal or competitive use, matching the intent of USE_101."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement fails to include an explicit clause regarding the return or destruction of materials upon termination, nor does it provide for IT backup/legal copy exceptions. This triggers the RETURN_RF_01 red flag for lack of operational clarity on data disposal."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 4.9 selects Virginia law and Fairfax County venue. This triggers the GOV_RF_01 Unfavorable Jurisdiction red flag, as it deviates from the Delaware/New York preference."
+        },
+        {
+            "clause_type": "Non-Competition",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 2.1 imposes a 1-year post-employment non-compete/non-solicitation (defined as 'Unethical Behavior'). This is a restrictive commercial covenant outside the scope of a standard NDA, triggering the UNR_RF_01 Unrecognized Clause red flag."
+        },
+        {
+            "clause_type": "Indemnification",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 1.2(h) provides a $500,000 indemnity to the Executive for claims brought by his previous employer. This is a massive financial commitment and an Unrecognized Clause (UNR_RF_01) requiring specialist risk review."
+        },
+        {
+            "clause_type": "Business Opportunities",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 2.2(a) requires the Executive to offer all business opportunities to the Corporation first. This is a 'Corporate Opportunity' doctrine codification, flagged as UNR_RF_01 as it restricts the Executive's outside commercial activities."
+        }
+    ]
+}

@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "AOL Inc. (“Company”)",
+        "party_b": "Verizon Corporate Services Group Inc. (“Verizon”)",
+        "effective_date": "2014-11-25",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 4400000000,
+        "outcome_summary": "Signed approximately six months before Verizon announced its acquisition of AOL for $4.4 billion in May 2015. This NDA paved the way for due diligence regarding AOL's programmatic advertising platforms and content brands. The deal allowed Verizon to scale its digital media business, which eventually merged with Yahoo assets to form 'Oath'."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "The definition is broad and includes information that 'would reasonably be understood to be proprietary,' removing the strict requirement for marking (CI_DEF_101)."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3(b) limits use strictly to the 'matter of mutual interest' (digital media and advertising discussions). This is a standard restrictive use clause (USE_100)."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 contains the four standard exclusions: prior possession, third-party disclosure, public knowledge, and independent development (EXCL_100)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 provides a 3-year term for general information but explicitly mandates that 'customer information shall remain confidential forever.' This aligns with high-protection standards for sensitive data (TERM_100)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 10 designates New York law and jurisdiction. While not Delaware, New York is a highly sophisticated and preferred fallback jurisdiction (GOV_101)."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3(f) requires prompt return or destruction at the Discloser's request. It lacks broad archival loopholes, making it favorable for the Discloser (RETURN_100)."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement allows disclosure to Affiliates (Section 5) and holds the signing Party responsible for any breach by those Affiliates (AFFL_100)."
+        },
+        {
+            "clause_type": "Customer Data Privacy",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 11 contains highly specific restrictions on Verizon Wireless customer data, including a strict ban on storing or accessing such data outside the U.S. without consent. Requires careful operational compliance."
+        },
+        {
+            "clause_type": "Damages Limitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 8 waives liability for indirect or consequential damages (like lost profits) unless there is a 'willful violation.' This is a significant protection for a breaching party."
+        },
+        {
+            "clause_type": "Export Control",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 12 includes detailed U.S. export control compliance requirements (EAR, TWEA, IEEPA). While standard for tech, it adds regulatory overhead for the Recipient."
+        }
+    ]
+}

@@ -1,0 +1,45 @@
+{
+  "basic_info": {
+    "party_a": "Blackbaud Inc.",
+    "party_b": "Kintera, Inc.",
+    "effective_date": "2008-04-29",
+    "jurisdiction": "Delaware (by reference to original Agreement)"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 46000000,
+    "outcome_summary": "Shortly after this Addendum was signed, Blackbaud announced a definitive agreement to acquire Kintera for approximately $46 million in cash. The deal closed in July 2008, and Kintera's 'Friends asking Friends' platform was integrated into Blackbaud’s nonprofit software suite. The standstill and non-solicitation provisions in this Addendum served as the final safeguards during the closing stages of the acquisition."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "Non-Solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 10.1 introduces a one-year non-solicitation and non-hire covenant covering key technical/management personnel and officers. While it includes a standard carve-out for general public solicitations, this is a substantive restrictive covenant not covered by the core NDA playbook and requires manual legal review for compliance with labor laws."
+    },
+    {
+      "clause_type": "Standstill",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 10.2 contains an extensive 'Standstill' provision preventing Blackbaud from acquiring securities, influencing management, or launching proxy contests for 12 months (subject to a 6-month cap in the final sentence). As a specialized M&A provision, this is flagged for manual review to ensure it aligns with corporate strategy and 'fiduciary out' requirements."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_100",
+      "risk_level": "low",
+      "analysis_summary": "The Addendum specifies that the non-solicitation and standstill restrictions generally expire within 12 months (or 6 months for the standstill) from the original Agreement date. This short-term duration is highly favorable for the Recipient (Blackbaud) and poses low risk compared to standard long-term survival periods."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "low",
+      "analysis_summary": "The restrictions in Section 10 are explicitly extended to 'affiliates' (defined by reference to Rule 12b-2). This is consistent with AFFL_101, ensuring that the contracting party cannot circumvent non-solicitation or standstill obligations through related corporate entities."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The Addendum includes standard ratification language (affirming the original Agreement), definition incorporation, and a counterparts clause. These are standard execution mechanics that do not introduce new substantive legal risks."
+    }
+  ]
+}
+

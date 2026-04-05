@@ -1,0 +1,86 @@
+{
+    "basic_info": {
+        "party_a": "Enpath Medical, Inc.",
+        "party_b": "Greatbatch, Inc.",
+        "effective_date": "2007-03-15",
+        "jurisdiction": "Minnesota"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 100000000,
+        "outcome_summary": "Greatbatch, Inc. successfully acquired Enpath Medical, Inc. in June 2007 for approximately $100 million in cash. This NDA was the preliminary step that allowed Greatbatch to review Enpath's specialized medical device technology, leading to a definitive merger agreement just months later."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of 'Evaluation Material' is broad and covers all information concerning the Company's business. It includes 'Notes' (derived materials), which ensures that any analysis performed by Greatbatch remains protected under the same terms."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(a) restricts the use of Evaluation Material solely to determining whether to propose a Transaction. This is a standard and effective protection against competitive use of the data."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 contains standard exclusions for public information, prior possession, third-party disclosure, and independent development. The absence of a 'Residuals' clause is favorable to Enpath, the Disclosing Party."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 requires the return or destruction of materials within five business days of a request. It allows Greatbatch's investment banker to retain one copy for legal/compliance purposes, which is a standard market exception."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement is silent on its overall expiration date (though specific clauses like Standstill have 1-year terms). Without a stated term, confidentiality obligations could theoretically be perpetual, but the lack of a specific trade secret carve-out creates ambiguity for long-term IP protection."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(b) allows disclosure to Representatives (including affiliates) who need to know and agree to be bound. The agreement makes the Recipient responsible for breaches by its Representatives."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement is governed by Minnesota law. This is standard as Enpath was headquartered in Minneapolis at the time."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 6 includes a one-year non-solicitation and no-hire provision. Interestingly, it also prohibits Greatbatch from using Evaluation Material to contact Enpath's clients, though it carves out existing competitive business. This is an Unrecognized Clause requiring manual review."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 imposes a one-year standstill on Greatbatch, preventing hostile acquisition attempts or proxy solicitations. As an M&A-specific restriction, this is an Unrecognized Clause that requires legal oversight."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5 outlines procedures for legally compelled disclosures. It requires prompt notice to the Company and reasonable cooperation in seeking a protective order. This is an Unrecognized Clause requiring attorney verification."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 10 grants the right to seek specific performance and injunctive relief. This is an Unrecognized Clause that must be checked for local jurisdictional enforceability."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Sections 2 (Mutual non-disclosure of talks), 8 (No Warranty), 9 (No Definite Agreement), 11 (Severability), and 14 (Entire Agreement) are standard procedural terms."
+        }
+    ]
+}

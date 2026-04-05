@@ -1,0 +1,56 @@
+{
+    "basic_info": {
+        "party_a": "Flow Capital Advisors, Inc. (Finder)",
+        "party_b": "JAG Media Holdings, Inc. (Jag)",
+        "effective_date": "2004-01-01",
+        "jurisdiction": "Florida"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 250000,
+        "outcome_summary": "This agreement functioned as a 'Finder's Fee' protection mechanism. Flow Capital acted as an intermediary to introduce JAG Media to potential institutional investors or strategic partners. JAG Media eventually transitioned into digital content and financial media services, and this agreement ensured that the 'Finder' was compensated for any capital injection resulting from their specific rolodex of 'Introduced Parties' during the early 2000s expansion."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "medium",
+            "analysis_summary": "Confidential Information is loosely defined as the identity of 'Introduced Parties' and information supplied in the context of a transaction. It lacks the technical and data-specific rigor of standard NDAs (CI_DEF_101), focusing instead on the 'who' rather than the 'what'."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 restricts JAG from using the information to benefit financially or otherwise from transactions with introduced parties without involving the Finder. This is a standard non-circumvention use case."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "This document completely omits standard exclusions like public domain, independent development, or third-party disclosure. This is a high-risk omission (EXCL_RF_01) as it technically binds the party even to information they might already know."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement contains no provision for the return or destruction of information. This is a gap for the Discloser (RETURN_RF_01)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement lacks an explicit expiration date for the non-disclosure/non-circumvention obligations, effectively making it perpetual under Florida law unless otherwise challenged."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 3 designates Florida law. This is a GOV_RF_01 risk as it deviates from the preferred DE/NY jurisdictions."
+        },
+        {
+            "clause_type": "Non-Circumvention",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2 is the core of the agreement, preventing JAG from 'bypassing' the Finder to avoid paying commissions. It essentially locks the recipient into a specific communication channel for the identified parties."
+        }
+    ]
+}

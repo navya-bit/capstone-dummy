@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Skyworks Solutions, Inc.",
+        "party_b": "Richard K. Williams",
+        "effective_date": "2011-05-26",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 778000000,
+        "outcome_summary": "This agreement was a critical condition for Skyworks' acquisition of Advanced Analogic Technologies, Inc. By securing a 24-month worldwide non-compete from the founder/key executive, Skyworks protected the approximately $778 million transaction value. The deal successfully closed in early 2012 after initial regulatory and board hurdles."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(c) defines Confidential Information broadly, including trade secrets, customer lists, and business strategies. It explicitly states it applies whether or not the information is a trade secret under law, aligning with the expansive protection in CI_DEF_100."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 5(a) requires the Stockholder to maintain confidentiality 'from and after the date of this Agreement' without a specified expiration date. This indefinite duration for general confidential information is a red flag (TERM_RF_01) as it may be unenforceable in certain jurisdictions compared to a fixed-term sunset."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 5(a) limits the use of information to the performance of duties for the Company/Buyer and for their 'sole benefit.' This aligns with the restrictive use requirements of USE_100."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 5(b) includes standard exclusions for public domain information and independently developed information. This aligns with EXCL_101, protecting the recipient from overbroad liability for non-proprietary data."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "UNKNOWN",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement notably lacks a section requiring the return or destruction of confidential materials upon termination of the relationship. This is a critical omission for data lifecycle management."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 7.1 specifies California law. Per the playbook, this is a red flag (GOV_RF_01) as only Delaware or New York are pre-approved. Furthermore, California has extremely strict statutes regarding the enforceability of non-compete covenants."
+        },
+        {
+            "clause_type": "Non-Competition",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2 imposes a 24-month worldwide non-compete. While tied to the sale of goodwill in a merger (which is a statutory exception in California), this is an unrecognized restrictive covenant requiring manual legal review."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Sections 3 and 4 prohibit the solicitation of employees and customers for 24 months. These are unrecognized restrictive covenants (UNR_RF_01) and are subject to high scrutiny under California law."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 6 provides for injunctive relief without the requirement to post a bond. Per instructions, this enforcement mechanic is mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Arbitration",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 7.2 allows for optional binding arbitration and waives the right to a jury trial. This is a standard dispute resolution mechanic, though unrecognized by the core NDA playbook."
+        }
+    ]
+}

@@ -1,0 +1,56 @@
+{
+    "basic_info": {
+        "party_a": "Technology Research Corporation (Company)",
+        "party_b": "Coleman Cable, Inc. (Counterparty)",
+        "effective_date": "2011-02-08",
+        "jurisdiction": "Delaware, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 52000000,
+        "outcome_summary": "Following this NDA, Coleman Cable (a leading manufacturer of wire and cable products) successfully acquired Technology Research Corporation (TRC) in a deal valued at approximately $52 million. TRC was a specialist in electrical safety and power management technologies. The acquisition allowed Coleman to expand its product line into the 'smart' electrical safety market, particularly for industrial and military applications."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "Defines Confidential Information broadly. Unlike the Actuate/OpenText agreement, this does NOT require information to be marked 'Confidential' to be protected; it covers all info concerning the business 'however documented or disclosed.'"
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Restricts use solely to evaluating the 'Opportunity.' It contains a specific reminder that if the transaction fails, the parties cannot use the info for any purpose whatsoever, though they may still compete using independently developed info."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Standard exclusions apply (public domain, prior knowledge, third-party disclosure). It puts the burden of proof on the Recipient to demonstrate that the info falls into one of these buckets."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "medium",
+            "analysis_summary": "Requires prompt return or destruction and written certification. Notably, it lacks the 'compliance carve-out' seen in earlier documents, meaning the Recipient is technically required to delete everything, including from internal legal archives."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "low",
+            "analysis_summary": "The obligations last for two years following the termination of discussions (Section 10). This is a solid, mid-range duration that protects the 'half-life' of technical and financial data."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 3 includes a 1-year standstill. However, it contains a 'Fall-Away' provision: if a third party launches a hostile bid for 51% of the Company or buys 15% of the stock, Coleman's standstill restrictions immediately vanish."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Governed by Delaware law with exclusive jurisdiction in New Castle County. This is the preferred venue for high-stakes corporate litigation in the United States."
+        }
+    ]
+}

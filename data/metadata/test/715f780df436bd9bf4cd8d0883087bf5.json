@@ -1,0 +1,62 @@
+{
+    "basic_info": {
+        "party_a": "New England Business Service, Inc. (\"NEBS\")",
+        "party_b": "Premium Wear, Inc. (\"Premium Wear\")",
+        "effective_date": "2000-02-10",
+        "jurisdiction": "Minnesota"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 15000000,
+        "outcome_summary": "Signed during early-stage exploratory talks. NEBS eventually acquired a significant portion of Premium Wear's assets and business lines in a strategic move to expand its promotional apparel offerings. The acquisition helped NEBS solidify its position in the small business services market before NEBS itself was acquired by Deluxe Corporation in 2004."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "The definition is broad and subjective ('ought to be treated as confidential'), which provides strong protection for the Discloser. It does not strictly require marking as a prerequisite for protection (CI_DEF_101)."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 limits the use of information strictly to evaluating a business relationship. It specifically prohibits copying except as necessary for employees (USE_100)."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Includes standard exclusions for public knowledge, prior possession, third-party disclosure, and independent development (EXCL_100)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 8 states obligations survive until the information becomes publicly known. This 'perpetual' survival is highly protective for the Discloser but creates a long-tail liability for the Recipient (TERM_100)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "Governed by Minnesota law with consent to personal jurisdiction. This is a standard and stable jurisdiction choice (GOV_101)."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 requires immediate return or destruction upon request, including an officer's certificate. It lacks common archival exceptions, making it very pro-Discloser (RETURN_100)."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5 is a one-way standstill: NEBS (the likely acquirer) is prohibited from buying Premium Wear shares until March 1, 2002, without Board consent (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Non-Disclosure of Discussions",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 4 prohibits disclosing the existence of the agreement or discussions unless required by securities laws. This is vital for public companies to prevent market speculation (UNR_RF_01)."
+        }
+    ]
+}

@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Intel Corporation",
+        "party_b": "Mobileye N.V.",
+        "effective_date": "2017-02-01",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 15300000000,
+        "outcome_summary": "The NDA was executed during Intel’s evaluation of a potential acquisition of Mobileye, a leader in autonomous driving technology. The agreement allowed Intel to review confidential technical and strategic information regarding Mobileye’s products and operations during due diligence. Shortly after the NDA process, Intel completed its acquisition of Mobileye in 2017 in a transaction valued at over $15 billion."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement defines 'Evaluation Material' broadly to include all written, oral, electronic and derived information shared between the parties, including analyses, reports and notes derived from the information. The definition does not require formal marking and includes information stored in electronic data rooms and other formats. This aligns with playbook standard CI_DEF_100 because it broadly protects confidential information regardless of format."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "The NDA contains the four standard confidentiality exclusions: publicly available information, independently developed information, previously possessed information, and information obtained from lawful third-party sources. The clause requires the recipient to establish that the information qualifies for the exclusion. This corresponds with the playbook’s standard EXCL_100 position."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement limits the use of Evaluation Material solely to considering, pursuing or facilitating the potential transaction between Intel and Mobileye. The clause clearly restricts the recipient from using the information for any unrelated business purpose. This aligns with playbook standard USE_100 because the use is strictly limited to evaluating or consummating a defined transaction."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement allows disclosure of confidential information to directors, officers, employees, advisors, and financing sources who have a need to know the information for evaluating the transaction and who agree to follow the NDA’s confidentiality obligations. The recipient remains responsible for any breach by such representatives. This matches playbook position AFFL_101."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Upon request by the disclosing party, the recipient must either destroy or return all Evaluation Materials and certify compliance in writing through an officer. The clause allows limited archival retention by counsel or financial institutions for compliance purposes. This matches playbook standard RETURN_100 because it allows the discloser to control return or destruction and requires certification."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "The NDA states that the agreement and obligations terminate two years after execution. This term is shorter than the playbook’s recommended minimum confidentiality protection period of three years. Accordingly, this triggers TERM_RF_02 because the duration may be insufficient to protect sensitive commercial and technological information disclosed during merger discussions."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement specifies that it is governed by the laws of the State of New York with exclusive jurisdiction in Manhattan courts. New York is one of the preferred jurisdictions in the company playbook because of its strong commercial law jurisprudence and predictable enforcement. Therefore, this clause matches the standard playbook position GOV_101."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement includes a 'Residuals' clause allowing representatives to use information retained in their unaided memory from exposure to Evaluation Material for any purpose, including developing competing products or services. This directly corresponds to playbook red flag EXCL_RF_01 (Residuals Clause). Such provisions significantly weaken confidentiality protections because employees may reuse sensitive information without technically breaching the NDA."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement allows the disclosing party to seek injunctive relief if the recipient breaches confidentiality obligations, recognizing that monetary damages may be inadequate. While common in NDAs, injunctive relief clauses fall outside the specific clause types analyzed in the playbook. Accordingly, the clause is mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes standard boilerplate provisions such as entire agreement language, amendment requirements, severability, assignment restrictions, counterpart execution, cost allocation, and privilege preservation. These provisions govern administrative aspects of the contract rather than substantive confidentiality obligations. Under the playbook rule, these clauses are grouped together into a single Boilerplate entry."
+        }
+    ]
+}

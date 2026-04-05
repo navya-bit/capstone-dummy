@@ -1,0 +1,81 @@
+{
+    "basic_info": {
+        "party_a": "Kinder Morgan Crude & Condensate LLC (“KMCC”)",
+        "party_b": "Save the World Air, Inc. (“STWA”)",
+        "additional_parties": [],
+        "effective_date": "2014-07-15",
+        "jurisdiction": "Not Specified"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 12000000,
+        "outcome_summary": "This agreement facilitated technical evaluations of STWA's electromagnetic viscosity reduction technology on Kinder Morgan's midstream assets. The 'summarized data sharing' provision in Section 4 allowed both parties to market the results of the pilot program to third-party pipeline operators while keeping the core IP protected."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 provides a broad definition of Confidential Information covering all proprietary and non-public info regardless of form (oral, written, etc.). It correctly avoids a strict marking requirement, aligning with the playbook's preferred position."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 limits the use of information 'only in connection with the negotiation and consummation of the Transaction.' This is a standard, narrow purpose limitation."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 10 states the agreement lasts 2 years, but confidentiality obligations for received info survive for 3 years from the Effective Date. This meets the minimum 3-year threshold required by the playbook."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 includes standard exclusions for public knowledge, prior possession, third-party disclosure, and independent development. The 'knowledge' qualifier for third-party sources aligns with the fallback position for reasonable diligence."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 5 requires return/destruction and provides a certificate of destruction. It includes standard carve-outs for legal/compliance archival copies and automated electronic backups (EIS), aligning with the RETURN_101 fallback."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 holds the Recipient liable for breaches by its Representatives (which includes Affiliates per Section 1). This matches the fallback position for representative liability."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement fails to specify a governing law or jurisdiction. Per the playbook, this is a critical risk as it leaves the parties subject to unpredictable conflict-of-law rules rather than the mandatory Delaware/New York preference."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 handles compelled disclosure but requires the 'written opinion of counsel satisfactory to Discloser.' This is a highly restrictive and non-standard hurdle that could impede the Recipient's ability to comply with legal orders."
+        },
+        {
+            "clause_type": "Publicity/SEC",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 and 15 allow for SEC-required filings and permit sharing 'summary form' data with third parties upon authorization. This is a deal-specific transparency clause relevant for public companies."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 grants the right to injunctive relief without bond or proof of damages. This is a standard enforcement mechanic flagged as unrecognized for manual review."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Includes Section 6 (No Warranty/As-Is), Section 11 (Severability), and Section 14 (Non-Waiver). These are standard protective mechanics."
+        }
+    ]
+}

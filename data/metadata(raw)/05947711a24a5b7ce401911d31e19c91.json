@@ -1,0 +1,86 @@
+{
+    "basic_info": {
+        "party_a": "CompuDyne Corporation",
+        "party_b": "Potomac Key Group, LLC",
+        "effective_date": "2006-12-28",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 150000000,
+        "outcome_summary": "Following the execution of this NDA and subsequent due diligence, CompuDyne Corporation was eventually acquired by a private equity-backed consortium in 2007. The restrictive standstill and non-solicitation provisions in this agreement ensured an orderly strategic review process during the negotiations."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Proprietary Information is broad and includes oral, written, and electronic information, as well as derived analyses and the fact of discussions. This aligns with the standard position CI_DEF_100 because it protects all disclosed data regardless of form and specifically includes derived works."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "The clause contains the four standard exceptions (public domain, prior possession, third-party disclosure, and independent development). It matches EXCL_101 as it requires the recipient to demonstrate that the information meets the criteria for exclusion."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "While the agreement sets a two-year term, it fails to provide a perpetual carve-out for trade secrets. Under TERM_RF_03, this is a critical risk as it could lead to the loss of trade secret protection once the two-year confidentiality period expires."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The clause restricts the use of Proprietary Information solely to the evaluation, negotiation, or consummation of a Potential Transaction. This matches USE_100 and protects the discloser from the recipient using data for competitive purposes."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The clause allows the recipient to retain copies of Proprietary Information if required by 'record keeping policies.' This triggers RED FLAG RETURN_RF_03 because it grants the recipient broad, indefinite retention rights that bypass the destruction requirement."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "The contract specifies New York law and exclusive jurisdiction in Manhattan courts. This matches the fallback position GOV_101, which is considered a sophisticated and predictable forum for commercial disputes."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFF_101",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Representatives includes affiliates, and the Undersigned is responsible for breaches by these parties. This matches AFF_101 as it allows sharing with need-to-know affiliates while maintaining recipient liability."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "This clause prohibits the solicitation of the Company's officers for a period of one year. It is flagged as UNR_RF_01 because non-solicitation covenants are outside the defined scope of the NDA playbook and require manual legal review."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement includes a 12-month standstill provision restricting the acquisition of securities or attempts to control the Company. This is flagged under UNR_RF_01 as it is a substantive strategic restriction not covered by standard NDA confidentiality logic."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The clause dictates the process for legally compelled disclosures, including the requirement for a written legal opinion. Per the instructions, this is mapped to UNR_RF_01 for manual specialist review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "This section acknowledges irreparable harm and the right to seek equitable relief without posting a bond. As per specific instructions, this is mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Contains standard execution mechanics including Entire Agreement, Severability, No Waiver, and Counterparts. These are standard provisions requiring no substantive legal risk adjustment."
+        }
+    ]
+}

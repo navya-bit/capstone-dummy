@@ -1,0 +1,81 @@
+{
+    "basic_info": {
+        "party_a": "Potbelly Corporation",
+        "party_b": "Joseph Boehm",
+        "additional_parties": [
+            "Ancora Advisors, LLC",
+            "Ancora Parties",
+            "Frederick DiSanto",
+            "James Chadwick",
+            "Brian Hopkins"
+        ],
+        "effective_date": "2017-10-02",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 25000000,
+        "outcome_summary": "This NDA was executed as part of a settlement agreement with activist investor Ancora Advisors to facilitate the appointment of Joseph Boehm to the Board. The agreement successfully balanced the Director's fiduciary duties with the protection of proprietary governance and strategic plans during a period of corporate transition."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Confidential Information is broad, covering all governance, board, management, and strategic information regardless of format (written, electronic, or oral). It correctly avoids a strict marking requirement, aligning with the standard position CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "The clause restricts the use of information to the Director's service on the Board and the Ancora Parties' investment in the Company. This matches USE_101 as it relates to carrying out obligations under a specific, ongoing professional relationship."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement allows sharing with specific named Ancora Principals and Director Representatives (legal/accounting) provided they are informed of the confidential nature and the Recipient remains liable. This aligns with the 'need-to-know' affiliate/agent sharing in AFFL_101."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "The contract provides the four standard exclusions (public domain, prior possession, third-party disclosure, and independent development). It places the burden of proving these exclusions on the Recipient, consistent with EXCL_101."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The 'requested in any proceeding' section details the process for legally mandated disclosures, including the requirement for notice and a protective order. As an unrecognized clause type in the playbook, it is flagged for manual review per UNR_RF_01."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement contains a standard provision for specific performance and injunctive relief, waiving the bond requirement. Following the mandatory instructions for this clause type, it is mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "The contract specifies Delaware law and exclusive jurisdiction in the Delaware Courts (including the Court of Chancery). This is the preferred standard position GOV_100."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Confidentiality obligations terminate two years after the Director ceases to be a director. This triggers TERM_RF_03 because there is no perpetual carve-out for trade secrets, meaning high-value proprietary information loses legal protection after the fixed period."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "While the clause requires the return or destruction of materials, it fails to require a formal written certification of destruction by an officer. This violates the playbook standard and is flagged as RETURN_RF_01."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Groups the standard No Representation/Warranty, Ownership, Amendment, No Waiver, Severability, and Counterpart sections. These are standard execution mechanics with low substantive risk."
+        }
+    ]
+}

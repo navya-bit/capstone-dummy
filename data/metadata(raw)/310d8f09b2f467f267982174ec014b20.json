@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "II-VI Incorporated",
+        "party_b": "Anadigics, Inc.",
+        "effective_date": "2015-11-16",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 32000000,
+        "outcome_summary": "This agreement was signed during a multi-party bidding war for Anadigics. Shortly after this NDA, II-VI made a superior offer to acquire Anadigics for $0.66 per share, leading Anadigics to terminate a prior merger agreement with GaAs Labs. Ultimately, Anadigics was acquired by II-VI in early 2016 for approximately $32 million in cash, allowing II-VI to expand its compound semiconductor capabilities."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition is extremely broad, covering all business and technical data. It explicitly states that marking is not required for written/electronic info to be protected, aligning with preferred standards (CI_DEF_100)."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 limits use solely to evaluating, negotiating, or consummating the Transaction and prohibits use for competitive disadvantage. This is a standard and safe limitation (USE_100)."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 6 includes the four standard exclusions: public domain, prior possession, third-party disclosure, and independent development. Matches preferred positions (EXCL_100)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 provides a two-year protection period for general information but explicitly protects trade secrets **indefinitely**. This is the highest standard of protection (TERM_100)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 14 designates Delaware law, which is the primary preferred choice for corporate transactions (GOV_100)."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 5 requires prompt return or destruction upon request without providing the Recipient a broad archival retention loophole. Standard and acceptable (RETURN_100)."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement covers subsidiaries and affiliates and holds the Receiving Party responsible for breaches by its Representatives (Section 4), matching the fallback position (AFFL_101)."
+        },
+        {
+            "clause_type": "Oral Disclosure Follow-up",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 1(v) requires oral information to be designated as confidential at the time of disclosure and followed up in writing within 30 days. This is a 'handcuff' provision that risks loss of protection if administrative steps are missed (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 13(b) contains an 18-month non-solicitation provision covering executive officers, sales personnel, and engineering/technical personnel. Standard for M&A but requires manual review (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Equitable Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 8 allows for specific performance and injunctive relief without the necessity of posting a bond. Standard remedy clause flagged for review."
+        }
+    ]
+}

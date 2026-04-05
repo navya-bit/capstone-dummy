@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Tyco Healthcare Group LP d/b/a Covidien",
+        "party_b": "Individual Employee (Form Agreement)",
+        "effective_date": "Effective as of the date signed",
+        "jurisdiction": "Massachusetts"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 0,
+        "outcome_summary": "This document serves as a standard executive-level compliance tool for Covidien (Tyco Healthcare). It uses a specific 'FY 2009 Equity Grant' as the primary consideration to enforce rigorous post-employment restrictions. The agreement is designed to protect global medical device and pharmaceutical trade secrets, particularly during the transition period following Tyco's 2007 healthcare spinoff into Covidien."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section I.B provides a very broad definition of Confidential Information, including technical data (inventions, source codes) and commercial data (pricing, customer lists). It specifically includes information held in the employee's 'memory,' which aligns with the high-protection standards of CI_DEF_100."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Section I.A states that nondisclosure obligations apply 'during your employment... and at any time thereafter.' Per the playbook, a perpetual term for all confidential information without a specific 'trade secret' vs. 'general info' distinction for the indefinite period is a risk (TERM_RF_03)."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "Section I.A prohibits any use of Confidential Information except as 'necessary to carry out assigned responsibilities.' This effectively limits the recipient's use to the specific business relationship, matching USE_101."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section I.C requires the return of all materials and electronic equipment upon separation. However, it lacks a requirement for the employee to provide a written certification of compliance, triggering red flag RETURN_RF_01."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section IV.H designates the laws of the Commonwealth of Massachusetts and exclusive jurisdiction in Massachusetts courts. Since this is not NY or DE, it is flagged as an unfavorable jurisdiction (GOV_RF_01)."
+        },
+        {
+            "clause_type": "Non-Competition",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section III.A imposes a 12-month global non-compete. Notably, it includes a 'Garden Leave' style provision (Section III.A.3) where the company may pay base salary if the employee cannot find work, but this is a complex restrictive covenant requiring manual review."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Sections III.B and III.C prohibit the solicitation of customers and employees for 12 months post-employment. These are substantive restrictive covenants outside the standard NDA playbook."
+        },
+        {
+            "clause_type": "IP Assignment",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section II contains detailed 'Invention' definitions and a worldwide assignment of rights to the Company, including a 'Power of Attorney' clause (Section II.C) to sign documents on the employee's behalf. This requires manual oversight."
+        },
+        {
+            "clause_type": "Clawback / Forfeiture",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section III.D.4 includes a 'clawback' provision where the employee must forfeit or repay profits from the FY 2009 Equity Grant if they breach the agreement. This is a high-risk financial unrecognized provision."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section III.D.3 explicitly grants the Company the right to seek preliminary and permanent injunctive relief and specific performance, mapped to UNR_RF_01."
+        }
+    ]
+}

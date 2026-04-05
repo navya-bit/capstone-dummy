@@ -1,0 +1,62 @@
+{
+    "basic_info": {
+        "party_a": "Myogen, Inc.",
+        "party_b": "Gilead Sciences, Inc.",
+        "effective_date": "2006-05-19",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 2500000000,
+        "outcome_summary": "Shortly after this NDA was signed, Gilead Sciences announced the acquisition of Myogen for approximately $2.5 billion in cash. The deal was primarily driven by Myogen's late-stage drug candidates, particularly ambrisentan (Letairis) for pulmonary arterial hypertension and darusentan for resistant hypertension. This acquisition significantly bolstered Gilead's cardiovascular portfolio, diversifying it beyond its core HIV/antiviral business."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 defines Confidential Information broadly, specifically tailoring it to the life sciences industry by including 'preclinical and clinical programs, data and results' and 'pharmaceutical or biologic candidates.' This meets the CI_DEF_100 standard."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3(a) limits the use of information solely to the 'Purpose'—evaluating and negotiating a potential business transaction. This is a standard, protective use restriction."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3(i-iv) includes the four standard exclusions: prior knowledge, public availability, third-party disclosure, and independent development. The requirement for 'written records' to prove these exclusions adds a layer of evidentiary rigor."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 5 requires return or destruction upon request, but specifically allows the Recipient to retain 'one copy in its legal archives' for compliance monitoring. This aligns with the RETURN_101 standard."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 7 specifies that obligations expire five (5) years from the Effective Date. This exceeds the 3-year minimum recommendation and is appropriate for high-stakes pharmaceutical R&D data."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 10 designates California law. While common for West Coast biotech firms (Gilead is headquartered in Foster City), it is a deviation from the preferred DE/NY jurisdictions, triggering GOV_RF_01."
+        },
+        {
+            "clause_type": "Equitable Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 8 explicitly allows for injunctive relief without the need to demonstrate irreparable harm, which is a strong protective measure for the Discloser."
+        },
+        {
+            "clause_type": "No License",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 6 ensures that the disclosure of information does not grant any patent or intellectual property licenses by implication, a crucial clause in the biotech sector."
+        }
+    ]
+}

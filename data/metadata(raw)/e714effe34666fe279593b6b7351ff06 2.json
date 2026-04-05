@@ -1,0 +1,113 @@
+{
+  "document_id": "global_casinos_doc_holliday_noncompetition_confidentiality_agreement_2008",
+  "document_type": "Noncompetition and Confidentiality Agreement",
+  "basic_information": {
+    "party_a": "Global Casinos, Inc. and Doc Holliday Casino II, LLC",
+    "party_b": "Fedele V. Scutti (Selling Principal)",
+    "effective_date": "2008-03 (exact day unspecified)",
+    "jurisdiction": "Colorado, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "context_summary": "Post-acquisition restrictive covenant agreement executed as part of the sale of the Doc Holliday Casino business to Global Casinos, restricting the seller from competing, soliciting employees or customers, and disclosing confidential information."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "transaction_context_asset_sale",
+      "playbook_match_id": "TXN_201",
+      "risk_level": "low",
+      "analysis_summary": "Agreement executed in connection with an asset purchase of Doc Holliday Casino as part of the Asset Purchase Agreement."
+    },
+    {
+      "clause_type": "non_compete_restriction",
+      "playbook_match_id": "NON_102",
+      "risk_level": "high",
+      "analysis_summary": "Selling principal may not own, operate, consult for, or participate in any competing casino business within the restricted area."
+    },
+    {
+      "clause_type": "non_compete_duration",
+      "playbook_match_id": "NON_103",
+      "risk_level": "high",
+      "analysis_summary": "Non-compete applies for five years after the selling principal ceases employment or ownership involvement with the buyer."
+    },
+    {
+      "clause_type": "geographic_scope_noncompete",
+      "playbook_match_id": "NON_104",
+      "risk_level": "high",
+      "analysis_summary": "Restriction applies throughout the State of Colorado."
+    },
+    {
+      "clause_type": "public_equity_exception",
+      "playbook_match_id": "NON_105",
+      "risk_level": "low",
+      "analysis_summary": "Selling principal may hold less than 5% equity ownership in publicly traded companies that could otherwise compete."
+    },
+    {
+      "clause_type": "confidential_information_definition",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential Information includes business know-how, customer lists, trade secrets, and terms of the purchase agreement and related documents."
+    },
+    {
+      "clause_type": "confidentiality_obligation",
+      "playbook_match_id": "CONF_101",
+      "risk_level": "medium",
+      "analysis_summary": "Selling principal must not disclose or use confidential information except as necessary to complete the transaction or support the buyer’s business."
+    },
+    {
+      "clause_type": "employee_non_solicitation",
+      "playbook_match_id": "NON_101",
+      "risk_level": "medium",
+      "analysis_summary": "Selling principal may not hire or induce employees or contractors of the buyer to leave employment."
+    },
+    {
+      "clause_type": "customer_supplier_non_solicitation",
+      "playbook_match_id": "NON_101",
+      "risk_level": "medium",
+      "analysis_summary": "Selling principal may not solicit customers, suppliers, or other business partners of the buyer."
+    },
+    {
+      "clause_type": "specific_performance_and_injunction",
+      "playbook_match_id": "REM_101",
+      "risk_level": "medium",
+      "analysis_summary": "Buyer may seek injunctive relief or specific performance to enforce non-compete and confidentiality obligations."
+    },
+    {
+      "clause_type": "reasonableness_acknowledgement",
+      "playbook_match_id": "NON_106",
+      "risk_level": "medium",
+      "analysis_summary": "Selling principal acknowledges the restrictions are reasonable and necessary to protect the buyer’s investment in the business."
+    },
+    {
+      "clause_type": "assignment_rights",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "Buyer may assign the agreement to successors acquiring the business or assets."
+    },
+    {
+      "clause_type": "severability_and_blue_pencil",
+      "playbook_match_id": "MISC_102",
+      "risk_level": "low",
+      "analysis_summary": "Courts may modify unenforceable provisions to make them enforceable."
+    },
+    {
+      "clause_type": "entire_agreement",
+      "playbook_match_id": "MISC_103",
+      "risk_level": "low",
+      "analysis_summary": "Agreement represents the full understanding regarding non-compete and confidentiality obligations."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "Agreement governed by Colorado law."
+    }
+  ],
+  "notable_restrictions": {
+    "non_compete_period": "5 years after termination of employment/ownership relationship",
+    "geographic_scope": "State of Colorado",
+    "employee_non_solicitation_period": "5 years",
+    "customer_non_solicitation_period": "5 years",
+    "equity_exception_threshold": "Up to 5% ownership in publicly traded companies"
+  }
+}

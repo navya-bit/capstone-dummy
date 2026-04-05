@@ -1,0 +1,86 @@
+{
+    "basic_info": {
+        "party_a": "QIAGEN N.V.",
+        "party_b": "Digene Corporation",
+        "effective_date": "2007-05-22",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1600000000,
+        "outcome_summary": "Shortly after this amended NDA was signed, QIAGEN N.V. announced a definitive agreement to acquire Digene Corporation in June 2007 for approximately $1.6 billion. The merger successfully combined QIAGEN’s sample and assay technologies with Digene’s HPV testing leadership, significantly expanding QIAGEN's presence in the molecular diagnostics market."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of 'Evaluation Material' is exceptionally broad, covering all information relating directly or indirectly to the Disclosing Party, including observations and derived analyses. It does not require marking, aligning with the protective standard of CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The Recipient is restricted to using Evaluation Material solely for the purpose of evaluating a possible negotiated transaction. This matches USE_100 and prevents any competitive or ancillary use of the data."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Includes standard exclusions for public information, prior possession, and third-party disclosure. Notably, it places the burden of proof ('Recipient can demonstrate') on the Recipient, consistent with EXCL_100."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement fails to specify a distinct expiration for the confidentiality obligations or provide a perpetual carve-out for trade secrets. Under Delaware law, an NDA without a specified term may be subject to a 'reasonable' period or could be interpreted as expiring when the 'purpose' ends, creating high uncertainty for trade secret protection."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement requires the prompt return of all tangible materials and the destruction of all derived works (notes, analyses) upon request, supplemented by a formal officer's certificate confirming destruction. This matches the high standard of RETURN_100."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement is governed by the laws of the State of Delaware, which is the primary preferred jurisdiction in the playbook."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Recipient is explicitly responsible for any breach of the agreement by its Representatives (which includes Affiliates). This ensures centralized liability as per AFFL_101."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Contains a comprehensive 1-year standstill provision (prohibiting stock acquisitions, tender offers, etc.) with a 'most favored nation' clause that automatically adjusts the terms if the other party grants a more lenient standstill to a third party. This is an M&A-specific clause requiring manual specialist review."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Includes a 1-year non-solicitation and no-hire covenant regarding current employees. This is a standard but specialized employment restriction that falls outside the core NDA playbook scope."
+        },
+        {
+            "clause_type": "Attorney-Client Privilege",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Includes a 'Common Interest' and 'Joint Defense' provision to prevent the waiver of attorney-client privilege during the exchange of legal or regulatory data. This requires manual verification by litigation counsel."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Grants the right to specific performance and injunctive relief, including a waiver of bond requirements. This is mapped to UNR_RF_01 as a specialized remedy provision."
+        },
+        {
+            "clause_type": "Fee Shifting",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Mandates that the breaching party pay the non-breaching party's reasonable legal fees in the event of successful litigation. This is an unrecognized financial risk clause requiring manual review."
+        }
+    ]
+}

@@ -1,0 +1,75 @@
+{
+    "basic_info": {
+        "party_a": "HTE, Inc.",
+        "party_b": "SunGard Data Systems Inc.",
+        "additional_parties": [],
+        "effective_date": "2002-09-05",
+        "jurisdiction": "Florida"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 120000000,
+        "outcome_summary": "This agreement facilitated the due diligence process that led to SunGard's acquisition of HTE, Inc. in early 2003 for approximately $110 million. The strict non-solicitation and standstill provisions protected HTE's shareholder value and workforce during the sensitive negotiation period."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition is broad, covering oral, written, and visual information, as well as derived analyses and the existence of the transaction itself. It does not require marking, which aligns with the playbook's preferred position."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement strictly limits the use of information to evaluating the 'Proposed Transaction' and explicitly prohibits use in securities trading. This matches the standard restrictive use case (USE_100)."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Disclosure is permitted to SunGard's Representatives (including affiliates) who need to know. SunGard remains responsible for any breaches by these representatives, aligning with the fallback position (AFFL_101)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement does not specify an expiration date for the confidentiality obligations, implying an indefinite term. Per the playbook, this triggers a red flag (TERM_RF_01) as it may be legally unenforceable for non-trade secret information in certain jurisdictions."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Includes standard carve-outs for public domain, non-confidential third-party disclosure, and independent development. It places the burden of proof on the recipient, which is a common and acceptable fallback (EXCL_101)."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "The clause requires the return or destruction of materials upon request and necessitates written confirmation of destruction. This aligns with the preferred standard (RETURN_100), despite a minor exception for archival legal copies."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The contract is governed by Florida law. Since this is not Delaware or New York, it is flagged as an unfavorable jurisdiction (GOV_RF_01) requiring local counsel review."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement contains a standard compelled disclosure process (notice and cooperation for protective orders). As this is outside the core NDA scope defined in the playbook, it is flagged for manual review (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Standstill & Non-Solicit",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Includes a 2-year standstill (securities acquisition) and an 18-month non-solicitation of employees. These are significant commercial restrictions categorized as unrecognized clauses (UNR_RF_01) needing manual legal approval."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Covers standard elements such as entire agreement, non-waiver, and assignment. Includes an 'Injunctive Relief' and 'Fee Shifting' provision which are categorized as unrecognized under strict playbook mapping (UNR_RF_01)."
+        }
+    ]
+}

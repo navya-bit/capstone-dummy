@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "Praxair, Inc.",
+        "party_b": "Scott Telesz (Employee)",
+        "effective_date": "2010-04-27",
+        "jurisdiction": "Connecticut"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 500000,
+        "outcome_summary": "This agreement was executed to secure the intellectual property and customer relationships managed by a high-level executive within Praxair's industrial gas business. The contract utilized a 'Variable Compensation Plan' and a Change-in-Control (CIC) Agreement as consideration. The broad geographic scope (Restricted Area) was designed to prevent the executive from joining global competitors like Air Liquide or Linde for a period of two years post-termination."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 5.4 provides a broad definition of Confidential Information, including technical data, marketing plans, and 'Subject Developments.' It covers information furnished by Praxair or prepared by the Employee, aligning with the comprehensive protections in CI_DEF_100."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Section 3 states obligations survive termination for any reason. However, Section 4.5 applies a specific 3-year limit for non-trade secret information for Connecticut residents. Because the agreement fails to explicitly provide perpetual protection for trade secrets globally (only referencing 'as long as it remains a trade secret' in the CT-specific carve-out), it poses a risk under TERM_RF_03."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 limits use or disclosure to that which is 'required in his or her employment with, or authorized in writing by, Praxair.' This restricts usage to the specific business relationship, matching the standard USE_101 position."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 includes standard exceptions for information that becomes publicly known (not via breach), was previously known to the employee (with proof), or received from a third party. This aligns with the balanced approach of EXCL_101."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 3 requires the employee to deliver all materials containing Confidential Information promptly upon the end of employment. However, there is no requirement for a written certification of compliance, triggering the RETURN_RF_01 red flag."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 8(e) designates Connecticut law and exclusive venue in Connecticut courts. As this is not Delaware or New York, it is flagged as an unfavorable jurisdiction (GOV_RF_01) per the strict playbook requirements."
+        },
+        {
+            "clause_type": "Non-Competition",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4.3 and 5.7 outline a two-year non-compete restriction covering a vast 'Restricted Area' including dozens of countries (USA, China, India, Brazil, etc.). This is a significant restrictive covenant outside the standard NDA scope."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Sections 4.1 and 4.2 prohibit the solicitation of employees and 'Covered Customers' for two years post-employment. These are substantive non-solicitation covenants requiring manual legal review."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3 contains specific requirements for notice and cooperation in the event of a legally compelled disclosure. This is flagged for manual review as it falls outside the core NDA definitions."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 explicitly grants Praxair the right to seek injunctive relief, specific performance, and even sets a specific bond amount ($1,000). This triggers UNR_RF_01."
+        },
+        {
+            "clause_type": "Clawback Provision",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 contains a 'penalty' or clawback where the employee must repay CIC benefits and variable compensation if they challenge the enforceability of the protective covenants. This is a high-risk unrecognized provision."
+        }
+    ]
+}

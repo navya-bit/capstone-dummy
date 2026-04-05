@@ -1,0 +1,110 @@
+{
+  "basic_info": {
+    "party_a": "TopSight Corporation",
+    "party_b": "United Lumicon Exhibition Services, Inc.",
+    "effective_date": "2015-05-21",
+    "jurisdiction": "Nevada, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 1250,
+    "outcome_summary": "TopSight Corporation and United Lumicon Exhibition Services entered into a consulting, non-circumvention and confidentiality agreement under which TopSight would introduce business contacts and provide consulting services in exchange for administrative fees and equity compensation."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidential_information_definition",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "medium",
+      "analysis_summary": "Confidential information includes business contacts, vendor identities, lenders, brokers and other relationship information disclosed during negotiations."
+    },
+    {
+      "clause_type": "non_circumvention",
+      "playbook_match_id": "NON_103",
+      "risk_level": "high",
+      "analysis_summary": "Parties agree not to bypass the introducing party when dealing with disclosed contacts and may not transact with such contacts without written permission."
+    },
+    {
+      "clause_type": "confidentiality_obligation",
+      "playbook_match_id": "USE_101",
+      "risk_level": "medium",
+      "analysis_summary": "Both parties must keep confidential any contacts, methods, concepts, products or services disclosed during discussions."
+    },
+    {
+      "clause_type": "restricted_use_of_contacts",
+      "playbook_match_id": "USE_102",
+      "risk_level": "high",
+      "analysis_summary": "Introduced contacts are treated as exclusive assets of the introducing party and cannot be approached or negotiated with independently."
+    },
+    {
+      "clause_type": "consulting_compensation",
+      "playbook_match_id": "COMM_101",
+      "risk_level": "medium",
+      "analysis_summary": "TopSight receives consulting compensation in the form of equity, specifically 4,675,000 shares of the client’s common stock."
+    },
+    {
+      "clause_type": "administrative_fee",
+      "playbook_match_id": "COMM_101",
+      "risk_level": "low",
+      "analysis_summary": "Each participating entity must pay a non-refundable administrative fee of $1,250 to TopSight."
+    },
+    {
+      "clause_type": "expense_allocation",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "The company is responsible for all operational and regulatory expenses such as incorporation, accounting, legal and listing fees."
+    },
+    {
+      "clause_type": "circumvention_penalty",
+      "playbook_match_id": "REM_101",
+      "risk_level": "high",
+      "analysis_summary": "A party that circumvents the introducing party must pay a monetary penalty equal to the commission or fee that would have been earned."
+    },
+    {
+      "clause_type": "attorneys_fees",
+      "playbook_match_id": "REM_101",
+      "risk_level": "medium",
+      "analysis_summary": "The prevailing party in litigation to enforce the agreement is entitled to recover legal fees and court costs."
+    },
+    {
+      "clause_type": "termination",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement may be terminated by mutual written consent or upon material breach with five days written notice."
+    },
+    {
+      "clause_type": "term_duration",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement remains effective for five years from the last exchange of information or business transaction."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement is governed by the laws of the State of Nevada."
+    },
+    {
+      "clause_type": "severability",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "If any provision is declared invalid, the remainder of the agreement remains in effect."
+    },
+    {
+      "clause_type": "entire_agreement",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement represents the complete understanding between the parties and supersedes prior discussions."
+    },
+    {
+      "clause_type": "binding_on_affiliates",
+      "playbook_match_id": "DEF_102",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement binds affiliates, subsidiaries, agents and related parties connected to the signatories."
+    },
+    {
+      "clause_type": "electronic_signature_validity",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "Facsimile copies of the agreement are considered legally binding instruments."
+    }
+  ]
+}

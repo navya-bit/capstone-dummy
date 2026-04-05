@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Alder BioPharmaceuticals, Inc.",
+        "party_b": "H. Lundbeck A/S",
+        "effective_date": "UNKNOWN",
+        "jurisdiction": "Washington"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 200000000,
+        "outcome_summary": "The NDA was executed as part of discussions between Alder BioPharmaceuticals and Lundbeck regarding a potential commercial partnership for the migraine treatment eptinezumab outside the United States. The agreement enabled the exchange of clinical, regulatory, and commercial strategy data related to the compound. Following the diligence process, the companies explored collaboration opportunities related to international commercialization of the drug."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement defines Confidential Information as information disclosed in any form but requires written designation of confidentiality or written confirmation of oral disclosures within thirty days. This structure aligns with CI_DEF_101, which allows protection for confidential information but imposes marking or summarization requirements. While not ideal compared with the playbook’s preferred broad definition, it remains within the acceptable fallback position."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The recipient is permitted to use the Discloser’s Confidential Information solely for evaluating and discussing the potential commercial partnership related to the compound. The clause expressly prohibits use for any other purpose beyond evaluating the proposed Relationship. This aligns with USE_100 because the permitted use is limited to evaluating or potentially consummating a defined transaction."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "The NDA includes the four standard confidentiality exclusions: public domain information, information previously known to the recipient, information received from a lawful third party, and independently developed information. The clause also requires the recipient to prove that an exclusion applies. This matches the playbook standard EXCL_100."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement allows disclosure of confidential information to directors, officers, employees, consultants, and agents who need access to evaluate the relationship and who are bound by confidentiality obligations at least as restrictive as those in the agreement. The recipient remains responsible for protecting the information. This aligns with AFFL_101, which permits need-to-know sharing with affiliates and representatives under equivalent confidentiality obligations."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_101",
+            "risk_level": "low",
+            "analysis_summary": "Upon request or termination of the relationship discussions, the recipient must destroy the confidential materials and certify destruction in writing within ten days. The clause permits retention of a single copy for legal recordkeeping and allows continued existence of inaccessible electronic backup files. This corresponds with RETURN_101 because it allows limited archival retention while requiring written certification."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement lasts for one year, and confidentiality obligations continue for five years after termination. However, the clause does not provide a carve-out allowing trade secrets to remain protected indefinitely while they retain trade secret status. Under the playbook, absence of a trade secret carve-out triggers TERM_RF_03, which is considered a critical risk because it could prematurely terminate protection for highly sensitive proprietary information."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement specifies that it is governed by the laws of the State of Washington with exclusive jurisdiction in King County courts. Because the company playbook strongly prefers Delaware or New York law, selecting another U.S. jurisdiction triggers GOV_RF_01. This is considered unfavorable because it introduces less predictable enforcement compared to the preferred jurisdictions."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement includes a detailed standstill provision restricting the recipient from acquiring securities, proposing mergers, influencing governance, or coordinating acquisition attempts involving the discloser for a three-year period. Standstill provisions are outside the defined NDA playbook scope and relate to takeover defense and M&A strategy. Under the playbook rules this clause must be mapped to UNR_RF_01 and escalated for manual legal review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement allows the disclosing party to seek injunctive relief if the recipient breaches confidentiality obligations, recognizing that monetary damages may be inadequate. While typical in NDAs, injunctive relief clauses fall outside the specific clause types analyzed in the playbook. Therefore the clause must be mapped to UNR_RF_01 under the instructions."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement contains standard boilerplate provisions including severability, amendment and waiver procedures, independent contractor status, assignment restrictions, entire agreement language, data protection compliance, and counterpart execution mechanics. These clauses govern contractual administration rather than substantive confidentiality protections. In accordance with the playbook rule, they are grouped into a single Boilerplate entry and do not require substantive review."
+        }
+    ]
+}

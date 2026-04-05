@@ -1,0 +1,62 @@
+{
+    "basic_info": {
+        "party_a": "Telco Solutions III, LLC (TELCO)",
+        "party_b": "Comverge, Inc. (COMVERGE)",
+        "effective_date": "2004-09-28",
+        "jurisdiction": "Tennessee"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1500000,
+        "outcome_summary": "This NDA supported a hardware manufacturing and supply relationship where Telco Solutions III acted as an OEM provider for Comverge’s smart grid and energy management hardware. The agreement protected the specific telemetry and load-control designs shared during the 'Project' (assembly and testing). Comverge was eventually acquired by Itron in 2017 for $100 million, though this early supply partnership helped establish their core hardware infrastructure."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_102",
+            "risk_level": "high",
+            "analysis_summary": "Section 2 requires that Confidential Information be 'identified and clearly marked as such.' This 'marking requirement' is a high-risk factor (CI_DEF_102) for the disclosing party, as inadvertently shared unmarked data loses protection."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 limits the use of information strictly to performing services in connection with the 'Project' (manufacturing and assembly) and prohibits use for the recipient's own benefit."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 includes standard exclusions for prior knowledge, public information, and third-party disclosure. It notably omits 'independent development,' which is slightly atypical but often acceptable in supply agreements."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 7 requires the return or destruction of all materials within 10 days of a written request, including a formal certificate of completion."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 9 provides for a 5-year survival period post-termination. Crucially, it includes a 'perpetual' obligation for TELCO’s customer information, which is a highly protective feature for a supplier."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 14 designates Tennessee law. This triggers a GOV_RF_01 risk flag as it deviates from the preferred Delaware or New York jurisdictions."
+        },
+        {
+            "clause_type": "Attorneys' Fees",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 13 includes a prevailing party clause for attorneys' fees and costs, representing a significant financial risk in the event of litigation."
+        },
+        {
+            "clause_type": "Standard of Care",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 5 requires a 'high standard of care,' which is more stringent than the 'reasonable care' standard seen in most commercial NDAs."
+        }
+    ]
+}

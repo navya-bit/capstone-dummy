@@ -1,0 +1,50 @@
+{
+    "basic_info": {
+        "party_a": "Martek Biosciences Corporation (MARTEK)",
+        "party_b": "Koninklijke DSM N.V. (COMPANY)",
+        "effective_date": "2009-12-08",
+        "jurisdiction": "New York, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1087000000,
+        "outcome_summary": "This agreement laid the groundwork for DSM's acquisition of Martek in early 2011 for $1.087 billion. Martek, a leader in algae-based Omega-3 DHA, was a strategic target for the Dutch life sciences giant DSM. The 'First Amendment' (dated Dec 2010) extended the disclosure period to two years, indicating that due diligence was more complex than initially expected. The 'Standstill' was particularly important as it prevented a hostile takeover while Martek's proprietary metabolic engineering technology was being valued."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "Defines Confidential Information broadly across all media. Includes a strict 30-day requirement to reduce oral disclosures to writing. Uniquely includes an 'Antitrust' carve-out, preventing the exchange of data that would violate competition laws unless reviewed by outside counsel."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Restricts use to evaluating a potential business collaboration. Prohibits disclosure to any third party except 'Representatives' (directors, officers, employees, advisors, and prospective lenders) who have a 'need to know'."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "STND_100",
+            "risk_level": "high",
+            "analysis_summary": "An 18-month standstill preventing either party from acquiring voting securities, soliciting proxies, or seeking to influence management. It includes a 'Significant Event' trigger (Fall-away) if a third party attempts a 50%+ acquisition."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Allows the Receiving Party to choose between returning or destroying data. Uniquely allows legal counsel to retain one copy specifically for resolving disputes or verifying legal obligations."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "medium",
+            "analysis_summary": "Original survival was 5 years. However, the Amendment (Dec 2010) changed the survival of confidentiality obligations to persist indefinitely ('shall survive the expiration or termination of this Agreement')."
+        },
+        {
+            "clause_type": "securities_law",
+            "playbook_match_id": "SEC_LAW_100",
+            "risk_level": "medium",
+            "analysis_summary": "Detailed sections (5a and 5b) explicitly defining 'Insider Information' and 'Tipping,' reflecting the parties' awareness of U.S. Federal securities laws."
+        }
+    ]
+}

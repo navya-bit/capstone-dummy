@@ -1,0 +1,98 @@
+{
+  "basic_info": {
+    "party_a": "Disclosing Party (Party to the Vogtle Construction Completion Agreement)",
+    "party_b": "Recipient",
+    "effective_date": null,
+    "jurisdiction": "Georgia, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "This confidentiality agreement governs the disclosure of proprietary information related to the Vogtle Units 3 and 4 nuclear construction project. The agreement ensures that contractors or related parties receiving project-related technical or operational information maintain strict confidentiality and use such information solely for activities related to the construction, testing, operation, and regulatory compliance of the Vogtle project."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "definition_of_confidential_information",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential and Proprietary Information includes information marked confidential or reasonably understood to be confidential and may originate from multiple project participants including Owners, Bechtel, Westinghouse, WECTEC, or third parties."
+    },
+    {
+      "clause_type": "use_limitation",
+      "playbook_match_id": "USE_101",
+      "risk_level": "medium",
+      "analysis_summary": "Confidential information may only be used for defined project-related purposes such as construction completion, testing, ITAAC defense, operations, maintenance, licensing, and regulatory compliance related to the Vogtle 3 & 4 project."
+    },
+    {
+      "clause_type": "restricted_disclosure",
+      "playbook_match_id": "USE_102",
+      "risk_level": "medium",
+      "analysis_summary": "The recipient may not disclose confidential information to third parties including affiliates, consultants, or subcontractors unless those parties first sign a confidentiality agreement substantially similar to this one."
+    },
+    {
+      "clause_type": "legally_required_disclosure",
+      "playbook_match_id": "USE_104",
+      "risk_level": "low",
+      "analysis_summary": "If disclosure is required by law or governmental authority, the recipient must notify the disclosing party and cooperate in seeking protective orders before disclosure occurs."
+    },
+    {
+      "clause_type": "copy_and_reproduction_restrictions",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "Recipients may not copy or reproduce confidential information except when necessary for the defined project purpose and with prior written authorization from the disclosing party."
+    },
+    {
+      "clause_type": "return_or_destruction_of_information",
+      "playbook_match_id": "RET_101",
+      "risk_level": "low",
+      "analysis_summary": "Upon request, the recipient must return or destroy confidential information and certify destruction, except for one archival copy retained for legal purposes."
+    },
+    {
+      "clause_type": "exclusions_from_confidential_information",
+      "playbook_match_id": "EXCL_100",
+      "risk_level": "low",
+      "analysis_summary": "Information is excluded from confidentiality obligations if it is publicly known, previously possessed without restriction, or lawfully obtained from a third party without confidentiality obligations."
+    },
+    {
+      "clause_type": "intellectual_property_protection",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement explicitly prevents the recipient from filing patents or asserting rights based on inventions derived from the confidential information. This IP restriction falls outside standard NDA taxonomy."
+    },
+    {
+      "clause_type": "no_warranty",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "Owners, Bechtel, Westinghouse, WECTEC, and affiliates disclaim warranties regarding the accuracy, sufficiency, or usefulness of the confidential information."
+    },
+    {
+      "clause_type": "limitation_of_liability",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement limits liability for project participants arising from the recipient’s use or misuse of confidential information."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "REM_101",
+      "risk_level": "low",
+      "analysis_summary": "The disclosing parties may seek injunctive relief from a court to prevent violations of the confidentiality obligations."
+    },
+    {
+      "clause_type": "assignment_restriction",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The recipient may not assign the agreement, and it remains binding on successors while benefiting specified project participants."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement is governed by the laws of the State of Georgia."
+    },
+    {
+      "clause_type": "severability",
+      "playbook_match_id": "BOIL_101",
+      "risk_level": "low",
+      "analysis_summary": "If any provision is invalid, the remaining provisions remain enforceable and courts may modify unreasonable terms to make them enforceable."
+    }
+  ]
+}

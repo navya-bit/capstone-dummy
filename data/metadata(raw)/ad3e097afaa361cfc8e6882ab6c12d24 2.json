@@ -1,0 +1,44 @@
+{
+    "basic_info": {
+        "party_a": "ChoiceTel Communications, Inc. (Company)",
+        "party_b": "Wimbish Riteway Realtors (Recipient)",
+        "effective_date": "2001 (Day/Month TBD)",
+        "jurisdiction": "Minnesota, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 2500000,
+        "outcome_summary": "This agreement was executed to facilitate a real estate brokerage arrangement where Wimbish Riteway Realtors assisted ChoiceTel (a public payphone and telecommunications provider) in liquidating or managing physical property assets. At the time, ChoiceTel was navigating the decline of the payphone industry and needed to divest real estate holdings. The NDA protected sensitive site-specific financial data and lease agreements. ChoiceTel was later acquired by a private group in 2003, making this brokerage period a key phase in their corporate restructuring."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "Standard definition of 'Confidential Material' including non-public or proprietary info furnished in any form. It specifically covers info gathered by 'inspection,' which is crucial for a real estate broker visiting physical sites."
+        },
+        {
+            "clause_type": "purpose_restriction",
+            "playbook_match_id": "PURP_100",
+            "risk_level": "medium",
+            "analysis_summary": "Strictly limits use of info to 'performing Recipient's obligations under the Brokerage Agreement.' Section 1 also holds the Recipient liable for 'failing to take' action that might allow third parties to misuse the material."
+        },
+        {
+            "clause_type": "legal_proceedings",
+            "playbook_match_id": "LEGAL_101",
+            "risk_level": "low",
+            "analysis_summary": "Requires prompt notice to the Company if the Recipient is legally compelled to disclose info. Allows the Company to seek a protective order and requires the Recipient to cooperate in maintaining confidentiality."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "medium",
+            "analysis_summary": "Requires the return of all written materials and 'all information derived therefrom' upon termination. Unlike many other agreements, it does not explicitly provide a carve-out for electronic backups or legal archival copies for the Recipient."
+        },
+        {
+            "clause_type": "remedy",
+            "playbook_match_id": "REMEDY_100",
+            "risk_level": "low",
+            "analysis_summary": "Standard acknowledgment that money damages are insufficient and that the Company is entitled to equitable relief (injunctions and specific performance)."
+        }
+    ]
+}

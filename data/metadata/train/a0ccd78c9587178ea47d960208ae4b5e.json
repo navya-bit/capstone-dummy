@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "Richard A. Dinkel",
+        "party_b": "Evolving Systems, Inc.",
+        "effective_date": "2017-10-01",
+        "jurisdiction": "Colorado"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 150000,
+        "outcome_summary": "This NDA supported a high-level consulting engagement where Richard A. Dinkel provided strategic financial advisory services to Evolving Systems, Inc. The relationship concluded upon the fulfillment of the specific consulting milestones outlined in the associated Services Agreement."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "The definition covers performance, sales, and financial data and includes a 'catch-all' for information that reasonably should be construed as confidential. This aligns with CI_DEF_101 by providing broad protection without requiring every oral disclosure to be strictly followed up in writing."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(d) restricts the use of Confidential Information solely to the 'Purpose' (the business relationship/consulting services). This matches USE_100 and prevents the recipient from using the data for competitive or personal gain."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 contains standard exclusions (public domain, prior knowledge, third-party disclosure, and independent development). This matches EXCL_101 as it standardizes what information is 'off-limits' for confidentiality claims."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 9 provides a 3-year protection period following disclosure, which meets the playbook's minimum 3-year requirement. Crucially, it includes a perpetual carve-out for trade secrets, fully aligning with TERM_101."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "While Section 5 states information remains the property of the Discloser, the agreement lacks a specific 'Return or Destroy' clause with a mandatory written certification requirement. This triggers RETURN_RF_01, as there is no formal mechanism to ensure the Recipient purges data upon termination."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement is governed by Colorado law. This triggers GOV_RF_01 because it deviates from the mandatory Delaware or New York forums required by the playbook for standardized legal risk management."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The definition of 'Representatives' includes Affiliates, and the parties are explicitly responsible for any breaches by their Representatives. This matches AFFL_101, allowing for standard corporate group data sharing."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 outlines complex requirements for mandatory disclosures (securities law/subpoenas), including a unique provision that the other party's name shall never be disclosed without consent. This is a non-standard legal procedure requiring manual review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 grants the right to equitable and injunctive relief. As per instructions, this specialized remedy clause is flagged for manual legal specialist verification."
+        },
+        {
+            "clause_type": "Export Control",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 8 requires compliance with U.S. export regulations. This is an administrative compliance clause that does not directly impact confidentiality logic but falls outside the core playbook categories."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Includes standard clauses for No Warranty, Entire Agreement, Severability, and Notices. These are standard execution mechanics and present minimal substantive risk."
+        }
+    ]
+}

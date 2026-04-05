@@ -1,0 +1,62 @@
+{
+    "basic_info": {
+        "party_a": "Pulaski Financial Corp.",
+        "party_b": "Employee",
+        "effective_date": "2007-11-30",
+        "jurisdiction": "Missouri"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 250000,
+        "outcome_summary": "This agreement was executed as a condition for granting stock options to a key executive. Following a subsequent acquisition of Pulaski Financial, the 'Change in Control' provision was triggered, rendering the non-solicitation restrictions unenforceable and allowing the employee to transition to a competitor without litigation."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition includes customer lists, financial, and operational data obtained during employment. This aligns with CI_DEF_100 as a broad definition of proprietary information that should reasonably be understood as confidential."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 6 states the employee will make no disclosure 'at any time thereafter' regarding confidential matters. This constitutes an indefinite term for all information (TERM_RF_01), which may be viewed as over-broad and unenforceable in certain jurisdictions."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Sections 3 and 4 contain detailed non-solicitation covenants regarding customers and employees. These are substantive restrictive covenants outside the scope of a standard NDA and require manual legal review."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "While Section 5 requires the immediate return of records and prohibits retaining copies, it fails to require a written certification of compliance. This matches RETURN_RF_01, making it difficult for the Employer to verify that all electronic copies were actually deleted."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement specifies Missouri law and exclusive jurisdiction in St. Louis County. This triggers GOV_RF_01 as it deviates from the preferred Delaware or New York forums, potentially leading to less predictable enforcement of restrictive covenants."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 8 grants the Employer the right to obtain restraining orders and injunctions. Per playbook instructions, injunctive relief clauses are mapped to UNR_RF_01 for manual review."
+        },
+        {
+            "clause_type": "Change in Control",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 details specific events that would void the non-solicitation provisions. This is a complex corporate trigger outside the standard NDA playbook scope and requires human oversight."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Includes Severability (Section 11), Entire Agreement (Section 14), and Interpretation rules (Section 10). These are standard execution mechanics and present no substantive risk."
+        }
+    ]
+}

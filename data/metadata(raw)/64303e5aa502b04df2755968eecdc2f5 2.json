@@ -1,0 +1,68 @@
+{
+    "basic_info": {
+        "party_a": "Naugatuck Valley Financial Corporation (and subsidiary Naugatuck Valley Savings and Loan)",
+        "party_b": "The Stilwell Group (composed of various Stilwell L.P. entities and Joseph Stilwell)",
+        "effective_date": "2014-01-01",
+        "jurisdiction": "Connecticut"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": "N/A (Board Representation Settlement)",
+        "outcome_summary": "This agreement was executed as part of a settlement between Naugatuck Valley Financial and Joseph Stilwell’s activist hedge fund group. It permitted the Stilwell-nominated Director to share confidential board-level information with the Stilwell Group, effectively allowing the hedge fund to monitor its investment from inside the boardroom. This arrangement paved the way for the eventual acquisition of Naugatuck Valley Financial by Liberty Bank in 2015, a transaction for which the Stilwell Group had long advocated."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "medium",
+            "analysis_summary": "The definition of 'nonpublic information' is relatively simple compared to M&A NDAs, focusing on any information divulged by Company employees/directors to the Stilwell Group. It is specifically designed to meet the confidentiality exception of SEC Regulation FD (Fair Disclosure)."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The Agreement allows information to be shared among the Stilwell Group's employees and agents on a 'need to know' basis. Section 1 explicitly ties use to compliance with the Company's insider trading policies."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement lacks standard carve-outs for information that is already public, independently developed, or received from third parties. This triggers an EXCL_RF_01 risk, as it technically binds the group to confidentiality even if the information becomes public via other means."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "There is no provision for the return or destruction of information. For an activist group receiving ongoing board data, the lack of a purge mechanism (RETURN_RF_01) is a notable structural omission."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 8 states that covenants and agreements 'survive the execution and delivery' of the agreement. Without an expiration date, the confidentiality obligations are effectively perpetual, meeting the 3-year minimum requirement."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 6 designates Connecticut law and venue. This triggers the GOV_RF_01 red flag as it deviates from the preferred DE/NY jurisdictions."
+        },
+        {
+            "clause_type": "Regulation FD Compliance",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 explicitly states the intent to satisfy Rule 100(b)(2)(ii) of Regulation FD. This allows the company to share material info with the activist without being forced to make a simultaneous public disclosure."
+        },
+        {
+            "clause_type": "Insider Trading Acknowledgement",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The Stilwell Group agrees to comply with the Company’s insider trading policies as if they were a director. This is a critical risk-mitigation tool for the Company when dealing with a hedge fund that trades in its stock."
+        },
+        {
+            "clause_type": "Disclosure Warranty",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 3 requires the Director to confirm they have no disclosable 'bad boy' events (Item 401(f)) or related-party transactions (Item 404(a)) under SEC rules."
+        }
+    ]
+}

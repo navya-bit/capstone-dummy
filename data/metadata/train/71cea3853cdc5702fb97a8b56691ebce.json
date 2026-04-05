@@ -1,0 +1,86 @@
+{
+    "basic_info": {
+        "party_a": "Pareteum Corporation",
+        "party_b": "iPass Inc.",
+        "effective_date": "2017-12-18",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 12600000,
+        "outcome_summary": "Following the execution of this NDA, Pareteum Corporation eventually entered into a definitive agreement to acquire iPass Inc. in an all-stock transaction valued at approximately $12.6 million. The deal closed in early 2019, integrating iPass's mobile connectivity services into Pareteum's cloud platform."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Confidential Information is broad, covering oral, written, and electronic formats without requiring specific markings. It includes an extensive list of protected categories such as methodologies, customer lists, and financial data, aligning with the playbook's standard position (CI_DEF_100)."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(c) restricts the use of Confidential Information solely to 'evaluating the prospective business relationship.' This is a standard and safe limitation that prevents the recipient from using the data for competitive or unauthorized purposes."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The exclusions section is missing two standard categories: 'Prior Possession' and 'Independent Development.' This triggers the Missing Standard Exclusions red flag (EXCL_RF_01), as the recipient could be held liable for information they already knew or developed themselves."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 9 states the agreement is valid until terminated by mutual consent and that confidentiality obligations survive indefinitely. This provides maximum protection for the disclosing party, matching the playbook's standard position (TERM_100)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement is governed by New York law and designates exclusive jurisdiction in the courts of Manhattan. This is a standard, highly predictable, and preferred venue for commercial agreements (GOV_100)."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 6 requires the return or destruction of information upon request, including written certification of destruction. It does not grant the recipient any broad retention rights, aligning with the preferred standard (RETURN_100)."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement defines Confidential Information to include disclosures by/to 'agents, principals, employees or representatives' but does not explicitly define 'Affiliates' or establish clear liability for their actions. This lack of precision triggers the Unclear Affiliate Definition/Liability red flag (AFFL_RF_01)."
+        },
+        {
+            "clause_type": "Non-solicitation/Non-circumvention",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 16 contains a one-sided non-solicitation and non-circumvention clause preventing iPass from contacting TEUM's leads. This is a restrictive commercial covenant that falls outside the scope of a standard NDA and requires manual legal review."
+        },
+        {
+            "clause_type": "Indemnification",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5 includes an obligation to 'save, defend, indemnify and hold the non-disclosing Party harmless' from any damages arising from a breach. Indemnification is a high-risk clause not covered by the standard NDA playbook and must be reviewed by an attorney."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5 explicitly grants the right to obtain an immediate injunction. Per the playbook instructions, this type of remedy clause is an Unrecognized Clause (UNR_RF_01) requiring manual legal escalation."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2(b) and 3(b) address disclosures required by legal compulsion. These provisions are not part of the core playbook ontology and are flagged as UNR_RF_01 for manual review."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Contains standard boilerplate including No Licenses/Warranties (Section 4), Securities Trading (Section 7), Waiver (Section 11), Severability (Section 13), and Entire Agreement (Section 14). These are standard operational terms requiring no further substantive review."
+        }
+    ]
+}

@@ -1,0 +1,62 @@
+{
+    "basic_info": {
+        "party_a": "Georgia-Pacific Corporation (GP/Provider)",
+        "party_b": "Koch Industries, Inc. (Koch/Receiving Party)",
+        "effective_date": "2005-10-12",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 21000000000,
+        "outcome_summary": "Following this agreement, Koch Industries acquired Georgia-Pacific in one of the largest private-equity style acquisitions of its time, valued at approximately $21 billion. This deal transformed Koch from a primarily energy-focused conglomerate into a dominant force in the paper, pulp, and building products industries, integrating GP’s consumer brands like Quilted Northern and Dixie."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "The definition of 'Information' is broad and covers both GP's disclosures and Koch's internal preparations (Derived Information). Notably, it explicitly retroactively includes data shared during a previous 2004 transaction involving paper mills, ensuring comprehensive coverage."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Information must be used solely for evaluating the 'Project' (the acquisition). Access is restricted to Representatives with a strict 'need to know,' and third-party reps must sign written joinders."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Includes the standard four exclusions: public domain, third-party disclosure (with a 'reasonable belief' standard), prior possession, and independent development."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Upon request if no deal is made, Koch must either return or destroy the information. The clause is simple but effective, though it lacks modern automated backup carve-outs found in later agreements."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement expires 2 years from the execution date. While standard for large industrial deals, it is shorter than the 3-year preference (TERM_RF_01)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Designates Delaware law and jurisdiction. This is the 'gold standard' for corporate transactions (GOV_100), providing high legal predictability."
+        },
+        {
+            "clause_type": "Equitable Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 9 explicitly grants GP the right to seek injunctions and specific performance, acknowledging that money damages would be inadequate for a breach."
+        },
+        {
+            "clause_type": "Non-Disclosure of Negotiations",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 prohibits Koch from even disclosing that they are talking to GP. This 'deal-silence' is critical in $20B+ transactions to prevent market speculation or 'leaks' that could spike stock prices."
+        }
+    ]
+}

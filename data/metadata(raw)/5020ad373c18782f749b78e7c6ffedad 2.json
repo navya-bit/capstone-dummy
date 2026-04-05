@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "HF Financial Corp.",
+        "party_b": "Jacobs Asset Management, L.L.C.",
+        "effective_date": "2012-07-30",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 15000000,
+        "outcome_summary": "This agreement formalized a high-level strategic dialogue between HF Financial Corp. and its largest shareholder, Jacobs Asset Management (JAM). The information exchange supported JAM's oversight of its significant equity stake and preceded a period of operational restructuring within the bank holding company, ultimately leading to enhanced shareholder value prior to future consolidation activity in the regional banking sector."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Confidential Information is broad and inclusive of all business/financial data whether marked or not. This aligns with CI_DEF_100 as it does not place an undue marking burden on the Disclosing Party."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2.1 limits the use of information 'solely for the purpose of facilitating discussion with the Company.' This matches the USE_100 standard position by restricting use to a specific, non-competitive evaluation purpose."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes standard exclusions for information that is public or received from a non-confidential source. This meets the EXCL_100 requirement for reasonable data boundaries."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2.3 details procedures for compelled legal disclosure, including an exception for regulatory audits in the normal course of business. As per the playbook instructions, this is mapped to UNR_RF_01 for manual review."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2.4 requires the return or destruction of materials upon request, backed by an officer's written certification. This is a direct match for the RETURN_100 standard."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "Section 2.7 limits the confidentiality obligations to one year from the date of the agreement. This triggers the TERM_RF_02 red flag as it is significantly shorter than the preferred 3-year minimum."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 5.7 specifies Delaware law, which is the primary preferred jurisdiction (GOV_100) according to the playbook."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5.4 explicitly entitles the Company to seek specific performance and injunctive relief. Following the task instructions, this is mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Banking/Securities Compliance",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Articles IV and V contain specialized clauses regarding banking law compliance (Bank Holding Company Act, etc.) and specific termination triggers related to shareholder meetings/director nominations. These are outside the standard NDA scope and require manual review."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Standard provisions for No Warranty (2.5), Severability (5.6), Entire Agreement (5.8), and Counterparts (5.9) were identified as standard administrative terms."
+        }
+    ]
+}

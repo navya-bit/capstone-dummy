@@ -1,0 +1,44 @@
+{
+    "basic_info": {
+        "party_a": "Webex Communications, Inc. (Company)",
+        "party_b": "Cisco Systems, Inc. (Cisco)",
+        "effective_date": "2007-03-04",
+        "jurisdiction": "Delaware, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 3200000000,
+        "outcome_summary": "Executed just weeks before the official announcement on March 15, 2007, this NDA paved the way for Cisco's landmark $3.2 billion acquisition of Webex. At the time, Webex was the market leader in web conferencing, and Cisco sought to bolster its 'Collaboration' portfolio to compete with Microsoft and IBM. The deal transformed Cisco from a hardware-centric networking company into a software-as-a-service (SaaS) heavyweight. The 'Significant Event' provision in Section 7 was a crucial 'fender' that allowed Webex to keep the door open for other bidders like Microsoft, though Cisco ultimately secured the deal."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "Defines 'Information' broadly, covering all non-public data furnished in any form. It includes a typical 'Residuals' carve-out (Section 1) allowing employees to use 'unaided memories,' which protects Cisco's large engineering team from future patent/copyright claims."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "STND_100",
+            "risk_level": "high",
+            "analysis_summary": "Contains a 12-month standstill barring Cisco from hostile takeovers or proxy solicitations. However, it features a 'Fall-away' clause (Section 7), where the standstill expires early if Webex signs a deal with a third party for 50% or more of the company."
+        },
+        {
+            "clause_type": "non_solicitation",
+            "playbook_match_id": "NON_SOL_100",
+            "risk_level": "medium",
+            "analysis_summary": "Specifically protects 'Specified Employees' (Vice Presidents and above) for 12 months. This ensures Cisco doesn't use the 'Purpose' as a high-level headhunting mission to poach Webex’s executive leadership."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Mandates the return of all Information upon request. Notably, it allows for the destruction (rather than return) of derivative materials like 'analyses, compilations, and forecasts' created by the Receiving Party."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "low",
+            "analysis_summary": "Standard confidentiality obligations terminate on the second anniversary (2 years) of the agreement, unless a claim is already in progress."
+        }
+    ]
+}

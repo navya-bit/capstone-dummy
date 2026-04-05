@@ -1,0 +1,86 @@
+{
+  "basic_info": {
+    "party_a": "Techwell, Inc.",
+    "party_b": "Intersil Corporation",
+    "effective_date": "2010-01-07",
+    "jurisdiction": "California, United States"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "Techwell, Inc. and Intersil Corporation entered into this confidentiality agreement to facilitate Intersil’s evaluation of a potential business transaction with Techwell. The agreement governs the use, disclosure, and handling of confidential information exchanged during transaction discussions, including restrictions on disclosure, return or destruction of materials, standstill obligations, and employee non-solicitation provisions."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality_definition",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "Confidential Information is defined broadly to include written, oral, visual, and electronic information related to the company, as well as the existence of transaction discussions. The clause captures derivative analyses and communications regarding the transaction, aligning with CI_DEF_100."
+    },
+    {
+      "clause_type": "use_restriction",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "The recipient may use the Confidential Information solely for evaluating the desirability of entering into a transaction with the company and for no other purpose. This strict limitation on use aligns with USE_100."
+    },
+    {
+      "clause_type": "disclosure_to_representatives",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "low",
+      "analysis_summary": "Disclosure is permitted only to a limited group of employees, officers, directors, agents, and outside advisors who need the information for evaluation purposes and who must comply with confidentiality obligations. The recipient remains responsible for breaches by such representatives, aligning with AFFL_101."
+    },
+    {
+      "clause_type": "return_or_destruction",
+      "playbook_match_id": "RETURN_101",
+      "risk_level": "medium",
+      "analysis_summary": "Upon termination of the evaluation process or company request, the recipient must destroy or return confidential information and derivative materials. However, one copy may be retained by the legal department for recordkeeping purposes, aligning with RETURN_101 due to the retention exception."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_100",
+      "risk_level": "medium",
+      "analysis_summary": "Confidential information exclusions include information that becomes publicly available or is obtained from third parties not bound by confidentiality obligations. However, the clause lacks explicit references to independently developed information, aligning with EXCL_100."
+    },
+    {
+      "clause_type": "compelled_disclosure",
+      "playbook_match_id": "COMP_DISC_100",
+      "risk_level": "low",
+      "analysis_summary": "If disclosure is legally required in a proceeding, the recipient must provide prompt notice to the company, cooperate with efforts to obtain a protective order, and disclose only the portion legally required. This structure aligns with COMP_DISC_100."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes several provisions that operate for defined periods, including a three-year standstill and non-solicitation period. While confidentiality duration is not explicitly separated, the agreement implies continuing confidentiality obligations during the transaction evaluation period consistent with TERM_101."
+    },
+    {
+      "clause_type": "standstill",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement contains a three-year standstill provision preventing the recipient from acquiring securities, proposing business combinations, soliciting proxies, or seeking control of the company without approval. Such takeover defense provisions regulate acquisition conduct rather than confidentiality protections and fall outside the NDA playbook taxonomy."
+    },
+    {
+      "clause_type": "non_solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement restricts each party from soliciting or hiring the other party’s employees for three years if those employees became known during transaction discussions. Employment solicitation restrictions fall outside the confidentiality clause taxonomy."
+    },
+    {
+      "clause_type": "remedies",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement provides that the company may seek injunctive relief or specific performance in the event of breach and clarifies that monetary damages may be insufficient. These enforcement provisions fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The agreement specifies that it is governed by the laws of the State of California. Because the playbook prefers jurisdictions such as Delaware or New York, California is considered a non-preferred jurisdiction and triggers GOV_RF_01."
+    },
+    {
+      "clause_type": "boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes general contractual provisions such as waiver, notification of breaches, absence of obligation to complete a transaction, and tax disclosure authorization. These clauses relate to contract administration rather than confidentiality structure."
+    }
+  ]
+}

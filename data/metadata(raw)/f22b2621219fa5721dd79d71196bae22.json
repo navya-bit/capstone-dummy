@@ -1,0 +1,68 @@
+{
+    "basic_info": {
+        "party_a": "InterTrust Technologies Corporation",
+        "party_b": "Koninklijke Philips Electronics N.V.",
+        "effective_date": "2002-07-08",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 453000000,
+        "outcome_summary": "This NDA was a foundational document for the acquisition of InterTrust by a joint venture led by Philips and Sony. In late 2002, shortly after this agreement's initial expiration date, the consortium announced the acquisition of InterTrust for approximately $453 million, primarily to secure InterTrust's extensive patent portfolio in Digital Rights Management (DRM) for use in consumer electronics."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 1 contains a strict marking requirement, stating information is confidential 'only if such information is conspicuously marked'. This is a major red flag (CI_RF_01) as it places an extreme administrative burden on the Discloser and leaves unmarked sensitive data unprotected."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(a) restricts use to the 'Purpose' of evaluating a potential business relationship or strategic transaction. This aligns with the standard restrictive use position (USE_100)."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 includes the standard four exclusions (public domain, prior possession, independent development, and third-party disclosure). It follows the fallback position EXCL_101."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 sets a 3-year survival period for the duty to protect information from the date of disclosure. This is consistent with the playbook's 3-year fallback (TERM_101)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The 3-year survival period applies to all Confidential Information without an exception for trade secrets. This triggers TERM_RF_03, as the Discloser's DRM trade secrets (which are central to InterTrust's value) would lose protection after only 36 months."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_02",
+            "risk_level": "medium",
+            "analysis_summary": "Section 7 requires the return of tangible information but notably omits a requirement for the Recipient to provide a written certification of destruction. This lacks the verification standard required for RETURN_100, mapping to RETURN_RF_02."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 9 designates California law. As this is not DE or NY, it triggers GOV_RF_01, introducing potential uncertainty for a multi-national transaction involving a Netherlands-based entity."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(a) provides a very detailed definition of 'Affiliate' (>50% ownership) and explicitly makes the Recipient responsible for breaches by its parents, subsidiaries, and advisors. This is a high-quality affiliate clause (AFFL_100)."
+        },
+        {
+            "clause_type": "Independent Development",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 5 includes a specific 'Independent Development' acknowledgment, protecting the Recipient's right to continue internal R&D on similar products. This is common in tech deals but requires manual review to ensure it doesn't inadvertently permit misappropriation."
+        }
+    ]
+}

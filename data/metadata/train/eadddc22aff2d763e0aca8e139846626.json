@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "Avista Capital Holdings, LP",
+        "party_b": "Union Drilling, Inc.",
+        "effective_date": "2012-07-13",
+        "jurisdiction": "Texas"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 242000000,
+        "outcome_summary": "Shortly after this NDA was signed, Avista's affiliate, Sidewinder Drilling, launched a successful cash tender offer to acquire Union Drilling. The merger was completed in late 2012, significantly expanding Sidewinder's fleet of land-based drilling rigs across North America."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition in Section 1(b) is broad, encompassing oral, written, and electronic information that is proprietary or not generally available. It correctly includes the existence of the agreement and discussions as CI, aligning with the CI_DEF_100 standard."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 restricts the use of information 'solely' for evaluating and implementing the Transaction and prohibits use in a detrimental manner. This matches the USE_100 standard for pre-deal evaluations."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(b)(i-iv) provides the standard four exclusions (public domain, prior knowledge, third-party disclosure, and independent development). It places the burden on the recipient to demonstrate the exclusion applies, matching EXCL_101."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(e) and Section 2 allow sharing with 'Representatives', which explicitly includes Affiliates and Sidewinder Drilling. Section 2(b) ensures the Receiving Party remains responsible for any breach by these parties, consistent with AFFL_101."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "Section 8 sets the term of the agreement at only one year from the date of the agreement. This is a high-risk violation (TERM_RF_02) as sensitive business information and strategic plans typically require at least three years of protection."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "While Section 5 requires return/destruction and certification, it contains exceptionally broad retention rights in 5(b) and 5(c) for legal compliance and archived backups without a definitive delete-date. This triggers RETURN_RF_03 due to the potential for indefinite persistence of sensitive data."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 14 selects Texas law. As the playbook mandates Delaware or New York for predictability, selecting the counterparty's likely home forum or an alternative US state is flagged as GOV_RF_01."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 9 contains a one-year non-solicitation covenant regarding executive officers and employees. This is outside the scope of the standard NDA playbook and requires manual review."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 handles legal process requirements for disclosure. Per the critical rules, this is an unrecognized clause type for this specific playbook and must be reviewed manually."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 specifies the right to seek specific performance and injunctive relief. This is mapped to UNR_RF_01 for manual validation by a human lawyer."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Includes Section 6 (No Waiver), Section 11 (No Obligation), Section 13 (Assignment), Section 14 (Entire Agreement/Severability), and Section 15 (Counterparts). These are standard execution mechanics."
+        }
+    ]
+}

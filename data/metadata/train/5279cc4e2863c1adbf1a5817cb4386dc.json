@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Adept Technology, Inc.",
+        "party_b": "Omron Electronics LLC",
+        "effective_date": "2014-11-07",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 200000000,
+        "outcome_summary": "Following this mutual agreement, Omron Corporation (the parent company of Omron Electronics LLC) successfully acquired Adept Technology in 2015 for approximately $200 million. The acquisition allowed Omron to integrate Adept's intelligent autonomous robots into its global industrial automation platform."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Confidential Information is broad, covering technical, financial, and business data in both tangible and intangible forms. It includes a 'reasonable person' standard for unmarked information, which aligns with CI_DEF_100 for robust protection."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 limits the use of information strictly to the 'Purpose' (evaluating a prospective business agreement). This matches the standard USE_100 restrictive covenant."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 lists the standard four exclusions: prior knowledge, third-party disclosure, public knowledge, and independent development. This aligns with EXCL_100."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3 includes procedural requirements for disclosure in response to a court order or for a 'bona fide defense.' As these specific mechanics for legal defense are not standard playbook items, they require manual review."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 requires the prompt return or destruction of materials upon written request, including certification of destruction. This is the preferred standard position (RETURN_100)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 7 provides that the confidentiality obligations survive for five years following the termination of the agreement. This meets the preferred 3-to-5-year window specified in TERM_100."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement is governed by California law with venue in Alameda County. As this is not Delaware or New York, it is flagged as an unfavorable jurisdiction (GOV_RF_01) requiring manual legal approval."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 explicitly permits disclosure to personnel of Omron Corporation and Omron Management Center of America, provided the Company ensures their compliance. This is a standard permissible affiliate disclosure (AFFL_100)."
+        },
+        {
+            "clause_type": "Attorney's Fees",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 16 includes a 'prevailing party' clause for attorneys' fees and costs. This is an unrecognized mechanical clause that requires manual legal confirmation."
+        },
+        {
+            "clause_type": "Derivative Works Restriction",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5 explicitly prohibits the Recipient from creating derivative works or improvements based on the Confidential Information. This is a strong IP protection clause not covered by the standard NDA playbook and requires manual review."
+        }
+    ]
+}

@@ -1,0 +1,77 @@
+{
+    "basic_info": {
+        "party_a": "Epiq Systems, Inc.",
+        "party_b": "St. Denis J. Villere & Company, L.L.C.",
+        "additional_parties": [
+            "Villere Designee"
+        ],
+        "effective_date": "2016-01-01",
+        "jurisdiction": "Missouri"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 450000000,
+        "outcome_summary": "This NDA was executed as part of a settlement agreement to avoid a proxy contest, allowing the activist investor's designee to join the Board. Following the sharing of strategic information, the company eventually explored a sale process and was acquired by a private equity firm for approximately $1 billion."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement defines Confidential Information broadly to include strategic, financial, and Board-level deliberations in any format. This aligns with CI_DEF_100 as it ensures protection for sensitive boardroom discussions without a strict marking requirement."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 limits the use of information to the extent permitted by the Director Appointment Agreement. This matches USE_101 as the purpose is tied to the specific ongoing relationship and obligations of the Board designee and the investor."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 provides standard exclusions for public information, prior possession, and third-party disclosure. It maps to EXCL_101 as it includes a proviso regarding the recipient's belief and inquiry into the source's confidentiality obligations."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 allows sharing with Representatives who need to know for advising purposes, with the recipient remaining responsible for any violations. This matches AFFL_101's framework for sharing with need-to-know parties under joint liability."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3 details complex procedures for legal requirements to disclose, including specific rules for SEC Schedule 13D filings. This is a specialized securities-related clause outside the standard NDA playbook and requires manual review."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Section 5 allows the recipient to retain copies of Confidential Information to comply with law, regulation, or 'bona fide document retention policies.' This constitutes Broad Retention Rights (RETURN_RF_03), allowing sensitive data to persist indefinitely."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 17 provides a term ending two years after the designee leaves the Board or the last receipt of info, with a perpetual carve-out for trade secrets under 18 U.S.C. § 1839. This aligns with the protective intent of TERM_100."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 10 designates Missouri law and Jackson County courts. Since this is a US jurisdiction other than Delaware or New York, it is flagged as an Unfavorable Jurisdiction (GOV_RF_01) per the playbook."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 9 provides for injunctive relief and specific performance in the event of a breach. This is an enforcement mechanic outside the standard definitions and is mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes standard boilerplate sections such as Entire Understanding (Section 11), Severability (Section 13), Counterparts (Section 14), and Assignment (Section 15). These are standard execution mechanics."
+        }
+    ]
+}

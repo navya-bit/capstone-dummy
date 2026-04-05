@@ -1,0 +1,50 @@
+{
+    "basic_info": {
+        "party_a": "Richard A. Dinkel (Consultant)",
+        "party_b": "Evolving Systems, Inc. (Company)",
+        "effective_date": "2017-10-01",
+        "jurisdiction": "Colorado, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": "Undisclosed (Consulting Services)",
+        "outcome_summary": "This NDA was executed as part of a Consulting Services Agreement where Richard A. Dinkel (former CFO of a multi-billion dollar tech firm) provided strategic financial and operational advice to Evolving Systems, Inc. Evolving Systems is a real-time digital engagement company specializing in telecommunications. The agreement ensured that sensitive performance data and marketing concepts shared during this executive-level consultancy remained protected during a period of corporate transition."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 defines Confidential Information broadly, covering performance, sales, and technical data. Notably, it includes information that 'could be reasonably construed to be confidential,' providing a safety net for the Disclosing Party even if specific markings are omitted."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(d) limits use strictly to the 'Purpose' (the business relationship/consulting). It explicitly forbids modifying, creating derivative works, or reverse engineering any software programs shared during the engagement."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Standard exclusions apply: prior knowledge, public availability, independent development, and receipt from a third party without breach of duty."
+        },
+        {
+            "clause_type": "Mandatory Disclosure",
+            "playbook_match_id": "DISC_REQ_100",
+            "risk_level": "medium",
+            "analysis_summary": "Section 4 handles legal compulsion (subpoenas, etc.) but adds a specific 'securities law' trigger. This is critical for publicly traded companies where financial consultants might be privy to material non-public information (MNPI)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "low",
+            "analysis_summary": "The obligation lasts for 3 years post-disclosure. However, there is a 'perpetual' carve-out for Trade Secrets (Section 9), which is the gold standard for protecting core corporate assets indefinitely."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Governed by Colorado law, with venue in Douglas County. This reflects Evolving Systems' corporate presence in the region."
+        }
+    ]
+}

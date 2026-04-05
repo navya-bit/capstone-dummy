@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Rovi Corporation",
+        "party_b": "Sonic Solutions",
+        "effective_date": "2010-11-02",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 720000000,
+        "outcome_summary": "Rovi Corporation acquired Sonic Solutions for approximately $720 million in early 2011, shortly after this NDA was signed. The merger combined Rovi’s digital entertainment guides with Sonic’s DivX and Roxio technologies to create a comprehensive digital media distribution platform."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 defines Confidential Information broadly. While it mentions markings, it includes a 'reasonable person' standard, protecting information that 'should be reasonably construed' as confidential. This is a balanced approach common in tech deals."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 limits the use of information specifically to evaluating and negotiating a possible Transaction. This prevents the recipient from using shared tech or business plans for competitive development."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Standard exclusions for public knowledge, prior possession, third-party sources, and independent development are present. There is no residuals clause, which protects the Discloser's intellectual property from unauthorized 'mental' retention."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 5 requires the prompt return or destruction of materials upon request or termination. Destruction must be confirmed via a certificate. This is a standard and effective data-exit provision."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement term is one year, but Section 5 stipulates that confidentiality obligations for information disclosed during that year survive for three years. This is a standard and appropriate duration for digital media technology."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 and 3 make the Recipient liable for any breach by its Representatives (including affiliates and advisors). This ensures the Discloser has a single point of accountability for data leaks."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Governed by California law. Given both parties were California-based entities (Santa Clara and Novato), this is a standard and predictable choice."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3 requires the Recipient to provide 'immediate' notice of legal requests for data. This is an Unrecognized Clause that requires manual review to ensure it meets the Discloser's needs for seeking protective orders."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 6 explicitly allows for equitable relief, including injunctions. This is an Unrecognized Clause per the playbook and must be reviewed for specific local enforceability."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Sections 4 (No Representations), 7(a) (Privilege/Common Interest), and 7(b) (Attorneys' Fees) are standard procedural terms. The inclusion of a Common Interest privilege clause is a high-quality addition for M&A integration planning."
+        }
+    ]
+}

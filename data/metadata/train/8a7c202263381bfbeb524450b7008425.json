@@ -1,0 +1,105 @@
+{
+  "basic_info": {
+    "party_a": "SMC Corporation",
+    "party_b": "Monaco Coach Corp.",
+    "additional_parties": ["McDonald Investments Inc."],
+    "effective_date": "2001-03-21",
+    "jurisdiction": "Oregon"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 120000000,
+    "outcome_summary": "Following the execution of this Confidentiality Agreement, Monaco Coach Corp. conducted extensive due diligence on SMC Corporation. This confidential evaluation phase successfully paved the way for Monaco Coach Corp. to acquire SMC Corporation later in 2001, expanding its recreational vehicle manufacturing operations. The strict standstill and confidentiality provisions ensured SMC's proprietary manufacturing and financial data remained secure during the highly sensitive acquisition process."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement defines Confidential Information broadly to include all oral or written information furnished to the recipient, as well as derived notes and analyses, entirely avoiding any strict marking or summarization requirements. This matches the CI_DEF_100 standard position, ensuring comprehensive protection of all shared proprietary data without imposing heavy administrative burdens."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "The contract details the standard exclusions from confidentiality, including public information and information already available on a non-confidential basis. While it does not explicitly mention independent development, it properly avoids dangerous loopholes like residuals. This maps to the EXCL_101 fallback position, keeping reasonable boundaries around the protected scope."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "The permitted use provision restricts the recipient to using the Confidential Information only for the purpose of evaluating the proposed transaction and explicitly prohibits any other use. This perfectly aligns with the USE_100 standard playbook position, ensuring the receiving party cannot leverage the shared intelligence for competitive advantages."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "low",
+      "analysis_summary": "The clause permits the sharing of Confidential Information with directors, officers, employees, and advisors who require the material for evaluating the transaction. It requires them to be informed of the confidential nature and explicitly holds the receiving party jointly and severally liable for any breaches by these individuals. This maps to the AFFL_101 fallback position, effectively mitigating the risk of uncontrolled downstream data exposure."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement contains a provision detailing procedures for responding to subpoenas and civil investigative demands, including prompt notice requirements to allow for protective orders. Following the strict critical rules of the playbook, Compelled Disclosure clauses must unconditionally map to the UNR_RF_01 (Unrecognized Clause) red flag. This section requires manual review by a human attorney to ensure it aligns with overarching corporate litigation strategies."
+    },
+    {
+      "clause_type": "Non-Solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The contract prohibits the recipient from soliciting or hiring any employee of the Company for a two-year period, unless the employee was involuntarily terminated. Since non-solicitation covenants are not covered by the predefined playbook categories, this triggers the UNR_RF_01 (Unrecognized Clause) red flag. This requires manual legal escalation to assess the implications for human resources and hiring practices."
+    },
+    {
+      "clause_type": "Standstill",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement contains an extensive standstill provision restricting the recipient from acquiring securities or assets, launching tender offers, or participating in proxy solicitations for a two-year period. Because standstill obligations fall outside the scope of the standard NDA playbook, this triggers the UNR_RF_01 (Unrecognized Clause) red flag. Such provisions severely restrict corporate development activities and mandate careful review by legal counsel."
+    },
+    {
+      "clause_type": "Compliance with Securities Laws",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement incorporates an explicit acknowledgment regarding prohibitions under federal securities laws on trading securities while in possession of material, non-public information. Because this substantive securities law concept is not mapped within the predefined playbook categories, it triggers the UNR_RF_01 (Unrecognized Clause) red flag. The clause requires manual legal review to verify compliance with internal insider trading policies."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_100",
+      "risk_level": "low",
+      "analysis_summary": "The return and destruction provision mandates that upon request or determining not to proceed, furnished materials must be returned and derived documents must be destroyed, with such destruction confirmed in writing. This satisfies the RETURN_100 standard position by ensuring a clean, verifiable data termination process while not granting the recipient sole discretion over the disposition method."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The contract includes a provision explicitly acknowledging irreparable harm and granting the right to seek equitable relief by way of injunction, while waiving the obligation to post a bond. Following the critical formatting rules, Injunctive Relief clauses are unconditionally mapped to the UNR_RF_01 (Unrecognized Clause) red flag. This requires manual escalation to guarantee the equitable remedies align with corporate strategy."
+    },
+    {
+      "clause_type": "Disclaimer",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The contract features a comprehensive disclaimer explicitly stating that the disclosing party makes no representations or warranties regarding the accuracy or completeness of the Confidential Information and accepts no liability for its use. Warranty disclaimers are outside the mapped playbook scope, triggering the UNR_RF_01 (Unrecognized Clause) red flag. Manual escalation is necessary to evaluate the allocation of risk during the due diligence phase."
+    },
+    {
+      "clause_type": "Indemnification",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement includes an indemnification clause where the receiving party agrees to indemnify and hold harmless the Company from any damage, loss, cost, or liability arising out of a breach by the recipient's representatives. Indemnification provisions are outside the scope of the current NDA playbook, triggering the UNR_RF_01 (Unrecognized Clause) red flag. This shifts substantial liability risk and requires manual legal review."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_03",
+      "risk_level": "critical",
+      "analysis_summary": "The agreement stipulates that all rights and obligations expire on the third anniversary of the date of the agreement, completely failing to provide any perpetual carve-out for trade secrets. This omission triggers the critical TERM_RF_03 (No Trade Secret Carve-Out) red flag. As a result, the disclosing party's most highly sensitive trade secrets would be stripped of contractual protection after merely 36 months, representing a severe business risk."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The contract designates the laws of the State of Oregon as the governing law and stipulates personal jurisdiction and venue in Oregon courts. According to the disambiguation rules, selecting a US state jurisdiction other than Delaware or New York triggers the GOV_RF_01 (Unfavorable Jurisdiction) red flag. Utilizing an unapproved local jurisdiction erodes legal predictability and introduces potential complications in enforcing the agreement."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The contract contains standard execution mechanics grouped in the final paragraphs, including Entire Agreement, Waivers, and Amendments. These represent routine administrative provisions requiring no substantive review. They carry no material legal risk and have been consolidated into a single boilerplate entry as mandated by the playbook grouping instructions."
+    }
+  ]
+}

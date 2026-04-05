@@ -1,0 +1,44 @@
+{
+    "basic_info": {
+        "party_a": "Acumed, Inc. (Disclosing Party)",
+        "party_b": "O.J.I. Surgical, Inc. (Receiving Party)",
+        "effective_date": "1996-06-01 (Signed April 1997)",
+        "jurisdiction": "Oregon, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1200000,
+        "outcome_summary": "This agreement set the stage for a distribution or specialized manufacturing partnership in the orthopedic surgical market. Acumed, a major player in bone fixation and medical implants, used this simple but rigid NDA to share proprietary 'Products and Pricing' with O.J.I. Surgical. The 'Indefinite' duration (Section 5) reflects the long lifecycle of medical device patents and the extreme sensitivity of surgical pricing tiers in hospital procurement contracts. This relationship likely predated Acumed's massive expansion into international markets in the early 2000s."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "medium",
+            "analysis_summary": "Strictly focused on 'Acumed Products and Pricing.' While narrower than typical tech NDAs, the inclusion of 'pricing' is a high-stakes trade secret in the medical device industry, where price transparency is aggressively fought by manufacturers."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "extreme",
+            "analysis_summary": "Section 5 states the agreement continues 'indefinitely.' Unlike modern NDAs that expire after 2–5 years, this creates a permanent legal shadow over the Receiving Party. The only exit is proving the information has entered the 'public domain.'"
+        },
+        {
+            "clause_type": "indemnification",
+            "playbook_match_id": "INDEM_100",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 includes an express indemnity. The Receiving Party agrees to cover 'any and all losses, damages, claims or expenses' resulting from a breach. This shifts the financial risk of a leak (even an accidental one) entirely onto O.J.I. Surgical."
+        },
+        {
+            "clause_type": "attorney_fees",
+            "playbook_match_id": "FEE_SHIFT_101",
+            "risk_level": "medium",
+            "analysis_summary": "Section 10 is a 'Prevailing Party' clause. If Acumed sues O.J.I. (or vice versa) and wins, the loser pays the winner’s legal bills. This acts as a deterrent against frivolous litigation but makes a lost case much more expensive."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 7 requires the 'immediate' return of materials upon written request. It does not mention 'destruction' or provide any modern electronic data carve-outs, reflecting its mid-90s origin."
+        }
+    ]
+}

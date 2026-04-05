@@ -1,0 +1,86 @@
+{
+    "basic_info": {
+        "party_a": "Auspex Pharmaceuticals",
+        "party_b": "Teva Pharmaceutical Industries, Ltd.",
+        "effective_date": "2015-03-01",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 3500000000,
+        "outcome_summary": "Shortly after the execution of this agreement, Teva acquired Auspex Pharmaceuticals for approximately $3.5 billion. The deal centered on Auspex's innovative portfolio for treating movement disorders, specifically Huntington's disease."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 12 defines 'Confidential Information' broadly to include all technology, know-how, and business plans without requiring a specific 'confidential' mark. This aligns with standard high-protection standards for disclosing parties."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(a) restricts the use of information solely to evaluating and negotiating a possible transaction. This purpose-specific limitation correctly prevents the recipient from utilizing the data for independent R&D or competitive gain."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "The exclusions in Section 12 (public info, prior possession, etc.) are standard. Critically, there is no 'Residuals' clause, meaning Teva's employees cannot claim a right to use information 'retained in memory' for other purposes."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 5 requires the recipient to deliver or destroy information upon request and provide a certificate of destruction. It allows retention of one copy for archival purposes, which is a standard and acceptable carve-out."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 14(h) provides a three-year term for general confidentiality but explicitly states that protection for trade secrets must be maintained until they fall into the public domain. This 'perpetual' trade secret protection is a favorable term for the disclosing party."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(b) and 14(a) permit disclosure to Representatives but hold the Recipient fully liable for any breaches by said Representatives. This provides clear recourse for the disclosing party."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement is governed by Delaware law with exclusive jurisdiction in Delaware state/federal courts. This is the gold standard for predictability in corporate law."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement lacks a standard non-solicitation of employees clause, although Section 14(a) mentions obligations relating to employees. The absence of a clear 'no-hire' or 'no-solicit' restriction is an Unrecognized Clause state requiring manual review."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 6 contains an extensive standstill provision (12 months) preventing hostile takeover actions. Per playbook rules, standstill clauses are Unrecognized and require specific legal subject-matter expertise."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4(c) dictates how the Recipient must handle legal subpoenas. This is an Unrecognized Clause requiring manual review to ensure notice periods and cooperation obligations are sufficient."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 9 explicitly permits seeking equitable relief and specific performance. This is an Unrecognized Clause that must be checked for enforceability in the relevant jurisdiction."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Contains standard mechanical provisions: Section 7 (No Obligation), Section 8 (No Waiver), Section 14(d) (Severability), and Section 14(g) (Entire Agreement). These are standard and require no specific risk mitigation."
+        }
+    ]
+}

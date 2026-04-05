@@ -1,0 +1,116 @@
+{
+  "basic_info": {
+    "party_a": "Motive, Inc.",
+    "party_b": "Alcatel-Lucent",
+    "effective_date": "2007-03-28",
+    "jurisdiction": "New York"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 67000000,
+    "outcome_summary": "Following the execution of this Nondisclosure Agreement, Alcatel-Lucent conducted extensive technical and financial due diligence on Motive's broadband management software. This evaluation led to Alcatel-Lucent successfully acquiring Motive, Inc. via a tender offer in 2008. The robust confidentiality parameters and standstill provisions ensured Motive's proprietary software code and algorithms remained secure throughout the evaluation."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement provides a broad definition of Confidential Information that encompasses all non-public information, whether written, oral, or gathered by inspection, explicitly without requiring it to be specifically identified as confidential. This directly aligns with the CI_DEF_100 standard position and protects all shared data regardless of its form, minimizing administrative burdens."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "Although the contract includes the standard exclusions in Section 1.1, Section 1.4 defines 'Residuals' and Section 5 explicitly permits a person to use or disclose such Residuals retained in their unaided memory. This triggers the critical EXCL_RF_01 (Residuals Clause) red flag, as it creates a massive loophole allowing the recipient's employees to freely reuse proprietary technological data and ideas."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "The permitted use provision restricts the receiving party from using the Confidential Information for any purpose other than the evaluation of the Possible Transaction. This perfectly matches the USE_100 standard playbook position, ensuring the counterparty cannot leverage the shared intelligence for competitive advantages or internal use."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "low",
+      "analysis_summary": "The contract permits the sharing of Confidential Information with Representatives (which includes affiliates) on a need-to-know basis, and explicitly holds the Receiving Party responsible for any violations caused by them. This maps to the AFFL_101 fallback position, mitigating the risk of uncontrolled data spread by establishing joint liability."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_101",
+      "risk_level": "low",
+      "analysis_summary": "The return and destruction provision mandates that the receiving party return received materials, destroy all copies (with a written confirmation of destruction), and permits the retention of one copy by outside counsel for verification purposes. This aligns with the RETURN_101 fallback position, ensuring a verifiable termination of data access while allowing for standard legal record-keeping."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_03",
+      "risk_level": "critical",
+      "analysis_summary": "The agreement stipulates that all obligations shall terminate strictly two years from the date of the agreement, entirely failing to provide any perpetual carve-out for trade secrets. This omission triggers the critical TERM_RF_03 (No Trade Secret Carve-Out) red flag. Consequently, the disclosing party's most highly sensitive trade secrets would be stripped of contractual protection after merely 24 months."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_02",
+      "risk_level": "high",
+      "analysis_summary": "The governing law clause designates the laws of the State of New York, but it explicitly states that New York state and federal courts shall have 'non-exclusive jurisdiction' over disputes. Based on the disambiguation rules, this triggers the GOV_RF_02 (Non-Exclusive Jurisdiction) red flag. Permitting non-exclusive jurisdiction invites forum shopping and substantially elevates the risk of facing litigation in unpredictable courts."
+    },
+    {
+      "clause_type": "Standstill",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement contains a standstill provision restricting the receiving party from proposing transactions or acquiring control or securities of the disclosing party for a period of two years. Because standstill obligations fall outside the scope of the standard NDA playbook, this triggers the UNR_RF_01 (Unrecognized Clause) red flag, mandating careful review by legal counsel."
+    },
+    {
+      "clause_type": "Non-Solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The contract prohibits the receiving party from soliciting or employing employees, and from soliciting or diverting customers of the disclosing party. Since non-solicitation covenants are not covered by the predefined playbook categories, this triggers the UNR_RF_01 (Unrecognized Clause) red flag. This requires manual legal escalation to assess the implications for corporate operations."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement contains a provision detailing procedures for situations where the receiving party is legally compelled to disclose confidential information, requiring written notice to seek a protective order. Following the strict critical rules of the playbook, Compelled Disclosure clauses must unconditionally map to the UNR_RF_01 (Unrecognized Clause) red flag. This section requires manual review by a human attorney."
+    },
+    {
+      "clause_type": "Compliance with Securities Laws",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement incorporates an explicit acknowledgment regarding prohibitions under United States securities laws on purchasing or selling securities while in possession of material non-public information. Because this substantive securities law concept is not mapped within the predefined playbook categories, it triggers the UNR_RF_01 (Unrecognized Clause) red flag."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The contract includes a provision explicitly acknowledging that money damages would be insufficient and granting the right to seek equitable relief, including injunctions, while waiving bond requirements. Following the critical formatting rules, Injunctive Relief clauses are unconditionally mapped to the UNR_RF_01 (Unrecognized Clause) red flag. This requires manual escalation to guarantee the equitable remedies align with corporate strategy."
+    },
+    {
+      "clause_type": "Attorney Fees",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement contains a fee-shifting provision entitling a party to recover reasonable legal fees and expenses in the event a court determines the agreement has been breached. Since fee-shifting mechanisms are not covered by the current NDA playbook parameters, this triggers the UNR_RF_01 (Unrecognized Clause) red flag. This procedural clause requires manual legal review."
+    },
+    {
+      "clause_type": "Disclaimer and No License",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement explicitly states that no intellectual property licenses are granted and features a comprehensive disclaimer regarding the accuracy or completeness of the Confidential Information. Because IP license reservations and warranty disclaimers fall outside the mapped playbook scope, this triggers the UNR_RF_01 (Unrecognized Clause) red flag requiring manual escalation."
+    },
+    {
+      "clause_type": "Independent Development",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 5 explicitly guarantees the receiving party's right to independently develop competing technology or products. Because broad independent development rights acting as business disclaimers fall outside the standard defined playbook categories, this triggers the UNR_RF_01 (Unrecognized Clause) red flag and requires review."
+    },
+    {
+      "clause_type": "No Obligation to Proceed",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement explicitly states that neither party is under any legal obligation to proceed with a Possible Transaction until a definitive agreement is executed. This procedural stipulation falls outside the recognized standard clauses of the current NDA playbook, triggering the UNR_RF_01 (Unrecognized Clause) red flag requiring manual escalation."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The contract contains standard execution mechanics grouped across multiple sections, including Notices, Severability, Entire Agreement, Waiver, Binding Effect, and Counterparts. These represent routine administrative provisions requiring no substantive review. They carry no material legal risk and have been consolidated into a single boilerplate entry as mandated by the playbook grouping instructions."
+    }
+  ]
+}

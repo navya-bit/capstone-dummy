@@ -1,0 +1,74 @@
+{
+  "basic_info": {
+    "party_a": "NIKE, Inc.",
+    "party_b": "Thomas E. Clarke",
+    "effective_date": "1994-08-31",
+    "jurisdiction": "Oregon, United States"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "NIKE, Inc. and employee Thomas E. Clarke entered into this Covenant Not to Compete and Non-Disclosure Agreement in connection with Clarke’s promotion to President and nomination to NIKE’s Board of Directors. The agreement protects NIKE’s proprietary business information and restricts post-employment competitive activity to safeguard sensitive business, product design, manufacturing, and marketing information acquired during employment."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality_definition",
+      "playbook_match_id": "CI_DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential information includes product designs, design concepts, manufacturing methods, pricing information, vendor and customer lists, marketing plans, and other proprietary business information used in NIKE’s global operations. This broad definition aligns with CI_DEF_101."
+    },
+    {
+      "clause_type": "confidentiality_obligation",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "The employee must keep all confidential information strictly confidential and may not disclose or use it outside the scope of employment without written consent. This limitation on disclosure and use aligns with USE_100."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_100",
+      "risk_level": "low",
+      "analysis_summary": "Confidentiality obligations continue during employment and forever thereafter, creating an indefinite confidentiality period typical for trade secrets and proprietary information. This aligns with TERM_100."
+    },
+    {
+      "clause_type": "return_of_materials",
+      "playbook_match_id": "RETURN_100",
+      "risk_level": "low",
+      "analysis_summary": "Upon termination or written request, the employee must return all documents and materials containing confidential information to NIKE. This return-of-materials requirement aligns with RETURN_100."
+    },
+    {
+      "clause_type": "reporting_unauthorized_use",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The employee must notify NIKE of any unauthorized possession or use of confidential information and cooperate with investigations or litigation to protect the information. These reporting and cooperation obligations fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "non_compete",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement restricts the employee from participating in businesses competing with NIKE in the athletic footwear or apparel industries during employment and for one year after termination. Non-competition clauses fall outside the NDA confidentiality clause taxonomy."
+    },
+    {
+      "clause_type": "compensation_for_non_compete",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement provides post-termination compensation to the employee during the non-competition period, depending on whether termination is voluntary or involuntary. Compensation mechanisms related to non-compete enforcement fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement allows NIKE to seek injunctive relief and other equitable remedies if the employee breaches the confidentiality or non-competition provisions. Enforcement provisions fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The agreement specifies that it is governed by the laws of the State of Oregon with venue in Washington County, Oregon. Oregon is not typically a preferred governing jurisdiction in many NDA playbooks, triggering GOV_RF_01."
+    },
+    {
+      "clause_type": "boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes administrative provisions covering amendment requirements, severability, extension of enforcement periods, and waiver rules. These clauses regulate contract mechanics rather than confidentiality obligations."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "basic_info": {
+    "party_a": "P.F. Chang's China Bistro, Inc.",
+    "party_b": "Centerbridge Advisors II, LLC",
+    "effective_date": "2012-03-02",
+    "jurisdiction": "Delaware"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 1100000000,
+    "outcome_summary": "Following the execution of this NDA and Standstill Agreement, Centerbridge Advisors successfully conducted extensive due diligence on P.F. Chang's China Bistro. This confidential evaluation phase directly facilitated Centerbridge's successful take-private acquisition of the restaurant chain in 2012. The stringent standstill and confidentiality parameters ensured that P.F. Chang's proprietary operational data and market positioning were safeguarded during the high-stakes negotiation process."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement defines Evaluation Material broadly to encompass all oral, written, or electronic information, as well as analyses and derived documents prepared by the recipient. It completely avoids any strict marking requirement. This aligns perfectly with the CI_DEF_100 standard position, ensuring that all shared proprietary data remains protected regardless of its format or labeling."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "The permitted use provision restricts the recipient to utilizing the Evaluation Material solely for the purpose of evaluating a Possible Transaction. This exactly matches the USE_100 standard position. By strictly defining the authorized scope, the clause prevents the counterparty from leveraging the shared intelligence for competitive advantages."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "low",
+      "analysis_summary": "The contract permits the sharing of information with Representatives on a strict need-to-know basis, provided they are bound by the terms of the agreement, and holds the receiving party responsible for any breaches by those Representatives. This maps to the AFFL_101 fallback position. Holding the primary recipient jointly liable for its affiliates effectively mitigates the risk of uncontrolled downstream data exposure."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "The contract outlines standard exclusions from confidentiality, such as information already in the public domain or rightfully received from third parties, without explicitly demanding written proof of these exceptions. This maps to the EXCL_101 fallback position. It maintains a low risk profile by keeping reasonable boundaries around the confidential scope while successfully avoiding dangerous loopholes like residuals."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement contains a comprehensive legally required disclosure section, dictating procedures for subpoenas and protective orders. In strict accordance with the playbook instructions, Compelled Disclosure clauses must map to the UNR_RF_01 (Unrecognized Clause) red flag. This requires manual review by a human attorney to ensure it aligns with corporate litigation strategies."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_RF_03",
+      "risk_level": "critical",
+      "analysis_summary": "While the clause requires a certificate of destruction, it explicitly permits the recipient's legal department to maintain a copy of the Evaluation Material indefinitely for 'corporate record keeping purposes'. According to the disambiguation rules, granting the right to retain materials for records triggers the RETURN_RF_03 (Broad Retention Rights) red flag. This allows highly sensitive data to persist on recipient systems indefinitely, severely compromising data lifecycle control."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_03",
+      "risk_level": "critical",
+      "analysis_summary": "The confidentiality obligations are explicitly set to terminate two years after the date of the agreement without any perpetual carve-out for trade secrets. This triggers the critical TERM_RF_03 (No Trade Secret Carve-Out) red flag. As a result, the disclosing party's most highly sensitive trade secrets would be completely stripped of contractual protection after 24 months, representing a severe and unacceptable business risk."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_02",
+      "risk_level": "high",
+      "analysis_summary": "The governing law clause designates the laws of the State of Delaware, but it entirely fails to establish exclusive jurisdiction or specify an exclusive forum for disputes. Based on the explicit disambiguation rules, this triggers the GOV_RF_02 (Non-Exclusive Jurisdiction) red flag. Permitting non-exclusive jurisdiction invites forum shopping and substantially elevates the risk of facing litigation in unpredictable courts."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The contract explicitly acknowledges that money damages would be insufficient and grants the right to seek equitable relief, including specific performance and injunctions. Following the critical formatting rules, Injunctive Relief clauses are unconditionally mapped to the UNR_RF_01 (Unrecognized Clause) red flag. This requires manual escalation to guarantee that these equitable remedies align with overarching corporate enforcement strategies."
+    },
+    {
+      "clause_type": "Standstill",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement contains an extensive standstill provision restricting the recipient from acquiring securities, proposing mergers, or participating in proxy solicitations for a period of one year. Because standstill obligations are outside the scope of the standard NDA playbook, this triggers the UNR_RF_01 (Unrecognized Clause) red flag. Such provisions severely restrict corporate development and mandate careful review by legal counsel."
+    },
+    {
+      "clause_type": "Non-Solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The contract prohibits the recipient from directly or indirectly soliciting or hiring officers or employees of the provider for a period of one year. Since non-solicitation covenants are not covered by the predefined playbook categories, this triggers the UNR_RF_01 (Unrecognized Clause) red flag. This requires manual legal escalation to assess the implications for the company's human resources and hiring practices."
+    },
+    {
+      "clause_type": "Compliance with Securities Laws",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement features a specific acknowledgment regarding prohibitions under United States securities laws concerning the use of material non-public information. Because substantive securities law acknowledgments are not mapped within the predefined playbook categories, it triggers the UNR_RF_01 (Unrecognized Clause) red flag. The clause requires manual legal review to verify compliance with internal insider trading policies."
+    },
+    {
+      "clause_type": "Conflict Waiver",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement includes a specific waiver regarding the provider's legal representation by DLA Piper LLP, waiving conflicts of interest for unrelated matters or litigation. Because conflict waivers are outside the predefined playbook parameters, this triggers the UNR_RF_01 (Unrecognized Clause) red flag. This requires specialized legal review to ensure the recipient's rights are not unduly compromised in future disputes."
+    },
+    {
+      "clause_type": "Click Through Agreements",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The contract dictates that its terms supersede any purported confidentiality requirements imposed by electronic datarooms or 'click-through' agreements. This operational mechanism falls outside the recognized standard clauses of the current NDA playbook, triggering the UNR_RF_01 (Unrecognized Clause) red flag. Manual escalation is required to ensure it aligns with the company's data room administration protocols."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The contract contains standard execution mechanics grouped across multiple sections, including Modifications and Waiver, Severability, Construction, Entire Agreement, and Counterparts. These represent standard administrative provisions that do not require substantive review. They carry no material legal risk and have been consolidated into a single boilerplate entry as mandated by the playbook grouping rules."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "basic_info": {
+    "party_a": "CV Therapeutics, Inc.",
+    "party_b": "Gilead Sciences, Inc.",
+    "effective_date": "2008-03-05",
+    "jurisdiction": "California"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 1400000000,
+    "outcome_summary": "Following the execution of this evaluation NDA and the enforcement of the 36-month standstill period, Gilead Sciences completed extensive diligence on CV Therapeutics' proprietary compound ranolazine. In 2009, Gilead launched a successful acquisition of CV Therapeutics for approximately $1.4 billion, significantly expanding its cardiovascular drug portfolio."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 1 provides a broad definition of Proprietary Information that includes oral, written, graphic, or electronic forms without requiring strict marking. This perfectly aligns with the CI_DEF_100 standard position. It protects all sensitive business information shared during discussions without creating administrative burdens for employees."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "Section 2 outlines the standard four exclusions to confidentiality and requires the receiving party to demonstrate them by competent evidence. This fulfills the playbook's EXCL_101 fallback standard. It safely omits any dangerous residuals language and ensures independent development must be demonstrated to have occurred without reference to the disclosed information."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 3 restricts the use of Proprietary Information strictly to the purposes of the parties' discussions regarding a potential corporate partnering relationship. This satisfies the USE_100 standard position for pre-deal evaluations. It effectively prevents Gilead from using CV Therapeutics' compound data for competitive advantages or unrelated commercial development."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_03",
+      "risk_level": "critical",
+      "analysis_summary": "Section 3 limits the confidentiality and non-use obligations to a strict five years from the Effective Date, lacking any perpetual protection for trade secrets. This triggers the critical No Trade Secret Carve-Out (TERM_RF_03) red flag. Imposing a hard expiration on all data could result in the permanent forfeiture of statutory trade secret rights for proprietary compounds after five years."
+    },
+    {
+      "clause_type": "No Grant of Rights",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 3 explicitly states that no rights or licenses to intellectual property, trademarks, or patents are implied or granted by the agreement. Because intellectual property reservation clauses fall outside the core NDA scope defined in the playbook, this triggers the Unrecognized Clause (UNR_RF_01) red flag. A manual legal review is required to ensure this adequately protects the company's patent and IP portfolios."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 4 strictly limits disclosure to specific representatives (directors, officers, employees, advisors) on a need-to-know basis and does not grant broad rights to share with corporate affiliates. This aligns with the AFFL_100 standard position by implicitly requiring written consent for any entity not expressly listed. It minimizes the exposure footprint of sensitive pharmaceutical data."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_RF_02",
+      "risk_level": "high",
+      "analysis_summary": "Section 5 mandates the return or destruction of materials upon request and requires written certification, but it gives the receiving party the option to choose between returning or destroying the data. This triggers the Recipient Sole Discretion (RETURN_RF_02) high red flag. Allowing the recipient to dictate the method deprives the disclosing party of control, which is problematic if original models or documentation must be recovered."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 6 details the procedures for handling disclosures mandated by law, regulation, or court order. Per strict playbook rules, Compelled Disclosure clauses always map to the Unrecognized Clause (UNR_RF_01) red flag. This requires an immediate manual legal review to ensure the notice periods and protective order mechanics are legally sound and protective."
+    },
+    {
+      "clause_type": "Insider Trading",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 8 imposes compliance with United States securities laws and the Securities Exchange Act of 1934, explicitly prohibiting insider trading based on material nonpublic information. As securities compliance clauses fall outside the standard NDA playbook scope, this triggers the Unrecognized Clause (UNR_RF_01) red flag. A legal professional must manually review this provision to ensure alignment with corporate SEC compliance policies."
+    },
+    {
+      "clause_type": "Standstill",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 9 establishes a detailed 36-month Standstill Period restricting Gilead's ability to acquire CV Therapeutics' voting securities, proxy solicitations, or initiate hostile takeovers. Because standstill provisions are highly negotiated M&A terms outside the basic NDA playbook, this maps to the Unrecognized Clause (UNR_RF_01) red flag. It requires escalation to corporate development and M&A counsel for specialized review."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "Section 10 designates the laws of the State of California as the governing law for the agreement. Because this specifies a US state jurisdiction other than Delaware or New York, it triggers the Unfavorable Jurisdiction (GOV_RF_01) critical red flag. Litigating in a non-standard forum reduces legal predictability and increases the overall cost of potential enforcement actions."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 10 grants the disclosing party the right to seek specific performance and injunctive or equitable relief for breaches of the agreement. As mandated by the playbook guidelines, Injunctive Relief provisions always map strictly to the Unrecognized Clause (UNR_RF_01) red flag. A human lawyer must manually review this section to confirm its enforceability under California law and determine if bond waiver language should be added."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "Section 10 contains standard execution and integration language, stating the agreement is the final, complete, and exclusive understanding between the parties and requires mutual written amendment. These routine contract mechanics have been grouped together under the Boilerplate designation as they present no substantive legal risk. They require no individual manual review and merely facilitate standard contract interpretation."
+    }
+  ]
+}

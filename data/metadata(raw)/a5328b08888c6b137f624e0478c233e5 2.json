@@ -1,0 +1,44 @@
+{
+    "basic_info": {
+        "party_a": "Cytori Therapeutics, Inc.",
+        "party_b": "Bimini Technologies LLC",
+        "effective_date": "2013-07-29",
+        "jurisdiction": "New York, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 15000000,
+        "outcome_summary": "This NDA was part of a strategic divestiture and licensing deal where Cytori sold its 'Puregraft' tissue grafting product line to Bimini for approximately $15 million in cash and stock. The 'SLSA' mentioned in the text governed the ongoing supply of these products. This was a pivotal move for Cytori to focus on its clinical-stage regenerative cell therapies while Bimini focused on the commercial aesthetics market. The 'Source Code in Escrow' clause was vital because it ensured Bimini could continue manufacturing if Cytori ever faced insolvency."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "medium",
+            "analysis_summary": "Extremely broad definition. It includes not just marked documents but also anything 'reasonably understood' to be confidential. Crucially, it specifically covers 'Technology & Source Codes in Escrow,' which is high-stakes IP for medical software and manufacturing."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Restricts use strictly to the 'Purpose' defined in the SLSA (manufacturing and supply of Puregraft/Celution products). It treats the information with a 'same as own' standard of care."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Provides for return or destruction upon request. It follows the modern standard of allowing the Receiving Party to retain one copy in 'legal files' for archival/compliance purposes."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "high",
+            "analysis_summary": "Highly specific survival terms: 7 years after termination for standard info, but **in perpetuity** for anything designated as a 'Trade Secret' at the time of disclosure. This is a very strong protection for biotech processes."
+        },
+        {
+            "clause_type": "remedy",
+            "playbook_match_id": "REMEDY_100",
+            "risk_level": "medium",
+            "analysis_summary": "Includes the right to seek injunctive relief without posting a bond. This lowers the financial barrier for a Disclosing Party to stop a leak quickly."
+        }
+    ]
+}

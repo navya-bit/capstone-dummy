@@ -1,0 +1,44 @@
+{
+    "basic_info": {
+        "party_a": "Nike, Inc.",
+        "party_b": "Charlie Denson",
+        "effective_date": "2003-03-04",
+        "jurisdiction": "UNKNOWN"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 750000,
+        "outcome_summary": "The amendment was executed as part of an executive employment arrangement between Nike and Charlie Denson, a senior executive at the company. The amendment modified compensation terms associated with enforcement of the existing non-compete covenant following termination of employment. The agreement ensured that Nike could protect proprietary information and competitive positioning while providing financial consideration during the restricted period."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The document amends an existing Non-Disclosure Agreement that protects Nike’s proprietary business information obtained by the employee during employment. While the amendment itself does not redefine Confidential Information, the underlying agreement preserves broad confidentiality protections typical of employment NDAs. This aligns most closely with CI_DEF_100, which reflects a broad definition of confidential information without strict marking requirements."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The amendment references a 'Restriction Period' for the non-compete covenant but does not define a fixed confidentiality duration or provide a trade secret carve-out within the amendment text itself. Because the NDA obligations appear to remain tied to employment restrictions without a clearly defined time limitation, this triggers TERM_RF_01 under the playbook. Indefinite or unclear confidentiality terms can create enforceability concerns."
+        },
+        {
+            "clause_type": "Non-Competition",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The amendment primarily addresses the enforcement and waiver of a non-compete covenant restricting the employee from working with competitors during a defined restriction period. It also establishes compensation payments if the non-compete is enforced after termination. Non-compete provisions regulate employment competition rather than confidentiality obligations, placing them outside the NDA playbook scope. Accordingly, the clause is mapped to UNR_RF_01 and requires manual legal review."
+        },
+        {
+            "clause_type": "Compensation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The amendment introduces financial consideration payable to the employee during enforcement of the non-compete period, calculated as a portion of annual Nike income. Compensation mechanisms tied to restrictive covenants are employment contract provisions rather than confidentiality controls. Because this type of clause falls outside the NDA playbook’s defined scope, it is mapped to UNR_RF_01 for manual review."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The amendment contains standard execution provisions confirming that all other terms of the original agreement remain unchanged and includes signature acknowledgment by both parties. These provisions relate to contract execution mechanics rather than substantive confidentiality obligations. Under the playbook rules, such administrative provisions are grouped into a single Boilerplate entry."
+        }
+    ]
+}

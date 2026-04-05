@@ -1,0 +1,68 @@
+{
+  "basic_info": {
+    "party_a": "Ctrip.com International, Ltd.",
+    "party_b": "Ms. Jie Sun",
+    "effective_date": "2005-12-01",
+    "jurisdiction": "New York, United States"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 800000,
+    "outcome_summary": "The agreement governed the employment of Ms. Jie Sun as Chief Financial Officer of Ctrip.com International, Ltd. and its subsidiary Ctrip Computer Technology (Shanghai) Limited. The agreement established compensation, duties, confidentiality protections, and post-employment restrictions including non-competition and non-solicitation obligations intended to protect the company’s financial data, technology, customer relationships and strategic business information."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement defines Confidential Information broadly to include business information, trade secrets, customer data, technology, pricing policies, methods, financial information and marketing information relating to the company and its affiliates. The definition is expansive and does not require special marking or formal designation of confidential materials. Because the clause provides a comprehensive and flexible definition of protected information, it aligns with CI_DEF_100."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "The employee is prohibited from using confidential information for personal advantage or the advantage of third parties and may only disclose such information when authorized by the company, required by law, or necessary for the performance of duties. This clause clearly restricts use of confidential information to legitimate employment purposes, aligning with USE_100."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement excludes information that is already lawfully in the public domain from the definition of confidential information. This is a standard confidentiality exclusion consistent with typical NDA structures. Accordingly, the clause aligns with EXCL_100."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_100",
+      "risk_level": "low",
+      "analysis_summary": "The employee must return all documents, notes, records and materials related to the company's business upon request or upon termination of employment. This ensures that confidential materials remain under company control after the employment relationship ends. Because the clause requires return of confidential materials, it aligns with RETURN_100."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The confidentiality obligation applies both during employment and indefinitely thereafter without specifying a defined confidentiality period for non-trade-secret information. While perpetual protection may be appropriate for trade secrets, applying indefinite protection to all confidential information may create enforceability concerns. This triggers TERM_RF_01 (Indefinite Term for All Information)."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement specifies that it is governed by the laws of the State of New York and that disputes may be resolved under New York law through mediation or arbitration. Because New York is a preferred jurisdiction under the playbook due to its established commercial law framework, this clause aligns with GOV_100."
+    },
+    {
+      "clause_type": "Non-Competition",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement includes a non-competition clause preventing the employee from working for competitors or engaging in competing businesses for two years after termination of employment. Non-competition provisions regulate post-employment conduct rather than confidentiality obligations. As such, they fall outside the NDA playbook taxonomy and are categorized as UNR_RF_01."
+    },
+    {
+      "clause_type": "Non-Solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement prohibits the employee from soliciting clients, customers or employees of the company during employment and for two years following termination. These employment-related restrictive covenants are outside the scope of confidentiality playbook classifications. Accordingly, they are categorized as UNR_RF_01 and flagged for manual review."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement contains standard contractual provisions including assignment rules, severability, dispute resolution, amendment requirements, notice procedures and entire agreement language. These clauses govern contract administration and interpretation rather than confidentiality obligations and are therefore grouped under the Boilerplate category."
+    }
+  ]
+}

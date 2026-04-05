@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "MICROSOFT CORPORATION",
+        "party_b": "Adaptive Biotechnologies",
+        "effective_date": "2017-07-21",
+        "jurisdiction": "Washington"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 45000000,
+        "outcome_summary": "This NDA enabled the parties to share sensitive genomic data and cloud architecture specs, leading to a multi-year strategic partnership where Adaptive Biotechnologies utilized Microsoft Azure to map the human immune system. The collaboration eventually resulted in a significant equity investment by Microsoft in Adaptive."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(a) defines information as confidential if designated as such or if a reasonable person should understand it to be confidential. This aligns with the broad protection standards of CI_DEF_100 and avoids a strict marking-only trap."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 3(c) explicitly allows the use of information in 'representatives’ unaided memories' for development or deployment. This is a classic Residuals Clause, matching EXCL_RF_01, which can effectively nullify trade secret protection by allowing the recipient to reuse retained knowledge."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3(a) limits use 'only for purposes of our business relationship with each other.' This aligns with USE_101 as it governs an ongoing/defined relationship rather than a specific M&A-style transaction."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 and 3(c) allow sharing with affiliates and representatives on a need-to-know basis for the business relationship. The parties accept responsibility for their representatives' conduct, satisfying the joint liability spirit of AFFL_101."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4(b) establishes a five-year non-disclosure period from receipt, with a carve-out for longer periods required by applicable law. This aligns with the standard 5-year position in TERM_100."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 5(a) selects Washington State law and King County courts. Since the playbook mandates Delaware or New York, this choice of an alternative US jurisdiction is flagged as GOV_RF_01 due to forum unpredictability relative to the company standard."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement lacks a specific section or requirement for the recipient to provide a written certification of destruction upon termination or request. This omission triggers RETURN_RF_01, as compliance cannot be formally verified."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3(d) outlines the process for legally required disclosures. Per the playbook's mandatory rules, this is flagged as an unrecognized clause requiring manual legal review for specific notice and protection mechanics."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5(d) acknowledges that money damages are insufficient and allows for court orders to stop disclosure. This is mapped to UNR_RF_01 per the instructions for injunctive relief clauses."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Includes Section 5(c) (Waiver), 5(e) (Attorneys' Fees), 5(g) (Enforceability/Severability), and 5(h) (Entire Agreement). These are standard execution and administrative mechanics."
+        }
+    ]
+}

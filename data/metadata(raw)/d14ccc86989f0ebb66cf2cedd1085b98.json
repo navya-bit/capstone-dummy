@@ -1,0 +1,62 @@
+{
+    "basic_info": {
+        "party_a": "Galil Medical, Inc.",
+        "party_b": "Perseon Corporation",
+        "effective_date": "2015-03-16",
+        "jurisdiction": "Utah (Salt Lake County)"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 40000000,
+        "outcome_summary": "This NDA was a precursor to a consolidation in the thermal ablation industry. Galil Medical (a leader in cryoablation) and Perseon (specializing in microwave ablation) explored a strategic combination to create a comprehensive tumor ablation portfolio. While Galil was ultimately acquired by BTG plc in 2016 for up to $110 million, the technical due diligence facilitated by this agreement allowed both parties to evaluate the interoperability of their cooling and heating technologies for cancer treatment."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 provides an extremely broad definition of 'Proprietary Information' that includes virtually all technical, financial, and business data regardless of form. Crucially, it does NOT require information to be marked 'Confidential' to receive protection, which is a highly protective standard for the Discloser (CI_DEF_100)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 specifies that confidentiality obligations survive for three (3) years post-termination. This is the 'market standard' duration for medical device and life sciences technical exchanges (TERM_100)."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "medium",
+            "analysis_summary": "Section 2 limits use to the 'Purpose' (business transactions/dealings). However, it adds a specific prohibition against reverse engineering, decompiling, or disassembling Proprietary Information. This is a critical addition for hardware-heavy industries like medical devices (USE_101)."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 contains standard exclusions (public knowledge, prior knowledge, third-party disclosure, independent development). Notably, it requires 'contemporaneous written records' to prove prior knowledge or independent development, which is a robust evidentiary standard (EXCL_101)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 11 designates Utah law and Salt Lake County venue. This is flagged as GOV_RF_01 as it is a non-standard jurisdiction (relative to NY/DE) and likely reflects Perseon's corporate presence in Utah at the time."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 8 requires the prompt return or destruction of all materials upon request or termination. It does not explicitly mention a legal 'archive copy' carve-out, making it slightly more restrictive than some peer agreements (RETURN_100)."
+        },
+        {
+            "clause_type": "legal_privilege",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 9 (Attorney-Client Privileged Information) is an 'unrecognized' but highly sophisticated clause. It establishes a 'Common Interest' doctrine, ensuring that sharing privileged legal data during due diligence does not waive that privilege in future litigation (UNR_RF_01)."
+        },
+        {
+            "clause_type": "insider_trading",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 10 (Regulation FD) explicitly warns the parties about US securities laws and insider trading (Rules 10b-5 and 14e-3). This is essential when one or both parties are publicly traded (Perseon was OTC/NASDAQ-listed), qualifying as UNR_RF_01."
+        }
+    ]
+}

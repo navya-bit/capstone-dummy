@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "Michael Baker Corporation",
+        "party_b": "Gladiator Holdco LLC",
+        "effective_date": "2013-01-31",
+        "jurisdiction": "Pennsylvania"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 397000000,
+        "outcome_summary": "Following the execution of this NDA and subsequent negotiations, Michael Baker Corporation was acquired by IntegratedLCC (an affiliate of DC Capital Partners/Gladiator Holdco) in an all-cash transaction valued at approximately $397 million. The deal closed in late 2013, transitioning the publicly traded engineering firm into a private entity."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 provides a broad definition of Confidential Information including all information furnished 'irrespective of the form of communication.' It does not require a 'confidential' stamp for protection, matching the standard position CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 restricts the use of information 'only in connection with a possible transaction.' This strictly limits the purpose to the evaluation of the deal, aligning with USE_100."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(i-iv) contains the standard four exclusions (public domain, prior possession, third-party disclosure, and independent development). It includes a proviso regarding the source not being bound by other confidentiality obligations, matching EXCL_101."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3(a) and (b) outline the procedures for disclosures required by legal process or securities laws. As this is not a core playbook category, it is flagged as UNR_RF_01."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "Section 13 states the agreement terminates 'two years after the date first above written.' This is shorter than the playbook's 3-year minimum standard, triggering red flag TERM_RF_02."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 6 requires the return or destruction of information upon request and specifically mandates that 'compliance... will be certified in writing by an authorized officer.' This matches the preferred position RETURN_100."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 10 designates the laws of Pennsylvania and venue in Pittsburgh. As this is neither New York nor Delaware, it is flagged as a critical non-standard jurisdiction (GOV_RF_01)."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 allows disclosure to Representatives and specifically addresses debt financing sources, provided they are bound by confidentiality obligations. The Receiving Party remains responsible for compliance, matching AFFL_101."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5(b) contains a detailed standstill provision through March 31, 2014, including a 'Most Favored Nation' clause in 5(c). This is flagged for manual review under UNR_RF_01."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 (Coordination of Contacts) effectively acts as a non-solicitation and no-contact provision regarding directors, employees, and securityholders. This is flagged as UNR_RF_01."
+        },
+        {
+            "clause_type": "Equitable Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 11 grants the right to injunctions and specific performance without the requirement of posting a bond (UNR_RF_01)."
+        }
+    ]
+}

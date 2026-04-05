@@ -1,0 +1,80 @@
+{
+  "basic_info": {
+    "party_a": "Cloudera, Inc.",
+    "party_b": "Intel Corporation",
+    "effective_date": "2014-03-21",
+    "jurisdiction": "Delaware"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 740000000,
+    "outcome_summary": "Following the execution of this Confidentiality Agreement and related Transaction Agreements, Intel completed a massive strategic investment in Cloudera, acquiring an 18% equity stake. The companies collaborated closely to optimize Cloudera's Apache Hadoop distribution for Intel architecture. Cloudera subsequently went public and later executed a high-profile merger with Hortonworks."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement features a broad definition of Confidential Information that explicitly includes unreleased products, business plans, and derived analyses without requiring strict marking. This matches the playbook standard (CI_DEF_100). It ensures comprehensive protection of proprietary data without imposing a heavy administrative burden on Cloudera."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "While Section 1 provides standard exclusions, Section 2(d) expressly permits Intel to use Residuals retained in the unaided memories of its employees for any purpose. This triggers the 'Residuals Clause' red flag (EXCL_RF_01). Permitting residuals severely undermines the NDA by allowing the receiving party to legally reuse sensitive trade secrets under the guise of unaided memory."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement tightly restricts the use of Confidential Information to furthering a defined Business Purpose or carrying out obligations under the specific Transaction Agreements. This aligns with the playbook's fallback standard (USE_101). It effectively limits Intel from leveraging Cloudera's data for unrelated competitive advantages."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "Section 5 mandates that obligations of confidentiality and non-use survive the return or destruction of materials indefinitely. Because it lacks a finite term for standard information, this triggers the 'Indefinite Term for All Information' red flag (TERM_RF_01). Indefinite durations for non-trade secret information are often deemed overbroad and can render the entire agreement unenforceable in court."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_RF_03",
+      "risk_level": "critical",
+      "analysis_summary": "Section 5 requires the return or destruction of materials but explicitly allows Intel to retain Confidential Information indefinitely for accounting, financial reporting, and audit purposes. This triggers the 'Broad Retention Rights' red flag (RETURN_RF_03). Allowing such broad retention creates lasting security vulnerabilities by permitting sensitive data to persist on the recipient's systems."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "low",
+      "analysis_summary": "The contract permits disclosure to Representatives, including Affiliates, provided they have a strict need to know and are bound by confidentiality obligations. This matches the playbook's acceptable fallback (AFFL_101). It prevents uncontrolled dissemination across Intel's broader corporate structure."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement designates Delaware law and establishes exclusive jurisdiction in the Delaware Court of Chancery or other Delaware federal/state courts. This strictly adheres to the playbook standard (GOV_100). It ensures the company benefits from predictable and sophisticated corporate legal enforcement."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 4 outlines the procedures Intel must follow if legally required to disclose information via subpoena or other orders. As compelled disclosure provisions fall outside the strict scope of this NDA playbook, it triggers the Unrecognized Clause policy (UNR_RF_01). Manual review by legal counsel is required to ensure these provisions comply with SEC whistleblower protections."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 10(b) grants the non-breaching party the right to seek injunctive relief to enforce the agreement. Remedies and injunctive relief clauses are outside the core playbook parameters, mapping to an Unrecognized Clause (UNR_RF_01). Manual escalation is necessary to confirm alignment with internal litigation policies."
+    },
+    {
+      "clause_type": "Corporate Opportunity",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 8 explicitly waives Cloudera's right to claim any corporate opportunities based on Intel Information, freeing Intel to pursue competing investments. This falls completely outside the standard NDA playbook scope, triggering the Unrecognized Clause policy (UNR_RF_01). It demands careful manual review by a corporate attorney to assess the strategic implications of waiving fiduciary-like opportunities."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "This entry groups the standard execution mechanics and miscellaneous provisions found in the contract, such as Power and Authority, Delays, Counterparts, Notices, Severability, Entire Agreement, and Successors and Assigns. These clauses carry no substantive legal risk under the playbook (UNR_RF_01). They are standard structural elements requiring no active negotiation."
+    }
+  ]
+}

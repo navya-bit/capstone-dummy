@@ -1,0 +1,92 @@
+{
+    "basic_info": {
+        "party_a": "InSite Vision Incorporation",
+        "party_b": "Sun Pharmaceutical Industries Ltd.",
+        "effective_date": "2014-01-31",
+        "jurisdiction": "Delaware, United States"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 120000000,
+        "outcome_summary": "Following execution of the NDA, Sun Pharmaceutical Industries evaluated InSite Vision’s ophthalmology product portfolio and related commercial assets. The parties exchanged clinical, technical, and business information to assess a potential strategic transaction or collaboration. The discussions eventually led to Sun Pharma acquiring InSite Vision as part of its expansion into specialty ophthalmic pharmaceuticals."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement defines Confidential Information broadly to include business, technical, operational and financial information delivered in any form and includes derivative analyses or summaries prepared by the receiving party. The definition also includes third-party confidential information provided to the disclosing party. Because it covers derived materials and does not require marking for protection, it aligns with the playbook standard CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The receiving party is required to use Confidential Information solely for evaluating and negotiating a Possible Transaction between the parties. The clause clearly restricts the use of confidential materials to a defined transaction evaluation purpose and prohibits detrimental use. This directly matches the playbook’s preferred permitted use clause USE_100."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement permits disclosure of Confidential Information to representatives and affiliates who have a need to know for evaluating the Possible Transaction and who are bound by confidentiality obligations at least as restrictive as those in the agreement. The receiving party remains responsible for breaches by such representatives. This aligns with the fallback playbook position AFFL_101."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "The NDA includes standard exclusions for information that is public, previously known, received from a third party without confidentiality obligations, or released by written consent of the disclosing party. The receiving party must demonstrate these conditions through documentation or competent proof. This structure aligns with the playbook fallback standard EXCL_101."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement contains a residuals clause permitting either party to use information retained in unaided memory after exposure to Confidential Information. This provision allows personnel to rely on remembered information for any purpose, including competitive development. Such language effectively undermines confidentiality protections and therefore triggers USE_RF_01 (Broad or Vague Purpose) as the closest applicable red flag under the playbook."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Upon request or termination of discussions, the receiving party must return or destroy all Confidential Information and related materials and provide written confirmation of compliance. Certain limited archival and legal retention exceptions apply but do not undermine the return requirement. This structure aligns with the preferred playbook standard RETURN_100."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement states that confidentiality obligations terminate three years after the date of the agreement without any explicit carve-out preserving indefinite protection for trade secrets. Under the playbook, confidentiality terms must include protection for trade secrets beyond the fixed period. The absence of such a carve-out triggers TERM_RF_03 (No Trade Secret Carve-Out)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement provides that it will be governed by the laws of the State of Delaware and disputes will be heard in Delaware courts. Delaware is the preferred jurisdiction under the playbook because of its well-developed corporate law system. Accordingly, the clause matches GOV_100."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement includes provisions allowing disclosure of confidential information when required by subpoena, legal process, or regulatory demand, subject to prior notice and cooperation in seeking protective orders. Such compelled disclosure provisions fall outside the NDA playbook’s enumerated clause set. Therefore this clause must be categorized as UNR_RF_01 and escalated for manual legal review."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement contains a detailed standstill clause restricting the potential relationship party from acquiring securities, influencing corporate control, or proposing transactions involving the company during the standstill period. Standstill provisions regulate takeover conduct rather than confidentiality obligations. Because such provisions are outside the NDA playbook scope, they must be flagged as UNR_RF_01."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement includes a clause preventing either party from soliciting employees of the other for six months following execution. Employment non-solicitation provisions are outside the NDA clause taxonomy defined in the playbook. As required by the playbook rules, the clause is categorized as UNR_RF_01 and escalated for manual legal review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement provides that monetary damages may be insufficient and allows parties to seek equitable remedies such as injunctions and specific performance. Injunctive relief clauses are standard enforcement provisions but fall outside the NDA playbook categories. Accordingly, the clause is flagged as UNR_RF_01 for manual legal review."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes typical boilerplate provisions such as notice procedures, severability, entire agreement language, assignment restrictions, waiver provisions, governing interpretation rules, and counterpart execution. These provisions address contract mechanics rather than confidentiality protections. They are grouped together as Boilerplate and require no substantive risk review."
+        }
+    ]
+}

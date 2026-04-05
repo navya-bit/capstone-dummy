@@ -1,0 +1,80 @@
+{
+  "basic_info": {
+    "party_a": "The First Marblehead Corporation (including subsidiaries such as Tuition Management Systems LLC)",
+    "party_b": "Employee",
+    "effective_date": "2011",
+    "jurisdiction": "Massachusetts, United States"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "This agreement governs the employment relationship between The First Marblehead Corporation and its employees. It establishes obligations regarding confidentiality of proprietary information, ownership of employee-created inventions and developments, restrictions on competition and solicitation following employment, and protections for the company’s intellectual property and business relationships."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality_definition",
+      "playbook_match_id": "CI_DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential Information is broadly defined to include business strategies, algorithms, models, source code, financial results, customer information, and other proprietary materials of the company or its clients. The definition includes derivative materials such as analyses or notes and aligns with CI_DEF_101."
+    },
+    {
+      "clause_type": "confidentiality_obligation",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "Employees must hold confidential information in strict confidence and may only use it as necessary for performing their duties in the ordinary course of employment. Unauthorized disclosure or use is prohibited, aligning with USE_100."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "Information that becomes publicly available through no fault of the employee is excluded from confidentiality obligations. The agreement also permits disclosure when legally compelled with notice to the company. These provisions align with EXCL_101."
+    },
+    {
+      "clause_type": "return_of_materials",
+      "playbook_match_id": "RETURN_100",
+      "risk_level": "low",
+      "analysis_summary": "Employees must return all confidential materials, documents, and company property upon request or termination of employment and must not retain copies. This aligns with RETURN_100."
+    },
+    {
+      "clause_type": "intellectual_property_assignment",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "All employee-created developments, inventions, software, algorithms, and other intellectual property related to the company’s business are assigned to the company. This includes cooperation in patent filings and waivers of moral rights. Such IP assignment provisions fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "non_competition",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Employees may be restricted from engaging in competing businesses for one year after employment termination depending on their role within the company. Non-compete provisions are outside the confidentiality clause taxonomy."
+    },
+    {
+      "clause_type": "non_solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement prohibits solicitation or hiring of company employees and prohibits inducing customers, clients, suppliers, or business partners to reduce or terminate relationships with the company for one year following termination of employment. These employment and client restrictions fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "notice_to_future_employers",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "Employees must notify future employers of the restrictions in this agreement and authorize the company to notify those employers. Such notice provisions are administrative and outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The company may seek injunctive relief, specific performance, and recovery of legal costs if the employee breaches confidentiality or restrictive covenants. These enforcement provisions fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The agreement is governed by the laws of the Commonwealth of Massachusetts and requires disputes to be brought in Massachusetts courts. Massachusetts is not typically the preferred jurisdiction in many NDA playbooks compared with Delaware or New York, triggering GOV_RF_01."
+    },
+    {
+      "clause_type": "boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes standard contract provisions such as severability, waiver, entire agreement clauses, modification requirements, and acknowledgment of the at-will employment relationship. These clauses regulate contractual mechanics rather than confidentiality obligations."
+    }
+  ]
+}

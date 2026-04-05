@@ -1,0 +1,86 @@
+{
+  "basic_info": {
+    "party_a": "Alloy Online, Inc.",
+    "party_b": "Gina DiGioia",
+    "effective_date": "2001-02-21",
+    "jurisdiction": "New York, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "This Non-Competition and Confidentiality Agreement was executed as a condition of Gina DiGioia’s employment with Alloy Online, Inc. The agreement protects Alloy’s confidential information, restricts post-employment competition, and prevents solicitation of customers, suppliers, and employees in order to safeguard the company’s business interests and goodwill."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "definition_of_confidential_information",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential information includes trade secrets, marketing strategies, product data, personnel information, supplier lists, financial information, and other proprietary business materials belonging to the company."
+    },
+    {
+      "clause_type": "confidentiality_obligation",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "The employee must keep confidential information secret and may only use it for company purposes during employment."
+    },
+    {
+      "clause_type": "return_of_confidential_materials",
+      "playbook_match_id": "RET_101",
+      "risk_level": "low",
+      "analysis_summary": "The employee must return all confidential materials and copies within three days after termination of employment."
+    },
+    {
+      "clause_type": "confidentiality_term",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "medium",
+      "analysis_summary": "Confidentiality obligations survive indefinitely after termination of employment."
+    },
+    {
+      "clause_type": "definition_of_competitive_business",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "Competitive businesses include companies engaged in catalog or internet-based marketing and sale of products targeted at teenagers and young adults."
+    },
+    {
+      "clause_type": "non_compete_clause",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "For twelve months after termination, the employee may not work for or participate in a competitive business anywhere in the world without written consent."
+    },
+    {
+      "clause_type": "financial_interest_restriction",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The employee may not invest in, advise, finance, or otherwise have financial involvement with a competitive business for twelve months following termination."
+    },
+    {
+      "clause_type": "client_and_supplier_non_solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The employee may not solicit or conduct business with the company’s clients or suppliers in competition with the company for twelve months after termination."
+    },
+    {
+      "clause_type": "employee_non_solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The employee may not solicit or encourage company employees or consultants to leave the company during employment or within twelve months after termination."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "REM_101",
+      "risk_level": "low",
+      "analysis_summary": "The company may seek injunctive relief and other equitable remedies in the event of breach or threatened breach of confidentiality or non-competition obligations."
+    },
+    {
+      "clause_type": "at_will_employment",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement clarifies that employment is at-will and may be terminated by the company at any time."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement specifies that disputes will be governed by the laws of the State of New York."
+    }
+  ]
+}

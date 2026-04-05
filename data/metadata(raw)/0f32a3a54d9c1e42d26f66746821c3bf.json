@@ -1,0 +1,87 @@
+{
+  "basic_info": {
+    "party_a": "JDA Software Group, Inc.",
+    "party_b": "RedPrairie Holding, Inc.",
+    "additional_parties": ["New Mountain Capital, LLC"],
+    "effective_date": "2012-09-04",
+    "jurisdiction": "Delaware"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 1900000000,
+    "outcome_summary": "Following the execution of this amended and restated NDA, RedPrairie successfully evaluated and subsequently acquired JDA Software Group in a major leveraged buyout transaction. The combined entity integrated their supply chain and retail software platforms to compete globally on a massive scale."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement establishes a comprehensive definition of Evaluation Material that encompasses written, oral, and derived information without imposing any strict marking requirements. This fully aligns with the playbook standard (CI_DEF_100). It ensures that all disclosed proprietary data remains protected regardless of its format."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "The contract contains the four standard exclusions from confidentiality and requires independent development to be achieved without use of or reference to the Evaluation Material. This matches the playbook's acceptable fallback position (EXCL_101). It appropriately mitigates the risk of protecting publicly available information without introducing dangerous residuals clauses."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "The permitted use restricts the Recipient to using the Evaluation Material solely for the purpose of evaluating a Possible Transaction. This aligns perfectly with the playbook standard (USE_100) for a pre-deal transaction. It strictly limits the counterparty from utilizing the disclosing party's proprietary data for internal, competitive, or unrelated business purposes."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_03",
+      "risk_level": "critical",
+      "analysis_summary": "The agreement specifies that it shall terminate exactly two years after the date of the agreement but completely omits a perpetual carve-out for trade secrets. This triggers the 'No Trade Secret Carve-Out' red flag (TERM_RF_03). By placing a hard expiration date on all protected information, the contract risks permanently destroying the legal protection of any trade secrets once the two-year term expires."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_RF_02",
+      "risk_level": "high",
+      "analysis_summary": "Section 8 allows the Recipient to 'destroy or return' the Evaluation Material upon request, giving the Recipient the discretion to choose the method of disposal. This triggers the 'Recipient Sole Discretion' red flag (RETURN_RF_02). While it does mandate a certificate of compliance, failing to give the Discloser the explicit right to elect the method of return or destruction limits the Discloser's control over its sensitive materials."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement strictly forbids RHI from disclosing Evaluation Material to any affiliates that are not explicitly included in the definition of RHI, requiring prior written consent for external advisors in many cases. This aligns with the playbook standard (AFFL_100). It prevents the uncontrolled lateral spread of sensitive information across corporate structures."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The contract specifies the laws of the State of Delaware and establishes exclusive jurisdiction in the state and federal courts located in New Castle County, Delaware. This aligns precisely with the playbook's standard position (GOV_100). It ensures predictable and sophisticated legal enforcement for the company."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The contract includes a Legally Required Disclosure provision detailing procedures for subpoenas and legal processes. Per playbook rules, compelled disclosure clauses fall outside the standard defined NDA scope and trigger the Unrecognized Clause policy (UNR_RF_01). Manual review by legal counsel is required to ensure compliance with SEC whistleblower rules and appropriate protective order frameworks."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 16 grants the parties the right to seek equitable relief, including injunctions and specific performance, without the requirement of posting a bond. As remedies and injunctive relief fall outside the defined playbook scope, this is mapped as an Unrecognized Clause (UNR_RF_01). It requires manual escalation to confirm alignment with the company's overarching litigation strategy."
+    },
+    {
+      "clause_type": "Standstill",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 10 contains a comprehensive Standstill provision restricting RHI from acquiring equity, launching tender offers, or influencing JDA's management for a defined period. Standstill agreements are outside the strict scope of this NDA playbook, triggering the Unrecognized Clause policy (UNR_RF_01). Manual review by an M&A specialist is required to evaluate the standstill duration and fall-away provisions."
+    },
+    {
+      "clause_type": "Non-Solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement includes a one-year restriction preventing the Recipient from soliciting the employment of JDA officers. Restrictive covenants such as non-solicitation are outside the core scope of this NDA playbook, triggering the Unrecognized Clause policy (UNR_RF_01). This requires manual review to verify its enforceability under applicable state law."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "This entry groups the standard boilerplate sections found in the contract, including Modifications and Waiver, Severability, Construction, Entire Agreement, and Counterparts. These are standard execution mechanics and miscellaneous provisions that carry no substantive legal risk (UNR_RF_01). They do not require substantive playbook review or active negotiation."
+    }
+  ]
+}

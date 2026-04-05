@@ -1,0 +1,80 @@
+{
+  "basic_info": {
+    "party_a": "MAP Pharmaceuticals, Inc.",
+    "party_b": "Allergan, Inc.",
+    "effective_date": "2012-12-17",
+    "jurisdiction": "Delaware"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 958000000,
+    "outcome_summary": "Following the execution of this evaluation NDA, the parties completed extensive due diligence regarding MAP Pharmaceuticals' neurology assets. Allergan, Inc. subsequently launched a successful tender offer to acquire MAP Pharmaceuticals, successfully integrating its proprietary migraine treatments into Allergan's commercial portfolio."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 1 provides a broad definition of Evaluation Material that protects information regardless of the manner in which it is delivered or furnished. This directly aligns with the CI_DEF_100 standard position by avoiding any strict document marking requirements. It ensures comprehensive protection for all disclosed data, including derived analyses, without creating administrative traps."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_RF_02",
+      "risk_level": "high",
+      "analysis_summary": "Section 1 specifies that information is excluded from confidentiality if it was 'independently developed by you prior to or after the date of disclosure.' This triggers the Weak Independent Development Language (EXCL_RF_02) red flag because it omits the critical requirement that such development must occur without reference to or use of the disclosing party's confidential information. This deficiency could allow the recipient to claim independent creation even after relying on the provided trade secrets."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 2 explicitly restricts the receiving party to use the Evaluation Material solely for the purpose of evaluating a Possible Transaction and for no other purpose. This perfectly matches the USE_100 standard position. It tightly controls the information boundary and prevents the recipient from utilizing the data for internal development or competitive advantages."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 2 establishes a framework for managing disclosures requested or required by law, regulation, or legal process. In accordance with strict playbook directives, Compelled Disclosure provisions must map to the Unrecognized Clause (UNR_RF_01) red flag. This requires an immediate manual legal review to ensure the notice periods and protective order cooperation mechanics do not undermine the company's defensive legal strategy."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 3 requires the receiving party to return or destroy the Evaluation Material at the company's direction and mandates prompt written confirmation of compliance upon request. This satisfies the RETURN_100 standard position, ensuring the disclosing party maintains absolute control over the data lifecycle. The minor carve-out permitting outside counsel to retain an archival copy is a recognized standard legal practice."
+    },
+    {
+      "clause_type": "Non-Solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 5 imposes a one-year non-solicitation restriction preventing the receiving party from hiring the disclosing party's officers or employees. Because restrictive covenants like non-solicitation fall outside the core scope of the standard NDA playbook, this triggers the Unrecognized Clause (UNR_RF_01) red flag. A human attorney must manually review this section to confirm its compliance with applicable state employment laws."
+    },
+    {
+      "clause_type": "Insider Trading",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 6 mandates an acknowledgment of United States securities laws and strictly prohibits trading based on material non-public information. Since federal securities law compliance provisions are outside the strict bounds of this confidentiality playbook, it maps to the Unrecognized Clause (UNR_RF_01) red flag. It requires escalation to ensure it aligns with corporate securities policies and does not introduce unexpected liability."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 9 grants the non-breaching party the right to seek equitable relief, including specific performance and injunctions, while waiving bond requirements. Per the required playbook mapping rules, Injunctive Relief clauses always trigger the Unrecognized Clause (UNR_RF_01) red flag. A legal professional must review this section manually to confirm its validity and enforceability under the chosen governing law."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 10 states that the agreement shall be governed by the laws of the State of Delaware and establishes exclusive jurisdiction in Delaware state or federal courts. This precisely fulfills the GOV_100 standard position required by the playbook. It guarantees that any future litigation will be handled in a highly sophisticated and predictable legal environment."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_03",
+      "risk_level": "critical",
+      "analysis_summary": "Section 17 dictates that the agreement terminates exactly two years from its execution date without containing any survival language for trade secrets. This triggers the critical No Trade Secret Carve-Out (TERM_RF_03) red flag, as well as being a deficient short-term duration. Implementing a hard expiration date could catastrophically result in the permanent legal forfeiture of the company's trade secret rights."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes various standard execution clauses across Section 4 (No Representations or Warranties), Section 7 (No Agreement), Section 8 (No Waiver), Section 11 (Entire Agreement), Section 12 (No Modification), Section 13 (Counterparts), Section 14 (Severability), Section 15 (Assignment), and Section 16 (Successors). These provisions govern routine contract mechanics and have been grouped together for efficiency. They present no substantive legal risk and require no further individual manual review."
+    }
+  ]
+}

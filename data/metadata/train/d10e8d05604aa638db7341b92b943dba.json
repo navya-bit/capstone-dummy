@@ -1,0 +1,62 @@
+{
+    "basic_info": {
+        "party_a": "InterTrust Technologies Corporation",
+        "party_b": "Sony Corporation of America",
+        "effective_date": "2002-05-16",
+        "jurisdiction": "California (San Jose/Santa Clara)"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 453000000,
+        "outcome_summary": "This NDA paved the way for a major strategic acquisition. In late 2002, following the technical evaluations protected by this agreement, a joint venture led by Sony and Philips announced the acquisition of InterTrust for approximately $453 million. InterTrust was a pioneer in Digital Rights Management (DRM) technology; the deal allowed Sony to secure foundational IP for its digital content distribution platforms during the rise of the digital music and video era."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "high",
+            "analysis_summary": "Section 1 requires information to be 'conspicuously marked' as Confidential or identified as such if oral. This is a strict standard (CI_DEF_101) that places a high administrative burden on the Disclosing Party. If a party fails to mark a document, it is not protected until they send a subsequent written notice."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 provides a survival period of three (3) years from the date of disclosure. This is consistent with standard industry practice for protecting technical and business strategy information (TERM_100)."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(a) restricts the use of information to the 'Purpose' of evaluating a potential business relationship or strategic transaction. This 'purpose-only' restriction satisfies the USE_100 standard."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 includes the standard four exclusions (public domain, prior possession, independent development, and third-party disclosure). The burden remains on the Recipient to demonstrate these conditions, aligning with EXCL_101."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 9 designates California law and San Jose venue. While common for Silicon Valley tech deals, it is flagged as GOV_RF_01 as it deviates from the preferred NY/DE jurisdictions stipulated in the primary playbook."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 7 requires the return of tangible material upon request. It includes a specific technical nuance: if information is 'incorporated' with the Recipient's own data, it must be destroyed rather than returned. It also allows a legal archive copy, meeting RETURN_100 standards."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2(b) contains a detailed one-year standstill provision (prohibiting the acquisition of more than 1% of securities or proxy solicitations). This is an 'unrecognized' M&A-specific provision (UNR_RF_01) that is critical for public companies like InterTrust to prevent hostile takeovers during negotiations."
+        },
+        {
+            "clause_type": "Independent Development",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 5 explicitly acknowledges that the Recipient (Sony) may be developing similar technology. This 'residuals' or 'carve-out' style clause is common in tech NDAs to prevent the Discloser from claiming that Sony's future products were stolen from them."
+        }
+    ]
+}

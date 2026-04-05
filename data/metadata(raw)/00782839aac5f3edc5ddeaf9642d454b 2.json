@@ -1,0 +1,62 @@
+{
+    "basic_info": {
+        "party_a": "SunPower Corporation (Company/Discloser)",
+        "party_b": "Total Gas & Power Ventures SAS (Total/Receiver)",
+        "effective_date": "2010-11-04",
+        "jurisdiction": "England (Governing Law) / Geneva, Switzerland (Arbitration)"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1370000000,
+        "outcome_summary": "Following this agreement, the French energy giant Total (now TotalEnergies) launched a friendly tender offer to acquire a 60% majority stake in SunPower for approximately $1.37 billion. This was a landmark deal in the renewable energy sector, providing SunPower with the capital to scale its solar panel manufacturing while giving Total a major foothold in the solar industry. The partnership remains one of the most significant long-term alliances between 'Big Oil' and 'Big Solar'."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "The definition of 'Evaluation Material' is comprehensive, covering all forms of information and derivative works. It includes a specific protocol for research and development technical info, which is vital for a solar technology company."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Usage is strictly limited to evaluating the Possible Transaction. The agreement includes a 'Residuals' clause (Section 3) which protects the receiving party from unintentional use of information retained in 'unaided memory,' a common provision in high-tech deals."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Standard exclusions apply: public domain, prior possession, third-party disclosure, and independent development."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Requires return or destruction within 20 days of a request. It includes modern exceptions for board minutes, legal compliance, and automatic computer back-ups (though back-ups cannot be restored)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "low",
+            "analysis_summary": "A tiered survival approach: 3 years for general business information, but 8 years for intellectual property, technology, and trade secrets. This is a highly protective standard for a tech-heavy firm like SunPower."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement is governed by English law with mandatory UNCITRAL arbitration in Geneva. This reflects the cross-border nature of the deal (US vs France) but is a significant deviation from the preferred US jurisdictions (NY/DE)."
+        },
+        {
+            "clause_type": "Non-solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "A 2-year non-solicitation and non-hire provision. This is standard and ensures neither party poaches the other's engineers or executives during the deep technical review."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Total is bound by an 18-month standstill preventing hostile moves or acquiring more than 5% of SunPower stock without board approval. This is shorter than the 2-year duration seen in other deals but served its purpose for the eventual tender offer."
+        }
+    ]
+}

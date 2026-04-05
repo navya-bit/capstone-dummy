@@ -1,0 +1,44 @@
+{
+    "basic_info": {
+        "party_a": "Michael Baker Corporation (Company)",
+        "party_b": "Gladiator Holdco LLC (Receiving Party)",
+        "effective_date": "2013-01-31",
+        "jurisdiction": "Pennsylvania, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 397000000,
+        "outcome_summary": "This NDA was the opening move in a high-stakes acquisition battle. Michael Baker Corp, a major engineering and consulting firm, was eventually acquired by Michael Baker International (backed by DC Capital Partners/Gladiator) for approximately $397 million in late 2013. The 'Standstill' and 'Proxy' clauses were vital because the company was facing pressure from activist investors at the time. This agreement ensured that Gladiator couldn't launch a hostile takeover while looking at the company's internal books."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "Broadly defines Confidential Information to include all furnished data and 'Derived Confidential Information' (notes/analyses). It uses a 'reasonable degree of care' standard."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "STND_100",
+            "risk_level": "high",
+            "analysis_summary": "Includes a rigorous standstill period ending March 31, 2014. It prohibits acquiring securities, solicitation of proxies, or seeking to influence management. It features a 'Most Favored Nation' (MFN) provision in Section 5(c), automatically relaxing these terms if the Company gives better terms to a different bidder."
+        },
+        {
+            "clause_type": "voting_agreement",
+            "playbook_match_id": "VOTE_101",
+            "risk_level": "medium",
+            "analysis_summary": "Section 5(d) requires the Receiving Party to vote any shares they own in proportion to other shareholders or as the Board recommends. This prevents the Receiving Party from using a small stake to block board elections during the 'Assessment Period'."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Standard return or destruction clause. Includes a specific 'IT Carve-out' (Section 6) for electronic backups, provided IT personnel only access them for system recovery and not for business purposes."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "low",
+            "analysis_summary": "The entire agreement terminates two years after the effective date (January 31, 2015)."
+        }
+    ]
+}

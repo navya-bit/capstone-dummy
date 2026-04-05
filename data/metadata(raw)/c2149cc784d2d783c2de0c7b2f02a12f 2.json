@@ -1,0 +1,74 @@
+{
+  "basic_info": {
+    "party_a": "InterTrust Technologies Corporation",
+    "party_b": "Sony Corporation of America",
+    "effective_date": "2002-05-16",
+    "jurisdiction": "California, United States"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 50000000,
+    "outcome_summary": "InterTrust Technologies Corporation and Sony Corporation of America executed this mutual confidentiality agreement to facilitate discussions regarding a potential business relationship or strategic transaction. The agreement enabled the exchange of confidential technical, business, and intellectual property information while imposing obligations on both parties to restrict disclosure and use of such information during evaluation of the potential collaboration."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The agreement requires that confidential information be conspicuously marked as 'Confidential' if disclosed in writing or identified as confidential at the time of oral disclosure. If the marking requirement is not satisfied, protection only begins after written notice is provided. This strict marking requirement creates a risk that unmarked disclosures may not be protected, triggering CI_RF_01."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "The recipient agrees to use confidential information solely for the defined Purpose of evaluating a potential business relationship or strategic transaction between the parties. Any other use requires prior written authorization from the disclosing party. This explicit purpose limitation aligns with USE_100."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement contains standard confidentiality exclusions including publicly available information, information previously possessed by the recipient, independently developed information, and information lawfully obtained from a third party. These typical exclusions align with EXCL_101."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement allows disclosure of confidential information to affiliates, agents and professional advisors provided they agree to be bound by confidentiality obligations and the recipient remains responsible for their breaches. Because the clause permits disclosure beyond internal employees, it triggers AFFL_101."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_101",
+      "risk_level": "medium",
+      "analysis_summary": "Upon written request, the recipient must return all tangible confidential information or destroy it if incorporated into its own materials. The recipient may retain a single archival copy in its legal department for dispute resolution purposes. Because limited retention is permitted, the clause aligns with RETURN_101."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "low",
+      "analysis_summary": "Although the agreement itself expires on December 31, 2002, the confidentiality obligations survive termination and continue for three years from the date of disclosure. This clearly defined confidentiality period aligns with TERM_101."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The agreement specifies that it is governed by the laws of the State of California with jurisdiction in San Jose courts. Under the playbook, preferred jurisdictions are typically Delaware or New York due to their well-established commercial law frameworks. Because California is not a preferred jurisdiction under the playbook, this clause triggers GOV_RF_01."
+    },
+    {
+      "clause_type": "standstill",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement includes a standstill clause preventing either party from acquiring securities, soliciting proxies, arranging financing or proposing a merger or similar transaction with the other party for one year without invitation. Standstill provisions regulate corporate control actions rather than confidentiality obligations and therefore fall outside the NDA playbook taxonomy."
+    },
+    {
+      "clause_type": "ip_rights",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement states that ownership of confidential information remains with the disclosing party and that no license or rights are granted by disclosure. Although common in NDAs, intellectual property ownership clarification clauses fall outside the core NDA playbook taxonomy and are categorized as UNR_RF_01."
+    },
+    {
+      "clause_type": "boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes standard contractual provisions including entire agreement language, amendment requirements, jurisdiction clauses and export compliance provisions. These administrative provisions govern contract operation rather than confidentiality protections and are grouped under the Boilerplate category."
+    }
+  ]
+}

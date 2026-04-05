@@ -1,0 +1,86 @@
+{
+    "basic_info": {
+        "party_a": "nStor Corporation, Inc.",
+        "party_b": "Xyratex Technology Limited",
+        "effective_date": "2004-09-02",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 21000000,
+        "outcome_summary": "Following the technical and business evaluation facilitated by this NDA, Xyratex (a leading provider of enterprise data storage subsystems) eventually moved to acquire nStor Corporation in 2005 for approximately $21 million. The transaction integrated nStor's storage technology into Xyratex's broader portfolio."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "The definition is broad, covering technical, business, and financial data. Section 3 explicitly states information is deemed confidential whether marked or not, which aligns with CI_DEF_101's protective stance against 'marking traps.'"
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 6 limits the use of Confidential Information solely to fostering mutually beneficial business relationships. This matches the standard restrictive use case of USE_100."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 1(f) contains a 'marking trap' for oral disclosures, stating that information disclosed orally is excluded from protection if not identified in writing within 30 days. This triggers red flag EXCL_RF_01 as it creates a high risk of losing protection for sensitive discussions."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 provides for a 3-year protection period following the last disclosure of information. This meets the playbook's minimum 3-year requirement, aligning with TERM_100."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement lacks a perpetual carve-out for trade secrets. All confidentiality obligations expire 3 years after the last disclosure, meaning trade secrets (explicitly listed in Section 1) lose legal protection under this contract at that time. This triggers TERM_RF_03."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 requires the return or destruction of materials and explicitly mentions that destruction must be 'certified by the Receiving Party to the satisfaction of the disclosing party,' which satisfies the verification requirement of RETURN_100."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 10 specifies California law. This triggers GOV_RF_01 because it deviates from the playbook's mandatory requirement for Delaware or New York law."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 requires the Receiving Party to impose restrictions on its employees, agents, and representatives. While 'Affiliates' aren't explicitly defined in the preamble, the representative liability clause generally aligns with the intent of AFFL_101."
+        },
+        {
+            "clause_type": "Arbitration",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 8(a) mandates binding arbitration in San Diego under AAA rules. This is a significant dispute resolution mechanism that is not covered by the standard NDA playbook and requires manual legal review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 8(b) provides for equitable remedies and specifically waives the requirement for a bond. This is a specialized remedy clause mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Fee Shifting",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 9 entitles the prevailing party to recover attorney's fees and costs. This is an unrecognized financial risk clause requiring manual review."
+        },
+        {
+            "clause_type": "Trading Limitations",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 7 requires compliance with US securities laws. While standard in public company contexts, it is an unrecognized regulatory clause in this specific playbook."
+        }
+    ]
+}

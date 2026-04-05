@@ -1,0 +1,68 @@
+{
+    "basic_info": {
+        "party_a": "Global Casinos, Inc. and Doc Holliday Casino II, LLC",
+        "party_b": "Fedele V. Scutti",
+        "effective_date": "2008-03-01",
+        "jurisdiction": "Colorado"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 5000000,
+        "outcome_summary": "This agreement was executed alongside an asset purchase of the Doc Holliday Casino. The five-year non-compete effectively barred the Selling Principal from the Colorado gaming market, securing the goodwill of the acquisition for the Buyer. No breaches were reported during the restricted period."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of 'Confidential Information' in Section 2(a) is broad, covering know-how, trade secrets, and customer lists related to the specific casino assets. It aligns with the standard position by protecting all proprietary information without requiring it to be marked as confidential."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(b)(ii) restricts the use of information solely to consummating the transaction or carrying out the Buyer's business plan. This matches the standard requirement to limit use to a specific, defined purpose."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes a standard exclusion for information that becomes generally known to the public through no breach by the recipient. While it doesn't list all four standard exclusions found in some playbooks, it covers the most critical one (Public Domain)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The confidentiality obligations do not have a specified expiration date, implying they are indefinite. This triggers a red flag as many jurisdictions prefer a defined sunset period (e.g., 3-5 years) for non-trade secret information."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "UNKNOWN",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement lacks any provision regarding the return or destruction of Confidential Information upon request or termination. This is a significant omission that fails to meet standard data lifecycle security requirements."
+        },
+        {
+            "clause_type": "Non-Competition",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 1 contains a rigorous 5-year non-compete covering the entire state of Colorado. This is a substantive restrictive covenant that falls outside the standard NDA scope and requires specific assessment under Colorado labor and antitrust laws."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3 prohibits the solicitation of employees, contractors, and customers for five years. These restrictions are categorized as unrecognized clauses (UNR_RF_01) and represent a significant post-closing burden on the Selling Principal."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement is governed by Colorado law (Section 14). Since the playbook mandates Delaware or New York law for US entities, this is a red flag due to the potential for unfavorable local precedents regarding non-compete enforceability."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 provides for specific performance and injunctive relief, explicitly waiving the requirement for a bond. Per the instructions, this is an enforcement mechanic outside the core playbook risk mapping."
+        }
+    ]
+}

@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "Liquidmetal Technologies, Inc.",
+        "party_b": "Visser Precision Cast, LLC",
+        "effective_date": "2014-05-20",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 3500000,
+        "outcome_summary": "This agreement was part of a broader 2014 settlement and restatement of a 2012 partnership. Liquidmetal ultimately expanded its licensing relationship with Visser (controlled by Pat Stryker) to leverage Visser's precision manufacturing for amorphous alloy commercialization. The deal resolved prior intellectual property disputes and stabilized their manufacturing supply chain."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Confidential Information is broad and inclusive, covering nonpublic business, financial, and technical information. It specifically includes derivative works and information disclosed prior to the revised effective date, aligning with the standard playbook (CI_DEF_100)."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(a)(iii) restricts the use of Confidential Information solely to purposes 'directly in furtherance of the purposes of one or more of the Revised Transaction Documents.' This is a standard and acceptable use limitation (USE_100)."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(c) contains the four standard exclusions: prior knowledge, public knowledge, third-party disclosure, and independent development. The requirement for 'written documentation' for prior/independent development is a standard protective measure (EXCL_100)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 provides that the agreement survives for three years post-termination of the last Transaction Document, with an explicit carve-out for trade secrets to remain protected as long as they qualify under law. This meets the preferred standard (TERM_100)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement is governed by the laws of the State of New York, which is a preferred and standard jurisdiction for commercial agreements (GOV_100)."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Section 2(a)(vi) allows the Recipient's legal counsel to retain 'one copy' of returned or destroyed items for archival purposes. This triggers the red flag for failing to require total return or destruction of all materials (RETURN_RF_03)."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement defines Affiliates clearly and includes them within the definition of 'Representatives.' Section 2(b) holds the Recipient responsible for the conduct and compliance of its Representatives, matching the fallback position (AFFL_101)."
+        },
+        {
+            "clause_type": "SEC/Regulatory Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2(d) imposes specific duties on publicly traded parties to seek confidential treatment or redact filings with the SEC. This is an unrecognized regulatory provision requiring manual review."
+        },
+        {
+            "clause_type": "Export Control",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(a)(iv) includes a covenant not to export information in violation of the U.S. Export Administration Act. This is a technical compliance provision not covered by the standard playbook."
+        },
+        {
+            "clause_type": "Equitable Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4(d) acknowledges that breach may cause irreparable harm and grants the right to injunctive relief. As a remedy clause, it requires manual legal review (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Warranty Disclaimer",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4(a) provides information 'AS IS' and disclaims all warranties of accuracy, completeness, or fitness for purpose. This is a standard disclaimer but falls outside the core playbook definitions."
+        }
+    ]
+}

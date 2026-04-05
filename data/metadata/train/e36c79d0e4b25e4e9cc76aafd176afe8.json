@@ -1,0 +1,68 @@
+{
+    "basic_info": {
+        "party_a": "OP-TECH Environmental Services, Inc.",
+        "party_b": "J.F. Lehman & Company",
+        "effective_date": "2013-01-25",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 75000000,
+        "outcome_summary": "J.F. Lehman & Company utilized the Evaluation Material to conduct due diligence on OP-TECH. Although the initial acquisition discussions did not result in a merger during the 12-month term, the relationship established led to a smaller secondary investment two years later."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of 'Evaluation Material' is broad, covering all non-public information and derived analyses without requiring a strict marking or summarization burden. This aligns with standard position CI_DEF_100 by ensuring comprehensive protection of shared data."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The contract explicitly states that Evaluation Material will be used 'solely for the purpose of evaluating the Transaction.' This matches the playbook standard USE_100, which restricts use to a specific pre-deal evaluation phase and forbids competitive use."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes the four standard carve-outs (prior possession, public domain, third-party disclosure, and independent development). It requires that the recipient demonstrate the source was not bound by confidentiality, aligning with EXCL_101."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "The obligations remain in effect for only twelve months from the date of the agreement. This triggers red flag TERM_RF_02 because a duration of less than three years is insufficient to protect sensitive business plans or long-term product roadmaps."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement specifies New York law and exclusive jurisdiction in the Southern District of New York. This matches the playbook fallback position GOV_101, which is considered a sophisticated and predictable US forum."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFF_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement contains language explicitly excluding non-wholly owned companies and portfolio companies of affiliated investment funds from the scope of the agreement unless they receive data. This creates broad affiliate rights and complexities in monitoring data spread, matching AFF_RF_01."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "UNKNOWN",
+            "risk_level": "critical",
+            "analysis_summary": "The provided text notably omits any specific clause governing the return or destruction of Evaluation Material upon termination or request. This lack of a data lifecycle provision poses a critical risk to the discloser’s information security."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement contains detailed procedures for disclosures required by judicial or regulatory process, including notice requirements. This is flagged as an unrecognized clause per the NDA playbook scope and requires manual review."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes standard execution mechanics such as Counterparts, No Obligation (Standstill), and Entire Agreement (Full Agreement) sections. These carry no substantive legal risk in this context."
+        }
+    ]
+}

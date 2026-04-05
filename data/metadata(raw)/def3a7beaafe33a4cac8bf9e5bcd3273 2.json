@@ -1,0 +1,134 @@
+{
+  "basic_info": {
+    "party_a": "Parallel Petroleum Corporation",
+    "party_b": "Apollo Management VII, L.P.",
+    "effective_date": "2009-06-30",
+    "jurisdiction": "Texas, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "Parallel Petroleum Corporation entered into a confidentiality agreement with Apollo Management VII to enable Apollo to evaluate a potential strategic transaction involving the company while protecting sensitive financial and operational information."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "definition_of_confidential_information",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Evaluation Material includes all information, data, analyses and derivative materials relating to the company or the potential transaction provided to the buyer or its representatives."
+    },
+    {
+      "clause_type": "exceptions_to_confidential_information",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "Public information, information already possessed by the buyer, or independently developed information is excluded from confidentiality obligations."
+    },
+    {
+      "clause_type": "restricted_use_and_disclosure",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "Evaluation Material may only be used for evaluating the potential transaction and must remain confidential."
+    },
+    {
+      "clause_type": "representatives_access",
+      "playbook_match_id": "USE_102",
+      "risk_level": "low",
+      "analysis_summary": "Confidential information may be disclosed to representatives such as advisors, lenders and consultants on a need-to-know basis."
+    },
+    {
+      "clause_type": "transaction_confidentiality",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The existence of negotiations, the sharing of evaluation material and the terms of potential transactions must remain confidential."
+    },
+    {
+      "clause_type": "compelled_disclosure",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "medium",
+      "analysis_summary": "If disclosure is legally required, the receiving party must notify the company and cooperate in seeking protective remedies before disclosure."
+    },
+    {
+      "clause_type": "return_or_destruction_of_information",
+      "playbook_match_id": "RET_101",
+      "risk_level": "low",
+      "analysis_summary": "Upon termination of discussions or request by the company, evaluation materials must be destroyed, except for limited archival copies."
+    },
+    {
+      "clause_type": "standstill",
+      "playbook_match_id": "NON_102",
+      "risk_level": "high",
+      "analysis_summary": "For one year the buyer may not acquire more than 5% of the company’s voting securities, initiate mergers or influence corporate control without consent."
+    },
+    {
+      "clause_type": "communication_procedures",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "All communications regarding the potential transaction or due diligence must be directed through the company."
+    },
+    {
+      "clause_type": "non_solicitation",
+      "playbook_match_id": "NON_101",
+      "risk_level": "medium",
+      "analysis_summary": "Buyer agrees not to solicit or hire company employees for one year, except in limited circumstances such as general recruitment."
+    },
+    {
+      "clause_type": "no_obligation_to_transact",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "low",
+      "analysis_summary": "Neither party is obligated to proceed with the transaction unless a definitive agreement is executed."
+    },
+    {
+      "clause_type": "term_and_duration",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "low",
+      "analysis_summary": "All obligations under the agreement terminate one year after execution unless breach liability exists."
+    },
+    {
+      "clause_type": "no_warranty",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The company provides evaluation material without warranties regarding accuracy or completeness."
+    },
+    {
+      "clause_type": "successors_and_binding_effect",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement is binding upon and enforceable by the successors in interest of the parties."
+    },
+    {
+      "clause_type": "entire_agreement",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "This letter agreement supersedes prior agreements and represents the full understanding regarding confidential information."
+    },
+    {
+      "clause_type": "severability",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "If any provision is invalid or unenforceable, the remainder of the agreement remains effective."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement is governed by the laws of the State of Texas."
+    },
+    {
+      "clause_type": "equitable_relief",
+      "playbook_match_id": "REM_101",
+      "risk_level": "low",
+      "analysis_summary": "The company may seek equitable remedies such as injunctions or specific performance for breach."
+    },
+    {
+      "clause_type": "litigation_costs",
+      "playbook_match_id": "REM_101",
+      "risk_level": "medium",
+      "analysis_summary": "If litigation confirms a breach, the breaching party must pay the other party’s reasonable legal fees and expenses."
+    },
+    {
+      "clause_type": "liability_limitation_for_individuals",
+      "playbook_match_id": "REM_101",
+      "risk_level": "medium",
+      "analysis_summary": "Claims relating to the agreement cannot be pursued against individual directors, officers or employees of the buyer or its affiliates."
+    }
+  ]
+}

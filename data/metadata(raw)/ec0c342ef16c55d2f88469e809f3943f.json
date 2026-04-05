@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "Sun Energy Solar, Inc.",
+        "party_b": "Robert Fugerer",
+        "effective_date": "2006-02-02",
+        "jurisdiction": "Florida"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 150000,
+        "outcome_summary": "This NDA was executed as a precursor to an employment agreement where Robert Fugerer served as a key technical officer. The relationship supported the development of proprietary solar concentration technologies before the company rebranded to Sunovia Solar and eventually transitioned into LED lighting markets."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(a) provides a broad definition of Confidential Information that includes oral and visual information and materials that 'reasonably ought to be treated as confidential.' This aligns with CI_DEF_100 as it protects the Discloser without requiring a strict marking mandate."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(a) restricts the use of information 'solely as necessary to implement the Limited Purpose' and explicitly forbids use for the Recipient's own benefit. This matches USE_101 as the purpose is defined as performing services in an ongoing business relationship."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 establishes a 5-year protection period after the last disclosure while providing that trade secrets remain protected for as long as they qualify as such under law. This is a direct match for the standard TERM_100 position."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(c) lists the standard four exclusions and requires that prior possession and independent development be 'evidenced and verified by prior tangible evidence.' This aligns with the strict proof requirements of EXCL_100."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(b) allows disclosure to 'Related Parties' (which includes consultants and advisors) on a need-to-know basis, provided they agree to equivalent restrictions. The Recipient remains liable for their breaches, consistent with AFFL_101."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 requires the return or destruction of materials at the Company's request and specifically mandates a signed written certification of compliance. This meets the standard requirements of RETURN_100."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 14 selects Florida law and exclusive jurisdiction in Sarasota County. Because the playbook specifically requires Delaware or New York, this choice of a local/alternative US forum is flagged as GOV_RF_01."
+        },
+        {
+            "clause_type": "IP Assignment",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5(a) contains aggressive intellectual property assignment language, stating the Recipient assigns all ownership interests in modifications or enhancements to the Company. This is outside the scope of a standard NDA and requires manual legal review."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2(c)(v) governs disclosures required by law or judicial proceedings. Per the playbook's critical rules, this is an unrecognized clause type that must be reviewed manually for proper notice mechanics."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 8 acknowledges irreparable harm and the right to seek injunctive relief without posting bond. This is mapped to UNR_RF_01 as per the standard instructions for this task."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Includes Section 7 (Independent Contractors), Section 10 (Entire Agreement), Section 13 (Attorneys' Fees), and Section 15 (Severability). These are standard execution mechanics with no substantive risk."
+        }
+    ]
+}

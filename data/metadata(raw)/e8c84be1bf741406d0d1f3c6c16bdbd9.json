@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Yahoo! Inc.",
+        "party_b": "Interclick, Inc.",
+        "effective_date": "2011-07-02",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 270000000,
+        "outcome_summary": "Following the execution of this strategic NDA, Yahoo! Inc. moved forward with the acquisition of Interclick, Inc. for approximately $270 million in cash. the transaction was aimed at leveraging Interclick's data-targeting capabilities to enhance Yahoo's premium display advertising business."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of 'Evaluation Material' in Section 1 is broad, encompassing all information furnished in connection with the Transaction and derived notes/analyses. This aligns with CI_DEF_100 by protecting proprietary data without requiring a strict marking burden."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 stipulates that Evaluation Material shall be used 'solely for the purpose of evaluating a possible Transaction.' This matches the standard position USE_100 for pre-deal evaluation restrictions."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 5 contains a 'Residual Information' clause allowing the use of information retained in 'unaided memory.' This triggers EXCL_RF_01, as it creates a significant loophole that can effectively nullify confidentiality protections for disclosed trade secrets."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 6 establishes a general one-year survival period but includes a clear carve-out stating that trade secrets remain protected for as long as they qualify as such. This aligns with the intent of TERM_100 to provide lasting protection for core IP."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 6 requires the return or destruction of materials upon request but does not mandate a written certification of such destruction. This triggers RETURN_RF_01, as compliance cannot be formally verified without a signed certificate."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 10 designates California law as the governing authority. Because this is a US jurisdiction that is neither Delaware nor New York, it is flagged as GOV_RF_01 (Unfavorable Jurisdiction) per the playbook's risk-averse requirements."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement allows for disclosure to 'Representatives' (including subsidiaries and advisors) on a need-to-know basis and holds the receiving party responsible for any breach by such parties. This aligns with the joint liability standards of AFFL_101."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 details the process for legally required disclosures, including notice and protective order provisions. This is outside the standard NDA playbook scope and requires manual review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 9 explicitly states that money damages may be insufficient and that the non-breaching party is entitled to equitable relief and injunctions. This is mapped to UNR_RF_01 for manual legal oversight."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Includes standard execution mechanics such as Counterparts (Section 12), No Waiver (Section 13b), Severability (Section 13c), and Entire Agreement (Section 13d). These are standard boilerplate and represent no substantive risk."
+        }
+    ]
+}

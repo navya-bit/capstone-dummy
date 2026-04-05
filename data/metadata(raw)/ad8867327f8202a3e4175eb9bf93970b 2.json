@@ -1,0 +1,44 @@
+{
+    "basic_info": {
+        "party_a": "Avon Products, Inc. (Company)",
+        "party_b": "Barington Capital Group, L.P. (Barington)",
+        "effective_date": "2018-03-26",
+        "jurisdiction": "New York, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": "N/A (Board Representation)",
+        "outcome_summary": "This NDA was part of a settlement between Avon and activist investor Barington Capital. In exchange for Barington dropping a proxy fight, Avon agreed to appoint a Barington 'Designee' (James Mitarotonda) to its Board of Directors. This agreement allowed the Designee to share boardroom secrets with Barington's analysts while legally binding them to silence. This cooperation preceded the eventual acquisition of Avon by Natura & Co in 2019, a deal worth $2 billion, which Barington's board presence helped facilitate by pushing for strategic alternatives."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "medium",
+            "analysis_summary": "Defines 'Evaluation Material' as any info obtained by the Designee while serving on the Board. Crucially, it excludes 'Legal Advice' (Section 2) to protect Avon's attorney-client privilege, ensuring boardroom legal discussions don't leak to the investor's firm."
+        },
+        {
+            "clause_type": "insider_trading",
+            "playbook_match_id": "INSIDER_101",
+            "risk_level": "high",
+            "analysis_summary": "Section 6 explicitly acknowledges that boardroom data is 'material non-public information.' Barington is strictly prohibited from trading Avon stock or derivatives based on this data, effectively locking their investment in place while their CEO is on the board."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "high",
+            "analysis_summary": "Expires two years after the Designee leaves the Board. However, per Section 16, information constituting a 'trade secret' is protected indefinitely under 18 U.S.C. § 1839(3). This creates a permanent liability for core proprietary formulas or business methods."
+        },
+        {
+            "clause_type": "contact_restriction",
+            "playbook_match_id": "CONTACT_RESTR_101",
+            "risk_level": "medium",
+            "analysis_summary": "Section 4 prohibits Barington from contacting any Avon employee except for the CEO, CFO, and General Counsel. This prevents activist investors from 'back-channeling' with middle management to gather intel."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Standard return/destruction clause triggered after the board term ends. Includes a pragmatic 'automatic backup' carve-out for IT servers, meaning Barington doesn't have to wipe their entire backup infrastructure to comply."
+        }
+    ]
+}

@@ -1,0 +1,104 @@
+{
+  "basic_info": {
+    "party_a": "Yahoo! Inc.",
+    "party_b": "Interclick, Inc.",
+    "effective_date": "2011-07-02",
+    "jurisdiction": "California, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "Yahoo! and Interclick entered into a mutual nondisclosure agreement to exchange confidential business and technical information for the purpose of evaluating a potential strategic transaction."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "definition_evaluation_material",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Evaluation Material includes all non-public business, financial, operational and strategic information shared between the parties during transaction discussions."
+    },
+    {
+      "clause_type": "confidentiality_obligation",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "Each party must maintain confidentiality of the other party’s Evaluation Material and ensure that representatives also comply."
+    },
+    {
+      "clause_type": "permitted_use",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "Evaluation Material may only be used to evaluate a potential strategic transaction between the parties."
+    },
+    {
+      "clause_type": "confidentiality_exceptions",
+      "playbook_match_id": "EXC_101",
+      "risk_level": "low",
+      "analysis_summary": "Information is excluded if it is public, previously possessed, independently developed, or received from a lawful third-party source."
+    },
+    {
+      "clause_type": "non_disclosure_of_transaction",
+      "playbook_match_id": "CONF_101",
+      "risk_level": "medium",
+      "analysis_summary": "The parties may not disclose the existence or status of transaction discussions without written consent."
+    },
+    {
+      "clause_type": "required_disclosure",
+      "playbook_match_id": "REG_101",
+      "risk_level": "medium",
+      "analysis_summary": "If disclosure is required by law or legal process, the receiving party must notify the disclosing party and attempt to obtain protective treatment."
+    },
+    {
+      "clause_type": "independent_development_and_residual_information",
+      "playbook_match_id": "IP_102",
+      "risk_level": "medium",
+      "analysis_summary": "Receiving party may develop similar technologies independently and may use residual information retained in unaided memory."
+    },
+    {
+      "clause_type": "return_or_destruction_of_information",
+      "playbook_match_id": "RET_101",
+      "risk_level": "low",
+      "analysis_summary": "Upon request, written Evaluation Material must be returned or destroyed while maintaining confidentiality obligations."
+    },
+    {
+      "clause_type": "no_representation_or_warranty",
+      "playbook_match_id": "IP_103",
+      "risk_level": "low",
+      "analysis_summary": "Neither party guarantees the accuracy or completeness of the information shared."
+    },
+    {
+      "clause_type": "no_obligation_to_transact",
+      "playbook_match_id": "TERM_102",
+      "risk_level": "low",
+      "analysis_summary": "The agreement does not obligate either party to complete a transaction or continue negotiations."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "REM_101",
+      "risk_level": "low",
+      "analysis_summary": "The non-breaching party may seek injunctive or equitable relief for breach of confidentiality obligations."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement is governed by the laws of the State of California."
+    },
+    {
+      "clause_type": "term_of_agreement",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement terminates after one year or upon execution of a definitive agreement, but confidentiality obligations survive for trade secrets."
+    },
+    {
+      "clause_type": "entire_agreement_and_amendment",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement constitutes the full understanding between the parties and may only be amended in writing."
+    },
+    {
+      "clause_type": "severability",
+      "playbook_match_id": "MISC_102",
+      "risk_level": "low",
+      "analysis_summary": "Invalid provisions do not affect the enforceability of the remaining provisions."
+    }
+  ]
+}

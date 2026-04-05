@@ -1,0 +1,63 @@
+{
+  "basic_info": {
+    "party_a": "Contran Corporation",
+    "party_b": "Precision Castparts Corp.",
+    "effective_date": "2012-09-20",
+    "jurisdiction": "Not Specified"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 2900000000,
+    "outcome_summary": "This specific confidentiality agreement protected the early-stage negotiations for Precision Castparts Corp.'s (PCP) acquisition of Titanium Metals Corporation (Timet). Following these discussions, PCP ultimately acquired Timet in a deal valued at approximately $2.9 billion, significantly expanding PCP's aerospace supply chain capabilities."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement focuses on the confidentiality of the 'discussions or negotiations' and the 'Potential Transaction' itself. This aligns with CI_DEF_100 as it protects the very existence of the deal and any facts related to its status, which is standard for high-stakes M&A."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_03",
+      "risk_level": "critical",
+      "analysis_summary": "The agreement contains no expiration date for the confidentiality obligations, nor does it define a survival period for the information disclosed. This triggers TERM_RF_03, as an indefinite obligation without trade secret carve-outs is a critical risk for the Recipient."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "While not using the word 'solely' in a formal restriction block, the context of the agreement limits disclosure to the purpose of 'discussions relating to the Potential Transaction.' This effectively serves as a USE_100 match by bounding the use of information to the evaluation of the transaction."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_RF_02",
+      "risk_level": "high",
+      "analysis_summary": "The agreement is missing the standard four exclusions (Public Domain, Prior Knowledge, Third Party, Independent Development). The only exception provided is for disclosures 'required by law.' This triggers EXCL_RF_02 due to the total absence of industry-standard safety valves for the Recipient."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The agreement is silent on Governing Law and Jurisdiction. Under the playbook, silence on these critical terms is treated as GOV_RF_01 (Unfavorable) because it leaves the parties vulnerable to unpredictable forum selection during a dispute."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "There is no provision for the return or destruction of materials, nor is there a certification requirement. This triggers RETURN_RF_01, as it leaves the Discloser with no contractual right to have sensitive data purged following the end of negotiations."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement explicitly permits disclosure to 'Representatives' and 'Timet and its Representatives' (the target company). This aligns with AFFL_100/101 by allowing the necessary circle of affiliates and advisors to review the deal terms."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement permits disclosure if 'required by law.' It lacks procedural protections for the Discloser (like prior notice or seeking a protective order), making it an unrecognized/weak procedural clause (UNR_RF_01) requiring manual legal review."
+    }
+  ]
+}
+

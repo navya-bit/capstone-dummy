@@ -1,0 +1,98 @@
+{
+  "basic_info": {
+    "party_a": "Westway Group, Inc.",
+    "party_b": "EQT Infrastructure II Limited Partnership",
+    "effective_date": "2012-10-30",
+    "jurisdiction": "Delaware, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "Westway Group, Inc. entered into this confidentiality agreement with EQT Infrastructure II Limited Partnership to allow EQT to evaluate a potential negotiated acquisition or investment transaction involving Westway Group. The agreement regulates the use and disclosure of proprietary information during the due diligence process."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "definition_of_proprietary_information",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Proprietary Information includes all information about the company shared during due diligence, derivative materials created by the recipient, and the existence and status of transaction discussions."
+    },
+    {
+      "clause_type": "limited_use_of_information",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "Proprietary information may only be used for evaluating or completing the proposed transaction."
+    },
+    {
+      "clause_type": "restricted_disclosure_to_representatives",
+      "playbook_match_id": "USE_102",
+      "risk_level": "low",
+      "analysis_summary": "Disclosure of proprietary information is limited to representatives who need the information for transaction evaluation and who are informed of confidentiality obligations."
+    },
+    {
+      "clause_type": "restricted_internal_distribution",
+      "playbook_match_id": "USE_103",
+      "risk_level": "medium",
+      "analysis_summary": "Internal dissemination of proprietary information must be limited to the minimum number of individuals necessary, and disclosure to operating personnel of competing businesses is prohibited without written consent."
+    },
+    {
+      "clause_type": "compelled_disclosure",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "If disclosure is legally required, the recipient must notify the company and cooperate in seeking protective measures."
+    },
+    {
+      "clause_type": "mutual_confidentiality_for_shared_information",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "If the recipient provides confidential information to the company, the company agrees to treat that information under the same confidentiality obligations."
+    },
+    {
+      "clause_type": "no_contact_restriction",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The recipient may not contact company directors, employees, customers, or suppliers regarding the proposed transaction without routing communications through the company’s advisor."
+    },
+    {
+      "clause_type": "standstill_provision",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "For one year, the recipient may not acquire company securities, influence management, initiate takeover proposals, or participate in proxy solicitations without company consent."
+    },
+    {
+      "clause_type": "return_or_destruction_of_information",
+      "playbook_match_id": "RET_101",
+      "risk_level": "low",
+      "analysis_summary": "Upon termination of discussions or request by the company, the recipient must return or destroy proprietary information, with limited retention permitted for legal compliance."
+    },
+    {
+      "clause_type": "non_solicitation_of_employees",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "For two years, the recipient may not solicit or hire employees of the company identified during the evaluation process, subject to general solicitation exceptions."
+    },
+    {
+      "clause_type": "no_obligation_to_complete_transaction",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement confirms that the company may terminate discussions or reject proposals at any time without liability."
+    },
+    {
+      "clause_type": "no_warranty_of_information",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The company provides proprietary information without warranties regarding accuracy or completeness."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "REM_101",
+      "risk_level": "low",
+      "analysis_summary": "The company may seek equitable remedies, including injunctions, in the event of a breach of confidentiality obligations."
+    },
+    {
+      "clause_type": "governing_law_and_venue",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement is governed by Delaware law, and disputes must be brought in Delaware state or federal courts."
+    }
+  ]
+}

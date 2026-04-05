@@ -1,0 +1,56 @@
+{
+    "basic_info": {
+        "party_a": "Argo Medical Technologies Ltd. (\"ARGO\")",
+        "party_b": "Yaskawa Electric Corporation (\"YEC\")",
+        "effective_date": "2013-09-24",
+        "jurisdiction": "Israel"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 15000000,
+        "outcome_summary": "This agreement formalized a strategic alliance between ARGO (now ReWalk Robotics) and Yaskawa. Yaskawa invested approximately $15 million in ARGO's Series D and became the exclusive distributor of the ReWalk exoskeleton in Japan and other Asian markets. This partnership combined ARGO's wearable robotics with Yaskawa's industrial robotic scale."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "high",
+            "analysis_summary": "Information must be marked 'CONFIDENTIAL' if tangible, or summarized in writing within 30 days if intangible. Failure to follow this administrative procedure leaves the disclosure unprotected (CI_DEF_101)."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Limits use strictly to the 'Purpose', which includes performing under the Share Purchase, Distribution, and Alliance Agreements (USE_100)."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Standard exclusions for public domain, prior knowledge, third-party disclosure, independent development, and written release (EXCL_100)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "A 5-year confidentiality obligation from the date of each disclosure. This provides a long-term safety net for the sensitive robotics IP shared between the parties (TERM_100)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "medium",
+            "analysis_summary": "Governed by Israeli law and courts. While standard for ARGO, this may pose logistical challenges for the Japanese party (YEC) in the event of litigation (GOV_101)."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "medium",
+            "analysis_summary": "Requires return of all copies immediately upon request. Interestingly, it does not explicitly mention 'destruction' as an alternative, which may be difficult for digital data (RETURN_100)."
+        },
+        {
+            "clause_type": "consolidation",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 9 acts as a 'Clean Slate' clause, terminating two previous agreements (the Precedent NDA and the Letter) to ensure this new agreement is the sole governing document for confidentiality."
+        }
+    ]
+}

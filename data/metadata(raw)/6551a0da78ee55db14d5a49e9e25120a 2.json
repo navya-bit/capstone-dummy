@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "Biosite Incorporated",
+        "party_b": "Beckman Coulter, Inc.",
+        "effective_date": "2006-05-11",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1550000000,
+        "outcome_summary": "Following a competitive bidding war initiated by this agreement, Beckman Coulter ultimately acquired Biosite for approximately $1.55 billion in 2007. The transaction significantly expanded Beckman Coulter's presence in the immunoassay market, particularly in cardiac and infectious disease diagnostics. The standstill period was notably shortened via amendment to facilitate the final merger agreement."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Confidential Information is broad, encompassing technology, business plans, and derived materials. It does not require a 'confidential' legend to be protected, aligning with the CI_DEF_100 standard."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 limits the use of information specifically to considering, evaluating, and negotiating a possible negotiated transaction, which matches the USE_100 standard."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 includes the standard four exclusions: public domain, prior possession, third-party disclosure, and independent development. This is consistent with EXCL_100."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5(c) details procedures for legally required disclosures, requiring notice and cooperation for protective orders. Per protocol, this unrecognized clause is mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 6, as amended by the June 2, 2006 letter, requires return or destruction and allows for archival sets for legal counsel and financial advisors, aligning with the RETURN_101 standard."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement does not state a specific sunset date for the confidentiality obligations themselves (though it lists terms for standstill and non-solicit). This triggers TERM_RF_01 for an indefinite term."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 12 designates California law. This triggers the GOV_RF_01 red flag as it deviates from the preferred Delaware or New York jurisdictions."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 includes an 18-month standstill provision (later amended to end in March 2007). This is a restrictive unrecognized clause type requiring manual review."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 8 contains a 12-month non-solicitation restriction for 'Specified Employees.' This unrecognized clause requires manual legal review."
+        },
+        {
+            "clause_type": "Indemnification",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 11 includes a broad indemnification and reimbursement obligation for any damage or loss arising from a breach of the agreement. This is a significant financial risk mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 11 entitles parties to seek equitable relief, including injunction and specific performance, acknowledging that money damages are insufficient. Mapped to UNR_RF_01."
+        }
+    ]
+}

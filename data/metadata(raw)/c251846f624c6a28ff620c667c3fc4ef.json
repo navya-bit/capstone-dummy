@@ -1,0 +1,68 @@
+{
+    "basic_info": {
+        "party_a": "Intel Corporation",
+        "party_b": "Cloudera, Inc.",
+        "effective_date": "2014-03-21",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 740000000,
+        "outcome_summary": "This agreement facilitated Intel's massive strategic investment in Cloudera's Series F-1 funding round. It established the informational boundaries for Intel's board representation and strategic partnership, ultimately helping Cloudera scale its enterprise Hadoop platform toward its eventual IPO."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Confidential Information is thoroughly customized, categorizing data into Board, Shareholder, and Proposed Transaction Information. It successfully avoids imposing a burdensome marking requirement, aligning with the playbook's standard protective position."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "The clause outlines the standard exclusions from confidentiality and incorporates strong independent development language that specifically demands 'written records' for proof. This accurately reflects the optimal standard."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement clearly defines and restricts the permitted uses based on the category of information (e.g., 'Business Purpose', evaluating a 'Proposed Transaction'). It correctly ties the usage strictly to the defined parameters of the strategic relationship."
+        },
+        {
+            "clause_type": "residuals",
+            "playbook_match_id": "RES_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2(d) includes a broad 'Residuals' clause allowing Intel personnel to use retained mental impressions (unaided memories) for any purpose, including developing competing products. This is a major red flag as it severely weakens trade secret protections and can serve as a backdoor for intellectual property leakage."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_101",
+            "risk_level": "low",
+            "analysis_summary": "The contract mandates the return or destruction of Confidential Information upon specific trigger events while reasonably allowing Intel's accounting and financial reporting functions to retain necessary data for audit and GAAP compliance. This matches the standard acceptable fallback."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement is governed by Delaware law and specifies the Delaware Court of Chancery for dispute resolution. This aligns perfectly with the primary playbook preference, ensuring high predictability in corporate litigation."
+        },
+        {
+            "clause_type": "Corporate Opportunity Waiver",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 8 contains a comprehensive disclaimer of the corporate opportunity doctrine, waiving Cloudera's rights to claims against Intel regarding competing investments or technologies. This clause is highly strategic, outside my standard NDA knowledge base, and requires your manual legal review."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 dictates the procedures for legally mandated disclosures, specifically addressing SEC filings and national securities exchange requirements. This clause is outside my current knowledge base and requires your manual legal review to ensure compliance with federal securities laws."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The contract includes standard boilerplate provisions grouped under the Miscellaneous section, such as Severability, Entire Agreement, Counterparts, and Notices. These are standard execution mechanics that carry no substantive legal risk and do not require further review."
+        }
+    ]
+}

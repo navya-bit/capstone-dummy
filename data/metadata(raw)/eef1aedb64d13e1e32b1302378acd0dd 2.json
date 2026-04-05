@@ -1,0 +1,107 @@
+{
+  "document_id": "wmi_director_observer_nondisclosure_agreement_2014",
+  "document_type": "Non-Disclosure Agreement (Director / Board Observer NDA)",
+  "basic_information": {
+    "party_a": "WMI Holdings Corp.",
+    "party_b": "Director or Board Observer (individual)",
+    "affiliated_entity": "Kohlberg Kravis Roberts & Co. L.P. (KKR)",
+    "effective_date": "2014 (exact date unspecified in template)",
+    "jurisdiction": "New York (with possible mandatory Washington law provisions)"
+  },
+  "synthetic_business_context": {
+    "industry": "Corporate governance / financial services / investment management",
+    "context_summary": "An NDA signed by a company director or board observer receiving confidential information while participating in board meetings and corporate oversight activities."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidential_information_definition",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "medium",
+      "analysis_summary": "Confidential Material includes all company information related to personnel, board discussions, business operations, finances, and assets whether oral, written, or electronic."
+    },
+    {
+      "clause_type": "confidentiality_obligation",
+      "playbook_match_id": "CONF_101",
+      "risk_level": "medium",
+      "analysis_summary": "Director or Observer must take commercially reasonable steps to protect confidential material and prevent misuse, disclosure, or theft."
+    },
+    {
+      "clause_type": "permitted_use_limitation",
+      "playbook_match_id": "CONF_103",
+      "risk_level": "medium",
+      "analysis_summary": "Directors may use confidential material only for fulfilling board duties and responsibilities."
+    },
+    {
+      "clause_type": "representatives_access",
+      "playbook_match_id": "CONF_104",
+      "risk_level": "medium",
+      "analysis_summary": "Representatives receiving confidential material must understand and comply with the confidentiality obligations."
+    },
+    {
+      "clause_type": "affiliate_disclosure_exception",
+      "playbook_match_id": "CONF_205",
+      "risk_level": "medium",
+      "analysis_summary": "Disclosure to KKR and its affiliates is permitted provided they sign a separate confidentiality agreement and accept responsibility for breaches."
+    },
+    {
+      "clause_type": "legal_disclosure_procedure",
+      "playbook_match_id": "CONF_106",
+      "risk_level": "low",
+      "analysis_summary": "Disclosure allowed when required by law, legal process, or regulatory oversight, with prior notice to the company where legally permissible."
+    },
+    {
+      "clause_type": "ownership_of_information",
+      "playbook_match_id": "CONF_109",
+      "risk_level": "low",
+      "analysis_summary": "All confidential material remains the property of WMI Holdings Corp."
+    },
+    {
+      "clause_type": "return_or_destruction",
+      "playbook_match_id": "CONF_108",
+      "risk_level": "low",
+      "analysis_summary": "Director or Observer must return or destroy confidential material upon request, subject to legal or archival retention exceptions."
+    },
+    {
+      "clause_type": "confidentiality_exceptions",
+      "playbook_match_id": "CONF_105",
+      "risk_level": "low",
+      "analysis_summary": "Public information, previously known information, and information received from lawful third parties are excluded from confidentiality obligations."
+    },
+    {
+      "clause_type": "resignation_penalty_clause",
+      "playbook_match_id": "REM_205",
+      "risk_level": "high",
+      "analysis_summary": "Director must resign from the board if he/she or KKR willfully breaches the agreement or the related KKR confidentiality agreement."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "Agreement governed by New York law, except where Washington law provisions apply."
+    },
+    {
+      "clause_type": "term_and_termination",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "low",
+      "analysis_summary": "Agreement terminates one year after the earlier of leaving the board/observer role or leaving KKR."
+    },
+    {
+      "clause_type": "entire_agreement",
+      "playbook_match_id": "MISC_103",
+      "risk_level": "low",
+      "analysis_summary": "This NDA supersedes all prior agreements related to the same subject matter."
+    },
+    {
+      "clause_type": "counterparts_execution",
+      "playbook_match_id": "MISC_104",
+      "risk_level": "low",
+      "analysis_summary": "Agreement may be executed in counterparts which together constitute one agreement."
+    }
+  ],
+  "notable_restrictions": {
+    "confidentiality_duration": "Until one year after the director/observer leaves the board or KKR",
+    "permitted_use": "Board governance duties only",
+    "affiliate_sharing": "Permitted with KKR and affiliates under separate NDA",
+    "breach_consequence": "Director must resign if willful breach occurs"
+  }
+}

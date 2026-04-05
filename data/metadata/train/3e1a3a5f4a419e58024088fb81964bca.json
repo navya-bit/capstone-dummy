@@ -1,0 +1,86 @@
+{
+  "basic_info": {
+    "party_a": "ZOLL Medical Corporation",
+    "party_b": "Asahi Kasei Corporation",
+    "effective_date": "2012-01-25",
+    "jurisdiction": "Massachusetts"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 2210000000,
+    "outcome_summary": "Following the execution of this Confidentiality Agreement, Asahi Kasei successfully acquired ZOLL Medical Corporation in a multi-billion dollar cash tender offer. The acquisition allowed the Japanese conglomerate to establish a strong foothold in the US critical care and resuscitation medical device market."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement defines Evaluation Material very broadly to include any information, whether written or oral, furnished by the Company or its advisors, along with all derived notes, analyses, and materials. It does not impose a strict marking requirement. This aligns perfectly with the playbook standard (CI_DEF_100), ensuring comprehensive protection for the disclosing party."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "The contract lists standard exclusions to confidentiality, including information that is independently developed without use of the Evaluation Material or violation of the agreement. This matches the playbook's acceptable fallback position (EXCL_101). It safely mitigates the risk of protecting public information without relying on dangerous residuals clauses."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "The third paragraph explicitly restricts the use of Evaluation Material solely for the purpose of evaluating and negotiating the Possible Transaction. This aligns precisely with the playbook standard (USE_100) for a pre-deal evaluation phase, preventing the receiving party from leveraging the proprietary data for competitive or general business purposes."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_03",
+      "risk_level": "critical",
+      "analysis_summary": "The third-to-last paragraph establishes that all obligations under the agreement terminate five years from the date of the agreement, completely omitting a perpetual carve-out for trade secrets. This triggers the 'No Trade Secret Carve-Out' red flag (TERM_RF_03). Placing a hard five-year expiration date on all protected information risks legally destroying the status of any shared trade secrets once the term concludes."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_RF_03",
+      "risk_level": "critical",
+      "analysis_summary": "While the agreement mandates the return or destruction of materials upon demand and requires written confirmation, it explicitly allows the recipient to retain one copy at its outside legal counsel's office based on document retention policies. This triggers the 'Broad Retention Rights' red flag (RETURN_RF_03). Allowing such retention creates lasting security vulnerabilities by permitting sensitive data to persist."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement permits disclosure to Affiliates and Representatives on a strict need-to-know basis for evaluating the transaction, provided they agree to keep it confidential. The receiving party is held directly responsible for any breaches by these Affiliates and Representatives. This matches the playbook's acceptable fallback position (AFFL_101)."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The agreement designates the laws of the Commonwealth of Massachusetts as the governing law and stipulates exclusive jurisdiction in Massachusetts courts. This violates the playbook's strict requirement for Delaware or New York law, triggering the 'Unfavorable Jurisdiction' red flag (GOV_RF_01). Relying on Massachusetts law introduces legal unpredictability and deviates from standard corporate enforcement protocols."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The contract outlines the procedures for handling legally required disclosures via subpoenas or legal proceedings. As instructed by the playbook, compelled disclosure provisions fall outside the core defined scope and trigger the Unrecognized Clause policy (UNR_RF_01). Manual review by legal counsel is required to ensure compliance with SEC whistleblower rules."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement acknowledges that money damages are insufficient and grants the Company the right to seek equitable relief, including injunctions and specific performance, without posting a bond. Remedies and injunctive relief clauses are outside the core playbook parameters, mapping to an Unrecognized Clause (UNR_RF_01). Manual escalation is necessary to confirm alignment with internal litigation strategy."
+    },
+    {
+      "clause_type": "Standstill",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement contains a comprehensive one-year Standstill provision restricting Asahi Kasei from acquiring securities, proposing business combinations, or influencing the board without consent, complete with specific fall-away provisions. Standstill agreements fall outside the strict scope of this NDA playbook, triggering the Unrecognized Clause policy (UNR_RF_01). Manual review by an M&A specialist is required to evaluate the terms."
+    },
+    {
+      "clause_type": "Non-Solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement includes a two-year non-solicitation restriction preventing Asahi Kasei from hiring or soliciting the Company's officers or specifically identified employees, with standard carve-outs for general searches. Restrictive covenants such as non-solicits are outside the core scope of this NDA playbook, triggering the Unrecognized Clause policy (UNR_RF_01). This requires manual legal review to verify enforceability."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "This entry groups the standard execution mechanics and miscellaneous provisions found in the contract, including Designated Contact Persons, No Representations or Warranties, No Obligation to complete a transaction, Entire Agreement (superseding previous NDA), No Waiver, Severability, and Counterparts. These clauses carry no substantive legal risk under the playbook (UNR_RF_01) and require no active negotiation."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "basic_info": {
+    "party_a": "Blackbaud Inc.",
+    "party_b": "Kintera, Inc.",
+    "effective_date": "2008-04-29",
+    "jurisdiction": null
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "Blackbaud Inc. and Kintera, Inc. executed this Addendum to expand an earlier Mutual Non-Disclosure Agreement dated February 7, 2008. The Addendum adds restrictions on employee solicitation and imposes a standstill provision preventing Blackbaud from acquiring or attempting to influence control of Kintera during a specified period while business discussions are ongoing."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "non_solicitation_of_employees",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "Both parties agree not to solicit or hire key technical or management personnel introduced during discussions or officers of the other party for one year, except through general public recruitment channels. Employee non-solicitation provisions are not part of the standard NDA clause taxonomy."
+    },
+    {
+      "clause_type": "standstill_provision",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Blackbaud agrees to a standstill restricting acquisitions of securities, proxy solicitations, influence over management, formation of shareholder groups, or public proposals regarding a transaction involving Kintera. Standstill clauses are governance and M&A control mechanisms that fall outside standard NDA playbook categories."
+    },
+    {
+      "clause_type": "standstill_termination_conditions",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The standstill restrictions automatically lapse under certain trigger events such as a third-party acquisition agreement, major shareholder divestment, or commencement of a tender offer or proxy contest that could lead to a change of control. These provisions regulate M&A strategic conduct rather than confidentiality obligations."
+    },
+    {
+      "clause_type": "amendment_to_existing_agreement",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The Addendum modifies the existing NDA by adding a new Section 10 while leaving all other provisions unchanged. Amendment mechanics are administrative contract provisions outside the standard NDA clause taxonomy."
+    },
+    {
+      "clause_type": "boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The document includes standard administrative provisions such as counterpart execution and confirmation that other terms of the original agreement remain in force."
+    }
+  ]
+}

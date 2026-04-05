@@ -1,0 +1,84 @@
+{
+    "basic_info": {
+        "party_a": "Orthovita, Inc.",
+        "party_b": "Stryker Corporation",
+        "additional_parties": [
+            "King & Spalding LLP",
+            "Lerner, David, Littenberg, Krumholz & Mentlik LLP"
+        ],
+        "effective_date": "2011-04-27",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 350000000,
+        "outcome_summary": "The NDA was executed as part of Stryker Corporation’s due diligence evaluation of a potential acquisition or strategic transaction involving Orthovita. Following the exchange of confidential information and trade secrets, negotiations progressed and ultimately resulted in Stryker acquiring Orthovita later in 2011. The NDA facilitated detailed diligence on Orthovita’s collagen processing technology and biomaterial product formulations."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement defines 'Evaluation Materials' broadly to include oral, written, and electronic information as well as analyses and notes derived from the disclosed information. The definition explicitly includes discussions, meetings, and other communications even if not marked confidential. This aligns with playbook standard CI_DEF_100 because it protects all forms of confidential information without imposing a strict marking requirement, ensuring comprehensive protection for disclosed materials."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement restricts the receiving party to using Evaluation Materials exclusively for evaluating a 'Possible Transaction' with the Company. The clause clearly limits usage and prohibits any other purpose if the transaction is not consummated. This matches the playbook’s standard USE_100 position because the permitted purpose is narrowly defined and limited solely to evaluating or consummating a specific business transaction."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "The NDA contains the four typical confidentiality exclusions: publicly available information, information obtained from third parties not under confidentiality obligations, and independently developed information. The clause requires the recipient to determine and demonstrate that the exclusion applies. This aligns with playbook fallback position EXCL_101, which allows standard exclusions while requiring the recipient to demonstrate that the exclusion criteria are met."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_101",
+            "risk_level": "low",
+            "analysis_summary": "Upon request, the recipient must return or destroy all Evaluation Materials and provide written certification confirming completion of the destruction or return. The clause permits retention of a single legal copy in the recipient’s legal department for compliance purposes. This corresponds to the playbook fallback position RETURN_101 because it allows limited retention of one archival legal copy while maintaining ongoing confidentiality obligations."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The NDA allows disclosure of confidential information to affiliates, employees, advisors, and financing sources on a need-to-know basis for evaluating the transaction. The recipient remains responsible for ensuring that such representatives comply with confidentiality obligations. This aligns with AFFL_101 because information sharing is restricted to necessary affiliates and representatives while imposing joint responsibility on the recipient for any breach."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "The agreement specifies that confidentiality obligations terminate two years after the date of the agreement. Even though a later amendment introduces a trade secret carve-out, the general confidentiality period for non-trade-secret information remains only two years. Under the playbook, this triggers TERM_RF_02 because the confidentiality duration is shorter than the recommended minimum three-year protection period, potentially exposing sensitive business information prematurely."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "The final confidentiality agreement states that it is governed by the internal laws of the State of Delaware. Delaware law is preferred in the company playbook due to its well-developed corporate jurisprudence and predictability in enforcing commercial agreements. This clause matches playbook standard GOV_100, ensuring that disputes will be handled in a reliable and sophisticated legal forum."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement grants the disclosing party the right to seek equitable remedies such as injunctions and specific performance in the event of breach. While common in NDAs, the playbook classifies injunctive relief provisions as outside the defined clause set for NDA analysis. Under the rules, such clauses must be mapped to UNR_RF_01, indicating they require manual legal review even though they are generally standard protective remedies."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The NDA includes a standstill provision prohibiting the recipient from acquiring securities, proposing mergers, or influencing company governance for eighteen months without board approval. Standstill provisions are not part of the NDA playbook scope and are typically associated with M&A transaction protections. Therefore the clause is mapped to UNR_RF_01 and flagged for manual review because it imposes strategic acquisition restrictions beyond typical confidentiality obligations."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement includes a non-solicitation provision restricting the recipient from soliciting certain company employees for eighteen months. This clause extends beyond confidentiality obligations and regulates employment practices between the parties. Because non-solicitation clauses fall outside the NDA playbook scope, they must be mapped to UNR_RF_01 and require manual legal review to assess enforceability and competitive impact."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes standard boilerplate provisions such as counterparts, entire agreement, amendments in writing, waiver, severability, notices, assignment restrictions, privilege preservation, and execution mechanics. These clauses govern administrative aspects of contract execution and interpretation rather than substantive confidentiality obligations. Consistent with the playbook’s grouping rule, these sections are consolidated into a single Boilerplate entry and pose no substantive legal risk requiring detailed analysis."
+        }
+    ]
+}

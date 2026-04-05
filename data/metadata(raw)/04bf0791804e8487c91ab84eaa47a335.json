@@ -1,0 +1,81 @@
+{
+  "basic_info": {
+    "party_a": "ALTIMO HOLDINGS & INVESTMENTS LIMITED",
+    "party_b": "TELENOR ASA",
+    "additional_parties": ["OPEN JOINT STOCK COMPANY “VIMPEL-COMMUNICATIONS”"],
+    "effective_date": "2009-09-23",
+    "jurisdiction": "New York"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 5000000000,
+    "outcome_summary": "Following the execution of this NDA, Altimo, Telenor, and VimpelCom engaged in extensive negotiations to restructure their telecom assets. The discussions ultimately led to the creation of VimpelCom Ltd., a new Bermudan holding company that consolidated the assets of VimpelCom and Kyivstar. This historic transaction resolved long-standing shareholder disputes and created a global telecom giant."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement defines Information very broadly to include non-public, confidential, or proprietary information in any form (oral, written, visual), explicitly stating it applies regardless of whether it is specifically identified as 'confidential'. This aligns perfectly with the playbook standard (CI_DEF_100). It ensures comprehensive protection of proprietary data without imposing a burdensome administrative marking requirement."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "Section 1 outlines the four standard exclusions to confidentiality, including information that was developed independently of any Information supplied hereunder. This matches the playbook's acceptable fallback position (EXCL_101). It safely mitigates the risk of protecting publicly available information without relying on dangerous residuals clauses."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_RF_02",
+      "risk_level": "medium",
+      "analysis_summary": "Section 2 permits disclosure to Representatives who need to know the Information for the purpose of facilitating the Transaction, but it fails to explicitly restrict the underlying 'use' of the data with the word 'solely'. This triggers the 'Omission of Solely' red flag (USE_RF_02). Without explicitly limiting the use strictly and solely to the Transaction, the clause's exclusivity could potentially be challenged to permit secondary uses."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_03",
+      "risk_level": "critical",
+      "analysis_summary": "Section 12 establishes that the Information shall be treated as confidential for a period of two years from the termination of the agreement, completely omitting a perpetual carve-out for trade secrets. This triggers the 'No Trade Secret Carve-Out' red flag (TERM_RF_03). By placing a hard expiration date on all protected information, the contract risks legally destroying the status of any shared trade secrets once the term concludes."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The agreement completely omits any provision requiring the return or destruction of Information upon the conclusion of the Transaction or termination of the agreement. This inherent failure to require written certification of return or destruction triggers the 'No Certification Requirement' red flag (RETURN_RF_01). Without this mechanism, the disclosing party cannot legally compel the purging of its proprietary data or verify compliance."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 2 broadly permits each Party to disclose the Information to its subsidiaries and affiliates without requiring prior written consent from the disclosing Party. This triggers the 'Broad Affiliate Rights' red flag (AFFL_RF_01). Allowing such unrestricted lateral sharing expands the risk of unintended exposure by disseminating data to corporate entities the disclosing party cannot directly monitor."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_02",
+      "risk_level": "high",
+      "analysis_summary": "Section 7 designates the laws of the State of New York as the governing law, but Section 8 shifts dispute resolution to arbitration seated in London, England, failing to establish exclusive jurisdiction in Manhattan courts. This triggers the 'Non-Exclusive Jurisdiction' red flag (GOV_RF_02). bifurcating the governing law from the geographic venue complicates enforcement and increases litigation costs."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 4 outlines the procedures for handling legally required disclosures via subpoenas, civil investigations, or regulatory requirements. Compelled disclosure provisions fall outside the core defined scope of this NDA playbook, triggering the Unrecognized Clause policy (UNR_RF_01). Manual review by legal counsel is required to ensure these provisions comply with SEC whistleblower protections and protective order frameworks."
+    },
+    {
+      "clause_type": "Dispute Resolution",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 8 mandates a highly detailed UNCITRAL arbitration process seated in London for any disputes, replacing standard litigation. Arbitration clauses fall outside the strict scope of this NDA playbook, triggering the Unrecognized Clause policy (UNR_RF_01). Manual escalation is necessary to confirm that mandatory international arbitration aligns with the company's overarching IP enforcement strategy."
+    },
+    {
+      "clause_type": "Standstill",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 5 contains a trading restriction that prohibits Telenor and Altimo from trading equity securities of VimpelCom until the discussions terminate or definitive documentation is signed. Standstill and trading restriction agreements fall outside the strict scope of this NDA playbook, triggering the Unrecognized Clause policy (UNR_RF_01). Manual review by an M&A specialist is required to evaluate the scope of this restriction."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "This entry groups the standard execution mechanics and miscellaneous provisions found in the contract, including Responsibility for Representatives (Section 3), Securities Laws compliance (Section 5), No Waiver and Remedies (Section 6), Amendments and Pre-existing Disputes (Section 9), Severability (Section 10), Assignment and Third Party Beneficiaries (Section 11), Marketing restrictions (Section 13), and Notices (Section 14). These clauses carry no substantive legal risk under the playbook (UNR_RF_01) and require no active negotiation."
+    }
+  ]
+}

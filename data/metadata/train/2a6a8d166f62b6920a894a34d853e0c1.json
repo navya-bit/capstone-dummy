@@ -1,0 +1,92 @@
+{
+  "basic_info": {
+    "party_a": "World Energy Solutions, Inc.",
+    "party_b": "EnerNOC, Inc.",
+    "effective_date": "2014-04-15",
+    "jurisdiction": "Massachusetts"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 76000000,
+    "outcome_summary": "Following a series of exclusivity extensions and detailed due diligence under this NDA, EnerNOC successfully acquired World Energy Solutions. The acquisition bolstered EnerNOC's energy intelligence software platform by integrating World Energy's advanced energy procurement capabilities."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Section 2 defines Proprietary Information and requires it to be designated as such in writing. It provides an exception for orally or visually disclosed information if it would be 'apparent to a reasonable person' that it is confidential, effectively acting as an implied marking requirement. This matches the playbook's acceptable fallback position (CI_DEF_101), balancing the need for clarity with practical realities of information exchange."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "Section 4 outlines the standard four exclusions from confidentiality, including independent development without reference to or reliance upon the Disclosing Party's Proprietary Information. It does not include any harmful residuals language. This perfectly matches the playbook's acceptable fallback position (EXCL_101)."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 3 explicitly restricts the Recipient to using the Proprietary Information only for the 'Purposes' defined in Section 1 (evaluating the feasibility of a transaction). This aligns with the playbook standard (USE_100) for a pre-deal evaluation, preventing the receiving party from leveraging the data for competitive or unrelated internal operations."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 9(e) states that confidentiality obligations continue until the fifth anniversary of disclosure, but includes an explicit perpetual carve-out for source code (acting as the trade secret equivalent in this context). This aligns with the playbook standard (TERM_100). It ensures that highly sensitive core IP remains legally protected indefinitely."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "Section 6 mandates the return or destruction of Proprietary Information upon written request. However, it entirely omits the requirement for the Recipient to provide a written certification of such return or destruction. This triggers the 'No Certification Requirement' red flag (RETURN_RF_01). Without a mandated written certificate, the Disclosing Party cannot effectively verify that its sensitive data has been purged."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "low",
+      "analysis_summary": "Section 3 permits disclosure to Representatives (which includes advisors and agents) on a strict need-to-know basis for the Purposes, provided they are informed of the confidential nature. The Recipient is held directly responsible for their breaches. This aligns with the playbook's acceptable fallback position (AFFL_101)."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "Section 9(c) designates the internal laws of the Commonwealth of Massachusetts as the governing law. This violates the playbook's strict requirement for Delaware or New York law, triggering the 'Unfavorable Jurisdiction' red flag (GOV_RF_01). Relying on Massachusetts law introduces legal unpredictability and deviates from standard corporate enforcement protocols."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 3 addresses situations where the Recipient is required to disclose information by applicable laws and regulations, requiring prior written notice. Compelled disclosure provisions fall outside the core defined scope of this NDA playbook, triggering the Unrecognized Clause policy (UNR_RF_01). Manual review by legal counsel is required to ensure these provisions comply with SEC whistleblower protections."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 9(d) acknowledges that money damages are insufficient and grants the Disclosing Party the right to specific performance and other injunctive relief. Remedies and injunctive relief clauses are outside the core playbook parameters, mapping to an Unrecognized Clause (UNR_RF_01). Manual escalation is necessary to confirm alignment with internal litigation strategy."
+    },
+    {
+      "clause_type": "Standstill",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Amendment No. 1 adds a comprehensive Standstill provision (Section 8A(1)) restricting ENOC from acquiring securities or assets, or launching tender offers until a specified date. Standstill agreements fall outside the strict scope of this NDA playbook, triggering the Unrecognized Clause policy (UNR_RF_01). Manual review by an M&A specialist is required to properly evaluate the standstill duration and its complex fall-away triggers."
+    },
+    {
+      "clause_type": "Exclusivity",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Amendment No. 1 (and subsequent amendments) adds an Exclusivity provision (Section 8A(2)) preventing World Energy from soliciting or negotiating alternative acquisition transactions for a defined period. Exclusivity or 'no-shop' clauses are outside the core scope of this NDA playbook, triggering the Unrecognized Clause policy (UNR_RF_01). This requires manual legal review to ensure it does not conflict with the board's fiduciary duties."
+    },
+    {
+      "clause_type": "Non-Solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Amendment No. 3 entirely replaces Section 8 with a detailed Non-Solicitation of Employees covenant spanning two years, with specific carve-outs for general advertising. Restrictive covenants such as non-solicits are outside the core scope of this NDA playbook, triggering the Unrecognized Clause policy (UNR_RF_01). This requires manual legal review to verify its enforceability under applicable state law."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "This entry groups the standard execution mechanics and miscellaneous provisions found in the contract, including Ownership of Proprietary Information, Securities compliance, Entire Agreement, Binding Effect, and Counterparts (Section 9). These clauses carry no substantive legal risk under the playbook (UNR_RF_01) and require no active negotiation."
+    }
+  ]
+}

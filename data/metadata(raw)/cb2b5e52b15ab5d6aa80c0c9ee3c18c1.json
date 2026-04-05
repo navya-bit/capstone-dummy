@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "NIKE, Inc.",
+        "party_b": "Thomas E. Clarke",
+        "effective_date": "1994-08-31",
+        "jurisdiction": "Oregon"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 500000,
+        "outcome_summary": "This agreement was executed upon Thomas Clarke's promotion to President of Nike. It successfully protected Nike's global strategic interests and design secrets during his tenure. Clarke eventually transitioned to other executive roles within the company, and the non-compete served as a template for Nike's C-suite retention and IP protection strategies throughout the 1990s."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Recital B and Section 5 provide a comprehensive definition of confidential information, including techniques, designs, and business plans. It aligns with CI_DEF_100 by focusing on the nature of the information rather than strict marking requirements."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 5 explicitly states that the employee will hold information in confidence 'during the period of employment... and forever thereafter.' This provides the perpetual protection required for trade secrets under TERM_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 5 restricts use to purposes within 'the scope of EMPLOYEE's employment with NIKE.' This is an acceptable 'carrying out obligations' purpose limitation matching USE_101."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 10 selects Oregon law and Washington County venue. As the playbook mandates Delaware (GOV_100) or New York (GOV_101), any other US jurisdiction is flagged as a critical risk under GOV_RF_01."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 6 requires the return of confidential information upon request but lacks a requirement for the employee to provide a written certification of compliance/destruction. This omission is a high-risk violation of RETURN_RF_01."
+        },
+        {
+            "clause_type": "Non-Competition",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 1 contains a robust one-year global non-compete covering footwear and apparel. As a restrictive covenant outside the core NDA scope, it is flagged for manual review under UNR_RF_01."
+        },
+        {
+            "clause_type": "Consideration/Payment",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2 outlines specific 'Additional Consideration' payments (50% to 100% of salary) during the non-compete period. This financial obligation is an unrecognized clause type requiring manual review."
+        },
+        {
+            "clause_type": "Unauthorized Use Notification",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 requires the employee to immediately notify Nike of any unauthorized use and assist in litigation. This affirmative duty is outside the standard NDA playbook and is flagged as UNR_RF_01."
+        },
+        {
+            "clause_type": "Lesser Restrictions/Blue-Penciling",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 allows a court to enforce the agreement to the maximum extent permitted by law if terms are found unreasonable. This is a standard protective 'blue-pencil' clause."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Standard clauses for Injunctive Relief (Section 8), Amendment (Section 9), and Extension of Time (Section 4) are present and represent standard protective mechanics for executive agreements."
+        }
+    ]
+}

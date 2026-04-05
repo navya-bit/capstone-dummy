@@ -1,0 +1,86 @@
+{
+  "basic_info": {
+    "party_a": "Accredited Home Lenders Holding Co.",
+    "party_b": "Lone Star U.S. Acquisitions, LLC",
+    "effective_date": "2007-03-24",
+    "jurisdiction": "New York"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 400000000,
+    "outcome_summary": "Following the execution of this NDA, Lone Star acquired Accredited Home Lenders Holding Co. during the subprime mortgage crisis. The acquisition allowed Lone Star to restructure the company's debt and integrate its lending portfolio into its broader distressed asset funds."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement defines Confidential Information broadly to include all materials, analyses, and communications regardless of format or marking. This aligns with the playbook standard (CI_DEF_100). It ensures robust protection of proprietary data without imposing a strict administrative marking burden on the disclosing party."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "The contract outlines standard exclusions to confidentiality, requiring that any independent derivation occurs without the aid, application, or use of the Confidential Information. This matches the playbook's acceptable fallback position (EXCL_101). It safely mitigates the risk of protecting publicly available or independently developed information without relying on dangerous residuals clauses."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 3(a) strictly limits the use of the Confidential Information solely to the purpose of evaluating a possible Transaction. This matches the playbook standard (USE_100) for a pre-deal scenario. It explicitly prevents the receiving party from leveraging the proprietary data for competitive or general business purposes."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_03",
+      "risk_level": "critical",
+      "analysis_summary": "Section 19 establishes that the confidentiality obligations expire 18 months from the date of the agreement, completely omitting a perpetual carve-out for trade secrets. This triggers the 'No Trade Secret Carve-Out' red flag (TERM_RF_03). Establishing a hard expiration date for all protected information risks legally destroying the status of any shared trade secrets once the 18-month term concludes."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "Section 7 mandates the return or destruction of materials upon request but fails to require a written certification of compliance from the recipient. This triggers the 'No Certification Requirement' red flag (RETURN_RF_01). Without a mandatory written certification, the disclosing party cannot effectively audit or legally verify that the recipient has purged all sensitive data."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement permits the receiving party to disclose information to its Representatives on a strict need-to-know basis to evaluate the transaction, holding the recipient responsible for their breaches. This aligns with the playbook's acceptable fallback position (AFFL_101). It provides a reasonable mechanism for transaction evaluation while maintaining accountability."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_101",
+      "risk_level": "low",
+      "analysis_summary": "Section 15 designates the laws of the State of New York as the governing law and stipulates jurisdiction in the state and federal courts located in New York. This aligns with the playbook's acceptable fallback position (GOV_101). It guarantees that disputes will be handled in a sophisticated and predictable commercial legal forum."
+    },
+    {
+      "clause_type": "Standstill",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 6 contains an 18-month Standstill provision restricting the receiving party from acquiring voting securities, assets, or launching tender offers. Standstill agreements fall outside the strict scope of this NDA playbook, triggering the Unrecognized Clause policy (UNR_RF_01). Manual review by an M&A specialist is required to properly evaluate the terms and strategic implications."
+    },
+    {
+      "clause_type": "Non-Solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 3(b) prohibits the recipient from diverting customers or soliciting/hiring the disclosing party's employees. Restrictive covenants such as non-solicits are outside the core scope of this NDA playbook, triggering the Unrecognized Clause policy (UNR_RF_01). This requires manual legal review to verify enforceability under applicable state law."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 8 outlines the procedures for handling legally compelled disclosures, such as subpoenas or court orders. Compelled disclosure mechanisms fall outside the core defined scope of this NDA playbook, triggering the Unrecognized Clause policy (UNR_RF_01). Manual review by legal counsel is required to ensure these provisions comply with SEC whistleblower protections and protective order requirements."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 10 grants the disclosing party the right to seek an injunction to prevent breaches of the agreement. Remedies and injunctive relief clauses are outside the core playbook parameters, mapping to an Unrecognized Clause (UNR_RF_01). Manual escalation is necessary to confirm alignment with the company's litigation strategy."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "This entry groups the standard execution mechanics and miscellaneous provisions found in the contract, including Non-Disclosure of Negotiations, No Representations, Definitive Agreement, Communications, Securities Laws, Entire Agreement, No Waiver, Expenses, Captions, and Counterparts. These clauses carry no substantive legal risk under the playbook (UNR_RF_01) and require no active negotiation."
+    }
+  ]
+}

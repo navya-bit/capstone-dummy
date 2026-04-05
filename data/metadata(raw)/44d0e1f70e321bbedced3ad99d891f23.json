@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "Endo Pharmaceuticals Inc.",
+        "party_b": "Penwest Pharmaceuticals Co.",
+        "effective_date": "2010-07-23",
+        "jurisdiction": "Pennsylvania"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 168000000,
+        "outcome_summary": "This agreement preceded Endo's acquisition of Penwest Pharmaceuticals in late 2010. The transaction consolidated Endo's control over the pain medication Opana ER, which utilized Penwest's proprietary drug delivery technology."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 defines Confidential Information broadly to include non-public and proprietary information disclosed in connection with the Purpose. It covers oral and written information, technical data, clinical data, and business operations. This matches the CI_DEF_100 playbook standard by protecting all disclosed data without a strict marking burden."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 lists standard exclusions: public domain, prior knowledge, third-party disclosure, and independent development. It specifically mentions that independent development must be 'without reference' to the Confidential Information, which aligns with the EXCL_101 fallback position."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 limits the use of Confidential Information 'solely for the Purpose' (evaluating a merger or acquisition). This strict limitation protects the disclosing party from competitive misuse and aligns with the USE_100 playbook standard."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 permits disclosure to Affiliates and Representatives (attorneys, consultants, etc.) who have a 'need to know'. It requires them to be informed of the agreement and directed to maintain confidentiality. This matches the AFFL_101 standard for controlled sharing within a corporate group."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 provides for the return or destruction of materials upon written request. It includes a requirement for written certification if materials are destroyed, which satisfies the RETURN_100 standard. It also includes a standard 'archival copy' exception for legal counsel."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 11 stipulates that Pennsylvania law governs the agreement. While not the primary GOV_100 (Delaware/NY) standard, it is a sophisticated US jurisdiction and fits the GOV_101 fallback criteria."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Section 6 sets a 5-year fixed term for confidentiality obligations. There is no perpetual carve-out for trade secrets. This triggers the TERM_RF_03 red flag, as sensitive technical or clinical information (expressly mentioned in Section 1) could lose trade secret protection once the 5-year period expires."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2(f) addresses disclosures compelled by a court or tribunal. It requires notice to the Discloser and efforts to seek a protective order. As a standard Compelled Disclosure clause, it is categorized as UNR_RF_01 and requires manual legal review per playbook instructions."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 8 establishes the right to seek injunctive relief for breaches, acknowledging that money damages may be insufficient. This is an unrecognized clause (UNR_RF_01) requiring manual legal review to verify alignment with company litigation policy."
+        },
+        {
+            "clause_type": "Alliance Agreement Integration",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement contains multiple references to a pre-existing 'Alliance Agreement' (Sections 4, 5, and 10), stating that it remains in effect and that the longer protection period applies. This complex cross-referencing is unrecognized (UNR_RF_01) and requires careful manual review to ensure no conflicting obligations."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Standard clauses for No Waiver (9), Entire Agreement (10), Severability (11), Assignment (12), and Counterparts (13) are included. These are standard execution mechanics and present no substantive legal risk."
+        }
+    ]
+}

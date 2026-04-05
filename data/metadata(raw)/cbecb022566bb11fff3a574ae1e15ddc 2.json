@@ -1,0 +1,86 @@
+{
+  "basic_info": {
+    "party_a": "Diamond Resorts International Marketing, Inc.",
+    "party_b": "Employee (Michael Flaskey)",
+    "effective_date": null,
+    "jurisdiction": "Nevada, United States"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "Diamond Resorts International Marketing, Inc. required this Confidentiality and Non-Competition Agreement as a condition of entering into an Employment Agreement with the executive employee. The agreement protects the company’s confidential information, assigns employee-created inventions to the company, and imposes post-employment restrictions including non-competition, non-solicitation, and return of company property obligations to safeguard business relationships and proprietary information."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality_definition",
+      "playbook_match_id": "CI_DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential Information includes business plans, marketing strategies, client relationships, financial data, customer lists, operational materials, and information obtained from business partners. The definition is broad and includes both internal and third-party information, aligning with CI_DEF_101."
+    },
+    {
+      "clause_type": "confidentiality_obligation",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "The employee agrees to keep confidential information strictly confidential and use it only for company business purposes. The obligation continues after termination of employment. This restriction aligns with USE_100."
+    },
+    {
+      "clause_type": "return_of_materials",
+      "playbook_match_id": "RETURN_100",
+      "risk_level": "low",
+      "analysis_summary": "Upon termination of employment, the employee must return all documents, computer files, and storage media containing confidential information and any company property. This aligns with RETURN_100."
+    },
+    {
+      "clause_type": "intellectual_property_assignment",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The employee assigns all rights to inventions, discoveries, developments, and improvements created during employment to the company and agrees to assist in patent protection. Intellectual property ownership provisions fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "non_competition",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The employee agrees not to compete with the company’s business (including timeshare and vacation membership resort businesses) during employment and for one year after termination, subject to certain conditions. Non-competition provisions fall outside the NDA confidentiality clause taxonomy."
+    },
+    {
+      "clause_type": "non_solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement restricts solicitation of company employees, homeowners associations, customers, prospective purchasers, and business partners for defined periods following termination. These employment and customer restrictions fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "duty_to_notify_future_employers",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The employee must notify future employers about the obligations contained in this agreement. Administrative employment provisions fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "records_and_property_control",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement requires strict control over company business records and prohibits removal without authorization. It also mandates cooperation in removing digital copies of company documents from personal devices. These operational controls fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The company may obtain injunctive relief or restraining orders to prevent breaches of confidentiality or restrictive covenants because monetary damages would be inadequate. Enforcement provisions fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "arbitration",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "Disputes arising from the agreement must be resolved through arbitration, except for injunctive relief actions, with jurisdiction in Clark County, Nevada. Arbitration clauses fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The agreement specifies Nevada law as the governing law and venue for disputes. Nevada is not typically listed among preferred jurisdictions in many NDA playbooks compared with Delaware or New York, triggering GOV_RF_01."
+    },
+    {
+      "clause_type": "boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes standard contractual provisions such as severability, modification requirements, communication policies with media, and acknowledgment of the agreement terms. These clauses regulate contract administration rather than confidentiality obligations."
+    }
+  ]
+}

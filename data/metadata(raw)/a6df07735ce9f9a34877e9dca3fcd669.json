@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "TechniScan Medical Systems, Inc.",
+        "party_b": "The Anson Group, LLC",
+        "effective_date": "2006-01-05",
+        "jurisdiction": "Indiana"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 75000,
+        "outcome_summary": "This NDA supported a regulatory consulting engagement where The Anson Group provided specialized FDA compliance and quality system advisory services to TechniScan. The relationship was focused on the development of TechniScan's automated breast ultrasound imaging technology."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The definition of Information is limited to material that is 'labeled or otherwise identified as confidential.' This triggers red flag CI_DEF_RF_01 as it creates a 'marking trap,' where inadvertently failing to label a document could lead to a loss of protection."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 restricts the use of Information solely to the purpose of providing requested consulting services. This aligns with standard position USE_100."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes the four standard exceptions (prior knowledge, public domain, independent source, and legal requirement). It requires written records for prior knowledge, matching EXCL_101."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "The confidentiality obligations survive for three years following the termination of the associated Consulting Agreement. This meets the playbook's minimum 3-year requirement (TERM_100)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement lacks a perpetual carve-out for trade secrets. All secrecy and non-use obligations expire after 3 years, meaning TechniScan's core ultrasound intellectual property could lose protection. This triggers TERM_RF_03."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "While the agreement requires the return or destruction of materials, it does not mandate a written certification of destruction. This triggers RETURN_RF_01 as the Client has no formal verification of data disposal."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement is governed by Indiana law. This triggers GOV_RF_01 as it deviates from the mandatory Delaware or New York law required by the playbook."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 allows disclosure to agents or consultants bound by a 'like obligation of confidentiality.' While it doesn't use the specific term 'Affiliates,' the flow of liability for representatives is consistent with AFFL_101."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3(d) manages disclosures required by law, requiring prompt notice and limiting disclosure to what is legally required. This is a specialized legal clause mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Non-License",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement explicitly states that furnishing information does not constitute a grant of license. This is a standard IP protection boilerplate (UNR_RF_01)."
+        }
+    ]
+}

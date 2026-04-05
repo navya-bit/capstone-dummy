@@ -1,0 +1,92 @@
+{
+  "basic_info": {
+    "party_a": "Anchor Bancorp",
+    "party_b": "Varonica S. Ragan and Joel S. Lawson IV",
+    "effective_date": "2015-12-08",
+    "jurisdiction": "Washington, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "Anchor Bancorp entered into this Non-Disclosure Agreement with board director Varonica S. Ragan and investor Joel S. Lawson IV in connection with a standstill agreement governing board participation and investment oversight. The agreement establishes obligations for protecting confidential corporate information obtained through board service and investment activities."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "definition_of_confidential_information",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential Information includes governance, board strategy, operational, financial and regulatory information of Anchor Bancorp and Anchor Bank, including board committee deliberations."
+    },
+    {
+      "clause_type": "limited_use_of_information",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "The director may only use confidential information for purposes related to performing her duties as a director of the company or Anchor Bank."
+    },
+    {
+      "clause_type": "restricted_disclosure_to_representatives",
+      "playbook_match_id": "USE_102",
+      "risk_level": "low",
+      "analysis_summary": "Confidential information may be disclosed only to certain authorized individuals such as company advisors or the director’s legal counsel who require the information for advisory purposes."
+    },
+    {
+      "clause_type": "fiduciary_and_regulatory_restrictions",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "Disclosure is restricted where it could breach fiduciary duties or waive attorney-client privilege, and regulatory supervisory information may not be disclosed due to banking regulations."
+    },
+    {
+      "clause_type": "exclusions_from_confidential_information",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidentiality obligations do not apply to information already public, previously known without confidentiality obligations, obtained lawfully from third parties, or independently developed."
+    },
+    {
+      "clause_type": "securities_law_compliance",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The parties acknowledge that confidential information may constitute material non-public information and must comply with securities trading laws."
+    },
+    {
+      "clause_type": "no_warranty",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The company and its representatives provide confidential information without warranties regarding accuracy or completeness."
+    },
+    {
+      "clause_type": "compelled_disclosure",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "If disclosure is required by law or legal process, the director must notify the company and cooperate in seeking protective measures."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "REM_101",
+      "risk_level": "low",
+      "analysis_summary": "The parties agree that breaches may cause irreparable harm and that equitable relief such as injunctions may be sought."
+    },
+    {
+      "clause_type": "governing_law_and_jurisdiction",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement is governed by the laws of Washington State and disputes must be brought in courts located in Thurston County, Washington."
+    },
+    {
+      "clause_type": "term_of_confidentiality",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement remains effective for one year, with trade secret protections continuing for as long as the information qualifies as a trade secret."
+    },
+    {
+      "clause_type": "ownership_of_information",
+      "playbook_match_id": "IP_101",
+      "risk_level": "low",
+      "analysis_summary": "All confidential information remains the property of the company and disclosure does not transfer any intellectual property rights."
+    },
+    {
+      "clause_type": "return_or_destruction_of_information",
+      "playbook_match_id": "RET_101",
+      "risk_level": "low",
+      "analysis_summary": "Upon request, confidential materials must be returned or destroyed, subject to legal retention requirements and archival backups."
+    }
+  ]
+}

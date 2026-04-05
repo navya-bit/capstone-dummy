@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Orthovita, Inc.",
+        "party_b": "Stryker Corporation",
+        "effective_date": "2011-01-18",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 315000000,
+        "outcome_summary": "Following this series of confidentiality agreements and amendments, Stryker Corporation successfully acquired Orthovita, Inc. in mid-2011 for approximately $315 million. The deal expanded Stryker's orthobiologics portfolio, specifically adding Orthovita's Vitoss and Cortoss product lines."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The initial agreement and the April 27, 2011 supplement define 'Evaluation Materials' and 'Trade Secret Information' broadly. It includes oral and written info, regardless of marking, and explicitly covers specific product formulations (Vitoss, Cortoss), aligning with the standard CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 'Use of Evaluation Materials' and the Supplemental Agreement Section 1 restrict use solely to evaluating the Possible Transaction. This matches the standard USE_100 restriction."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes the standard three exclusions: public availability, non-confidential source, and independent development. The February 25 amendment also adds a 'residuals' clause allowing use of retained intangible knowledge, which is a common addition for large tech/med-device firms (EXCL_101)."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Stryker is held responsible for any breach by its 'representatives' (defined to include affiliates and advisors). The April 27 agreement specifically brings Stryker's legal advisors (King & Spalding and LDLKM) into the liability framework, meeting the AFFL_101 standard."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "The February 25, 2011 amendment specifically extended the term for trade secrets to remain in effect for as long as the information qualifies as a trade secret under 18 U.S.C. §1839. This perpetual carve-out for trade secrets satisfies the TERM_100 requirement."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "The 'Ownership and Return' section and Supplemental Section 6 require return or destruction upon request, with written certification. It allows the Legal Department to retain one copy for compliance, which is a standard permissible deviation (RETURN_100)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "The initial agreement selects New York law and venue. While the April 27 supplement selects Delaware for 'Trade Secret Information' disputes, both are preferred jurisdictions under GOV_101."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Includes a comprehensive 18-month standstill provision. This prevents Stryker from hostile acquisitions or proxy contests. This is an M&A-specific clause not covered by standard NDA playbooks."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Includes an 18-month non-solicitation clause for executive and headquarters-level management. This is an unrecognized restrictive covenant requiring manual review."
+        },
+        {
+            "clause_type": "Clean Team / Advisor Only",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The April 27, 2011 agreement creates a 'clean team' structure where specific highly sensitive trade secrets are disclosed only to Stryker's outside counsel and not to Stryker itself. This is a sophisticated antitrust/IP protection mechanism."
+        }
+    ]
+}

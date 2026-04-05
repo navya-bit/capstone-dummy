@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "ADA-ES, Inc.",
+        "party_b": "Industrial Furnace Company",
+        "effective_date": "2007-04-23",
+        "jurisdiction": "Colorado"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 15000000,
+        "outcome_summary": "The parties explored a joint venture to integrate ADA's mercury control technologies into Industrial Furnace Company's custom thermal processing units. Although the proposed transaction did not result in a formal merger, the technical exchange led to a multi-year equipment supply agreement for coal-fired power plant remediation."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 1(a) defines Confidential Information as material that is 'labeled or marked confidential'. This triggers red flag CI_RF_01 (Strict Marking Requirement), as it potentially excludes protection for unmarked documents or oral disclosures that aren't immediately formalized."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(b) explicitly states that Confidential Information will be used 'solely for the purpose of evaluating the Proposed Transaction'. This aligns with the risk-averse standard position USE_100 by restricting use to a pre-deal evaluation context."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 provides standard exclusions for publicly known info, info from third parties, and independent development. It places the burden on the recipient to show the info meets these criteria, matching standard position EXCL_101."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 covers legally compelled disclosures via subpoena or court order. As this is outside the core NDA playbook's analyzed categories, it is flagged as an unrecognized clause (UNR_RF_01) for manual legal review."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 5 allows for the return or destruction of information at the recipient's option but fails to include a requirement for written certification of destruction. This triggers red flag RETURN_RF_01."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 7 designates the courts and laws of the State of Colorado. As Colorado is neither Delaware nor New York, this triggers red flag GOV_RF_01 for being an unfavorable/non-standard jurisdiction under the playbook."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "Section 8 states the Agreement terminates upon the earlier of a definitive agreement or two years from the date hereof. This duration is less than the playbook's minimum 3-year requirement, triggering red flag TERM_RF_02."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The miscellaneous section (Section 8) states the provisions apply to all affiliates 'to the same extent as if they were signatories', implying sharing is permitted but controlled. This aligns with the recipient liability model in AFFL_101."
+        },
+        {
+            "clause_type": "Equitable Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 includes provisions for injunctive relief and specific performance. Per the task instructions, these types of clauses are mapped to UNR_RF_01 for manual assessment."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Found standard execution mechanics including representations of authority (Section 6), Entire Agreement (Section 8), No Waiver (Section 8), and Counterparts (Section 8). These carry low substantive risk."
+        }
+    ]
+}

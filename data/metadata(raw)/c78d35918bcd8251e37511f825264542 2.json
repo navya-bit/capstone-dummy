@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Wizard World, Inc.",
+        "party_b": "Randall S. Malinoff",
+        "effective_date": "2016-07-14",
+        "jurisdiction": "New York, United States"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1200000,
+        "outcome_summary": "Following execution of the agreement, Randall S. Malinoff entered into an employment relationship with Wizard World, Inc. and obtained access to proprietary information related to event operations, marketing strategies, and customer relationships. The agreement was designed to protect the company’s confidential business information and restrict competitive or solicitation activities during employment and following termination."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement defines Proprietary Information broadly to include marketing plans, pricing information, computer programs, customer data, financial information and internal concepts belonging to the employer and its clients. The definition covers information retained in memory or written form and includes a wide range of operational and business data. Because the definition is expansive and not limited by strict marking requirements, it aligns with CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_RF_02",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement prohibits disclosure or use of proprietary information except as required by the employee’s duties during employment. However, the clause does not explicitly restrict use solely to a defined purpose such as evaluation of a transaction or performance of specific contractual obligations. The absence of explicit exclusivity language triggers USE_RF_02 (Missing 'Solely' in Purpose Limitation)."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_RF_02",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement includes exclusions for public information, information obtained from third parties, and information previously possessed by the employee. However, it also excludes information created by the employee if the employer has not fully compensated the employee for such work. This additional carve-out significantly weakens confidentiality protection and therefore triggers EXCL_RF_02 (Additional Broad Exclusions)."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "UNKNOWN",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement does not include a clear provision requiring the return or destruction of proprietary information upon termination of employment. Without explicit lifecycle controls, the handling and disposition of confidential information after termination may remain unclear. Because this omission does not match a specific playbook clause pattern, it is categorized as UNKNOWN."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement provides that confidentiality obligations survive termination of employment but does not specify a defined duration for such obligations. This effectively creates an indefinite confidentiality period applicable to all proprietary information. Such indefinite terms may create enforceability concerns and therefore trigger TERM_RF_01 (Indefinite Term for All Information)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement specifies that it is governed by the laws of the State of New York and disputes must be brought in New York courts. New York is one of the preferred jurisdictions under the playbook due to its well-developed commercial law system. Therefore the clause aligns with GOV_101."
+        },
+        {
+            "clause_type": "Non-Competition",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement includes a non-compete clause preventing the employee from participating in businesses competing with the employer during employment. Non-competition restrictions govern employment conduct rather than confidentiality protections. Because such provisions fall outside the NDA playbook taxonomy, the clause is categorized as UNR_RF_01."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement contains restrictions preventing the employee from soliciting employees or customers of the employer during the employment period. These employment-related restrictive covenants fall outside the NDA clause categories defined in the playbook. Accordingly the clause is mapped to UNR_RF_01 and escalated for manual legal review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement provides that the employer may seek injunctive relief for breaches of the agreement because damages alone may be insufficient. While typical in restrictive covenant agreements, injunctive relief provisions are outside the NDA playbook’s enumerated clause categories. Therefore this clause is categorized as UNR_RF_01."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes standard administrative provisions such as entire agreement language, modification requirements, notice provisions, and enforceability clauses. These provisions address contract administration and interpretation rather than substantive confidentiality protections. They are grouped together as Boilerplate."
+        }
+    ]
+}

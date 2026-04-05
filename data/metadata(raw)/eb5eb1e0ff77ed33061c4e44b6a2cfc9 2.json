@@ -1,0 +1,132 @@
+{
+  "document_id": "kite_gilead_mutual_confidentiality_agreement_2017",
+  "document_type": "Mutual Confidentiality Agreement (Strategic Transaction Evaluation)",
+  "basic_information": {
+    "party_a": "Kite Pharma, Inc.",
+    "party_b": "Gilead Sciences, Inc.",
+    "effective_date": "2017-02-10",
+    "jurisdiction": "California, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "context_summary": "Mutual NDA executed between Kite Pharma and Gilead Sciences to exchange confidential technical and business information while discussing and evaluating a potential strategic business transaction."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "transaction_context_strategic_transaction",
+      "playbook_match_id": "TXN_101",
+      "risk_level": "low",
+      "analysis_summary": "Agreement supports evaluation, negotiation and potential execution of a business transaction between Kite Pharma and Gilead Sciences."
+    },
+    {
+      "clause_type": "confidential_information_definition",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "medium",
+      "analysis_summary": "Confidential Information includes technical, business, financial and research information but excludes undisclosed chemical structures or molecular sequence data unless explicitly agreed in writing."
+    },
+    {
+      "clause_type": "use_restriction",
+      "playbook_match_id": "CONF_103",
+      "risk_level": "medium",
+      "analysis_summary": "Receiving party may use confidential information solely for the defined Purpose of evaluating a possible transaction."
+    },
+    {
+      "clause_type": "confidentiality_obligation",
+      "playbook_match_id": "CONF_101",
+      "risk_level": "medium",
+      "analysis_summary": "Receiving party must maintain confidentiality using at least commercially reasonable care and prevent unauthorized disclosure."
+    },
+    {
+      "clause_type": "representatives_access",
+      "playbook_match_id": "CONF_104",
+      "risk_level": "low",
+      "analysis_summary": "Confidential information may be disclosed to affiliates, employees, advisors and consultants who require access and are bound by equivalent confidentiality obligations."
+    },
+    {
+      "clause_type": "attorney_client_privilege_protection",
+      "playbook_match_id": "PRIV_101",
+      "risk_level": "low",
+      "analysis_summary": "Sharing privileged materials does not waive attorney-client privilege due to common interest and joint defense protections."
+    },
+    {
+      "clause_type": "non_disclosure_of_transaction_discussions",
+      "playbook_match_id": "CONF_202",
+      "risk_level": "medium",
+      "analysis_summary": "Parties may not disclose the existence of the agreement or the fact that transaction discussions are occurring."
+    },
+    {
+      "clause_type": "confidential_information_exceptions",
+      "playbook_match_id": "CONF_105",
+      "risk_level": "low",
+      "analysis_summary": "Excludes information that is public, previously known, independently developed, or lawfully received from third parties."
+    },
+    {
+      "clause_type": "compelled_disclosure",
+      "playbook_match_id": "CONF_106",
+      "risk_level": "low",
+      "analysis_summary": "Disclosure permitted if required by law or court order, with notice to the disclosing party and efforts to obtain protective treatment."
+    },
+    {
+      "clause_type": "return_or_destruction_of_information",
+      "playbook_match_id": "CONF_107",
+      "risk_level": "low",
+      "analysis_summary": "Upon request, confidential materials must be returned or destroyed, though one archival copy may be retained."
+    },
+    {
+      "clause_type": "agreement_term",
+      "playbook_match_id": "CONF_108",
+      "risk_level": "medium",
+      "analysis_summary": "Information may be disclosed for five years after the effective date."
+    },
+    {
+      "clause_type": "confidentiality_survival",
+      "playbook_match_id": "CONF_109",
+      "risk_level": "medium",
+      "analysis_summary": "Confidentiality obligations continue for seven years from the effective date."
+    },
+    {
+      "clause_type": "no_obligation_to_transact",
+      "playbook_match_id": "TXN_102",
+      "risk_level": "low",
+      "analysis_summary": "Agreement does not obligate either party to proceed with any transaction."
+    },
+    {
+      "clause_type": "assignment_restriction",
+      "playbook_match_id": "MISC_102",
+      "risk_level": "low",
+      "analysis_summary": "Agreement may not be assigned without written consent except in connection with major corporate transactions such as mergers or asset sales."
+    },
+    {
+      "clause_type": "export_control_compliance",
+      "playbook_match_id": "REG_101",
+      "risk_level": "low",
+      "analysis_summary": "Parties must comply with export control regulations when sharing technical information."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "REM_102",
+      "risk_level": "low",
+      "analysis_summary": "Parties may seek injunctive relief without posting bond if confidential information is threatened or disclosed improperly."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "Agreement governed by the laws of the State of California."
+    },
+    {
+      "clause_type": "entire_agreement",
+      "playbook_match_id": "MISC_103",
+      "risk_level": "low",
+      "analysis_summary": "Agreement supersedes prior understandings regarding confidentiality related to the transaction discussions."
+    }
+  ],
+  "notable_restrictions": {
+    "agreement_term": "5 years for disclosure period",
+    "confidentiality_duration": "7 years from effective date",
+    "permitted_use": "Evaluation and negotiation of a potential business transaction",
+    "authorized_recipients": "Affiliates, employees, advisors, consultants and other representatives bound by confidentiality obligations",
+    "ip_rights_transfer": false,
+    "sensitive_information_exclusion": "Chemical structures and molecular sequence information excluded unless separately agreed in writing"
+  }
+}

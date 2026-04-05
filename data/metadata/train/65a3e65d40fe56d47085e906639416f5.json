@@ -1,0 +1,92 @@
+{
+    "basic_info": {
+        "party_a": "XIUS, a Division of Megasoft Limited",
+        "party_b": "Boston Communications Group, Inc.",
+        "effective_date": "2005-11-22",
+        "jurisdiction": "India"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 15000000,
+        "outcome_summary": "Following the execution of this NDA, XIUS and Boston Communications Group, Inc. successfully negotiated a joint service offering for American telecom operators. The partnership operated for four years before changing market conditions led to an amicable dissolution of the joint initiative."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The contract defines Confidential Information broadly to include written, representational, electronic, and verbal forms without imposing a strict marking requirement. This matches the playbook's standard position (CI_DEF_100), ensuring all disclosed proprietary data is protected regardless of format."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The permitted use is strictly limited to discussing the possibility of offering services jointly to carriers/operators in the American region, explicitly prohibiting any other purpose whatsoever. This perfectly aligns with the standard position (USE_100) by restricting use solely to evaluating the defined pre-deal transaction."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "The exclusions clause permits independent development 'without breach of this Agreement' but fails to explicitly state that such development must be without use of or reference to the disclosing party's confidential information. This triggers the Weak Independent Development Language red flag (EXCL_RF_02) as it leaves a loophole for the recipient to claim independent creation even after viewing trade secrets."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement permits sharing with Affiliates strictly on a need-to-know basis, provided those affiliates agree to be bound by confidentiality obligations at least as strict as the agreement itself. This aligns with the playbook's acceptable fallback position (AFFL_101), controlling the spread of data across related entities."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "The clause requires the receiving party to promptly deliver or destroy all materials at the disclosing party's request and explicitly mandates prompt certification of such destruction. This fully aligns with the playbook's standard position (RETURN_100), ensuring safe data termination and verifiable compliance."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "low",
+            "analysis_summary": "The confidentiality obligations continue for three years following the termination or expiry of the agreement, with a clear, indefinite carve-out for trade secrets under applicable law. This matches the playbook's fallback position (TERM_101), balancing a reasonable general duration with lasting protection for trade secrets."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The contract designates the laws of India and exclusive jurisdiction in the courts at Hyderabad. This triggers the Foreign Governing Law red flag (GOV_RF_03) because it specifies non-US law, which significantly raises enforcement risks, uncertainty, and litigation costs for a US-based entity."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The contract includes a Compelled Disclosure provision embedded within the confidentiality exclusions, outlining notice and protective order procedures. Per strict playbook rules, this clause type must be mapped to UNR_RF_01 as an Unrecognized Clause, requiring manual escalation to a legal professional."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Clause 9 provides the non-breaching party the right to seek injunctive relief without proving monetary damages. As mandated by the playbook's critical rules, Injunctive Relief clauses fall outside the standard AI review scope and must be flagged as an Unrecognized Clause (UNR_RF_01) for manual attorney review."
+        },
+        {
+            "clause_type": "Indemnification",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Clause 6 includes a mutual indemnification provision for losses resulting from a breach of the agreement. Indemnification structures carry significant risk and fall completely outside the strict scope of this NDA playbook, triggering an Unrecognized Clause (UNR_RF_01) for manual escalation."
+        },
+        {
+            "clause_type": "Arbitration",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Clause 11 mandates binding arbitration under the Indian Arbitration and Conciliation Act for any disputes. Dispute resolution mechanisms like arbitration are outside the recognized NDA playbook scope and are flagged as UNR_RF_01 for manual legal review."
+        },
+        {
+            "clause_type": "Warranty Disclaimer",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Clause 5 disclaims all warranties, stating that all information exchanged is provided 'as is'. As this specific risk allocation and liability concept is not defined in the playbook ontology, it is flagged as UNR_RF_01 for manual review."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Found standard boilerplate clauses including No Waiver (Clause 10), Assignment (Clause 13), Costs (Clause 15), No Third-Party Rights (Clause 16), and Entire Agreement/Severability (Clause 17). These are standard execution mechanics that carry no substantive legal risk and require no further substantive review."
+        }
+    ]
+}

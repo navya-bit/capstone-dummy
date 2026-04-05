@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Microsoft Corporation",
+        "party_b": "Rainmaker Systems",
+        "effective_date": "2008-05-19",
+        "jurisdiction": "Washington"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 15000000,
+        "outcome_summary": "Following this agreement, the parties entered into a strategic outsourcing partnership where Rainmaker Systems provided sales and marketing services for Microsoft's cloud initiatives. The relationship successfully transitioned several legacy licensing models to subscription-based services over a three-year period."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition includes non-public information and trade secrets that are designated as confidential or should reasonably be understood as such. This aligns with CI_DEF_100 by providing a broad scope of protection without a strict marking mandate."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 3(c) includes language stating that the use of information in 'representatives’ unaided memories' does not create liability. This is an EXCL_RF_01 Residuals Clause, which significantly weakens the NDA by allowing the reuse of sensitive data held in memory."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement limits the use of information 'only for purposes of our business relationship with each other.' This matches USE_101 as it defines the purpose based on an ongoing or specific business relationship."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3(c) allows sharing with representatives and affiliates who have a 'need to know' and requires that they be bound by consistent terms, with the receiving party accepting responsibility. This aligns with the joint liability model of AFFL_101."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Section 4(b) imposes a flat five-year protection period for all confidential information. Because it fails to provide perpetual protection for trade secrets, it triggers the TERM_RF_03 red flag, risking the loss of trade secret status after the term expires."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement lacks a specific clause mandating the return or destruction of information upon request, and consequently lacks a certification requirement. This omission triggers RETURN_RF_01, leaving the discloser without verified data termination."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement specifies Washington state law and exclusive jurisdiction in King County. As this is neither Delaware nor New York, it is flagged as GOV_RF_01 (Unfavorable Jurisdiction) under the specific playbook rules."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3(d) outlines the process for disclosures required by law. Per instructions, this is an unrecognized clause type for this specific NDA playbook and requires manual review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5(d) acknowledges that money damages may be insufficient and allows for court orders to stop breaches. This is mapped to UNR_RF_01 for manual oversight as an unrecognized clause type."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Includes standard sections for Waiver (5c), Attorneys' fees (5e), Enforceability (5g), and Entire Agreement (5h). These represent standard execution mechanics with no substantive legal risk impact."
+        }
+    ]
+}

@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "Compass Group USA, Inc.",
+        "party_b": "Creative Host Services, Inc.",
+        "effective_date": "2003-12-02",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 21600000,
+        "outcome_summary": "Following the execution of this NDA, Compass Group (through its subsidiary) launched a tender offer and successfully acquired Creative Host Services in early 2004 for approximately $21.6 million. The acquisition allowed Compass to expand its presence in the North American airport foodservice market, integrating Creative Host's portfolio of airport concessions."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Confidential Information in Section 2 is extremely broad, encompassing all data related to the business, derivative works prepared by the receiving party, and even the existence of the negotiations. No marking requirement is imposed."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3(a) restricts the use of information solely for evaluating a 'Negotiated Transaction' approved by the boards of both parties. This is a highly restrictive and protective use clause."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 provides standard exclusions for prior possession, public knowledge, written approval for release, and independent development. It matches the EXCL_100 standard."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4(a) and (b) provide detailed notice and 'delay' requirements if a party is legally compelled to disclose data. It mandates that disclosure be limited only to what is legally required based on counsel's advice, which requires manual review."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 8 contains a one-year mutual non-solicitation covenant for employees whom the parties came in contact with during the evaluation. This behavioral restriction requires manual legal clearance."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 9 includes a robust one-year standstill (no-shop/no-hostile bid) provision. It contains a 'fiduciary out' or fall-away provision if a third party acquires more than 50% of the company or launches a tender offer."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 5 requires the return of written materials and the destruction of derivative analyses. It includes a modern carve-out allowing legal counsel to retain one copy for archival records (RETURN_101)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 10 sets a two-year survival period for the covenants following the date of the agreement. This is within the preferred range (TERM_100)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement is governed by Delaware law, which is the preferred standard jurisdiction for corporate transactions (GOV_100)."
+        },
+        {
+            "clause_type": "Tax Treatment Carve-out",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4(c) contains a specific 'Tax Treatment' disclosure right. This was a common regulatory addition in the early 2000s to comply with IRS regulations and requires manual review for tax-specific implications."
+        },
+        {
+            "clause_type": "Dispute Resolution",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 12 mandates a multi-step dispute resolution process: 1) Senior executive meeting, 2) Formal mediation, 3) Binding arbitration in Delaware. This significantly changes the standard judicial enforcement path."
+        }
+    ]
+}

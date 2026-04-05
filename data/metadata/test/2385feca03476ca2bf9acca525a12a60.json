@@ -1,0 +1,56 @@
+{
+    "basic_info": {
+        "party_a": "Diedrich Coffee, Inc. (“Diedrich”)",
+        "party_b": "Green Mountain Coffee Roasters, Inc. (“Green Mountain”)",
+        "effective_date": "2009-11-19",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 290000000,
+        "outcome_summary": "This NDA was signed during a high-profile bidding war for Diedrich Coffee. At the time, Diedrich was already under a merger agreement with Peet’s Coffee. Green Mountain used this agreement to conduct diligence and eventually 'jumped' the Peet's deal with a superior offer of approximately $290 million. The acquisition significantly expanded Green Mountain's Keurig K-Cup portfolio."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Broad definition of 'Confidential Information' covering technology, business plans, and memorandum based on that data. It does not require specific 'Confidential' marking for protection, which favors the Discloser (CI_DEF_100)."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Limits use strictly to evaluating and negotiating a possible transaction. Includes a 'Clean Room' exception in 1(d) allowing individuals who saw the data to work on similar future projects as long as they don't use the specific secrets (USE_100)."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Standard exclusions apply (public domain, prior possession, third-party receipt, and independent development) (EXCL_100)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "medium",
+            "analysis_summary": "Confidentiality obligations terminate on the second anniversary of the agreement (Section 8e). This is a relatively short 'sunset' for core business projections and technical know-how (TERM_101)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Governed by California law with exclusive venue in California courts (GOV_100)."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Recipient must return original data upon request but is permitted to destroy internal 'analyses and reports' and certify that destruction (RETURN_100)."
+        },
+        {
+            "clause_type": "Superior Proposal / Merger Integration",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 8(k) is highly unusual. It explicitly subordinates this NDA to Diedrich’s existing merger agreement with Peet's Coffee. This allowed Diedrich to legally 'tattle' on Green Mountain's bid to Peet's, which was necessary to manage the bidding war (UNR_RF_01)."
+        }
+    ]
+}

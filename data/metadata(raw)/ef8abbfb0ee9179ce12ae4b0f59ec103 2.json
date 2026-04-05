@@ -1,0 +1,136 @@
+{
+  "document_id": "sms_amerikal_mutual_non_disclosure_agreement_2005",
+  "document_type": "Mutual Non-Disclosure Agreement (MNDA)",
+  "basic_information": {
+    "party_a": "Specialized Marketing Services, Inc. (SMS)",
+    "party_b": "Amerikal Nutraceutical Corp.",
+    "effective_date": "February 25, 2005",
+    "jurisdiction": "California, USA"
+  },
+  "synthetic_business_context": {
+    "industry": "Marketing services / Nutraceutical products",
+    "context_summary": "The parties intend to discuss a potential marketing services relationship and exchange confidential business and technical information for evaluating a potential transaction."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidential_information_definition",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "medium",
+      "analysis_summary": "Confidential Information broadly includes product information, financial data, software, customer lists, business practices, trade secrets, and the terms of the agreement."
+    },
+    {
+      "clause_type": "mutual_confidentiality_obligation",
+      "playbook_match_id": "CONF_101",
+      "risk_level": "medium",
+      "analysis_summary": "Both parties must protect confidential information using the same degree of care as their own confidential information and at least a reasonable standard of care."
+    },
+    {
+      "clause_type": "restricted_use",
+      "playbook_match_id": "CONF_103",
+      "risk_level": "medium",
+      "analysis_summary": "Confidential information may only be used for evaluating the potential business transaction (the Purpose)."
+    },
+    {
+      "clause_type": "need_to_know_disclosure",
+      "playbook_match_id": "CONF_104",
+      "risk_level": "medium",
+      "analysis_summary": "Disclosure permitted only to persons who need to know for purposes of the agreement and who agree to confidentiality obligations."
+    },
+    {
+      "clause_type": "no_third_party_disclosure",
+      "playbook_match_id": "CONF_201",
+      "risk_level": "medium",
+      "analysis_summary": "Confidential information cannot be disclosed to third parties without written approval from the disclosing party."
+    },
+    {
+      "clause_type": "transaction_confidentiality",
+      "playbook_match_id": "CONF_202",
+      "risk_level": "medium",
+      "analysis_summary": "Parties cannot disclose the existence of discussions, negotiations, or terms of the potential transaction."
+    },
+    {
+      "clause_type": "ownership_of_information",
+      "playbook_match_id": "CONF_109",
+      "risk_level": "low",
+      "analysis_summary": "All confidential information remains the property of the disclosing party."
+    },
+    {
+      "clause_type": "no_license_clause",
+      "playbook_match_id": "IP_101",
+      "risk_level": "low",
+      "analysis_summary": "Disclosure of confidential information does not grant any intellectual property rights."
+    },
+    {
+      "clause_type": "confidentiality_exceptions",
+      "playbook_match_id": "CONF_105",
+      "risk_level": "low",
+      "analysis_summary": "Public information, information disclosed by the disclosing party, information received lawfully from third parties, or disclosures with written consent are excluded."
+    },
+    {
+      "clause_type": "legal_disclosure_procedure",
+      "playbook_match_id": "CONF_106",
+      "risk_level": "low",
+      "analysis_summary": "If legally compelled to disclose information, the recipient must notify the disclosing party and cooperate in seeking protective orders."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "REM_102",
+      "risk_level": "low",
+      "analysis_summary": "The non-breaching party may seek injunctive relief for breaches or threatened breaches."
+    },
+    {
+      "clause_type": "termination_clause",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "low",
+      "analysis_summary": "Either party may terminate the agreement with ten days’ written notice or immediately upon breach."
+    },
+    {
+      "clause_type": "confidentiality_duration",
+      "playbook_match_id": "TERM_102",
+      "risk_level": "low",
+      "analysis_summary": "Confidentiality obligations survive termination and remain effective for two years from the effective date."
+    },
+    {
+      "clause_type": "return_or_destruction",
+      "playbook_match_id": "CONF_108",
+      "risk_level": "low",
+      "analysis_summary": "Confidential information must be returned or destroyed upon request, though recipient analyses may be retained but must remain confidential."
+    },
+    {
+      "clause_type": "no_partnership_clause",
+      "playbook_match_id": "MISC_105",
+      "risk_level": "low",
+      "analysis_summary": "The agreement does not create a partnership, joint venture, or agency relationship."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "Agreement governed by the laws of the State of California."
+    },
+    {
+      "clause_type": "entire_agreement",
+      "playbook_match_id": "MISC_103",
+      "risk_level": "low",
+      "analysis_summary": "This agreement represents the full understanding regarding confidentiality between the parties."
+    },
+    {
+      "clause_type": "amendment_requirement",
+      "playbook_match_id": "MISC_106",
+      "risk_level": "low",
+      "analysis_summary": "Any modification or waiver must be in writing and signed by the enforcing party."
+    },
+    {
+      "clause_type": "severability",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "Invalid provisions do not affect the enforceability of the remaining agreement."
+    }
+  ],
+  "notable_restrictions": {
+    "confidentiality_duration": "2 years from the Effective Date",
+    "permitted_use": "Only for evaluation of the potential marketing services transaction",
+    "transaction_confidentiality": "Existence of negotiations and terms of the transaction must remain confidential",
+    "termination_notice": "10 days written notice for termination"
+  }
+}

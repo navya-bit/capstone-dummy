@@ -1,0 +1,62 @@
+{
+    "basic_info": {
+        "party_a": "LaserCard Corporation (“Company”)",
+        "party_b": "HID Global Corporation",
+        "effective_date": "2009-11-06",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 80000000,
+        "outcome_summary": "Following this NDA, HID Global (a subsidiary of ASSA ABLOY) acquired LaserCard in 2011 for approximately $80 million ($6.25 per share). The acquisition integrated LaserCard’s multi-technology secure ID cards and specialized optical memory tech into HID’s government ID solutions portfolio."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Includes oral, written, and electronic information, as well as derivative works (notes, studies). Explicitly prohibits reverse engineering or decompiling software/prototypes provided (CI_DEF_100)."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Evaluation Material must be used solely for the 'Transaction'. Includes a 'Clean Room' style restriction (Section 1) where sensitive pricing or customer data can be limited to outside advisors or non-sales employees (USE_100)."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Standard exclusions apply: public knowledge, non-confidential third-party receipt, prior possession, and independent development (EXCL_100)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "medium",
+            "analysis_summary": "Section 22 sets a 3-year term. However, Section 13 contains a 'Survival tail': if return/destruction is commercially unreasonable, confidentiality obligations continue indefinitely for as long as the data is retained (TERM_100)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Delaware law and exclusive jurisdiction in Delaware courts. Standard and highly predictable for M&A (GOV_100)."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Requires return/destruction within 10 business days of request. Includes a 'Commercially Unreasonable' exception for IT compliance/backups, provided confidentiality survives (RETURN_100)."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 contains a 2-year standstill. Notably, it includes a 'Don't Ask to Ask' provision—prohibiting the Recipient from even requesting a waiver of the standstill (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 5 prohibits solicitation of officers or senior level employees for 2 years. Includes standard carve-outs for general public advertisements and non-targeted headhunters (UNR_RF_01)."
+        }
+    ]
+}

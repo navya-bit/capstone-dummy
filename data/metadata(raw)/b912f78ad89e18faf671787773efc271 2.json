@@ -1,0 +1,44 @@
+{
+    "basic_info": {
+        "party_a": "Chordiant Software, Inc.",
+        "party_b": "Pegasystems Inc. (Pega)",
+        "effective_date": "2009-02-16",
+        "jurisdiction": "Delaware, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 161500000,
+        "outcome_summary": "This Agreement paved the way for Pegasystems to acquire Chordiant in April 2010. The transaction was a strategic move by Pega to absorb Chordiant's sophisticated Customer Experience (CX) and decision-management software. The deal faced initial hurdles, including the need for specialized 'Clean Team' protocols to protect sensitive customer data and audit papers during the height of the 2009 financial recovery period. The acquisition successfully integrated Chordiant's J2EE-based architecture into Pega's platform, significantly expanding Pega's footprint in the financial services and healthcare sectors."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "clean_team_protocol",
+            "playbook_match_id": "CTP_101",
+            "risk_level": "extreme",
+            "analysis_summary": "Added via the March 16, 2009 Amendment (Sections 14 & 15). It establishes a 'Financial Clean Team' (managed by Ernst & Young) and a 'Non-Financial Clean Team.' This prevents Pega's operational staff from seeing Chordiant’s specific pricing or customer-identifying data before the deal closes, a critical antitrust and competitive safeguard."
+        },
+        {
+            "clause_type": "standstill",
+            "playbook_match_id": "STND_100",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 includes a one-year standstill period. It features a 'Fall-Away' provision (Section 7(B)) that terminates the restriction if a third party announces a Change of Control transaction and Chordiant refuses to negotiate in good faith with Pega."
+        },
+        {
+            "clause_type": "non_solicitation",
+            "playbook_match_id": "NON_SOL_100",
+            "risk_level": "medium",
+            "analysis_summary": "Section 6 protects 'Covered Persons' (VP level and above or those involved in deal talks) for one year. It includes a standard carve-out for general media advertisements and ordinary-course-of-business hiring."
+        },
+        {
+            "clause_type": "term_survival",
+            "playbook_match_id": "TERM_SURV_101",
+            "risk_level": "medium",
+            "analysis_summary": "Section 13(i) provides a split survival: general confidentiality lasts for 2 years, but trade secrets and technical IP are protected for 5 years. This is standard for software companies where the underlying 'know-how' outlasts the specific transaction timeline."
+        },
+        {
+            "clause_type": "common_interest_privilege",
+            "playbook_match_id": "CIV_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 13(f) explicitly invokes the 'joint defense doctrine' and 'commonality of interest' to ensure that sharing privileged legal information doesn't result in a waiver of attorney-client privilege."
+        }
+    ]
+}

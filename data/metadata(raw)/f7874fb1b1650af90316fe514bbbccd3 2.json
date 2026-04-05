@@ -1,0 +1,68 @@
+{
+    "basic_info": {
+        "party_a": "Federal Home Loan Mortgage Corporation (Freddie Mac)",
+        "party_b": "Donald J. Bisenius",
+        "effective_date": "2001-03-11",
+        "jurisdiction": "Virginia"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 2500000,
+        "outcome_summary": "The agreement was executed as part of an executive employment and compensation package at Freddie Mac. It granted severance protection and long-term incentive compensation in exchange for restrictive covenants protecting the company's confidential information and competitive position. The agreement primarily governed post-employment conduct following termination of the executive’s role."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "medium",
+            "analysis_summary": "The definition of Confidential Information includes a broad set of proprietary business information but explicitly references information 'marked Proprietary or Confidential' as part of the definition. This introduces an element of marking or designation that can narrow protection in practice. Under the playbook rules, such language aligns with CI_DEF_101 because it references marked confidential information."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement restricts the executive from using Confidential Information except in connection with performing duties for Freddie Mac. The permitted use is tied directly to the employment relationship and internal business purposes. This matches USE_101, which applies when use is limited to carrying out obligations within an existing relationship."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The confidentiality obligations apply indefinitely after termination with no explicit distinction between trade secrets and other confidential information. The absence of a defined expiration period or trade secret carve-out creates an indefinite confidentiality obligation. This triggers TERM_RF_01 under the playbook."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement requires the executive to return all materials containing Confidential Information upon termination. However, it does not require written certification confirming destruction or return of materials. The lack of certification triggers RETURN_RF_01 under the playbook rules."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement specifies the laws of the Commonwealth of Virginia as the governing law with jurisdiction in the U.S. District Court for the Eastern District of Virginia. Because the playbook standard prefers Delaware or New York law, selecting another U.S. jurisdiction triggers GOV_RF_01."
+        },
+        {
+            "clause_type": "Non-Competition",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement includes a non-competition covenant preventing the executive from working for defined competitors for 12 months following termination. These provisions regulate post-employment competition rather than confidentiality obligations. Therefore they are categorized as UNR_RF_01."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement prohibits the executive from soliciting managerial employees of Freddie Mac for a 12-month period following termination. Non-solicitation clauses govern workforce protection rather than confidential information use. Accordingly, the clause is categorized as UNR_RF_01."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement provides that Freddie Mac may seek injunctive relief, including temporary or permanent injunctions, for breach of the agreement. Although common in restrictive covenant agreements, such remedies provisions fall outside the NDA playbook classification. Therefore the clause is categorized as UNR_RF_01."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes standard administrative provisions such as severability, enforcement mechanics, reservation of rights, venue selection, attorney fee allocation, and acknowledgment of voluntary execution. These clauses relate to contract administration rather than substantive NDA risk. Under the playbook grouping rule they are consolidated into a single Boilerplate entry."
+        }
+    ]
+}

@@ -1,0 +1,50 @@
+{
+    "basic_info": {
+        "party_a": "SRI/Surgical Express, Inc. (Company)",
+        "party_b": "Synergy Health plc (Counterparty)",
+        "effective_date": "2011-10-10",
+        "jurisdiction": "Florida, USA (Hillsborough County)"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 25000000,
+        "outcome_summary": "This NDA paved the way for Synergy Health's acquisition of SRI/Surgical Express, which was finalized in 2012 for approximately $25 million. Synergy, a UK-based health service provider, used this agreement to conduct deep-dive due diligence into SRI's specialized hospital sterilization and linen services. The 'Standstill' in Section 3 was particularly critical as SRI was a publicly traded company at the time, and the board needed to prevent an unsolicited 'hostile' takeover during the valuation period."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "Provides an exhaustive definition of 'Confidential Information' including trade secrets, intellectual property, and even the fact that discussions are occurring. It captures both information shared before and after the Effective Date."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Strictly limits use to evaluating the 'Opportunity' and prohibits use for any other purpose if the transaction falls through. Includes a explicit reminder about federal securities laws regarding material non-public information (MNPI)."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "STND_100",
+            "risk_level": "high",
+            "analysis_summary": "A 3-year standstill period prevents the Counterparty from acquiring securities, launching tender offers, or attempting to influence management without board approval. This 3-year term is notably longer than the 12-18 months seen in many other tech or retail NDAs."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Requires prompt return or destruction of all materials and a written certification of compliance. Unlike some other agreements, it does not explicitly carve out a 'legal department' copy for record-keeping."
+        },
+        {
+            "clause_type": "Non-solicitation",
+            "playbook_match_id": "NON_SOL_100",
+            "risk_level": "medium",
+            "analysis_summary": "Includes a 1-year non-solicit for employees the Counterparty had contact with during the process. Does not prohibit general hiring via public advertisements."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "medium",
+            "analysis_summary": "Obligations regarding Confidential Information persist for five years after discussions terminate. This is a robust term designed to protect hospital-related business strategies and price lists over multiple contract cycles."
+        }
+    ]
+}

@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Cognizant Technology Solutions Corporation",
+        "party_b": "Rajeev Mehta",
+        "effective_date": "2007-07-23",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1200000,
+        "outcome_summary": "This agreement secured the retention of a high-level executive during a period of aggressive global expansion. Upon his eventual departure, the non-competition and non-solicitation covenants were strictly enforced to prevent the migration of proprietary IT service frameworks to emerging offshore competitors, while the executive received a full year's base salary and 100% target bonus as severance."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 provides a comprehensive definition of Proprietary Information, covering software code, algorithms, customer requirements, and research. It explicitly states that a failure to mark information does not waive its protected status, aligning perfectly with CI_DEF_100."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 establishes a three-year post-termination term for general proprietary information while maintaining perpetual protection for Trade Secrets. This follows the standard fallback position TERM_101 by providing a fixed duration with a clear trade secret carve-out."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 3 requires the employee to turn over all records and copies upon request or termination. However, it lacks a requirement for the employee to provide a written certification of compliance, triggering red flag RETURN_RF_01."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 10 specifies that the agreement is governed by the laws of the State of New York. This aligns with the playbook's approved fallback position GOV_101 for a predictable US-based legal forum."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 limits the use or disclosure of information to actions 'authorized by the Company in connection with Employee’s assigned duties.' This effectively restricts use to the specific employment relationship, matching USE_101."
+        },
+        {
+            "clause_type": "Non-Competition",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 outlines a global one-year non-competition restriction covering a massive territory (US, India, Canada, EU). This is a substantive restrictive covenant outside the scope of a standard NDA and requires manual review."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 6 prohibits the solicitation of Company employees for one year following termination. As this is not a standard confidentiality provision, it is flagged as UNR_RF_01 for manual legal oversight."
+        },
+        {
+            "clause_type": "Severance / Change in Control",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Sections 8 and 9 define severance payouts and the acceleration of stock options. These financial and equity-related employment terms are outside the NDA playbook scope and require manual review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 grants the Company the right to obtain an injunction to enforce the agreement. Per the guidelines, injunctive relief clauses are categorized as UNR_RF_01."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 10 contains standard provisions for Entire Understanding (Integration), Modifications, Waivers, and Severability. These are standard execution mechanics and represent no substantive risk."
+        }
+    ]
+}

@@ -1,0 +1,50 @@
+{
+    "basic_info": {
+        "party_a": "Magic Hat Brewing Company & Performing Arts Center, Inc. (Company)",
+        "party_b": "Pyramid Breweries Inc. (Pyramid)",
+        "effective_date": "2008-04-03",
+        "jurisdiction": "Washington State, USA (Venue in New York, NY)"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 35000000,
+        "outcome_summary": "Shortly after this NDA was signed, Magic Hat acquired Pyramid Breweries for approximately $35 million in mid-2008. This merger created 'Independent Brewers United,' which at the time became the 9th largest craft brewing group in the U.S. The 'Business Purpose' was focused on consolidating regional market shares in the Pacific Northwest and the Northeast. The confidentiality was vital due to Pyramid being a publicly traded reporting company, where leaks could have triggered SEC volatility."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "medium",
+            "analysis_summary": "Defines 'Confidential Information' but limits it to a very narrow 4-month window (the 'Term') starting from the Effective Date. Any information shared after this 4-month window might not be contractually protected under this specific agreement unless extended."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Restricts use to the 'Business Purpose' (merger/acquisition evaluation). Interestingly, Section 3 includes a 'Brewing Reality' clause, acknowledging that both parties use similar raw materials and processes, protecting them from claims if they independently release similar beer products."
+        },
+        {
+            "clause_type": "non_solicitation",
+            "playbook_match_id": "NON_SOL_100",
+            "risk_level": "medium",
+            "analysis_summary": "Prevents poaching of employees or independent contractors during the 4-month Term and for 1 year thereafter. It explicitly carves out hires made through 'general employment listings' or 'search firms'."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Requires return or destruction of all tangible and electronic forms of information upon written request, including a written certification of compliance."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "medium",
+            "analysis_summary": "Survival of confidentiality obligations is set for 3 years following the expiration of the 4-month Term. This is a standard mid-range duration for consumer goods M&A."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement uses a 'split' jurisdiction: Washington law governs the contract, but any legal action must be brought in New York, NY. This often happens when parties want a neutral or highly sophisticated court for litigation."
+        }
+    ]
+}

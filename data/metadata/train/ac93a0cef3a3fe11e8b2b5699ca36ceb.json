@@ -1,0 +1,77 @@
+{
+    "basic_info": {
+        "party_a": "Accurel Systems International Corporation",
+        "party_b": "Evans Analytical Group LLC",
+        "additional_parties": [
+            "Implant Sciences Corporation (Guarantor)"
+        ],
+        "effective_date": "2007-04-30",
+        "jurisdiction": "Massachusetts"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 12000000,
+        "outcome_summary": "This agreement was a critical component of Evans Analytical Group's (EAG) acquisition of Accurel's assets. By securing a five-year non-compete from both the Seller and its parent company (Implant Sciences), EAG successfully protected the market share of the acquired semiconductor characterization and failure analysis business. Accurel subsequently ceased independent operations in this sector."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(a) defines Confidential Information broadly, covering all info 'developed or used' by the Seller. It does not require strict marking, aligning with the protective standard CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 prohibits the disclosure or use of Confidential Information for any purpose other than for the benefit of the Buyer. As this is an asset sale context, the restriction is appropriately absolute, matching USE_101."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 includes standard exclusions for public domain and information from third parties not bound by secrecy. It requires the Seller to prove the source, matching EXCL_101."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The final paragraph of Section 3 provides the protocol for legally required disclosures, including a notice and cooperation requirement. This is an unrecognized clause type (UNR_RF_01)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 explicitly states that the confidentiality obligations 'shall survive any termination of this Agreement,' effectively creating a perpetual obligation for the acquired trade secrets, matching TERM_100."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement defines the Buyer as the sole owner of all Confidential Information but lacks a specific clause mandating a written certification of destruction upon request, triggering red flag RETURN_RF_01."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 9 designates the laws of Massachusetts and venue in Middlesex County. As this is neither New York nor Delaware, it is flagged as an unfavorable/non-standard jurisdiction (GOV_RF_01)."
+        },
+        {
+            "clause_type": "Non-Competition",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2 contains a broad five-year worldwide non-compete clause. Given the asset purchase context, this is a standard but high-impact restrictive covenant flagged for manual review (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 prohibits the solicitation and hiring of Buyer's employees for five years. This is a common unrecognized restrictive covenant in M&A (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Equitable Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5 grants the Buyer the right to injunctive relief and specific performance without the need to prove actual damages (UNR_RF_01)."
+        }
+    ]
+}

@@ -1,0 +1,56 @@
+{
+    "basic_info": {
+        "party_a": "Calpine Corporation (Calpine/Discloser)",
+        "party_b": "LS Power Equity Advisors, LLC (LS Power/Receiver)",
+        "effective_date": "2014-02-19",
+        "jurisdiction": "New York, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1570000000,
+        "outcome_summary": "Shortly after this agreement, Calpine (one of the largest natural gas power generators in the US) sold a portfolio of six power plants to LS Power for approximately $1.57 billion. The deal included natural gas-fired plants in the Southeastern US. This allowed Calpine to reduce its debt and focus on core markets like Texas and the Northeast, while LS Power significantly expanded its private equity-backed energy portfolio."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(a) provides an exhaustive definition of Confidential Information, specifically listing technical data, source code, object code, and engineering diagrams. This is highly appropriate for evaluating physical assets like power plants and their operational software."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Information must be used solely for evaluating the 'Proposed Transaction.' Section 2(c) adds a unique constraint: the Receiving Party must not use information in any way 'detrimental' to the Disclosing Party's shareholders."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Standard exceptions apply: prior knowledge, public domain, third-party disclosure, and independent development. The requirement for independent development to be 'evidenced by written records' is a strong procedural safeguard."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Requires return or destruction within 30 days of a written request. Unlike newer agreements, it does not explicitly carve out archival copies for legal/compliance teams, making it very pro-discloser."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The obligations expire after only one (1) year (Section 6). For a deal involving long-term physical assets and proprietary source code, this is an unusually short survival period compared to the 3-year industry standard (TERM_RF_01)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Governed by New York law with exclusive jurisdiction in NY courts. This is a top-tier choice for commercial stability and predictability."
+        },
+        {
+            "clause_type": "Non-Publicity",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 11 prohibits any media releases or public announcements without prior coordination and approval. This 'press gag' is essential to prevent market volatility before a multi-billion dollar asset sale is finalized."
+        }
+    ]
+}

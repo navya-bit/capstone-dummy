@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Central European Distribution Corporation (CEDC)",
+        "party_b": "W&L Enterprises Ltd. (Recipient)",
+        "effective_date": "2013-02-18",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 936600000,
+        "outcome_summary": "This NDA was a critical precursor to the debt restructuring of CEDC, a major vodka producer. Facing a liquidity crisis and nearly $1 billion in maturing notes, the company used this agreement to share sensitive financial models with W&L Enterprises (a major shareholder). Shortly after the 'Termination Date' specified in this agreement, CEDC filed for Chapter 11 bankruptcy in April 2013 as part of a pre-packaged restructuring plan."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.1 defines Confidential Information broadly, covering business plans, financial models, and restructuring data. It includes information shared both orally and in writing across the entire CEDC Group."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2.1 mandates that information be used 'solely and exclusively' for evaluating, negotiating, and implementing the Restructuring. It acknowledges that the Recipient may be in similar businesses but strictly prohibits competitive use."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.2 includes standard exclusions for public information, prior knowledge, independent development, and third-party disclosure. It adds a clarifying note that general public disclosures do not exclude more specific related details."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2.2 and 2.4 allow disclosure to Representatives (advisors, banks, etc.) on a need-to-know basis. The Recipient remains liable for any breaches by its Representatives, consistent with AFFL_101."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2.3 outlines the protocol for legally mandated disclosures. Notably, it waives the notice requirement for routine bank audits or general regulatory requests that do not specifically reference CEDC."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Section 3.2 provides broad retention rights. Recipient may keep copies for legal compliance, professional standards, and internal archival policies. It specifically excludes the requirement to delete 'technologically impracticable' electronic backups."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 7.1 defines a very short, project-specific term. The agreement expires upon the filing of an exchange offer/disclosure statement or by 9:00 a.m. GMT on March 5, 2013 (less than a month after signing)."
+        },
+        {
+            "clause_type": "Cleansing Provision",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7.2 is a critical 'Cleansing' clause common in distressed debt. It requires CEDC to publicly disclose all material non-public information (MNPI) shared during talks so the Recipient can resume trading securities without violating insider trading laws."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 5.1 designates New York law and the Southern District of New York (Manhattan) for jurisdiction. This is a standard and preferred venue for high-stakes financial restructurings."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 establishes CEDC's right to seek temporary and permanent injunctive relief without proving actual damages or posting a bond."
+        }
+    ]
+}

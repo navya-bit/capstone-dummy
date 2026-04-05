@@ -1,0 +1,74 @@
+{
+  "basic_info": {
+    "party_a": "Kinder Morgan Crude & Condensate LLC",
+    "party_b": "Save the World Air, Inc.",
+    "effective_date": "2014-07-15",
+    "jurisdiction": "Not specified"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 8000000,
+    "outcome_summary": "The confidentiality agreement was executed to support discussions between Kinder Morgan Crude & Condensate LLC and Save the World Air, Inc. regarding a potential commercial transaction related to transportation technology and equipment deployment. The NDA enabled the parties to exchange technical specifications, transportation proposals, and operational data while evaluating a potential transaction involving STWA’s technology and KMCC’s transportation infrastructure."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement limits the Recipient’s use of Confidential Information strictly to negotiating and consummating a defined 'Transaction' between the parties. The language clearly ties the permitted use of information to evaluating or completing a specific business deal. This aligns with USE_100 under the playbook."
+    },
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_100",
+      "risk_level": "low",
+      "analysis_summary": "Confidential Information is defined broadly to include proprietary and non-public information relating to the discloser and the transaction, regardless of form. The clause does not impose strict marking requirements or unusual limitations on what qualifies as confidential information. This aligns with the standard CI_100 playbook definition."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement permits disclosure of confidential information to representatives such as officers, directors, employees, agents, consultants, and affiliates who need the information for the transaction. The recipient is responsible for breaches by its representatives and must ensure they comply with confidentiality obligations. This structure matches AFFL_101."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement provides standard exclusions for information already known to the recipient, publicly available information, independently developed information, or information lawfully obtained from third parties without confidentiality obligations. These typical exclusions align with EXCL_101."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_100",
+      "risk_level": "low",
+      "analysis_summary": "Upon termination or request, the recipient must destroy or return confidential materials and certify through an officer’s certificate that the destruction or return has been completed. The clause also permits retention of a limited archival copy for legal and compliance purposes. This aligns with the standard RETURN_100 structure."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement lasts for two years, and confidentiality obligations survive termination for three years from the effective date. This establishes a defined and limited duration for confidentiality obligations consistent with typical NDA structures. Therefore it aligns with TERM_100."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The agreement does not specify governing law or jurisdiction. The absence of a governing law clause creates uncertainty regarding dispute resolution and legal interpretation. Under the playbook framework, missing governing law provisions trigger GOV_RF_01."
+    },
+    {
+      "clause_type": "compelled_disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement permits disclosure of confidential information when legally compelled by subpoena, court order, or regulatory requirements, provided notice is given and efforts are made to limit disclosure. Such compelled disclosure provisions fall outside the NDA playbook clause taxonomy and are categorized as UNR_RF_01."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement provides that the disclosing party may seek injunctive relief or specific performance in the event of breach because monetary damages would be insufficient. Remedy provisions are standard but not categorized within the NDA playbook classification system, so they are mapped to UNR_RF_01."
+    },
+    {
+      "clause_type": "boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes typical administrative provisions such as severability, assignment restrictions, non-waiver, press release restrictions, amendment requirements, and entire agreement language. These provisions manage contract administration rather than confidentiality risk and are therefore grouped under Boilerplate as UNR_RF_01."
+    }
+  ]
+}

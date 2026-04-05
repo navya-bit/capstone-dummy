@@ -1,0 +1,87 @@
+{
+    "basic_info": {
+        "party_a": "ARMO Biosciences, Inc.",
+        "party_b": "Eli Lilly and Company",
+        "additional_parties": [],
+        "effective_date": "2018-03-19",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1600000000,
+        "outcome_summary": "Following the execution of this NDA, Eli Lilly and Company successfully acquired ARMO Biosciences in May 2018 for approximately $1.6 billion in cash. The transaction closed within two months of this agreement, granting Lilly access to ARMO's lead product candidate, pegilodecakin, an immuno-oncology treatment."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Confidential Information is broad, encompassing technology, business plans, and research results. It appropriately includes derived materials and the fact that discussions are occurring. This aligns with the standard protective position CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement limits the use of information specifically to 'considering, evaluating and negotiating a Transaction between the Parties.' This matches the standard restrictive use case USE_100."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "The clause contains standard exclusions for public information, prior possession, third-party disclosure, and independent development. The requirement that the source not be 'reasonably known' to be bound by confidentiality is a standard and acceptable qualifier."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Confidentiality obligations last for three years from the effective date, with an indefinite carve-out for trade secrets. This matches the preferred position TERM_100 for protecting long-term proprietary value."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement allows for return or destruction at the recipient's option, provided a certificate of destruction is delivered. It also includes a reasonable carve-out for automated backups, which is commercially standard. This aligns with RETURN_100."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement is governed by Delaware law with exclusive jurisdiction in Delaware courts. This is the optimal 'Gold Standard' position GOV_100."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Disclosure is permitted to Representatives (affiliates, employees, advisors) on a 'need to know' basis, with the recipient remaining liable for any breaches. This follows the standard fallback position AFFL_101."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 6 includes a 12-month non-solicitation covenant for employees contacted during the transaction. This is flagged as UNR_RF_01 as it is a restrictive covenant outside the core NDA scope."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 contains a 12-month standstill provision restricting Buyer from acquiring Seller securities or launching hostile bids. This is a significant commercial restriction flagged for manual review under UNR_RF_01."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4(c) provides mechanics for legally compelled disclosure, including notice to the provider and cooperation for protective orders. Per instructions, this is mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 10 explicitly grants the right to equitable relief and specific performance without the need to post a bond. This is mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Standard clauses include No Waiver, Severability, Entire Agreement, and Export Control compliance. These are standard administrative provisions grouped under UNR_RF_01."
+        }
+    ]
+}

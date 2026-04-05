@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Synovus Financial Corp.",
+        "party_b": "Total System Services, Inc.",
+        "effective_date": "2007-11-30",
+        "jurisdiction": "Georgia"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1500000000,
+        "outcome_summary": "Following this Master Confidential Disclosure Agreement, Synovus successfully completed the spin-off of its 81% stake in TSYS in December 2007. The agreement ensured continued data protection during the transition of TSYS into a fully independent public company."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.1(d) provides a broad definition of Confidential Information including technical data, know-how, and Customer Data. It aligns with CI_DEF_100 by protecting information related to business operations regardless of its specific format or marking."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.1(f) establishes a 5-year term for general information while ensuring Trade Secrets remain protected until they no longer qualify as such. This perfectly matches the TERM_100 standard position."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2.2 restricts use solely for the 'Express Purpose,' which is defined in Section 1.1(k) as performing obligations under Transaction or Commercial Agreements. This aligns with USE_101 for ongoing post-deal relationships."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.1(d)(ii) lists standard exclusions (public knowledge, independent development, etc.) and requires the Receiving Party to demonstrate lawful possession. This is consistent with the EXCL_101 fallback position."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 6.6 specifies Georgia law. Under the playbook, any US jurisdiction other than Delaware or New York is considered unfavorable, triggering a critical risk flag under GOV_RF_01."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4.3 requires the return or destruction of materials and specifically mandates a certificate signed by an authorized officer. This aligns with the certification requirement of the RETURN_100 standard."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2.2 allows sharing with Affiliated Companies and Subsidiaries where reasonably necessary, provided they are bound by protective terms and the Receiving Party remains liable. This matches the AFFL_101 standard."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2.3 handles compelled disclosure via court order or stock exchange rules. This is an unrecognized clause type within the specific NDA playbook scope, requiring manual review."
+        },
+        {
+            "clause_type": "Information Security",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2.7 mandates a reasonable information security program and incident notification. These substantive technical requirements are outside the scope of standard NDA playbook IDs."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Standard boilerplate clauses found include Dispute Resolution, Export Restrictions, No Implied Licenses, Entire Agreement, Severability, and Notices. These represent standard execution mechanics."
+        }
+    ]
+}

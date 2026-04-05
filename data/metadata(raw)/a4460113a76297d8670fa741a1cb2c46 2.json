@@ -1,0 +1,44 @@
+{
+    "basic_info": {
+        "party_a": "Openwave Systems Inc.",
+        "party_b": "SignalSoft Corporation (Company)",
+        "effective_date": "2002-02-28",
+        "jurisdiction": "California, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 59000000,
+        "outcome_summary": "Shortly after this NDA was signed in early 2002, Openwave acquired SignalSoft for approximately $59 million. Openwave was a dominant player in the early mobile internet (WAP browsers), and SignalSoft provided critical location-based services (LBS) technology. This deal was a major consolidation in the 'mobile data' infrastructure space. The 'Perpetual Source Code' clause in Section 3 was particularly vital because SignalSoft’s location-tracking algorithms were considered 'crown jewel' IP that wouldn't lose value over time."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "medium",
+            "analysis_summary": "Defines Confidential Information as marked tangible items or oral info confirmed in writing within 14 days. Notably, it includes an 'implied' category for info that 'by its nature should be readily recognized' as confidential."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "high",
+            "analysis_summary": "Standard info is protected for 3 years. However, Source Code protection is **perpetual**. This is a high-risk obligation for the Receiving Party, as they must maintain security protocols indefinitely for any code received."
+        },
+        {
+            "clause_type": "residuals",
+            "playbook_match_id": "RESID_101",
+            "risk_level": "medium",
+            "analysis_summary": "Contains a 'Residuals' clause (Section 10) allowing employees to use information 'unintentionally retained in their unaided memories.' This is a common but pro-Receiving Party clause that prevents 'thought-policing' engineers after the project ends."
+        },
+        {
+            "clause_type": "non_solicitation",
+            "playbook_match_id": "NON_SOL_100",
+            "risk_level": "low",
+            "analysis_summary": "9-month non-solicit period. Uniquely, it specifies 'Liquidated Damages' (50% of base salary) as the *sole and exclusive* remedy for a breach, essentially turning the non-solicit into a 'fee' for hiring away talent."
+        },
+        {
+            "clause_type": "securities_restriction",
+            "playbook_match_id": "SEC_LAW_100",
+            "risk_level": "medium",
+            "analysis_summary": "Includes a 6-month 'blackout' period (Section 12) prohibiting either party from trading the other's stock, protecting against insider trading during the M&A talks."
+        }
+    ]
+}

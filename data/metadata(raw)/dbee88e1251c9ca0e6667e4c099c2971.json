@@ -1,0 +1,87 @@
+{
+    "basic_info": {
+        "party_a": "Arctic Cat Inc.",
+        "party_b": "Textron Inc.",
+        "additional_parties": [],
+        "effective_date": "2016-10-06",
+        "jurisdiction": "Minnesota"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 247000000,
+        "outcome_summary": "Following this Agreement, Textron Inc. successfully acquired Arctic Cat Inc. in an all-cash tender offer valued at approximately $247 million (including debt). The transaction expanded Textron's Specialized Vehicles portfolio with Arctic Cat’s snowmobiles and off-road vehicles."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 provides an extremely broad definition of Confidential Information, including non-public data, trade secrets, and 'Notes' derived therefrom. It explicitly states information is protected 'whether or not marked,' which aligns with the pro-discloser standard CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 restricts the use of Confidential Information solely to evaluate a 'Transaction.' This matches the standard position USE_100, preventing any competitive or unauthorized use of the disclosed data."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 contains the four standard exceptions (public domain, third-party disclosure, prior knowledge, and independent development). It correctly places the burden of proof on the Recipient via 'documentary evidence,' consistent with EXCL_101."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3 includes detailed mechanics for disclosures required by law, including a 'notice and assist' requirement. As this is an unrecognized clause type outside the core NDA playbook scope, it is flagged for manual legal review under UNR_RF_01."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 13 imposes an 18-month non-solicitation obligation on the Recipient regarding Arctic Cat employees. This is a substantive restrictive covenant outside the confidentiality playbook scope, flagged as UNR_RF_01."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 14 contains an 18-month standstill provision preventing hostile takeovers or unauthorized securities acquisitions. This is a high-risk clause for M&A transactions and falls under UNR_RF_01."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 18 provides a 3-year survival period for general information but explicitly carves out 'trade secrets' for as long as they qualify under law. This protection for trade secrets beyond the fixed term aligns with the preferred position TERM_100."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 9 requires the return or destruction of materials upon request and mandates that an officer of the Recipient certify destruction in writing. This fulfills the requirements of the standard position RETURN_100."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 10 stipulates the right to seek specific performance and injunctive relief without posting a bond. This is an unrecognized clause type requiring manual review (UNR_RF_01)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 17 selects Minnesota law. Because this is a US jurisdiction other than the preferred Delaware or New York, it triggers red flag GOV_RF_01 due to potential unpredictability in high-value litigation."
+        },
+        {
+            "clause_type": "Indemnification",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 16 requires the Recipient to indemnify Arctic Cat for losses arising from a material breach of the agreement. Indemnity in NDAs is highly substantive and not covered by the core playbook, flagged as UNR_RF_01."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "This entry groups Section 7 (No Warranty), Section 8 (Ownership), Section 19 (Notices), and Section 20 (Entire Agreement). These are standard administrative provisions."
+        }
+    ]
+}

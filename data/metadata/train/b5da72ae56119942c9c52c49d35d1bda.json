@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "Sybase, Inc.",
+        "party_b": "SAP AG",
+        "effective_date": "2010-04-02",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 5800000000,
+        "outcome_summary": "Following the execution of this mutual NDA, SAP successfully evaluated Sybase's financial and technical assets in a secure environment. The successful due diligence process ultimately led to SAP acquiring Sybase, marking a major consolidation transaction in the enterprise software market."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The clause provides a broad definition of Confidential Information that includes information reasonably understood as confidential without requiring strict marking. This aligns with playbook standard CI_DEF_100. It protects all shared data regardless of its form, ensuring that unmarked or verbally shared information remains secure during the evaluation."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement restricts the use of Confidential Information solely to the 'Evaluation' relating to a potential relationship or transaction. This matches the playbook standard USE_100. Restricting usage strictly to this defined pre-deal transaction prevents the counterparty from improperly using the data to compete or for other internal business purposes."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 6 includes a 'residuals' clause that explicitly permits the free use of information retained in unaided memory. This triggers the EXCL_RF_01 (Residuals Clause) red flag. This essentially nullifies the NDA by letting the recipient's employees recall and reuse your proprietary data, creating a massive loophole for IP leakage."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 outlines the notification and cooperation procedures for legally compelled disclosures. Per the playbook's strict rules, Compelled Disclosure clauses always map to UNR_RF_01 (Unrecognized Clause). This clause is outside my current knowledge base and requires your manual legal review to ensure adequate protective order controls."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "The contract states that upon request, the materials shall be returned or destroyed 'at the Receiving Party's election'. This triggers the RETURN_RF_02 (Recipient Sole Discretion) red flag. By losing control over the disposition method, the discloser risks having sensitive documents or prototypes destroyed when physical return was required."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 13 entitles the parties to equitable relief by way of injunction for any breach or threatened breach. Under the explicit playbook instructions, Injunctive Relief clauses must map to UNR_RF_01 (Unrecognized Clause). Manual review by a human lawyer is required to assess the business impact of these specific enforcement and remedy terms."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "The agreement specifies New York law but fails to explicitly establish exclusive jurisdiction, referencing only a 'court or other tribunal of competent jurisdiction'. This triggers the GOV_RF_02 (Non-Exclusive Jurisdiction) red flag. A lack of exclusive jurisdiction enables forum shopping and can significantly increase litigation costs by allowing suits to be filed in unpredictable venues."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 18 dictates that provisions concerning the protection of Confidential Information survive the termination of the agreement indefinitely, lacking any finite term or specific trade secret carve-out. This triggers the TERM_RF_01 (Indefinite Term for All Information) red flag. Making all information confidential forever is an over-breadth that courts may deem unreasonable, potentially voiding the restriction entirely."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 19 contains extensive standstill provisions restricting the acquisition of voting securities, proxy solicitations, and forming groups. This clause's content is outside the scope of the AI's current knowledge base for NDAs, triggering the UNR_RF_01 (Unrecognized Clause) red flag. It requires manual legal review, as I cannot analyze its risk or suggest a replacement for M&A-specific standstill terms."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The contract restricts disclosure to 'Representatives'—which includes employees of owned entities—strictly on a need-to-know basis for the Evaluation, and holds the Receiving Party liable for their breaches. This correctly aligns with playbook fallback AFFL_101. It permits necessary operational sharing while keeping the primary recipient jointly liable, preventing uncontrolled data spread."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "This grouping captures standard boilerplate sections found in the contract, including No License/Commitment (Section 5), No Warranties (Sections 10 and 14), Pre-Definitive Agreement Disclaimers (Section 11), Export Compliance (Section 15), Entire Agreement, Assignment, Amendments, Waivers, and Counterparts (Section 17). These are standard execution mechanics and general disclaimers requiring no substantive legal risk review."
+        }
+    ]
+}

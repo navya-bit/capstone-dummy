@@ -1,0 +1,62 @@
+{
+    "basic_info": {
+        "party_a": "Welocalize, Inc.",
+        "party_b": "Targetek Co., Ltd.",
+        "effective_date": "2007-12-19",
+        "jurisdiction": "Not Specified"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 250000,
+        "outcome_summary": "Following the execution of this NDA, Targetek Co., Ltd. successfully accessed Welocalize's proprietary tools to provide specialized localization services. The successful initial engagement led to a broader, multi-year master services agreement for Asian language translation pipelines."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "This clause strictly limits the permitted use of information to the performance of Services for the benefit of Welocalize, perfectly matching playbook ID USE_101. By tying data usage directly to an already-defined ongoing relationship rather than a general purpose, it prevents the recipient from exploiting the shared information for independent competitive advantage."
+        },
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement defines confidential data broadly to include oral, written, electronic, and derived work product without enforcing a strict marking burden, matching ID CI_DEF_100. This highly protective standard prevents administrative slip-ups from destroying confidentiality and ensures all sensitive business data is guarded by default."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "This section outlines the standard four carve-outs and requires the recipient to 'show' that an exclusion applies, matching playbook ID EXCL_101. It avoids dangerous residuals language and firmly places the burden of proof on the receiving party, which safely limits loopholes for unauthorized disclosure."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The clause mandates the return of documents upon demand but fails to require formal written proof of compliance, triggering the RETURN_RF_01 'No Certification Requirement' red flag. Without a signed certification, the disclosing party cannot definitively verify that all sensitive materials and derivatives have been eradicated from the recipient's systems, leaving critical data exposure risks."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The text binds the receiving party to confidentiality 'during or subsequent to the term', triggering the TERM_RF_01 'Indefinite Term for All Information' red flag. Applying perpetual protection to general confidential information rather than utilizing a distinct trade secret carve-out risks rendering the entire restriction overly broad and legally unenforceable in court."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Clauses 11 and 12 impose 12-month post-term restrictions on hiring employees and soliciting Customer Companies, triggering the UNR_RF_01 'Unrecognized Clause' red flag. These restrictive covenants fall entirely outside the standard scope of an NDA and require immediate manual legal review to assess their impact on future business operations."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Clause 14 introduces sweeping indemnification obligations and stipulates equitable relief, triggering the UNR_RF_01 'Unrecognized Clause' red flag. Because liability shifting and compelled damages are outside the AI's core confidentiality scope, this clause must be manually escalated to evaluate the commercial risk of the indemnification burden."
+        },
+        {
+            "clause_type": "Compliance with Laws",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Clause 13 dictates compliance with specific regulatory frameworks including the FCPA and U.S. Export Control Laws, matching playbook ID UNR_RF_01 for the 'Unrecognized Clause' red flag. This introduces compliance warranties beyond a standard non-disclosure scope, requiring manual review to verify the company can adhere to the specified statutory obligations."
+        }
+    ]
+}

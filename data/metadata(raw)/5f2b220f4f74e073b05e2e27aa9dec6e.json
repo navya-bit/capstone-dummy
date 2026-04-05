@@ -1,0 +1,62 @@
+{
+  "basic_info": {
+    "party_a": "Intel Corporation",
+    "party_b": "Xircom",
+    "effective_date": "1991-08-01",
+    "jurisdiction": "California"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 15000000,
+    "outcome_summary": "Following the execution of this NDA, Intel and Xircom successfully evaluated proprietary hardware specifications for mobile computing networking. The discussions facilitated joint technology development and eventually laid the groundwork for Intel's strategic acquisition of Xircom in 2001. The early confidentiality boundaries ensured Intel's trade secrets remained secure during the initial diligence phase."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The contract requires all Confidential Information to be described in a written Transmittal Record (CITR), marked with a proprietary legend, and provided in tangible form. This violates the playbook by triggering the CI_RF_01 (Strict Marking Requirement) red flag. Employees often share confidential information verbally or in unmarked documents, meaning this clause leaves significant amounts of sensitive data unprotected."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_03",
+      "risk_level": "critical",
+      "analysis_summary": "The agreement states that the disclosing party will not assert claims for disclosures made more than five years from the date of the CITR. This triggers the TERM_RF_03 (No Trade Secret Carve-Out) red flag because it applies a blanket expiration to all confidentiality obligations. Consequently, the company would lose legal protection for its most sensitive trade secrets once the five-year period lapses."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_RF_02",
+      "risk_level": "high",
+      "analysis_summary": "The clause outlines standard exceptions to confidentiality but permits independent development by employees without specifying that such development must be 'without use of or reference to' the Confidential Information. This triggers the EXCL_RF_02 (Weak Independent Development Language) red flag. This omission creates a loophole where the counterparty could improperly use exposed data and claim it was independently created."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement mandates that the receiving party promptly return or destroy all materials, and certify such destruction, upon the disclosing party's request or termination. This aligns perfectly with the RETURN_100 playbook standard. It adequately protects the business by ensuring a verifiable and clean termination of data access."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The contract designates the laws of the State of California as the governing law, rather than the playbook-preferred Delaware or New York jurisdictions. Per the disambiguation rules, this triggers the GOV_RF_01 (Unfavorable Jurisdiction) red flag. Utilizing an unapproved US state jurisdiction erodes legal predictability and can introduce complications when enforcing restrictive covenants."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The contract contains standard boilerplate sections grouped under the 'GENERAL' heading, including provisions for No Implied License, No Waiver, and Entire Agreement/Amendments. These represent standard execution mechanics that do not require substantive review. They carry no substantive legal risk and align with routine contracting practices."
+    },
+    {
+      "clause_type": "Title",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "This clause specifies that title and possession rights to the Confidential Information remain exclusively with the disclosing party. Because this concept is not strictly mapped within the predefined playbook categories, it triggers the UNR_RF_01 (Unrecognized Clause) red flag. This clause is outside the current knowledge base and requires manual legal review."
+    },
+    {
+      "clause_type": "No Obligation of Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The contract explicitly states that neither party possesses an obligation to disclose Confidential Information to the other. This falls outside the recognized standard clauses of the current NDA playbook, triggering the UNR_RF_01 (Unrecognized Clause) red flag. Manual escalation to a human lawyer is required to evaluate any latent impacts."
+    }
+  ]
+}

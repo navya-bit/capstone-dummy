@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "Avon Products, Inc.",
+        "party_b": "Barington Capital Group, L.P.",
+        "additional_parties": [
+            "James A. Mitarotonda",
+            "Barington Companies Equity Partners, L.P.",
+            "Barington Companies Investors, LLC",
+            "Barington Companies Management, LLC"
+        ],
+        "effective_date": "2018-03-26",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 250000000,
+        "outcome_summary": "Following the execution of this NDA and the associated Nomination Agreement, Barington successfully placed its designee on the Avon Board of Directors. Barington utilized this position to advise on strategic initiatives and operational restructuring, which eventually contributed to Avon's acquisition by Natura &Co."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The contract defines Evaluation Material very broadly to include any information related to the Company, regardless of how it is furnished (written, oral, or visual), along with any derived analyses. This comprehensively matches the playbook's standard position (CI_DEF_100) because it protects all disclosed data without imposing any strict marking burden."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "The confidentiality obligations are set to expire only two years after the Designee ceases to be a director of the Company. While it properly includes a carve-out for trade secrets, the general term is less than the three-year minimum required by the playbook, triggering the 'Short Duration (<3 Years)' red flag (TERM_RF_02). This creates a risk that sensitive business strategies may lose protection prematurely."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement restricts the use of Evaluation Material to the sole purpose of advising on the investment in the Company. This aligns with the playbook's fallback position (USE_101) as it limits use strictly to carrying out obligations under the specific defined relationship and effectively forbids general competitive use."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "The clause includes the four standard carve-outs from confidentiality and appropriately stipulates that independent development must occur without reference to the Evaluation Material. It matches the playbook's fallback position (EXCL_101) because it avoids dangerous residuals clauses, even though it lacks an explicit requirement to prove exclusions via written records."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement designates the State of New York as the governing law and stipulates exclusive jurisdiction in New York state or federal courts. This maps perfectly to the playbook's fallback position (GOV_101), ensuring a predictable and sophisticated legal forum for resolving disputes."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "The contract mandates the return or destruction of materials upon the Company's written request, explicitly leaving the election to the discloser, and requires written certification of erasure. This fully aligns with the playbook's preferred standard (RETURN_100), ensuring the disclosing party maintains control over its information lifecycle."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The recipient is permitted to privately disclose information to its Representatives (which includes controlled affiliates per Schedule B) who have a strict need to know. Because the recipient must inform them of the confidential nature and remains jointly responsible for any violations by these affiliates, this aligns with the playbook's fallback position (AFFL_101)."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The contract contains specific provisions addressing subpoena and legal process scenarios, outlining notification and protective order cooperation. As per the strict playbook instructions, this clause falls outside the core NDA scope and triggers the 'Unrecognized Clause' red flag (UNR_RF_01), requiring manual legal review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement includes an equitable relief section acknowledging that a breach would cause irreparable harm and explicitly granting the right to seek an injunction. Following the playbook's strict mapping rules, this is treated as an unrecognized clause (UNR_RF_01) and must be manually reviewed by a legal professional."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "This entry groups standard mechanical provisions found in the contract, including representations of authority, no waiver, notices, entire agreement, severability, counterparts, successors and assignment, third-party beneficiaries, no implied licenses, and drafting interpretation rules. These sections confirm standard execution mechanics and carry no substantive legal risk."
+        }
+    ]
+}

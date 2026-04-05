@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "Sybase, Inc.",
+        "party_b": "SAP AG",
+        "effective_date": "2010-04-02",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 5800000000,
+        "outcome_summary": "The NDA was executed as part of SAP AG’s evaluation of a potential acquisition of Sybase, Inc. The agreement allowed both parties to exchange technical, financial, and strategic information during the due diligence process. Shortly afterward, SAP completed the acquisition of Sybase in 2010 in a multi-billion dollar transaction that expanded SAP’s mobile and database software capabilities."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement defines Confidential Information as information designated in writing as confidential or that should reasonably be understood to be confidential. The definition includes extensive categories such as software source code, product plans, algorithms, and financial information. This corresponds with CI_DEF_101 because protection partially relies on designation but also includes a reasonable-understanding standard, making it acceptable under the fallback playbook position."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The receiving party is expressly restricted from using the Confidential Information for any purpose other than evaluating the potential relationship or transaction. The clause also prohibits disclosure of the existence of the evaluation process. This aligns with playbook standard USE_100 because the use is limited solely to evaluating a defined potential transaction."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "The NDA includes the four standard exclusions from confidentiality obligations: independently developed information, information lawfully obtained from third parties, publicly available information, and information previously known to the recipient. The clause requires the recipient to demonstrate that such conditions apply. This matches the playbook standard EXCL_100."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement permits disclosure to employees, professional advisors, and representatives of affiliated entities who need to know the information for the purpose of the evaluation. The receiving party remains responsible for any breach by those representatives. This aligns with playbook position AFFL_101 allowing controlled sharing with need-to-know affiliates and representatives."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Upon written request, the receiving party must return or destroy all Confidential Information and certify destruction through an authorized representative. The clause also addresses electronic backups and legal retention requirements while maintaining confidentiality obligations. This corresponds with the playbook’s preferred position RETURN_100."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "The agreement states that the NDA term is one year from the effective date, although confidentiality obligations survive termination. Because the agreement does not clearly establish a confidentiality term of at least three years for all information and does not explicitly structure the obligation around a longer survival period, it triggers TERM_RF_02. The shorter duration may prematurely reduce protection for commercially sensitive information."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement specifies that New York law governs the contract and its interpretation. New York is one of the playbook’s preferred jurisdictions due to its established commercial law framework and predictable enforcement of complex corporate agreements. Therefore the clause aligns with GOV_101."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement contains a residuals clause allowing parties to use information retained in the unaided memory of employees who had access to confidential information. This allows personnel to reuse learned concepts in future development activities without violating the NDA. Under the playbook this triggers EXCL_RF_01 because residuals clauses significantly weaken confidentiality protections by permitting indirect reuse of sensitive information."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement contains a detailed standstill clause restricting the parties from acquiring voting securities, initiating takeover attempts, or influencing governance of the other party for one year. Standstill provisions regulate corporate control and acquisition activity rather than confidentiality obligations. Because they fall outside the NDA playbook scope, they are flagged as UNR_RF_01 and require manual legal review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement allows the parties to seek equitable relief, including injunctions, if the confidentiality obligations are breached or threatened to be breached. Although common in confidentiality agreements, injunctive relief clauses are not part of the NDA clause taxonomy defined in the playbook. Accordingly, this clause is mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes standard boilerplate provisions such as entire agreement language, amendment requirements, severability, assignment restrictions, export compliance, waiver provisions, and counterpart execution. These provisions address contract administration rather than substantive confidentiality protections. Consistent with the playbook rule, they are grouped into a single Boilerplate entry."
+        }
+    ]
+}

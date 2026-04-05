@@ -1,0 +1,62 @@
+{
+    "basic_info": {
+        "party_a": "Acumed, Inc.",
+        "party_b": "Medex Surgical",
+        "effective_date": "1999-03-16",
+        "jurisdiction": "Oregon"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 750000,
+        "outcome_summary": "This agreement established a specialized distribution partnership where Medex Surgical acted as a regional sales representative for Acumed’s orthopedic and medical fixation products. The NDA focused on protecting sensitive 'Products and Pricing' data as Acumed expanded its market share in surgical implants. Acumed was eventually acquired by Colson Medical (a Marmon/Berkshire Hathaway company) in 1999, shortly after this agreement solidified its distribution network."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "medium",
+            "analysis_summary": "Confidential Information is narrowly defined to mean 'any and all information relating to Acumed Products and Pricing.' While specific, this narrow scope (CI_DEF_101) creates a risk for the Discloser if they share other operational or financial data not strictly falling under products or pricing."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 prohibits the use of info for the receiving party's own benefit or to the detriment of the Disclosing party. Use is restricted to the analysis and negotiation of a business relationship."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 5 only excludes information that was in the 'public domain on the date of this Agreement.' It fails to exclude information that later becomes public, information independently developed, or information received from third parties. This is a severe deviation from standard commercial practice (EXCL_RF_01)."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 7 requires the return of all materials immediately upon written request. It is a standard, manual return provision."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 5 explicitly states the agreement continues 'indefinitely.' This perpetual protection is highly favorable to the Disclosing Party and exceeds the 3-year minimum standard."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 9 designates Oregon law. This is a GOV_RF_01 risk flag as it deviates from the preferred Delaware or New York jurisdictions."
+        },
+        {
+            "clause_type": "Indemnification",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 4 contains a direct indemnity clause where the Receiving Party 'hereby indemnifies' the Discloser against all losses and damages resulting from a breach. This is an extremely aggressive clause for a standard NDA."
+        },
+        {
+            "clause_type": "Attorneys' Fees",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 10 grants reasonable attorney's fees to the prevailing party in any action to enforce or interpret the agreement."
+        }
+    ]
+}

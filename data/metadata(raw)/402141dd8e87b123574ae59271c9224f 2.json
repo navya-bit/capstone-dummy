@@ -1,0 +1,62 @@
+{
+    "basic_info": {
+        "party_a": "Cogent, Inc. (Company/Disclosing Party)",
+        "party_b": "3M Company (Interested Party/Receiving Party)",
+        "effective_date": "2008-07-31",
+        "jurisdiction": "Minnesota"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 943000000,
+        "outcome_summary": "Two years after this agreement and its subsequent extension, 3M Company successfully acquired Cogent, Inc., a leader in biometric identification systems, for approximately $943 million. The deal significantly enhanced 3M's security and identification business. Cogent's automated fingerprint identification systems (AFIS) and facial recognition technology were integrated into 3M's track-and-trace solutions."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.1 defines Proprietary Information broadly, encompassing all disclosed materials, oral communications, and 'Derived Information.' It meets the CI_DEF_100 standard."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2.1 restricts use strictly to evaluating or consummating the Proposed Transaction. Section 2.2 includes a robust prohibition against decompiling, disassembling, or reverse engineering source code and algorithms."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.1(i-iii) provides standard exclusions for public domain, prior knowledge from a legitimate source, and independent development."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 8 requires the prompt return or destruction of materials upon request, including a certification of destruction. It allows legal counsel to retain one copy for record purposes, which is a standard professional carve-out."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Originally set at 2 years, Amendment No. 1 extended the confidentiality term to 4 years from the Effective Date. This significantly exceeds the 3-year minimum standard."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 9.4 designates Minnesota law, which triggers the GOV_RF_01 risk flag due to the deviation from preferred DE/NY jurisdictions."
+        },
+        {
+            "clause_type": "Non-solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Originally a 1-year restriction, Amendment No. 1 extended the non-solicitation of key personnel to 3 years. This is highly protective for the Disclosing Party."
+        },
+        {
+            "clause_type": "Insider Trading",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 4.2 explicitly acknowledges U.S. securities law restrictions regarding material non-public information (MNPI), which is standard for transactions involving public companies like 3M."
+        }
+    ]
+}

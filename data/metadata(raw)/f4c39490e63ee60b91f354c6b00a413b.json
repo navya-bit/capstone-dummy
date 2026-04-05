@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "Alder BioPharmaceuticals, Inc.",
+        "party_b": "H. Lundbeck A/S",
+        "effective_date": "2019-02-12",
+        "jurisdiction": "Washington"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1950000000,
+        "outcome_summary": "This NDA served as the foundational agreement for Lundbeck's strategic evaluation of Alder's migraine drug, eptinezumab. The relationship successfully transitioned from a potential partnership into a full acquisition, with Lundbeck acquiring Alder for approximately $1.95 billion in late 2019 to bolster its neuro-biopharmaceutical pipeline."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "Section 2.1(b) requires oral disclosures to be confirmed in writing within thirty days to remain protected. This creates a high risk of losing protection for verbal technical exchange if administrative deadlines are missed, matching red flag CI_RF_02."
+        },
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "The definition includes marked information, summarized oral information, and information a reasonable person would recognize as confidential. This aligns with the fallback position CI_DEF_101 which balances marking requirements with a reasonableness standard."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3(a) restricts the Recipient to using information solely to carry out discussions regarding the Relationship (commercial partnership). This is a clean match for USE_100, protecting the Discloser's assets from competitive use."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2.4 contains the four standard exclusions and requires the Recipient to 'prove' their applicability. This follows the playbook's preferred burden-of-proof allocation under EXCL_101."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 7 specifies a 1-year agreement term with survival of confidentiality obligations for 5 years thereafter. This aligns with TERM_101, providing a reasonable window for protection following the evaluation phase."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "While the 5-year survival is standard, the agreement lacks a perpetual carve-out for trade secrets, meaning all protection expires after the fixed term. This triggers red flag TERM_RF_03, risking the loss of trade secret status for biological formulas or clinical analysis."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 5 requires prompt destruction and, critically, that such destruction 'shall be certified in writing by Recipient'. This aligns with the standard position RETURN_100."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 11 designates Washington state law and King County jurisdiction. As this is not Delaware or New York, it triggers red flag GOV_RF_01, introducing unpredictability and potential local bias in a dispute."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3(b) allows sharing with employees, consultants, and agents bound by similar restrictions. Given Section 8 binds successors and assigns, this effectively mirrors the fallback AFFL_101 for need-to-know sharing."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 13 is a comprehensive 3-year standstill provision. This is outside the standard scope of the NDA playbook and requires manual legal review under UNR_RF_01."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Includes standard provisions for Severability (9), Independent Contractors (10), Remedies/Injunctive Relief (12), and Personal Data (16). These are standard execution mechanics."
+        }
+    ]
+}

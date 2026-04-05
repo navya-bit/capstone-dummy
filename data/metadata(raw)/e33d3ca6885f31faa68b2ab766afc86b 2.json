@@ -1,0 +1,119 @@
+{
+  "document_id": "txu_corp_nondisclosure_nonsolicitation_noncompetition_agreement",
+  "document_type": "Non-Disclosure, Non-Solicitation and Non-Competition Agreement",
+  "basic_information": {
+    "party_a": "TXU Corp.",
+    "party_b": "Employee (unspecified)",
+    "effective_date": "Effective upon signing",
+    "jurisdiction": "Texas, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "context_summary": "Employment-related agreement governing confidentiality, intellectual property ownership, non-solicitation and non-competition obligations in connection with TXU’s coal and lignite electric generation project."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "definition_confidential_information",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential Information includes proprietary business, operational, financial, strategic, technical and market information relating to TXU’s electric generation project."
+    },
+    {
+      "clause_type": "confidentiality_obligation",
+      "playbook_match_id": "USE_101",
+      "risk_level": "medium",
+      "analysis_summary": "Employee must not disclose or use confidential information except as required to perform duties for TXU."
+    },
+    {
+      "clause_type": "return_of_property",
+      "playbook_match_id": "RET_101",
+      "risk_level": "low",
+      "analysis_summary": "Employee must return all documents and materials containing confidential information upon termination or request."
+    },
+    {
+      "clause_type": "ownership_of_work_product",
+      "playbook_match_id": "IP_101",
+      "risk_level": "high",
+      "analysis_summary": "All work product, inventions, systems, and discoveries related to TXU business created during employment belong exclusively to TXU."
+    },
+    {
+      "clause_type": "assignment_of_intellectual_property",
+      "playbook_match_id": "IP_102",
+      "risk_level": "high",
+      "analysis_summary": "Employee must assign rights to work product and assist TXU in securing intellectual property protections."
+    },
+    {
+      "clause_type": "non_compete_restriction",
+      "playbook_match_id": "NON_102",
+      "risk_level": "high",
+      "analysis_summary": "Employee may not work with competing businesses in electric power generation using solid fossil fuels during employment and for up to three years afterward."
+    },
+    {
+      "clause_type": "geographic_scope_noncompete",
+      "playbook_match_id": "NON_104",
+      "risk_level": "high",
+      "analysis_summary": "Non-compete applies in Texas, PJM Power Pool, and other U.S. power market control areas where generator competition exists."
+    },
+    {
+      "clause_type": "customer_and_partner_non_solicitation",
+      "playbook_match_id": "NON_101",
+      "risk_level": "medium",
+      "analysis_summary": "Employee may not encourage TXU customers, service providers, or financial partners to reduce or terminate relationships with TXU."
+    },
+    {
+      "clause_type": "employee_non_solicitation",
+      "playbook_match_id": "NON_101",
+      "risk_level": "medium",
+      "analysis_summary": "Employee may not induce TXU employees to terminate employment or interfere with employment relationships."
+    },
+    {
+      "clause_type": "notice_of_new_employment",
+      "playbook_match_id": "EMP_104",
+      "risk_level": "medium",
+      "analysis_summary": "Employee must notify TXU of new employment within ten days during the restricted period."
+    },
+    {
+      "clause_type": "restricted_period_extension",
+      "playbook_match_id": "TERM_102",
+      "risk_level": "medium",
+      "analysis_summary": "If employee breaches the restrictive covenants, the restricted period may be extended by the duration of the breach."
+    },
+    {
+      "clause_type": "assignment_of_agreement",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "TXU may assign its rights under the agreement to affiliates or successors, while employee may not assign obligations."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement is governed by the laws of the State of Texas."
+    },
+    {
+      "clause_type": "severability_and_reformation",
+      "playbook_match_id": "MISC_102",
+      "risk_level": "low",
+      "analysis_summary": "If a provision is unenforceable, courts may reform the clause to make it reasonable and enforceable."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "REM_101",
+      "risk_level": "medium",
+      "analysis_summary": "TXU may seek injunctive relief and specific performance to prevent disclosure or misuse of confidential information."
+    },
+    {
+      "clause_type": "no_right_to_employment",
+      "playbook_match_id": "EMP_101",
+      "risk_level": "low",
+      "analysis_summary": "Agreement does not guarantee employment or continued employment."
+    }
+  ],
+  "notable_restrictions": {
+    "confidentiality_duration": "Indefinite unless information becomes public",
+    "non_compete_period": "Up to 3 years after employment termination (minimum 6 months)",
+    "employee_non_solicitation_period": "3 years",
+    "customer_non_solicitation_period": "3 years",
+    "geographic_scope": "Texas and other U.S. electric power market control areas"
+  }
+}

@@ -1,0 +1,68 @@
+{
+    "basic_info": {
+        "party_a": "Monnit Corp.",
+        "party_b": "iMetrik M2M Solutions Inc.",
+        "effective_date": "2012-02-12",
+        "jurisdiction": "Utah"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1500000,
+        "outcome_summary": "The parties utilized this agreement to facilitate a middleman arrangement where Monnit introduced iMetrik to several industrial IoT clients. However, the relationship stalled during the supplemental compensation negotiations required by Section 3, resulting in limited transaction volume."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement defines the scope of protected information based on whether it pertains to 'Business Sources' or is 'permitted by Monnit,' which creates a functional marking or approval requirement. This triggers the CI_RF_01 Strict Marking Requirement red flag as it fails to protect all non-public information disclosed during the relationship by default."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Section 4 sets a flat five-year term for the agreement without any survival language for trade secrets. This triggers the TERM_RF_03 No Trade Secret Carve-Out red flag, which would legally terminate protection for any highly sensitive proprietary data exactly five years after execution."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The 'Purpose' and 'Broker Relationship' sections describe the intent broadly as 'conducting business' with third parties, which is not a specific defined transaction or relationship. This triggers the USE_RF_01 Broad or Vague Purpose red flag, allowing for overly wide interpretation of how information may be handled."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 5 selects the laws of the State of Utah. This triggers the GOV_RF_01 Unfavorable Jurisdiction red flag, as Utah is not Delaware or New York, leading to lower legal predictability for a US-based public technology company."
+        },
+        {
+            "clause_type": "Non-Circumvention",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2 contains heavy non-circumvention and non-solicitation language prohibiting direct contact with 'Business Sources.' These are restrictive commercial covenants outside the scope of a standard NDA, triggering the UNR_RF_01 Unrecognized Clause red flag."
+        },
+        {
+            "clause_type": "Broker Relationship",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3 defines a brokerage role and mandates separate compensation negotiations. This is a substantive commercial agency agreement, not an NDA, triggering the UNR_RF_01 Unrecognized Clause red flag and requiring manual review of the financial implications."
+        },
+        {
+            "clause_type": "Damages",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The 'Damages' section (also labeled 3) stipulates a liquidated damages penalty of ten times the maximum service fees. This punitive financial penalty is highly unusual for an NDA and triggers the UNR_RF_01 Unrecognized Clause red flag for urgent legal escalation."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "This entry groups Section 7 (Successors), Section 8 (Assignment), Section 9 (Entire Agreement), and Section 10 (Counterparts). These are standard administrative provisions and match the UNR_RF_01 boilerplate grouping rule."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "UNKNOWN",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement completely omits any language regarding the return or destruction of information upon termination. This does not map to a specific red flag ID but represents a critical deficiency in the information lifecycle controls."
+        }
+    ]
+}

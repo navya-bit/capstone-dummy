@@ -1,0 +1,84 @@
+{
+    "basic_info": {
+        "party_a": "Anchor Bancorp",
+        "party_b": "Varonica S. Ragan (Director)",
+        "additional_parties": [
+            "Joel S. Lawson IV",
+            "Anchor Bank"
+        ],
+        "effective_date": "2015-12-08",
+        "jurisdiction": "Washington"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 0,
+        "outcome_summary": "This agreement was part of a cooperation or 'standstill' agreement between Anchor Bancorp and an activist investor group. It enabled the appointment of a shareholder-representative director (Ragan) while ensuring that sensitive board-level information and regulatory 'confidential supervisory information' remained protected during her tenure."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition is broad, covering governance, strategies, and third-party data. It specifically includes Strategy Committee materials and does not require marking, aligning with CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "Use is strictly limited to the Director's service on the board or advising on investments in the Company. This aligns with USE_101 as a purpose-specific restriction."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 9 sets a 1-year general duration but explicitly includes a perpetual carve-out for trade secrets (referencing 18 U.S.C. § 1839). This matches the 'Golden' standard of TERM_100."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 10 requires return/destruction upon request and includes standard exceptions for legal/regulatory retention and automatic backups, matching RETURN_101."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Standard exclusions apply (publicly available, prior possession, non-obligated third-party source, independent development). It includes a knowledge qualifier for the recipient, aligning with EXCL_100."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 7 specifies Washington law and jurisdiction (Thurston County). Because this is not Delaware or New York, it is flagged as an unfavorable jurisdiction under GOV_RF_01."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The Director may share with 'Director Representatives' and Lawson, but remains responsible for their breaches. This joint liability model matches AFFL_101."
+        },
+        {
+            "clause_type": "Insider Trading / Securities Laws",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 provides extensive detail on compliance with US securities laws and material non-public information (MNPI). This is a specialized regulatory clause outside the core NDA playbook."
+        },
+        {
+            "clause_type": "Regulatory Disclosure Restrictions",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2 explicitly prohibits the disclosure of 'confidential supervisory information' (CSI) from bank regulators, which is a highly specialized banking regulation requirement."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 6 details the 'notice and cooperate' process for legally required disclosures. Per critical rules, this is mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 stipulates the right to specific performance and injunctions without bonding requirements. Mapped to UNR_RF_01 for manual confirmation."
+        }
+    ]
+}

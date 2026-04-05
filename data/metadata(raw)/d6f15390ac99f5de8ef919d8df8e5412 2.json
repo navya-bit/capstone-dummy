@@ -1,0 +1,104 @@
+{
+  "basic_info": {
+    "party_a": "MapInfo Corporation",
+    "party_b": "Pitney Bowes Inc.",
+    "effective_date": "2006-12-19",
+    "jurisdiction": "New York, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "MapInfo Corporation and Pitney Bowes Inc. entered into this confidentiality agreement while evaluating a potential negotiated transaction between the parties. The agreement establishes rules governing the use, disclosure, and protection of evaluation materials exchanged during the transaction assessment process."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "definition_of_confidential_information",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement defines 'Evaluation Material' broadly to include any confidential information shared by either party and any derived notes, analyses, summaries, or reports created from that information."
+    },
+    {
+      "clause_type": "use_limitation",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "Evaluation material may only be used for the purpose of evaluating, negotiating, and implementing a potential transaction between the parties."
+    },
+    {
+      "clause_type": "restricted_disclosure",
+      "playbook_match_id": "USE_102",
+      "risk_level": "low",
+      "analysis_summary": "Disclosure is limited to representatives who need to know the information for transaction evaluation and who are informed of the confidentiality obligations."
+    },
+    {
+      "clause_type": "transaction_confidentiality",
+      "playbook_match_id": "USE_103",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement restricts disclosure of the existence of the agreement, the evaluation materials, the fact that negotiations are occurring, and the terms or status of any potential transaction."
+    },
+    {
+      "clause_type": "legally_required_disclosure",
+      "playbook_match_id": "USE_104",
+      "risk_level": "low",
+      "analysis_summary": "If disclosure of evaluation material is legally required, the receiving party must provide notice to the disclosing party and cooperate in seeking protective orders where possible."
+    },
+    {
+      "clause_type": "return_or_destruction_of_information",
+      "playbook_match_id": "RET_101",
+      "risk_level": "low",
+      "analysis_summary": "Upon request or termination of discussions, the receiving party must return or destroy evaluation materials and certify the destruction, subject to limited retention for legal compliance."
+    },
+    {
+      "clause_type": "confidentiality_term",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement applies to evaluation materials disclosed within 24 months of the effective date, and confidentiality obligations continue until the third anniversary of initial disclosure unless longer obligations apply."
+    },
+    {
+      "clause_type": "employee_non_solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "Pitney Bowes agrees not to solicit MapInfo employees for 18 months, subject to exceptions such as general recruitment advertisements or employee-initiated contact. This provision falls outside the standard NDA taxonomy."
+    },
+    {
+      "clause_type": "standstill_provision",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Pitney Bowes agrees not to acquire MapInfo securities, propose transactions, solicit proxies, influence management, or form shareholder groups for 18 months unless invited by MapInfo. Standstill provisions are M&A governance restrictions outside the standard NDA taxonomy."
+    },
+    {
+      "clause_type": "securities_trading_restriction",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "Both parties acknowledge securities law restrictions prohibiting trading on material nonpublic information obtained through the transaction evaluation process."
+    },
+    {
+      "clause_type": "no_representations_or_warranties",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement disclaims any representations or warranties regarding the accuracy or completeness of evaluation materials until a definitive transaction agreement is executed."
+    },
+    {
+      "clause_type": "contact_restrictions",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "Pitney Bowes agrees to route communications regarding the transaction through designated advisors and not contact MapInfo employees, customers, or partners without prior approval."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement specifies that it is governed by the laws of the State of New York."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "REM_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement recognizes that monetary damages may be insufficient and allows parties to seek equitable remedies such as injunctions or specific performance."
+    },
+    {
+      "clause_type": "entire_agreement_and_amendment",
+      "playbook_match_id": "BOIL_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes standard boilerplate provisions stating that it constitutes the entire agreement between the parties and may only be amended in writing."
+    }
+  ]
+}

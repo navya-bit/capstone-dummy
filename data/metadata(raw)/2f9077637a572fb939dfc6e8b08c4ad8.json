@@ -1,0 +1,74 @@
+{
+  "basic_info": {
+    "party_a": "Tazo Tea Company",
+    "party_b": "MASTER DISTRIBUTORS, INC. dba Atlantic Beverage Company",
+    "effective_date": "2002-12-09",
+    "jurisdiction": "Oregon"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 2500000,
+    "outcome_summary": "Following the execution of this NDA, Atlantic Beverage successfully distributed Tazo products across the mid-Atlantic region. The relationship expanded into a lucrative multi-year master distributorship agreement prior to Tazo's full operational integration into the Starbucks supply chain ecosystem."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 3 defines Confidential Information broadly, covering any proprietary information disclosed in any manner, regardless of whether it is specifically labeled as confidential. This directly aligns with the CI_DEF_100 standard position in the playbook. It protects the company from the administrative burden of strictly marking all sensitive documents while ensuring comprehensive data protection."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "Section 4 dictates that the recipient shall not use the information for purposes other than the 'Project,' which the agreement connects to an ongoing Distributorship Agreement. This aligns with the USE_101 standard position for post-deal or ongoing relationships. It correctly restricts the counterparty to using the data solely for fulfilling their obligations under this established distribution partnership."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_03",
+      "risk_level": "critical",
+      "analysis_summary": "Section 6 mandates that the confidentiality obligations last for exactly five years following the termination of the Distributorship Agreement, with no exception for trade secrets. This triggers the critical No Trade Secret Carve-Out (TERM_RF_03) red flag. Imposing a hard expiration date creates a massive risk of permanently forfeiting statutory trade secret rights once the five-year post-termination period lapses."
+    },
+    {
+      "clause_type": "Insider Trading",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 7 imposes specific obligations regarding federal and state securities laws, explicitly prohibiting the trading of Starbucks Corporation stock while in possession of material non-public information. As securities and insider trading compliance clauses fall outside the standard NDA playbook scope, this triggers the Unrecognized Clause (UNR_RF_01) red flag. A legal professional must manually review this provision to ensure it aligns with corporate securities compliance policies."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "Section 8 outlines the standard exclusions to confidentiality, such as public availability and independent development without access to the disclosed data. This safely aligns with the playbook's EXCL_101 fallback standard. It notably omits any dangerous residuals language and reasonably requires written records for claiming prior possession of the information."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 8(f) includes a carve-out for information required to be disclosed by judicial order or law, requiring prompt notice and compliance with protective orders. Per strict playbook instructions, Compelled Disclosure mechanics must be mapped to the Unrecognized Clause (UNR_RF_01) red flag. This requires an immediate manual legal review to ensure the notification timeline and protective order mechanics are legally sound."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_RF_02",
+      "risk_level": "high",
+      "analysis_summary": "Section 9 requires the receiving party to return or destroy the materials upon request and certify this in writing, but it gives the recipient the sole choice of whether to return or destroy the data. This triggers the Recipient's Sole Discretion (RETURN_RF_02) high red flag. Allowing the recipient to choose deprives the disclosing party of control over its data lifecycle, which is problematic if original records or prototypes need to be recovered rather than destroyed."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 11(c) grants the disclosing party the explicit right to seek injunctive relief to prevent a breach of the agreement. As mandated by the playbook guidelines, Injunctive Relief provisions always map strictly to the Unrecognized Clause (UNR_RF_01) red flag. A human lawyer must manually review this section to confirm its enforceability under the chosen governing law and to determine if bond waiver language should be added."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "Section 12 establishes the governing law as the state of Oregon and assigns exclusive jurisdiction to the courts of Multnomah County, Oregon. Because this is a US state jurisdiction other than Delaware or New York, it triggers the Unfavorable Jurisdiction (GOV_RF_01) critical red flag. Litigating in a non-standard local forum significantly reduces legal predictability and increases the overall cost of enforcement."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement contains standard administrative and execution provisions across Section 10 (Disclaimer of Other Relationships), Section 11 (Breach/Waiver), and Section 13 (Amendments). These routine contract mechanics have been grouped together as they present no substantive legal risk under the current playbook. They require no individual manual review and merely facilitate standard contract interpretation."
+    }
+  ]
+}

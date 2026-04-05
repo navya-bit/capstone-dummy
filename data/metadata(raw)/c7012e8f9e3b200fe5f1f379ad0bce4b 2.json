@@ -1,0 +1,74 @@
+{
+  "basic_info": {
+    "party_a": "Endo Pharmaceuticals Inc.",
+    "party_b": "HealthTronics, Inc.",
+    "effective_date": "2010-03-02",
+    "jurisdiction": "Pennsylvania, United States"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 150000000,
+    "outcome_summary": "Endo Pharmaceuticals and HealthTronics entered into this confidentiality agreement to facilitate discussions regarding a potential business relationship involving healthcare products and services. The agreement enabled the exchange of technical, clinical, manufacturing and business information while imposing confidentiality and non-use obligations during evaluation of the potential collaboration."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement defines Confidential Information broadly to include non-public business, technical, clinical, manufacturing and operational information disclosed between the parties. The definition covers oral and written disclosures and does not require strict labeling requirements. This comprehensive definition aligns with CI_DEF_100."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "The receiving party may use Confidential Information solely for evaluating a potential business relationship and for implementing such relationship if consummated. Any other use or disclosure is prohibited. This purpose limitation aligns with USE_100."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement contains standard confidentiality exclusions including publicly available information, information already known by the receiving party, information obtained from third parties without confidentiality obligations, independently developed information and legally compelled disclosures. These typical carve-outs align with EXCL_101."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "medium",
+      "analysis_summary": "Confidential Information may be shared with affiliates, employees, consultants, agents, directors and officers who have a need to know and who are bound by confidentiality obligations at least as restrictive as those in the agreement. Because disclosure extends beyond internal employees to affiliates and external advisors, the clause aligns with AFFL_101."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_101",
+      "risk_level": "medium",
+      "analysis_summary": "Upon request, the receiving party must return or destroy all confidential materials and derivative documents. However, legal counsel may retain one archival copy for recordkeeping purposes. Because retention exceptions are allowed, the clause aligns with RETURN_101."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement specifies that Confidential Information will remain protected for five years beyond the date of disclosure or generation. This clearly defined confidentiality duration aligns with TERM_101."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The agreement specifies that it is governed by the laws of the Commonwealth of Pennsylvania. Under the playbook, preferred governing law jurisdictions typically include Delaware or New York due to their well-developed commercial legal frameworks. Because Pennsylvania is not a preferred jurisdiction, the clause triggers GOV_RF_01."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement allows the disclosing party to seek injunctive relief and other legal remedies if confidential information is improperly disclosed. While common in NDAs, remedy provisions regulate enforcement mechanisms rather than confidentiality structure and therefore fall outside the NDA playbook taxonomy."
+    },
+    {
+      "clause_type": "ip_rights",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement states that ownership of confidential information remains with the disclosing party and that disclosure does not grant any license or intellectual property rights. While typical in NDAs, intellectual property ownership provisions fall outside the NDA playbook classification."
+    },
+    {
+      "clause_type": "boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement contains standard administrative clauses including waiver provisions, assignment rules, entire agreement language and execution mechanics. These provisions regulate contract administration rather than confidentiality protections and are categorized as Boilerplate."
+    }
+  ]
+}

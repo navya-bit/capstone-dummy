@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "iRobot Corporation",
+        "party_b": "Jabil, Inc.",
+        "effective_date": "2009-06-23",
+        "jurisdiction": "Massachusetts"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 85000000,
+        "outcome_summary": "This agreement served as the foundational confidentiality framework for a long-term manufacturing partnership. It enabled iRobot to share sensitive robotics designs and firmware with Jabil for high-volume production. The relationship successfully transitioned from initial prototyping to global supply chain execution, significantly scaling iRobot's consumer product availability."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The definition of Proprietary Information generally requires marking or written confirmation within 30 days. While there are carve-outs for business plans and prototypes, the 'marking requirement' for other data triggers the CI_DEF_RF_01 red flag. This poses a risk as sensitive information shared orally or without immediate administrative tagging may lose protection."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "The clause includes the standard exceptions (public knowledge, prior possession, and third-party disclosure) and specifically requires 'written records' to prove prior possession. This aligns with the preferred standard position (EXCL_100), providing clear evidentiary hurdles for the Receiving Party."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2.1 limits use strictly to the 'Permitted Purpose' of evaluating or operating a business relationship. Section 2.2 further prohibits the Receiving Party from embodying information into its own products. This comprehensive restriction matches the USE_100 standard position."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Disclosure is permitted to employees, agents, and contractors on a need-to-know basis, provided they are bound by written agreements. The Receiving Party remains responsible for these parties' compliance, which aligns with the fallback position (AFFL_101) for controlled disclosures."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2.4 covers disclosures required by law. Per the protocol, this is an Unrecognized Clause (UNR_RF_01) requiring manual review. It includes strong protections, such as the right for the Disclosing Party to intervene and a requirement for full cooperation from the Recipient."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 provides for injunctive relief without the necessity of proving actual damages or posting a bond. This is categorized as UNR_RF_01 and requires manual review to ensure such equitable remedies are enforceable and appropriate for the transaction type."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement requires the prompt return or destruction of all Proprietary Information upon request or termination and explicitly mandates a certification of such action. This satisfies the high-protection requirements of RETURN_100."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Section 6.1 indicates that survival obligations last for a specific period after termination (noted as redacted [*], but historically often 2-5 years in such templates). Crucially, it lacks a perpetual carve-out for trade secrets, triggering the TERM_RF_03 red flag. This risk is high for iRobot given the potential for long-term robotics trade secrets to lose protection."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement is governed by Massachusetts law with exclusive jurisdiction in Massachusetts courts. This is a standard US-based jurisdiction that aligns with the GOV_101 fallback position, offering a predictable legal environment."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The miscellaneous section includes standard non-assignment, severability, and entire agreement clauses. These are grouped as unrecognized (UNR_RF_01) but represent standard low-risk execution mechanics that do not require substantive change."
+        }
+    ]
+}

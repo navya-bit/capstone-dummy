@@ -1,0 +1,86 @@
+{
+  "basic_info": {
+    "party_a": "Avanir Pharmaceuticals, Inc.",
+    "party_b": "Otsuka Pharmaceutical Co. Ltd.",
+    "effective_date": "2013-05-13",
+    "jurisdiction": "California"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 3500000000,
+    "outcome_summary": "The parties successfully leveraged this NDA to execute a major acquisition, with Otsuka ultimately acquiring Avanir for approximately $3.5 billion in 2014. The confidentiality terms protected sensitive clinical data for NUEDEXTA during the high-stakes due diligence process."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 1 and 3(a) explicitly restrict the use of Confidential Information 'solely for the Purpose' of evaluating a global research, development, and commercial partnership. This aligns perfectly with the standard position for pre-deal transactional evaluations."
+    },
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_RF_02",
+      "risk_level": "high",
+      "analysis_summary": "Section 2(ii) contains a strict requirement that oral or visual disclosures must be summarized in writing and delivered within 30 days to remain protected. This creates an administrative trap where failure to follow up on verbal discussions results in a total loss of confidentiality protection, triggering CI_RF_02."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "low",
+      "analysis_summary": "Section 3(c) allows sharing with affiliates' representatives on a need-to-know basis provided they are bound by similar restrictions. This matches the fallback position where the recipient remains responsible for the conduct of its affiliates."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 4 provides standard exclusions for prior knowledge, public domain, and third-party disclosure, requiring 'contemporaneous written evidence' for prior knowledge. This aligns with the playbook's requirement for the recipient to prove exclusions via records."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_101",
+      "risk_level": "low",
+      "analysis_summary": "Section 5 allows the receiving party to retain one copy for compliance purposes and exempts electronic archives from purging, provided they remain subject to NDA terms. This aligns with the RETURN_101 fallback position for legal copy retention."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "low",
+      "analysis_summary": "Section 7 specifies a 2-year term for the agreement with confidentiality obligations surviving for 5 years after termination. This satisfies the requirement for a multi-year post-termination protection period."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "Section 13(b) designates California law and exclusive jurisdiction in California. Because the playbook mandates Delaware or New York law, this choice of forum is flagged as unfavorable (GOV_RF_01)."
+    },
+    {
+      "clause_type": "Standstill",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 11 contains a highly restrictive 5-year standstill provision preventing the acquisition of securities or participation in proxy solicitations. This is outside the scope of a standard NDA and requires senior legal review to assess its impact on future corporate development."
+    },
+    {
+      "clause_type": "Non-Solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 12 includes a one-year non-solicitation covenant regarding employees. This is not covered by the NDA playbook and must be evaluated for enforceability under California's strict labor code restrictions."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 4 (final paragraph) handles disclosures required by law or government order. Per instructions, this is mapped to UNR_RF_01 for manual review of the notice and protective order requirements."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 13(b) includes an acknowledgment that money damages are inadequate and grants the right to seek injunctive relief. This is mapped to UNR_RF_01 as an unrecognized enforcement mechanic."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "Section 13(a), (c), (d), and (e) cover Entire Agreement, Severability, Assignment, and Export Rights. These are standard execution mechanics and are grouped here as low risk."
+    }
+  ]
+}

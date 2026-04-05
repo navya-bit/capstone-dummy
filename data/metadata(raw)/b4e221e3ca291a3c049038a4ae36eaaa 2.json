@@ -1,0 +1,45 @@
+{
+    "basic_info": {
+        "party_a": "Sunshine Financial, Inc. (Company)",
+        "party_b": "The Stilwell Group (Investor)",
+        "party_c": "Corissa J. Briglia (Director)",
+        "effective_date": "2016-02 (Executed Date)",
+        "jurisdiction": "Maryland, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": "N/A (Board Representation)",
+        "outcome_summary": "This agreement formalized the peace treaty between Sunshine Financial and activist investor Joseph Stilwell. Stilwell had been pressuring the bank to sell or increase shareholder value. As part of a settlement, Corissa Briglia (a Stilwell nominee) was appointed to the Board. This NDA allowed her to share confidential bank data back to the Stilwell Group, ensuring they could monitor their investment while preventing them from trading on that insider info. Sunshine Financial was eventually acquired by FSG Bank (and later others) in the consolidating Florida banking market."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "medium",
+            "analysis_summary": "Allows the Director to divulge nonpublic info to The Stilwell Group's employees and agents on a 'need to know' basis. Explicitly covers both the Company and its subsidiary, Sunshine Savings Bank."
+        },
+        {
+            "clause_type": "Regulation_FD_Exclusion",
+            "playbook_match_id": "REGFD_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 explicitly states this agreement is intended to satisfy the 'confidentiality agreement exclusion' of SEC Regulation FD. This allows the company to share material info with the investor without having to make a simultaneous public disclosure."
+        },
+        {
+            "clause_type": "insider_trading",
+            "playbook_match_id": "INSIDER_101",
+            "risk_level": "high",
+            "analysis_summary": "Requires The Stilwell Group to comply with the Company’s internal insider trading policies 'as if it were a director.' This is a heavy restriction for a hedge fund, as it likely imposes 'blackout periods' where they cannot buy or sell any shares."
+        },
+        {
+            "clause_type": "S-K_Representations",
+            "playbook_match_id": "SK_REP_100",
+            "risk_level": "medium",
+            "analysis_summary": "Section 3 requires the Director to personally confirm she has no 'Item 401(f)' (criminal history/legal proceedings) or 'Item 404(a)' (related party transactions) issues that would require SEC disclosure."
+        },
+        {
+            "clause_type": "remedy",
+            "playbook_match_id": "REMEDY_100",
+            "risk_level": "low",
+            "analysis_summary": "Standard acknowledgement that monetary damages are insufficient and that the Company can seek injunctive relief without posting a bond."
+        }
+    ]
+}

@@ -1,0 +1,134 @@
+{
+  "basic_info": {
+    "party_a": "LifeCell Corporation",
+    "party_b": "Kinetic Concepts, Inc.",
+    "effective_date": "2008-02-04",
+    "jurisdiction": "New York, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "LifeCell Corporation and Kinetic Concepts, Inc. entered into a confidentiality agreement to allow Kinetic Concepts to evaluate a potential acquisition of LifeCell. The agreement governs the handling of proprietary information exchanged during the due diligence process."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "definition_of_confidential_information",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Proprietary Information includes all information about the company’s assets, operations, customers, suppliers, financial data and related analyses obtained during evaluation of the transaction."
+    },
+    {
+      "clause_type": "exceptions_to_confidential_information",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "Information that becomes public, was previously known by the buyer, or is received lawfully from third parties is excluded from confidentiality obligations."
+    },
+    {
+      "clause_type": "representatives_definition",
+      "playbook_match_id": "USE_102",
+      "risk_level": "low",
+      "analysis_summary": "Representatives include affiliates, directors, officers, employees and professional advisors who may receive confidential information for evaluation purposes."
+    },
+    {
+      "clause_type": "restricted_use_and_disclosure",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential information may only be used to evaluate a potential acquisition transaction and must be kept confidential for three years."
+    },
+    {
+      "clause_type": "responsibility_for_representatives",
+      "playbook_match_id": "USE_102",
+      "risk_level": "low",
+      "analysis_summary": "The buyer is responsible for ensuring that its representatives comply with the confidentiality obligations."
+    },
+    {
+      "clause_type": "non_disclosure_of_transaction",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "Neither party may disclose the existence or status of transaction discussions without the other party’s consent."
+    },
+    {
+      "clause_type": "compelled_disclosure",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "If disclosure is required by law, the compelled party must notify the other party and cooperate to limit the disclosure through protective measures."
+    },
+    {
+      "clause_type": "ownership_of_information",
+      "playbook_match_id": "IP_101",
+      "risk_level": "low",
+      "analysis_summary": "All proprietary information remains the sole property of the company and no license or rights are granted."
+    },
+    {
+      "clause_type": "return_or_destruction_of_information",
+      "playbook_match_id": "RET_101",
+      "risk_level": "low",
+      "analysis_summary": "Upon request, the buyer must return or destroy all proprietary information and certify compliance."
+    },
+    {
+      "clause_type": "no_warranty",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The company provides proprietary information without warranties regarding its accuracy or completeness."
+    },
+    {
+      "clause_type": "process_control_and_procedures",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The company retains full discretion over transaction procedures, including negotiations with other parties and rejection of proposals."
+    },
+    {
+      "clause_type": "communication_restrictions",
+      "playbook_match_id": "USE_102",
+      "risk_level": "medium",
+      "analysis_summary": "All communications regarding the transaction must go through designated representatives and unauthorized contact with stakeholders is prohibited."
+    },
+    {
+      "clause_type": "non_solicitation",
+      "playbook_match_id": "NON_101",
+      "risk_level": "medium",
+      "analysis_summary": "The parties agree not to solicit or hire each other's employees for a period of two years."
+    },
+    {
+      "clause_type": "standstill",
+      "playbook_match_id": "NON_102",
+      "risk_level": "high",
+      "analysis_summary": "The buyer agrees not to acquire securities or attempt to influence control of the company for eighteen months without board approval."
+    },
+    {
+      "clause_type": "securities_law_compliance",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The parties acknowledge compliance obligations under U.S. securities laws regarding material non-public information."
+    },
+    {
+      "clause_type": "no_transaction_obligation",
+      "playbook_match_id": "REL_101",
+      "risk_level": "low",
+      "analysis_summary": "Neither party is obligated to negotiate or complete a transaction unless a definitive agreement is executed."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "REM_101",
+      "risk_level": "low",
+      "analysis_summary": "Equitable remedies including injunctions may be sought in case of breach of confidentiality obligations."
+    },
+    {
+      "clause_type": "assignment",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "Rights and obligations may be assigned to successors or affiliates subject to conditions."
+    },
+    {
+      "clause_type": "governing_law_and_jurisdiction",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement is governed by the laws of the State of New York with jurisdiction in New York courts."
+    },
+    {
+      "clause_type": "entire_agreement_and_miscellaneous",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement represents the entire understanding between the parties and includes provisions regarding amendments, severability and costs."
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "document_id": "biosite_beckman_coulter_confidentiality_agreement_2006",
+  "document_type": "Mutual Confidentiality Agreement with Standstill",
+  "basic_information": {
+    "party_a": "Biosite Incorporated",
+    "party_b": "Beckman Coulter, Inc.",
+    "effective_date": "2006-05-11",
+    "jurisdiction": "California, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "context_summary": "Mutual confidentiality agreement executed to enable Biosite and Beckman Coulter to exchange confidential business information while evaluating a potential strategic transaction between the companies."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "transaction_context_m&a",
+      "playbook_match_id": "TXN_101",
+      "risk_level": "low",
+      "analysis_summary": "Agreement facilitates evaluation and negotiation of a potential strategic transaction between Biosite and Beckman Coulter."
+    },
+    {
+      "clause_type": "confidential_information_definition",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential Information includes business, financial, technological, and strategic information as well as analyses or materials derived from such information."
+    },
+    {
+      "clause_type": "confidentiality_obligation",
+      "playbook_match_id": "CONF_101",
+      "risk_level": "medium",
+      "analysis_summary": "Recipient must not use or disclose Confidential Information except for evaluating a possible transaction between the parties."
+    },
+    {
+      "clause_type": "permitted_representative_disclosure",
+      "playbook_match_id": "CONF_104",
+      "risk_level": "low",
+      "analysis_summary": "Disclosure permitted to affiliates, employees, advisors, and other representatives who need the information for transaction evaluation and agree to confidentiality obligations."
+    },
+    {
+      "clause_type": "legal_compelled_disclosure",
+      "playbook_match_id": "CONF_106",
+      "risk_level": "low",
+      "analysis_summary": "Recipient may disclose information if required by law, subpoena, or legal process, with prior notice to the provider where possible."
+    },
+    {
+      "clause_type": "return_or_destruction_of_information",
+      "playbook_match_id": "CONF_107",
+      "risk_level": "low",
+      "analysis_summary": "Upon request, recipient must return or destroy confidential materials and confirm destruction if applicable."
+    },
+    {
+      "clause_type": "standstill_provision",
+      "playbook_match_id": "M&A_201",
+      "risk_level": "high",
+      "analysis_summary": "Beckman Coulter is restricted for 18 months from acquiring securities, influencing control, initiating takeover attempts, or similar strategic actions involving Biosite."
+    },
+    {
+      "clause_type": "employee_non_solicitation",
+      "playbook_match_id": "EMP_101",
+      "risk_level": "medium",
+      "analysis_summary": "Beckman Coulter agrees not to solicit certain Biosite employees for 12 months except through general recruiting or non-targeted advertising."
+    },
+    {
+      "clause_type": "no_obligation_to_complete_transaction",
+      "playbook_match_id": "TXN_102",
+      "risk_level": "low",
+      "analysis_summary": "Neither party is obligated to complete a transaction unless a definitive agreement is executed."
+    },
+    {
+      "clause_type": "indemnification_and_remedies",
+      "playbook_match_id": "REM_101",
+      "risk_level": "medium",
+      "analysis_summary": "Parties must indemnify each other for damages resulting from breaches and may seek equitable remedies including injunctions."
+    },
+    {
+      "clause_type": "attorney_client_privilege_protection",
+      "playbook_match_id": "PRIV_101",
+      "risk_level": "low",
+      "analysis_summary": "Sharing privileged information does not waive attorney-client privilege due to common interest and joint defense protections."
+    },
+    {
+      "clause_type": "governing_law_and_jurisdiction",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "Agreement governed by California law with disputes subject to California state or federal courts."
+    },
+    {
+      "clause_type": "entire_agreement_and_preexisting_agreements",
+      "playbook_match_id": "MISC_103",
+      "risk_level": "low",
+      "analysis_summary": "Agreement constitutes the entire agreement for transaction-related confidentiality but does not supersede earlier agreements covering other business relationships."
+    },
+    {
+      "clause_type": "no_license_grant",
+      "playbook_match_id": "IP_101",
+      "risk_level": "low",
+      "analysis_summary": "Disclosure of confidential information does not grant any intellectual property rights or licenses."
+    }
+  ],
+  "notable_restrictions": {
+    "standstill_period": "18 months",
+    "employee_non_solicitation_period": "12 months",
+    "permitted_use": "Evaluation and negotiation of a potential strategic transaction",
+    "authorized_recipients": "Affiliates, employees, advisors, and representatives under confidentiality obligations",
+    "ip_rights_transfer": false
+  }
+}

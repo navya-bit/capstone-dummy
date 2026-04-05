@@ -1,0 +1,81 @@
+{
+    "basic_info": {
+        "party_a": "Shire Pharmaceuticals, Inc.",
+        "party_b": "New River Pharmaceuticals Inc.",
+        "effective_date": "2006-11-28",
+        "jurisdiction": "New York",
+        "additional_party": "L.E.K. Consulting LLC"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 2600000000,
+        "outcome_summary": "Following the execution of this NDA for 'Project Night,' Shire Pharmaceuticals successfully acquired New River Pharmaceuticals for approximately $2.6 billion in early 2007. The acquisition secured Shire's full control over the ADHD blockbuster Vyvanse, which was the primary asset under evaluation."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Confidential Information is broad, covering oral, written, and electronic formats without a marking requirement. It specifically includes information regarding 'Project Night' and existence of the agreement, aligning with the standard position (CI_DEF_100)."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Paragraph 3(d) restricts the use of Confidential Information solely to the 'Business Purpose' (evaluating a potential business relationship or transaction). This matches the standard restrictive use case (USE_100)."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Paragraph 5 contains the four standard exclusions: public domain, prior possession, third-party disclosure, and independent development. The requirement for 'competent proof' and 'without reference to' Confidential Information aligns with the standard position (EXCL_100)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Paragraph 12 sets a fixed term of five years from the Effective Date for the agreement. Critically, there is no indefinite carve-out for trade secrets or any survival language for confidentiality obligations beyond this term. This triggers the red flag for lack of perpetual trade secret protection (TERM_RF_03)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Paragraph 16 designates the laws of the State of New York as the governing law. This is a standard and preferred jurisdiction in commercial contracts (GOV_100)."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Paragraph 7 permits the Receiving Party's legal department or outside counsel to retain a 'single copy' of Confidential Information for regulatory and compliance purposes. This explicit retention right triggers the red flag for failing to require total return or destruction (RETURN_RF_03)."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Paragraph 4 allows disclosure to 'Representatives' (including affiliates) on a need-to-know basis and makes the Receiving Party responsible for their conduct. This aligns with the fallback position (AFFL_101)."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Paragraph 5(e) outlines the procedures for court-ordered or governmental disclosures. As this is not a core playbook clause type, it is flagged as UNR_RF_01 for manual review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Paragraph 11 provides the Disclosing Party the right to seek immediate injunctive relief without the necessity of posting a bond. This is flagged as UNR_RF_01 for manual review by legal counsel."
+        },
+        {
+            "clause_type": "Warranty Disclaimer",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Paragraph 10 explicitly states that the agreement does not grant any options or licenses under patents or other proprietary rights. This risk allocation/limitation provision is flagged as UNR_RF_01."
+        },
+        {
+            "clause_type": "Audit/Removal Rights",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Paragraph 6 imposes specific restrictions on the removal of materials from the Disclosing Party's premises and requires compliance with any additional terms imposed at that time. This is an unrecognized provision requiring manual review."
+        }
+    ]
+}

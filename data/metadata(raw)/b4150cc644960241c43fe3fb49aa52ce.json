@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "AEROSONIC CORPORATION",
+        "party_b": "TransDigm Group Incorporated",
+        "effective_date": "2012-08-01",
+        "jurisdiction": "Florida"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 50000000,
+        "outcome_summary": "Following the execution of this NDA, TransDigm successfully evaluated Aerosonic's proprietary aviation instrumentation data. The due diligence process concluded favorably, leading to TransDigm's formal acquisition of Aerosonic to expand its aerospace component portfolio."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The contract explicitly restricts the definition of Proprietary Information to data that is clearly marked or reduced to a written summary within 30 days. This triggers the CI_RF_01 Strict Marking Requirement red flag, as unmarked disclosures or casual verbal exchanges of sensitive business information would be left entirely unprotected under this agreement."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Clause 5.D.(5) establishes a hard ten-year expiration for all confidentiality obligations from the date of receipt, without any exception for trade secrets. This triggers the TERM_RF_03 No Trade Secret Carve-Out red flag, meaning the disclosing party's highly sensitive trade secrets would legally lose their protection upon the expiration of this term."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The permitted use is broadly defined as 'in furtherance of projects or a transaction with the Disclosing Party,' lacking a precise, strictly limited scope. This triggers the USE_RF_01 Broad or Vague Purpose red flag, granting the receiving party excessive latitude to use the sensitive information across undefined internal initiatives."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Clause 5.D covers the four standard carve-outs, including independent development without the use of the disclosing party's proprietary information. This maps to the EXCL_101 fallback position, as it appropriately protects against unaided memory loopholes even though it lacks strict written proof requirements."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_101",
+            "risk_level": "low",
+            "analysis_summary": "Clause 3 allows the receiving party to retain one copy of the information obtained hereunder solely for use in connection with the determination or resolution of a dispute between the parties. This maps to RETURN_101, destruction with one legal copy retention, which is a permissible fallback standard ensuring legal compliance without broad retention rights."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Clause 11 mandates that the agreement is governed by and interpreted solely in accordance with the laws of the State of Florida. This triggers the GOV_RF_01 Unfavorable Jurisdiction red flag, as Florida is an unpredictable US forum compared to the established corporate legal frameworks of Delaware or New York."
+        },
+        {
+            "clause_type": "Prohibition on Insider Trading",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Clause 6 outlines strict prohibitions on insider trading based on access to non-public material information about the Disclosing Party's financial performance. This falls completely outside the standard non-disclosure scope, triggering the UNR_RF_01 Unrecognized Clause red flag and necessitating manual legal review to ensure compliance with securities laws."
+        },
+        {
+            "clause_type": "Liability for Inadvertent Use",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Clause 7 establishes a liability shield for inadvertent or accidental use or disclosure of proprietary information if reasonable care was exercised. This limits liability in a manner outside the standard playbook, triggering the UNR_RF_01 Unrecognized Clause red flag, requiring a manual legal assessment of the risk exposure."
+        },
+        {
+            "clause_type": "Warranty",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Clause 8 explicitly disclaims all warranties regarding the accuracy or fitness of the disclosed proprietary information. As risk-shifting warranty language is beyond the AI's confidentiality knowledge base, this triggers the UNR_RF_01 Unrecognized Clause red flag and requires review by legal counsel."
+        },
+        {
+            "clause_type": "United States Government Regulations",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Clause 12 mandates strict compliance with US Government regulations, including Export Administration Regulations, ITAR, and Defense Department security manuals. This specialized regulatory framework is outside the standard NDA playbook, triggering the UNR_RF_01 Unrecognized Clause red flag for manual escalation to an export controls specialist."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "This grouping captures Clauses 9 (No Formal Business Obligations), 10 (No License Granted), 13 (Assignability), and 14 (Entire Agreement/Severability). These are standard structural mechanisms requiring no substantive review and carry no operational risk to the confidentiality obligations."
+        }
+    ]
+}

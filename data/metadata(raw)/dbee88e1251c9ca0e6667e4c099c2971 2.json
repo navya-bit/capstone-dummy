@@ -1,0 +1,134 @@
+{
+  "basic_info": {
+    "party_a": "Arctic Cat Inc.",
+    "party_b": "Textron Inc.",
+    "effective_date": "2016-10-06",
+    "jurisdiction": "Minnesota, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "Arctic Cat Inc. and Textron Inc. entered into a confidentiality agreement to enable Textron to evaluate a potential strategic transaction involving Arctic Cat. The agreement governs the protection, use and disclosure of confidential information during transaction discussions."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "definition_of_confidential_information",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential Information includes non-public business, technical, financial, strategic and operational information disclosed by Arctic Cat, including analyses and derivative materials prepared by the recipient."
+    },
+    {
+      "clause_type": "exceptions_to_confidential_information",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "Public information, information obtained from lawful third parties, previously known information and independently developed information are excluded from confidentiality obligations."
+    },
+    {
+      "clause_type": "restricted_use_and_disclosure",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential information may be used solely for evaluating a potential transaction."
+    },
+    {
+      "clause_type": "compelled_disclosure",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "If disclosure is legally required, the recipient must notify Arctic Cat and cooperate in efforts to obtain protective treatment."
+    },
+    {
+      "clause_type": "personal_information_protection",
+      "playbook_match_id": "REG_101",
+      "risk_level": "medium",
+      "analysis_summary": "Recipient must comply with all applicable data protection laws when handling personal information contained within confidential information."
+    },
+    {
+      "clause_type": "access_control_and_identification",
+      "playbook_match_id": "USE_102",
+      "risk_level": "high",
+      "analysis_summary": "Arctic Cat requires written identification and approval of individuals granted access to confidential information and requires acknowledgement agreements before access."
+    },
+    {
+      "clause_type": "non_disclosure_of_transaction",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "Recipient may not disclose the existence of confidential information, negotiations or discussions regarding a potential transaction."
+    },
+    {
+      "clause_type": "no_warranty",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "Arctic Cat provides confidential information without warranties regarding accuracy or completeness."
+    },
+    {
+      "clause_type": "ownership_of_information",
+      "playbook_match_id": "IP_101",
+      "risk_level": "low",
+      "analysis_summary": "All confidential information remains the property of Arctic Cat and no intellectual property rights are transferred."
+    },
+    {
+      "clause_type": "return_or_destruction_of_information",
+      "playbook_match_id": "RET_101",
+      "risk_level": "low",
+      "analysis_summary": "Upon termination or request, confidential information must be returned or destroyed, subject to limited legal archival retention."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "REM_101",
+      "risk_level": "low",
+      "analysis_summary": "Arctic Cat may seek injunctive relief or specific performance for breaches of confidentiality obligations."
+    },
+    {
+      "clause_type": "breach_notification",
+      "playbook_match_id": "REM_101",
+      "risk_level": "medium",
+      "analysis_summary": "Recipient must notify Arctic Cat of any unauthorized disclosure and cooperate in enforcement actions."
+    },
+    {
+      "clause_type": "non_solicitation",
+      "playbook_match_id": "NON_101",
+      "risk_level": "medium",
+      "analysis_summary": "Recipient agrees not to solicit Arctic Cat employees for employment during the agreement term and for eighteen months thereafter."
+    },
+    {
+      "clause_type": "standstill",
+      "playbook_match_id": "NON_102",
+      "risk_level": "high",
+      "analysis_summary": "Recipient agrees not to acquire securities, influence management or pursue control transactions involving Arctic Cat during the standstill period."
+    },
+    {
+      "clause_type": "securities_law_compliance",
+      "playbook_match_id": "REG_101",
+      "risk_level": "medium",
+      "analysis_summary": "Recipient must comply with U.S. securities laws related to trading on material non-public information."
+    },
+    {
+      "clause_type": "indemnification",
+      "playbook_match_id": "REM_101",
+      "risk_level": "medium",
+      "analysis_summary": "Recipient must indemnify Arctic Cat against losses resulting from material breaches of the agreement."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement is governed by the laws of the State of Minnesota."
+    },
+    {
+      "clause_type": "assignment",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "Arctic Cat may assign its rights to affiliates or successors, while the recipient may not assign obligations without consent."
+    },
+    {
+      "clause_type": "term_and_survival",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement lasts one year, with confidentiality obligations surviving for three years or longer for trade secrets."
+    },
+    {
+      "clause_type": "entire_agreement",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "This agreement constitutes the entire understanding between the parties regarding confidential information."
+    }
+  ]
+}

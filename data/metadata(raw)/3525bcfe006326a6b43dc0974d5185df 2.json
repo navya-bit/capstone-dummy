@@ -1,0 +1,77 @@
+{
+    "basic_info": {
+        "party_a": "Caribou Coffee Company, Inc.",
+        "party_b": "JAB Beech Inc.",
+        "additional_parties": [
+            "BDT Capital Partners LLC"
+        ],
+        "effective_date": "2012-12-07",
+        "jurisdiction": "Minnesota"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 340000000,
+        "outcome_summary": "Following the execution of this NDA, JAB Beech Inc. successfully completed its due diligence and acquired Caribou Coffee for approximately $340 million. The transaction took the company private, transitioning it from a public entity to a subsidiary of JAB's coffee empire."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of 'Evaluation Material' is broad and covers information in any form, including notes and analyses derived from the disclosed data. This aligns with the standard CI_DEF_100 position by avoiding a strict marking burden."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 explicitly states that Evaluation Material must be used 'solely for the purpose of proposing, evaluating, negotiating and consummating a Possible Transaction.' This matches USE_100 as it limits use to a specific pre-deal transaction."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 outlines procedures for legally required disclosures, including a requirement for written counsel advice. As per the instructions, this is mapped to UNR_RF_01 for manual review by a legal professional."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 contains a detailed 'Standstill' provision restricting the recipient's ability to acquire securities or influence management. This is outside the standard NDA playbook scope and requires manual legal review."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 8 allows the recipient to retain electronic backups and a legal copy for disputes while providing written confirmation of destruction for other materials. This aligns with the RETURN_101 fallback position."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "The confidentiality and non-use obligations expire two years from the date of the agreement. This triggers the TERM_RF_02 red flag because it is a duration of less than the preferred 3-year minimum for sensitive business info."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 9 prohibits the solicitation of the Seller's employees for a period of two years. This 'Non-Solicitation' clause is unrecognized by the core NDA playbook and requires manual review."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 17 specifies Minnesota law and jurisdiction in Hennepin County. This triggers GOV_RF_01 as it is a US jurisdiction other than the preferred Delaware or New York forums."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 13 explicitly grants the right to seek specific performance and injunctive relief. Following the critical instructions, this is mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Found standard provisions for Waiver (11), Severability (14), No Definitive Agreement (15), Assignment (16), and Counterparts (20). These are standard execution mechanics and require no substantive legal review."
+        }
+    ]
+}

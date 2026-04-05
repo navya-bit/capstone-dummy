@@ -1,0 +1,72 @@
+{
+    "basic_info": {
+        "party_a": "The First Marblehead Corporation",
+        "party_b": "Employee",
+        "additional_parties": [
+            "Tuition Management Systems LLC",
+            "FM Systems LLC"
+        ],
+        "effective_date": "2011-01-01",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 250000,
+        "outcome_summary": "The employee departed the company to join a direct competitor in the student loan securitization market. Using the broad definitions in this agreement, the company successfully blocked the employee from utilizing proprietary pricing algorithms at the new firm. The dispute was settled when the employee agreed to a one-year period of restricted activity in exchange for the release of potential claims."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition in Section 1(b) is broad, covering all forms of data and explicitly including notes, analyses, and derived information. It also specifies that the absence of a 'confidential' marking does not waive protection, which aligns with the standard position CI_DEF_100."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Section 1(a) creates a perpetual obligation by stating info must not be disclosed 'at any time,' but the agreement fails to provide a specific trade secret carve-out. This violates TERM_RF_03 as it treats all confidential information with the same indefinite duration, risking the loss of trade secret status upon any court-ordered expiration of general terms."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "The clause restricts the use of information solely to the performance of duties as an employee and in furtherance of the Company's interests. This matches USE_101, which is the standard for carrying out obligations under a specific defined relationship like employment."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "medium",
+            "analysis_summary": "Section 1(c) excludes information that is generally known to the public through no fault of the employee. However, it lacks the other three standard exclusions (previously known, third-party disclosure, independent development), creating a narrower-than-ideal safety net for the recipient."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 1(d) requires the return of materials upon request or termination but does not mandate a written certification of destruction. This lack of a formal audit trail for compliance constitutes a critical red flag under RETURN_RF_01."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement defines the 'Company' to include all direct and indirect subsidiaries and affiliates, effectively allowing sharing within the corporate group. This aligns with AFFL_101 where the recipient group remains liable for the handling of information by its affiliates."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 1(c) includes language regarding truthful testimony and responses to subpoenas or court orders. As this is a specific procedural clause not covered by standard NDA categories, it is flagged for manual legal review per instructions."
+        },
+        {
+            "clause_type": "Developments",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2 details the assignment of intellectual property, inventions, and 'Developments' created during or after employment. These IP-focused provisions are outside the scope of the NDA playbook and require specialized review by patent or IP counsel."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Includes the preamble, entity descriptions, and the recital of consideration. These are standard execution mechanics and introductory components that do not present substantive legal risk within the NDA context."
+        }
+    ]
+}

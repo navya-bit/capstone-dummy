@@ -1,0 +1,44 @@
+{
+    "basic_info": {
+        "party_a": "VNUS Medical Technologies, Inc. (Company)",
+        "party_b": "Covidien (under Tyco Healthcare Group LP) (Recipient)",
+        "effective_date": "2009-02-03",
+        "jurisdiction": "Delaware, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 440000000,
+        "outcome_summary": "Shortly after signing this NDA, Covidien announced its acquisition of VNUS Medical Technologies in May 2009 for approximately $440 million. VNUS was a pioneer in minimally invasive treatments for venous reflux (varicose veins). This agreement protected VNUS's clinical data and intellectual property during the high-stakes evaluation that allowed Covidien to expand its vascular therapy portfolio. The deal successfully closed in June 2009."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "medium",
+            "analysis_summary": "Defines 'Evaluation Material' broadly to include unwritten info and financial/operational prospects. It uniquely bars Covidien from sharing info with any 'co-investor' or 'source of equity financing' without prior consent, preventing unauthorized deal syndication."
+        },
+        {
+            "clause_type": "standstill",
+            "playbook_match_id": "STND_100",
+            "risk_level": "high",
+            "analysis_summary": "A 1-year standstill prohibiting acquisitions or proxy solicitations. Features a 'Significant Event' trigger (Section b) that terminates the standstill if VNUS enters a merger with a third party, ensuring Covidien isn't sidelined if the company is put 'in play' by a competitor."
+        },
+        {
+            "clause_type": "non_solicitation",
+            "playbook_match_id": "NON_SOL_100",
+            "risk_level": "high",
+            "analysis_summary": "A 1-year non-solicit specifically targeting employees in 'direct contact' AND a named list of executives in Exhibit A. This protects VNUS's key R&D and Clinical Research leadership (like those listed in the exhibit) from being poached by Covidien's larger HR machine."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Standard destruction requirement with a realistic 'software vendor' carve-out. Covidien is only required to perform 'customary delete' functions and is not forced to use 'forensic computer recovery' to scrub backups—a pragmatic approach for large enterprise IT."
+        },
+        {
+            "clause_type": "term",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement's obligations generally persist for two years from the date of the letter, unless superseded by a definitive acquisition agreement."
+        }
+    ]
+}

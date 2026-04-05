@@ -1,0 +1,86 @@
+{
+    "basic_info": {
+        "party_a": "SunCoast Holdings, Inc.",
+        "party_b": "SunTrust Banks, Inc.",
+        "effective_date": "2007-10-11",
+        "jurisdiction": "Florida"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 45000000,
+        "outcome_summary": "Following the exchange of sensitive data regarding Madison Insurance Company, the parties opted not to proceed with the acquisition. SunTrust successfully divested the subsidiary to a different specialized insurance group later that fiscal year."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Confidential Information is broad, covering oral and written materials, trade secrets, and business methods without a strict marking requirement. This matches CI_DEF_100 and ensures maximum protection for the discloser's data."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section II(a) limits the use of information solely for the purpose of evaluating and proposing a possible business Opportunity. This aligns with USE_100 and prevents the recipient from using the data for competitive or unauthorized internal purposes."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement defines 'Representatives' to include officers, agents, and advisers, and holds the Recipient liable for any breaches by these parties. This matches AFFL_101 by allowing necessary disclosure while maintaining central accountability."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section V includes the four standard exclusions (public domain, prior possession, third-party disclosure, and independent development) and requires the Recipient to demonstrate compliance through competent evidence. This matches EXCL_101."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section VIII requires the Recipient to return or destroy information upon demand and provide a signed certificate of destruction. This matches the standard position RETURN_100, ensuring verifiable data disposal."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "Section IX limits the entire obligation of secrecy to a period of only one year from the date of the agreement. This triggers red flag TERM_RF_02 because it is shorter than the 3-year minimum and fails to adequately protect long-term business plans."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement contains no carve-out for trade secrets, meaning all protection expires after one year. This triggers TERM_RF_03, as it would legally allow the recipient to disclose or use the discloser's trade secrets after the short term ends."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement specifies Florida law, which is a departure from the required Delaware or New York jurisdictions. This triggers GOV_RF_01 and creates unpredictable legal risks for a company standardized on Delaware law."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section VII contains a 12-month non-solicitation covenant for employees. This is flagged as UNR_RF_01 because non-solicitation is outside the scope of the NDA playbook and requires a manual employment law review."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section VI details the procedures for regulatory or legal compelled disclosure. As per instructions, this clause is mapped to UNR_RF_01 for manual specialist review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section XI provides for specific performance and injunctive relief, including a waiver of bond requirements. This is mapped to UNR_RF_01 as a specialized legal remedy clause."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement contains standard boilerplate such as Entire Agreement (XII) and Severability (XIII). These are standard execution mechanics and present no substantive legal risk."
+        }
+    ]
+}

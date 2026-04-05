@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Endo Pharmaceuticals Inc.",
+        "party_b": "HealthTronics, Inc.",
+        "effective_date": "2010-03-02",
+        "jurisdiction": "Pennsylvania"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 223000000,
+        "outcome_summary": "Following the execution of this confidentiality agreement, Endo Pharmaceuticals successfully conducted due diligence and subsequently acquired HealthTronics, Inc. in mid-2010 for approximately $223 million. The NDA facilitated the necessary exchange of clinical data, product specifications, and financial information required to finalize the transaction."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 provides a broad definition of Confidential Information that explicitly includes both oral and written disclosures without imposing a strict marking requirement. This aligns with the CI_DEF_100 standard position, ensuring that all sensitive information shared during the M&A evaluation is protected."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 details the standard exclusions to confidentiality. It strengthens the Disclosing Party's position by requiring the Receiving Party to 'establish in writing' prior possession and use 'appropriate documentation' to prove independent development, fully aligning with the EXCL_101 fallback."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 tightly restricts the use of the shared information 'solely for the purpose of evaluating a potential business relationship.' This narrow limitation matches the USE_100 standard position and adequately minimizes the risk of competitive misuse."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2(f) establishes the procedure for legally compelled disclosures, requiring advance notice and cooperation for protective orders. Per strict playbook rules, compelled disclosure clauses fall outside standard automated processing and trigger UNR_RF_01 for manual legal review."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 5 dictates that upon written request, the receiving party must promptly return or destroy the Confidential Information, with a requirement to 'confirm and certify such destruction in writing.' It also includes a standard archival exception for legal counsel. This perfectly aligns with the RETURN_100 standard."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 permits disclosure to affiliates, employees, agents, and consultants on a need-to-know basis, provided they are bound by confidentiality terms 'at least as restrictive' as those in the agreement. This satisfies the AFFL_101 fallback position."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Section 7 mandates that confidentiality obligations expire exactly 'five (5) years beyond the date of disclosure or generation.' There is absolutely no carve-out for trade secrets. This triggers the No Trade Secret Carve-Out red flag (TERM_RF_03), presenting a critical risk of legally forfeiting trade secret protection upon expiration."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 9 contains an acknowledgment that unauthorized disclosure will cause irreparable harm, entitling the disclosing party to seek injunctive relief. According to playbook rules, this equitable remedy clause must be mapped to UNR_RF_01 for manual assessment."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 11 designates the laws of the Commonwealth of Pennsylvania as the governing law. Because this is a jurisdiction other than Delaware or New York, it triggers the Unfavorable Jurisdiction red flag (GOV_RF_01). Furthermore, the lack of an exclusive forum selection introduces litigation risk."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes standard boilerplate clauses such as Ownership/No License (Section 6), No Obligation to Proceed (Section 8), No Waiver (Section 10), Entire Agreement/Severability (Section 11), and Counterparts (Section 13). These are standard execution mechanics that present no substantive risk."
+        }
+    ]
+}

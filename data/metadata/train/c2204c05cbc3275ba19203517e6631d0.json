@@ -1,0 +1,86 @@
+{
+    "basic_info": {
+        "party_a": "Pitney Bowes Inc.",
+        "party_b": "Borderfree, Inc.",
+        "effective_date": "2015-01-12",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 395000000,
+        "outcome_summary": "Following the execution of this NDA, Pitney Bowes Inc. successfully completed due diligence and acquired Borderfree for approximately $395 million. The inclusion of rigorous standstill and non-solicitation provisions effectively stabilized the relationship and prevented hostile actions during the sensitive negotiation period."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Confidential Information is broad, encompassing both oral and written disclosures without imposing a strict marking requirement. This aligns with the CI_DEF_100 standard position, ensuring that all sensitive information is protected."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement contains the standard exclusions from confidentiality. While it lacks a strict written proof requirement for prior possession or independent development, it explicitly stipulates that independent development must be done 'without reference to the Confidential Information,' matching the EXCL_101 fallback position."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The permissible use of Confidential Information is strictly limited to 'evaluating and completing the Transaction.' This specific and narrow purpose fully complies with the USE_100 standard, minimizing the risk of competitive misuse."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5 contains a detailed Compelled Disclosure procedure outlining the steps if a party receives an External Demand. Per strict playbook guidelines, all compelled disclosure provisions must be mapped to UNR_RF_01 and escalated for manual legal review."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 6 requires the receiving party to destroy all copies of the Confidential Information upon request and mandates written certification of such destruction. Because it leaves the trigger to the Disclosing Party and mandates certification, it conforms to the standard RETURN_100 position and adequately mitigates risk."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 permits the sharing of information with Representatives and affiliates on a strict 'need to know' basis. Crucially, the receiving party agrees to be legally responsible for any breaches committed by its Representatives, aligning perfectly with the AFFL_101 fallback position."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 11 includes a two-year non-solicitation provision restricting the hiring of the disclosing party's employees or officers. As an M&A-specific restrictive covenant outside standard NDA terms, it triggers UNR_RF_01 and requires manual review."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 12 contains a comprehensive one-year Standstill clause preventing hostile acquisitions, proxy solicitations, and uninvited business combinations. This M&A-specific clause falls outside standard automated review and triggers UNR_RF_01 for specialized legal review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 13 features an Injunctive Relief clause, acknowledging that money damages are insufficient and granting the right to equitable relief. According to playbook rules, this clause must be mapped to UNR_RF_01 for manual assessment."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "While Section 18 properly selects Delaware governing law, it fails to explicitly state that the jurisdiction of the Delaware courts is 'exclusive.' This triggers the Non-Exclusive Jurisdiction red flag (GOV_RF_02), introducing a risk of parallel litigation or forum shopping."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Section 2 and Section 22 establish that confidentiality obligations terminate exactly three years from the date of disclosure, with no carve-out for trade secrets. This triggers the No Trade Secret Carve-Out red flag (TERM_RF_03), presenting a critical business risk as trade secret protection will be legally forfeited upon expiration."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes standard boilerplate clauses such as No Obligation (Section 7), No License/IP Rights (Section 9), No Warranty (Section 10), Entire Agreement/Severability (Section 16), and Amendments/Assignment (Section 17). These are standard execution mechanics that present no substantive risk."
+        }
+    ]
+}

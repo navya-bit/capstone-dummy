@@ -1,0 +1,74 @@
+{
+  "basic_info": {
+    "party_a": "Third Wave Technologies, Inc.",
+    "party_b": "Hologic, Inc.",
+    "effective_date": "2008-03-28",
+    "jurisdiction": "Delaware, United States"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 150000000,
+    "outcome_summary": "The parties entered into a confidentiality agreement to facilitate the evaluation of a potential strategic transaction between Hologic, Inc. and Third Wave Technologies, Inc. The agreement governed the sharing and protection of non-public operational, financial and strategic information during due diligence, while imposing restrictions on disclosure, employee solicitation and takeover-related activities during the evaluation period."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement defines protected information as 'Evaluation Material,' which includes non-public operational, financial, strategic and business information provided for evaluating a potential transaction, along with analyses and derivative materials prepared by the receiving party. The definition applies regardless of format and includes materials prepared by representatives. Because the clause provides a comprehensive definition without restrictive marking requirements, it aligns with CI_DEF_100."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "The receiving party agrees that Evaluation Material will be used solely for the purpose of evaluating the potential transaction and not for any other purpose. Disclosure is limited to representatives who need to know the information for that evaluation and who are bound by the agreement. This clear purpose limitation aligns with USE_100."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement contains standard exclusions including information that becomes public without breach, information previously possessed by the recipient, information received from third parties without confidentiality obligations, and independently developed information. These typical exclusions match the playbook pattern and align with EXCL_101."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement allows disclosure of Evaluation Material to representatives, including officers, directors, affiliates, employees, advisors and financial institutions, provided they are informed of the confidential nature of the information and agree to be bound by the agreement. While this structure is common for transaction NDAs, it expands disclosure beyond internal employees to external advisors and affiliates, triggering AFFL_101 (Disclosure to Affiliates or Advisors Permitted)."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_101",
+      "risk_level": "medium",
+      "analysis_summary": "Upon request or if negotiations terminate, the receiving party must return or destroy Evaluation Material and certify destruction. However, the agreement allows retention of certain materials required by law and permits one copy of analytical materials to be retained by the legal department. Because limited retention is allowed, this clause aligns with RETURN_101."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement specifies that it terminates twenty-four months after execution or after completion of material return obligations. This defined confidentiality period is typical for transaction NDAs and aligns with TERM_101, which reflects a fixed confidentiality duration."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement is governed by the laws of the State of Delaware. Delaware is widely considered a preferred jurisdiction for commercial agreements due to its developed corporate law framework. Accordingly, the clause aligns with GOV_100."
+    },
+    {
+      "clause_type": "Non-Solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement contains a provision restricting the receiving party from soliciting employees of the disclosing party for twelve months. Non-solicitation provisions regulate employment relationships rather than confidentiality obligations and therefore fall outside the NDA playbook taxonomy. The clause is categorized as UNR_RF_01."
+    },
+    {
+      "clause_type": "Standstill",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement includes a standstill clause restricting the receiving party from acquiring shares, initiating takeover proposals or influencing corporate control during a twelve-month standstill period. Standstill provisions are common in M&A confidentiality agreements but are not part of the NDA playbook classification, so they are categorized as UNR_RF_01."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement contains standard contractual provisions including severability, amendment requirements, assignment rights, equitable relief remedies and execution mechanics. These provisions govern contract administration rather than confidentiality protections and are therefore grouped under the Boilerplate category."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "99¢ Only Stores",
+        "party_b": "Leonard Green & Partners, L.P.",
+        "effective_date": "2011-07-13",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1600000000,
+        "outcome_summary": "Following this amended NDA, Leonard Green & Partners, in partnership with the Gold family (the company's founders), successfully completed a take-private acquisition of 99¢ Only Stores in early 2012. The deal was valued at approximately $1.6 billion and represented a significant retail sector buyout at the time."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.1(d) defines 'Review Material' broadly to include all data and analyses (written or oral) relating to the Company or a Possible Transaction. It correctly identifies Counterparty-prepared materials as included, aligning with the CI_DEF_100 standard."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2.1(b) mandates that Review Material be used 'solely for the purpose of evaluating a Possible Transaction' and explicitly prohibits use for competing business purposes. This is a standard and low-risk provision matching USE_100."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.1(d)(i-iii) provides the standard three exclusions (public domain, prior possession, and independent development). It requires that Counterparty 'demonstrate' independent development, which is a standard evidentiary requirement consistent with EXCL_101."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2.5 makes the Counterparty responsible for any breach by its Representatives. Section 1.1(b) and 2.8 define Representatives to include Affiliates and debt financing sources, satisfying the requirement that the signing party remains liable for disclosure to these groups per AFFL_101."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Section 2.3 states that confidentiality obligations continue 'notwithstanding the return or destruction' of materials, but the agreement lacks a specific survival term for trade secrets beyond the implicit life of the information. Per the playbook, the absence of a perpetual trade secret carve-out is a critical risk (TERM_RF_03)."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2.3 requires the return or destruction of materials within five business days of a request and specifically mandates that destruction be 'certified in writing to the Company.' This is a full-compliance provision matching RETURN_100."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 4.8 selects California law and Los Angeles venue. Because the playbook mandates Delaware or New York for predictability, selecting a different US state is classified as a critical risk (GOV_RF_01)."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3.1 contains an 18-month non-solicitation and no-hire covenant. This is an unrecognized restrictive covenant for a standard NDA playbook and requires manual legal review."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3.2 contains extensive 'Standstill' provisions preventing the Counterparty from acquiring securities or seeking control of the Company for 18 months. This is a highly substantive M&A clause that must be reviewed manually as it is not part of the standard NDA toolkit."
+        },
+        {
+            "clause_type": "Financing Restrictions",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2.8 limits the Counterparty's ability to discuss the deal with financing sources without consent. This is a common but 'unrecognized' clause type in the context of this specific standard-clause playbook."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4.1 stipulates the right to specific performance and injunction without a bond. This is mapped to UNR_RF_01 per the prompt's instructions."
+        }
+    ]
+}

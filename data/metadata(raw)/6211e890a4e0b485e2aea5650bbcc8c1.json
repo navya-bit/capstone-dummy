@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Avanir Pharmaceuticals, Inc.",
+        "party_b": "Otsuka Pharmaceutical Co. Ltd.",
+        "effective_date": "2013-05-13",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 3500000000,
+        "outcome_summary": "This agreement laid the groundwork for Otsuka Pharmaceutical's acquisition of Avanir Pharmaceuticals in late 2014 for approximately $3.5 billion in cash. The acquisition provided Otsuka with Avanir’s flagship drug, NUEDEXTA, and bolstered its presence in the neurology and central nervous system (CNS) therapeutic areas."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2 imposes a strict 'marking' requirement for tangible info and a '30-day summary' requirement for oral info. This is a high-risk Red Flag (CI_DEF_RF_01) as it risks losing protection for any information shared without the correct administrative follow-up."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3(a) limits the use of information solely for the 'Purpose' (evaluating a global R&D and commercial partnership). This matches the standard restrictive position (USE_100)."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 includes the standard exclusions for prior knowledge, public availability, and third-party disclosure. While it doesn't explicitly name 'independent development' in the list, the third-party and public domain clauses effectively cover standard safe harbors (EXCL_100)."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 allows disclosure required by law or government order, provided prior written notice is given. This procedural term is not in the standard playbook and requires manual review."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 12 includes a one-year non-solicitation provision for employees 'directly involved' with the Agreement. Behavioral covenants are outside the standard NDA playbook and require manual verification."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 11 contains a five-year standstill provision preventing the acquisition of voting securities or assets without board consent. This is a highly restrictive M&A provision and requires manual legal approval."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 5 requires return or destruction upon request but allows the retention of one copy for compliance. It also explicitly addresses the retention of electronic archives, aligning with RETURN_101."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 7 survival of confidentiality obligations for five years post-termination. This meets the preferred 3-to-5-year window (TERM_100)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement is governed by California law. As this is not Delaware or New York, it is flagged as an unfavorable jurisdiction (GOV_RF_01) requiring manual legal approval."
+        },
+        {
+            "clause_type": "Export Control",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 13(e) prohibits the export of technical data without necessary U.S. government licenses. This is a critical regulatory compliance clause not covered by the standard NDA playbook."
+        }
+    ]
+}

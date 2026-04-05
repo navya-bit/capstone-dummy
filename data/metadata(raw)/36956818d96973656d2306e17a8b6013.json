@@ -1,0 +1,92 @@
+{
+    "basic_info": {
+        "party_a": "Technology Research Corporation",
+        "party_b": "Coleman Cable, Inc.",
+        "effective_date": "2011-02-08",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 125000000,
+        "outcome_summary": "Following the execution of this NDA and a brief period of due diligence, Coleman Cable, Inc. announced a definitive agreement to acquire Technology Research Corporation in April 2011 for approximately $125 million. The transaction was structured as a cash tender offer and closed successfully later that year."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Confidential Information is broad and inclusive of all business, financial, and technical data regardless of documentation format. It aligns with CI_DEF_100 as it covers oral disclosures and derived analyses without requiring strict marking for protection."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 mandates that the Recipient use Confidential Information solely for the purpose of evaluating the Opportunity and for no other purpose. This matches standard position USE_100, effectively prohibiting competitive or unauthorized use."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "Section 10 sets the confidentiality term at two years following the termination of discussions. This triggers red flag TERM_RF_02 because the duration is less than the playbook's minimum 3-year requirement, potentially leaving sensitive product plans unprotected too early."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement lacks a perpetual carve-out for trade secrets, meaning all protection ceases after the two-year term. This triggers TERM_RF_03 and represents a critical risk as it could result in the legal loss of trade secret status upon the agreement's expiration."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 lists standard exclusions (public domain, prior knowledge, and third-party disclosure) and requires the Recipient to demonstrate these conditions. This aligns with EXCL_101, placing the burden of proof on the party seeking to disclose."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 6 requires the return or destruction of all materials upon a decision not to proceed, accompanied by a written certification of compliance. This matches standard position RETURN_100."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 12 specifies Delaware law and exclusive jurisdiction in New Castle County. This matches the primary standard position GOV_100, providing the most predictable legal environment for the company."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Representatives includes subsidiaries and affiliates, and the parties are explicitly responsible for any unauthorized disclosures by these groups. This matches standard position AFFL_101."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3 contains a detailed standstill provision restricting the Counterparty from acquiring securities or engaging in proxy contests for one year. This is flagged as UNR_RF_01 as it is an M&A-specific clause outside the standard NDA confidentiality scope."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 prohibits the solicitation or hiring of employees for a one-year period. This is flagged as UNR_RF_01 because non-solicitation covenants require manual review by employment counsel and are not covered by the NDA playbook."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 includes provisions for legally compelled disclosure and the process for seeking protective orders. Per instructions, this is mapped to UNR_RF_01 for manual specialist review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 11 stipulates the right to equitable relief without the posting of a bond. This is mapped to UNR_RF_01 as a specialized remedy clause requiring manual verification."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Includes standard provisions such as Severability, Entire Agreement, and Counterparts (Sections 13-14). These are standard execution mechanics and present no substantive legal risk."
+        }
+    ]
+}

@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "Georgia-Pacific Corporation",
+        "party_b": "Koch Industries, Inc.",
+        "effective_date": "2005-10-12",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 21000000000,
+        "outcome_summary": "Shortly after this agreement, Koch Industries acquired Georgia-Pacific for approximately $21 billion (including debt). This remains one of the largest private acquisitions in U.S. history, moving the paper and pulp giant from public to private ownership under the Koch umbrella."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Information is broad, covering oral and written data, electronic forms, and derivative works (analyses/reports) prepared by the Receiving Party. It does not require specific marking, which is the preferred standard (CI_DEF_100)."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement restricts the use of Information solely for the purpose of evaluating the 'Project' (the purchase of stock or assets). This is a standard and safe limitation (USE_100)."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Paragraph 4 contains the four standard exclusions: public domain, third-party disclosure, prior possession, and independent development. The language is standard and balanced (EXCL_100)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Paragraph 12 sets a total termination of all obligations two years from the date of the agreement. There is no survival carve-out for trade secrets, which triggers a critical red flag for failing to provide perpetual protection for trade secrets (TERM_RF_03)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Paragraph 13 designates Delaware law and submits to the jurisdiction of Delaware courts, which is the preferred standard for corporate transactions (GOV_100)."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Paragraph 3 requires the return or destruction of information upon request if no transaction is consummated. It does not grant the recipient broad retention rights, aligning with the standard position (RETURN_100)."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement defines Representatives to include affiliates and holds the party responsible for the conduct of those it shares info with. This matches the fallback position (AFFL_101)."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Paragraph 6 details the process for legally compelled disclosure, requiring prompt notice, cooperation for protective orders, and disclosure of only the legally required portion. Flagged as UNR_RF_01 for manual review."
+        },
+        {
+            "clause_type": "Equitable Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Paragraph 9 acknowledges that breach may cause irreparable injury and grants the right to seek injunctive relief and specific performance. This is flagged as UNR_RF_01."
+        },
+        {
+            "clause_type": "Non-Disclosure of Discussions",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Paragraph 2 prohibits disclosure of the fact that the parties are evaluating the Project or that information has been made available. This is a common M&A 'deal confidentiality' provision."
+        },
+        {
+            "clause_type": "Warranty Disclaimer",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Paragraph 5 includes a broad disclaimer of liability for accuracy or completeness of the information and limits reliance to final definitive agreements. Flagged for manual review."
+        }
+    ]
+}

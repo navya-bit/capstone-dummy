@@ -1,0 +1,44 @@
+{
+    "basic_info": {
+        "party_a": "Ikonics Corporation (Company)",
+        "party_b": "Joseph R. Nerges (Shareholder)",
+        "effective_date": "2013-03-11",
+        "jurisdiction": "Minnesota, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": "N/A (Affiliate Access)",
+        "outcome_summary": "This Agreement was executed to resolve a 'Material Nonpublic Information' (MNPI) dilemma for Ikonics' largest shareholder. Joseph Nerges, holding a significant stake, required deep visibility into the company's 2013 strategic plan and budget to manage his investment. This NDA allowed him to receive 'insider-level' monthly financial reports—similar to those given to non-employee directors—without triggering a selective disclosure violation under Regulation FD. It effectively 'locked' the shareholder into his position during sensitive periods, as he was barred from trading while in possession of this proprietary data."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "extreme",
+            "analysis_summary": "Unique 'one-way' access for a major shareholder. Unlike standard M&A NDAs, Section 2(a)(i) strictly prohibits the Shareholder from sharing info even with his own 'Representatives' (accountants/advisors), creating a complete information silo around the individual."
+        },
+        {
+            "clause_type": "Regulation_FD_Exclusion",
+            "playbook_match_id": "REGFD_100",
+            "risk_level": "low",
+            "analysis_summary": "Specifically cites Rule 100(b)(2)(ii) of Regulation FD. This provides the legal 'Safe Harbor' for the Company to give Nerges information that isn't available to the general public."
+        },
+        {
+            "clause_type": "trading_restrictions",
+            "playbook_match_id": "TRADE_REST_101",
+            "risk_level": "high",
+            "analysis_summary": "Section 2(a)(iv) forces the Shareholder to comply with the Company's internal 'Securities Trading Policies.' This subjects the external shareholder to the same 'Blackout Periods' and 'Access Personnel' rules as C-suite executives."
+        },
+        {
+            "clause_type": "ITAR_Compliance",
+            "playbook_match_id": "ITAR_100",
+            "risk_level": "medium",
+            "analysis_summary": "Section 2(a)(v) requires compliance with 'International Traffic in Arms Regulations.' This suggests that the strategic plan or projects discussed involve sensitive dual-use technology or defense-related applications handled by Ikonics."
+        },
+        {
+            "clause_type": "contact_restriction",
+            "playbook_match_id": "CONTACT_RESTR_101",
+            "risk_level": "medium",
+            "analysis_summary": "The Shareholder is forbidden from contacting anyone at the Company except for the CEO or CFO. This prevents the largest shareholder from 'back-channeling' with lower-level employees to influence operations."
+        }
+    ]
+}

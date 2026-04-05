@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "GigPeak, Inc.",
+        "party_b": "Integrated Device Technology, Inc.",
+        "effective_date": "2017-01-16",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 250000000,
+        "outcome_summary": "Integrated Device Technology, Inc. (IDT) successfully utilized this agreement to conduct comprehensive due diligence. The evaluation culminated in IDT acquiring GigPeak for approximately $250 million in cash to bolster its optical interconnect product portfolio."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The definition of Confidential Information imposes a strict marking requirement for tangible materials and requires oral information to be designated as confidential at the time of disclosure and reduced to writing within 30 days. This creates an administrative burden and increases the risk of inadvertent loss of trade secret protection."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement strictly limits the use of information to evaluate and engage in discussions concerning the mutual 'Opportunity', aligning perfectly with standard pre-deal use limitations."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "The exclusions clause correctly identifies the standard exceptions to confidentiality and incorporates strong independent development language that explicitly requires 'written records and other competent evidence' prepared contemporaneously, matching the optimal playbook standard."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_101",
+            "risk_level": "low",
+            "analysis_summary": "The contract mandates the return or destruction of materials upon termination or request, but includes a standard, acceptable carve-out allowing retention to comply with applicable law, regulation, or professional accounting standards."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement lacks a definitive expiration date for the confidentiality obligations, stating they survive until the information qualifies for an exception (i.e., becomes public). This creates an Indefinite Term, which can be deemed overly broad and difficult to enforce over long periods in certain jurisdictions."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The contract specifies the laws of the State of California and exclusive venue in Santa Clara County. This triggers an Unfavorable Jurisdiction red flag as it deviates from the playbook's preference for Delaware or New York, potentially eroding legal certainty."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 10 implements a one-year standstill agreement restricting the Investor from acquiring voting securities or proposing business combinations without an invitation from the Board. This clause is outside my current knowledge base and requires your manual legal review."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 9 contains a two-year restriction preventing either party from soliciting the other's employees or holding out-of-ordinary-course discussions with suppliers and customers. This clause is outside my current knowledge base and requires your manual legal review."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2.C outlines procedures for legally mandated disclosures and seeking protective orders. This clause is outside my current knowledge base and requires your manual legal review."
+        },
+        {
+            "clause_type": "Injunctive Relief & Remedies",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 14 acknowledges the right to injunctive relief but also includes a one-way fee-shifting provision requiring the Investor to reimburse GigPeak for costs if the Investor breaches the agreement. This asymmetric liability clause requires your manual legal review."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Standard boilerplate sections including 'No Warranty' (Section 6), 'No License' (Section 8), 'Export Restrictions' (Section 11), and assignment provisions (Section 15) were found. These confirm standard execution mechanics and carry no substantive legal risk."
+        }
+    ]
+}

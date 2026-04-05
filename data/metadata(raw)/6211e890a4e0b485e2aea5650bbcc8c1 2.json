@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Avanir Pharmaceuticals, Inc.",
+        "party_b": "Otsuka Pharmaceutical Co. Ltd.",
+        "effective_date": "2013-05-13",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 3500000000,
+        "outcome_summary": "Following this mutual NDA, Otsuka Pharmaceutical eventually acquired Avanir Pharmaceuticals for approximately $3.5 billion in 2014. The transaction allowed Otsuka to secure the rights to NUEDEXTA and the pipeline compound AVP-786, significantly strengthening Otsuka's central nervous system (CNS) portfolio and global commercial footprint."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "medium",
+            "analysis_summary": "Section 2 requires tangible information to be marked 'CONFIDENTIAL' and oral disclosures to be summarized in writing within 30 days. This creates an administrative burden and risk of loss of protection if marking/follow-up protocols are missed, deviating slightly from the more flexible CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3(a) restricts the use of Confidential Information solely for the Purpose of evaluating a global partnership for NUEDEXTA/AVP-786. This aligns with the USE_100 standard."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 includes the standard exclusions for prior knowledge, public domain, and third-party disclosure. While independent development is not explicitly listed as a standalone bullet in the same way, the overall structure aligns with EXCL_100."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 5 allows for return or destruction at the owner's option. It includes a standard carve-out for one archival copy and explicitly exempts the purging of electronic archive systems, matching RETURN_101."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 7 stipulates that confidentiality obligations survive for five years after the termination of the 2-year agreement. This total 7-year protection period exceeds the 3-year minimum (TERM_100)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 13(b) designates California law. This triggers the GOV_RF_01 red flag as it deviates from the preferred Delaware or New York jurisdictions."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 12 includes a one-year non-solicitation provision for employees directly involved with the activities of the agreement. This is an unrecognized clause requiring manual legal review."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 11 contains an extensive 5-year standstill provision (prohibiting stock acquisition or proxy solicitation). This is a highly restrictive unrecognized clause mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 13(b) explicitly acknowledges that money damages are inadequate and entitles the parties to seek injunctive or equitable relief. Mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Export Controls",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 13(e) prohibits the export of technical data in violation of U.S. government regulations. This is an additional compliance obligation requiring manual review."
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "basic_info": {
+        "party_a": "TPG Capital, L.P. (TPG)",
+        "party_b": "Immucor, Inc. (Immucor)",
+        "effective_date": "2011-05-27",
+        "jurisdiction": "New York, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1970000000,
+        "outcome_summary": "Following this NDA, TPG Capital successfully acquired Immucor for approximately $1.97 billion in July 2011. Immucor was a leader in automated systems for blood bank labs. TPG used this data to evaluate Immucor’s genotyping technology and its dominant market share in the US and Europe. The deal transitioned Immucor from a public company to a private one, allowing TPG to overhaul its instrumentation strategy before eventually selling it to Werfen in 2022 for $2 billion."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "medium",
+            "analysis_summary": "Defines 'Evaluation Material' broadly, specifically naming blood genotyping technology and infectious disease testing. It covers info regardless of whether it is marked 'confidential' and includes derivative materials prepared by TPG."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "STND_100",
+            "risk_level": "high",
+            "analysis_summary": "Includes a rigorous 18-month standstill (Section 7) preventing TPG from hostile bids or proxy contests. Notably, this is 'shorter' if discussions cease (12 months post-cessation), providing TPG a path to act if the deal falls through."
+        },
+        {
+            "clause_type": "non_solicitation",
+            "playbook_match_id": "NON_SOL_100",
+            "risk_level": "medium",
+            "analysis_summary": "An 18-month non-solicit for officers and employees with whom TPG had substantive contact. Includes a standard carve-out for generalized recruitment (ads/search firms)."
+        },
+        {
+            "clause_type": "financing_restriction",
+            "playbook_match_id": "FIN_RESTR_101",
+            "risk_level": "high",
+            "analysis_summary": "Section 1 prohibits TPG from contacting potential lenders or equity partners without Immucor's written consent. This prevents TPG from 'locking up' all available financing in the market to block other bidders."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Allows for destruction of materials with an 'IT backup' carve-out (Section 9). However, Immucor retains the right to demand the return (not destruction) of materials relating to sensitive FDA or litigation matters."
+        }
+    ]
+}

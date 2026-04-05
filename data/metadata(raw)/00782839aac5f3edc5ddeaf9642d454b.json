@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "SunPower Corporation",
+        "party_b": "Total Gas & Power Ventures SAS",
+        "effective_date": "2010-11-04",
+        "jurisdiction": "England (Governing Law) / Geneva, Switzerland (Arbitration)"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1370000000,
+        "outcome_summary": "This agreement paved the way for a historic partnership in the renewable energy sector. In 2011, Total launched a friendly tender offer to acquire a 60% stake in SunPower. The partnership allowed SunPower to leverage Total's global reach and balance sheet, while Total secured a leading position in the solar industry."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 defines 'Evaluation Material' broadly, covering all information furnished in any form. It includes a specific procedural safeguard requiring an agenda before disclosing R&D technical info, which provides the receiver with a 'right to refuse' highly sensitive data."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 mandates that Evaluation Material be used solely for the purpose of evaluating a Possible Transaction. It includes a 'Residuals' clause in Section 3, which protects the receiving party from unintentional breaches based on information retained in the unaided memory of employees."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Contains standard exclusions for public info, prior possession, and independent development. Unique to this M&A context, it also excludes info disclosed despite an express refusal by the receiving party to accept it."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Sharing is permitted with Representatives (broadly defined) on a need-to-know basis. The receiving party must obtain written confidentiality undertakings from these representatives that are enforceable by the disclosing party."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2 provides a standard notice-and-consultation framework for legal mandates, but specifically allows for disclosures required by the rules of any recognized stock exchange, which is critical for these multi-national public entities."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5 includes a mutual two-year non-solicitation and non-hire provision. This is a high-risk operational constraint typical of large-scale industrial partnerships."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 imposes an 18-month standstill on Total, preventing hostile acquisitions or proxy contests. This was a prerequisite for SunPower to open its books to a much larger global energy major."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Section 3 allows for broad retention rights (RETURN_RF_03), including board minutes, legal/regulatory archives, and automatic computer backups. The inclusion of a 'Residuals' clause further limits the obligation to fully 'purge' knowledge."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 9 defines a tiered expiration: 3 years for general info and 8 years for intellectual property, technology, and trade secrets. This acknowledges the long-term value of solar manufacturing technology."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 12 specifies English law and mandatory arbitration in Geneva, Switzerland under UNCITRAL rules. For a US-based user, this is a 'Critical' risk (GOV_RF_01) due to the complexity and cost of international arbitration."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 11 grants the right to seek specific performance and injunctive relief, including a waiver of the bond requirement. This is a standard but high-stakes enforcement mechanic."
+        }
+    ]
+}

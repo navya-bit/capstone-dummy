@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Ctrip.com International, Ltd.",
+        "party_b": "Qi Ji",
+        "effective_date": "2003-09-10",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 75000000,
+        "outcome_summary": "This agreement was a critical precursor to Ctrip's IPO on the NASDAQ in December 2003. It secured the loyalty and intellectual property of Qi Ji, one of the 'Ctrip Giants' and a co-founder. The non-compete was particularly vital because Qi Ji later transitioned to found Hanting (now Huazhu Group), and these clauses defined the boundaries of his future ventures in the Chinese travel and hospitality sector."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.4 defines Confidential Information based on the Company's treatment of it or the Director's reasonable knowledge. This reasonableness standard aligns with CI_DEF_101, protecting the Discloser even without formal 'Confidential' stamps."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.1 prevents the Director from using information for his own or a third party's advantage. This restrictive use case, tied to his fiduciary role as a Director, aligns with the intent of USE_101."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Article I notably lacks the standard 'laundry list' of exclusions (independent development, public domain, etc.). It only excludes disclosures authorized by the Company or required by law (Section 1.3). This absence triggers EXCL_RF_01, as it technically binds the Director to information that might already be public."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Article III states the Agreement remains in effect until both parties agree to terminate in writing. This perpetual term for a Director's confidentiality and trade secret protection aligns with the 'gold standard' TERM_100."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement completely fails to mention the return or destruction of materials upon termination of the Director's term or the agreement. This is a critical omission (RETURN_RF_01), leaving the Company with no formal process to recover sensitive data."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4.2 designates New York law. This is a preferred jurisdiction (GOV_100) that offers stability for international technology and travel companies listed on US exchanges."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.5 explicitly includes all subsidiaries and 'Related Chinese Entities' (Variable Interest Entities or VIEs). This is a robust affiliate definition (AFFL_100) essential for the complex corporate structures typical of Chinese tech firms."
+        },
+        {
+            "clause_type": "Non-Competition",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 2.2 imposes a 5-year non-compete post-termination. This is exceptionally long and aggressive for a typical commercial NDA context. It requires manual review (UNR_RF_01) as it may be unenforceable in many jurisdictions, though the 'Blue Pencil' provision in 2.3 attempts to mitigate this."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2.2(c) includes a non-solicitation of employees. This is an unrecognized clause type in this playbook and requires manual legal validation."
+        },
+        {
+            "clause_type": "Remedies",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 1.2 explicitly makes the Director liable for 'consequential' damages. Many standard NDAs exclude consequential damages; this high-risk provision is flagged for manual review."
+        }
+    ]
+}

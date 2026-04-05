@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "Penumbra, Inc.",
+        "party_b": "Recipient",
+        "effective_date": "2015-09-01",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 25000000,
+        "outcome_summary": "This NDA was executed as part of a vendor evaluation for specialized medical device components. Following the review, the parties entered into a long-term supply agreement which eventually contributed to Penumbra's expanded production capacity in the neurovascular market."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "The definition includes marked information and identifies oral disclosures at the time of disclosure, while also protecting information that reasonably should be apparent as confidential. This aligns with CI_DEF_101 as it provides a clear framework for identifying protected data while avoiding an absolute strict marking trap."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(c) restricts use to evaluating a relationship or performing obligations under an existing or future business relationship. This matches USE_101, which is appropriate for a post-deal or ongoing operational relationship context."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "The clause contains the four standard exclusions (public domain, prior possession, third-party disclosure, and independent development) and explicitly requires competent evidence from the recipient. This matches EXCL_100."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 8 sets the term for two years from the termination of the business relationship, and significantly, Section 8 further stipulates that confidentiality obligations for key sections remain in effect indefinitely. This effectively functions as a trade secret carve-out, aligning with the intent of TERM_101."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Section 9 allows the recipient to retain one copy for archival purposes and indefinitely retain electronic files created by automatic archiving or internal retention policies. This triggers RETURN_RF_03 as it grants broad, indefinite retention rights that undermine the principle of data destruction."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The return/destruction provision in Section 9 fails to include a requirement for the Recipient to provide a written certification of destruction. This triggers RETURN_RF_01, making it impossible for the Discloser to verify compliance with the cleanup obligation."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement specifies California law and jurisdiction. This triggers GOV_RF_01 because it deviates from the playbook's mandatory preference for Delaware or New York, which are favored for their predictable commercial precedents."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The preamble includes affiliates in the definition of a party, and Section 4 restricts access to those under a duty of confidentiality. This aligns with AFFL_101's approach to group-wide data sharing and liability."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5 outlines the process for disclosure required by judicial or governmental order. As an unrecognized clause type outside the core NDA scope, it is mapped to UNR_RF_01 for manual review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 10 addresses the right to seek injunctive or equitable relief for violations. This is mapped to UNR_RF_01 as per the standard instructions for specialized legal remedies."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Contains standard execution mechanics such as Assignment, Notices, Entire Agreement, Waiver, Severability, and Counterparts. These are grouped under UNR_RF_01 and labeled as low risk."
+        }
+    ]
+}

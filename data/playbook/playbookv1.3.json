@@ -1,0 +1,332 @@
+{
+  "playbook_name": "B2B Non-Disclosure Agreement (NDA) Playbook",
+  "company_model": "Risk-Averse, US-Based Public Technology Company (SEC EDGAR Filer)",
+  "scope": "Non-Disclosure Agreements (NDAs) only",
+  "ground_truth_for": "AI Legal Co-Pilot (Review & Drafting)",
+  "version": "1.3 – Final (NDA Scope + Edge Cases)",
+  "clauses": [
+    {
+      "clause_name": "Internal Definitions (For AI Knowledge Graph)",
+      "metadata": {
+        "clause_type": "definitions",
+        "criticality": "high",
+        "related_concepts": ["Trade Secret", "Affiliate"],
+        "summary": "Defines internal legal concepts for the KG ontology.",
+        "business_justification": "Core concepts the AI must understand to reason over other clauses."
+      },
+      "definitions": [
+        {
+          "concept": "Trade Secret",
+          "id": "DEF_TS_01",
+          "definition": "Information deriving independent economic value from secrecy and subject to reasonable efforts to remain secret (e.g., source code, proprietary algorithms, unlaunched product plans)."
+        },
+        {
+          "concept": "Affiliate",
+          "id": "DEF_AFFL_01",
+          "definition": "Entity controlling, controlled by, or under common control with a party, with 'control' meaning 50% or more voting power."
+        }
+      ]
+    },
+    {
+      "clause_name": "Definition of Confidential Information",
+      "metadata": {
+        "clause_type": "confidentiality",
+        "criticality": "high",
+        "summary": "Broad definition including oral, written, electronic, and derived materials; avoids marking burden.",
+        "related_concepts": ["Trade Secret"],
+        "business_justification": "Protects all disclosed data regardless of form or marking."
+      },
+      "strategy": "Propose CI_DEF_100; fallback CI_DEF_101 if rejected; escalate on strict marking requirement.",
+      "standard_position": {
+        "id": "CI_DEF_100",
+        "text": "Confidential Information means all non-public, proprietary, or confidential information in any form disclosed by a Party that should reasonably be understood as confidential, including analyses derived therefrom and the fact of the discussions."
+      },
+      "fallback_position": {
+        "id": "CI_DEF_101",
+        "text": "Confidential Information means all non-public information disclosed by a Party, including marked information and information reasonably understood as confidential; oral/visual information covered if summarized within 30 days."
+      },
+      "red_flags": [
+        {
+          "id": "CI_RF_01",
+          "name": "Strict Marking Requirement",
+          "severity": "critical",
+          "description": "Restricts protection to marked documents only, risking unmarked disclosures.",
+          "explanation_for_user": "Employees often share confidential info verbally or unmarked; this clause would leave such data unprotected."
+        },
+        {
+          "id": "CI_RF_02",
+          "name": "Exclusion of Oral or Unsummarized Information",
+          "severity": "high",
+          "description": "Invalidates oral disclosures lacking written summaries.",
+          "explanation_for_user": "Creates administrative traps where missed deadlines destroy confidentiality."
+        },
+        {
+          "id": "CI_RF_03",
+          "name": "Exclusion of Derived Information",
+          "severity": "critical",
+          "description": "Excludes analyses or notes created from confidential data.",
+          "explanation_for_user": "Allows the recipient to claim their summaries or reports are not confidential."
+        }
+      ]
+    },
+    {
+      "clause_name": "Term of Confidentiality (Duration)",
+      "metadata": {
+        "clause_type": "duration",
+        "criticality": "high",
+        "summary": "Five-year term for general info; perpetual protection for trade secrets.",
+        "related_concepts": ["Trade Secret"],
+        "business_justification": "Balances enforceability with lasting protection for trade secrets."
+      },
+      "strategy": "Propose TERM_100; fallback TERM_101 if required; escalate on perpetual or no carve-out.",
+      "standard_position": {
+        "id": "TERM_100",
+        "text": "Obligations expire five (5) years from disclosure; trade secrets remain protected as long as they qualify as such."
+      },
+      "fallback_position": {
+        "id": "TERM_101",
+        "text": "Obligations expire three (3) years after termination; trade secrets remain protected as long as legally recognized."
+      },
+      "red_flags": [
+        {
+          "id": "TERM_RF_01",
+          "name": "Indefinite Term for All Information",
+          "severity": "medium",
+          "description": "Makes all info confidential forever; courts may invalidate it.",
+          "explanation_for_user": "Over-breadth can render the NDA unenforceable."
+        },
+        {
+          "id": "TERM_RF_02",
+          "name": "Short Duration (<3 Years)",
+          "severity": "high",
+          "description": "Ends confidentiality too quickly.",
+          "explanation_for_user": "Business plans and product roadmaps remain sensitive longer than 1–2 years."
+        },
+        {
+          "id": "TERM_RF_03",
+          "name": "No Trade Secret Carve-Out",
+          "severity": "critical",
+          "description": "Ends all protection after fixed term, even for trade secrets.",
+          "explanation_for_user": "Would destroy trade-secret protection after expiry."
+        }
+      ]
+    },
+    {
+      "clause_name": "Permitted Use (Purpose)",
+      "metadata": {
+        "clause_type": "use",
+        "criticality": "high",
+        "summary": "Restricts use solely to evaluating a defined transaction; forbids competitive use.",
+        "related_concepts": ["Purpose Limitation"],
+        "business_justification": "Prevents counterparties from using shared info to compete."
+      },
+      "strategy": "Propose USE_100; fallback USE_101; escalate on broad purpose.",
+      "standard_position": {
+        "id": "USE_100",
+        "text": "Receiving Party shall use Confidential Information solely to evaluate or consummate the defined business transaction and for no other purpose."
+      },
+      "fallback_position": {
+        "id": "USE_101",
+        "text": "Use only for evaluating a specific, defined relationship; no use for competing products or services."
+      },
+      "red_flags": [
+        {
+          "id": "USE_RF_01",
+          "name": "Broad or Vague Purpose",
+          "severity": "critical",
+          "description": "Allows general or internal business use.",
+          "explanation_for_user": "Lets the recipient reuse your data to develop competing offerings."
+        },
+        {
+          "id": "USE_RF_02",
+          "name": "Omission of 'Solely'",
+          "severity": "medium",
+          "description": "Weakens exclusivity of purpose.",
+          "explanation_for_user": "Without 'solely', the clause may permit multiple uses."
+        }
+      ]
+    },
+    {
+      "clause_name": "Exclusions from Confidentiality (Carve-Outs)",
+      "metadata": {
+        "clause_type": "exclusions",
+        "criticality": "medium",
+        "summary": "Standard four exclusions; proof required; no residuals allowed.",
+        "related_concepts": ["Residuals", "Independent Development"],
+        "business_justification": "Makes NDA reasonable while blocking 'unaided memory' loopholes."
+      },
+      "strategy": "Propose EXCL_100; escalate on residuals.",
+      "standard_position": {
+        "id": "EXCL_100",
+        "text": "Recipient must prove exclusions via written records; applies to public, previously known, third-party, or independently developed info."
+      },
+      "fallback_position": {
+        "id": "EXCL_101",
+        "text": "Recipient must demonstrate the exclusion applies; same four standard categories."
+      },
+      "red_flags": [
+        {
+          "id": "EXCL_RF_01",
+          "name": "Residuals Clause",
+          "severity": "critical",
+          "description": "Allows use of 'unaided memory' info.",
+          "explanation_for_user": "Essentially nullifies the NDA by letting employees recall and reuse your data."
+        },
+        {
+          "id": "EXCL_RF_02",
+          "name": "Weak Independent Development Language",
+          "severity": "high",
+          "description": "Doesn’t state development was without use/reference to confidential info.",
+          "explanation_for_user": "Lets them claim independent creation after seeing your trade secrets."
+        },
+        {
+          "id": "EXCL_RF_03",
+          "name": "SEC Whistleblower Impediment",
+          "severity": "critical",
+          "description": "Restricts lawful reporting to regulators.",
+          "explanation_for_user": "Public companies must not impede SEC reporting."
+        }
+      ]
+    },
+    {
+      "clause_name": "Governing Law & Jurisdiction",
+      "metadata": {
+        "clause_type": "governing_law",
+        "criticality": "high",
+        "summary": "Delaware preferred; fallback New York; exclusive jurisdiction mandatory.",
+        "related_concepts": ["Jurisdiction", "Dispute Resolution"],
+        "business_justification": "Ensures predictable enforcement in sophisticated courts."
+      },
+      "strategy": "Propose GOV_100; fallback GOV_101; escalate on unfavorable or non-exclusive forums.",
+      "standard_position": {
+        "id": "GOV_100",
+        "text": "Delaware law governs; exclusive jurisdiction in New Castle County, Delaware."
+      },
+      "fallback_position": {
+        "id": "GOV_101",
+        "text": "New York law governs; exclusive jurisdiction in Manhattan courts."
+      },
+      "red_flags": [
+        {
+          "id": "GOV_RF_01",
+          "name": "Unfavorable Jurisdiction",
+          "severity": "critical",
+          "description": "Counterparty’s home state or unpredictable forum.",
+          "explanation_for_user": "Erodes legal certainty and may void restrictive clauses."
+        },
+        {
+          "id": "GOV_RF_02",
+          "name": "Non-Exclusive Jurisdiction",
+          "severity": "high",
+          "description": "Allows suits anywhere.",
+          "explanation_for_user": "Enables forum shopping; increases litigation cost."
+        },
+        {
+          "id": "GOV_RF_03",
+          "name": "Foreign Governing Law",
+          "severity": "critical",
+          "description": "Specifies non-US law.",
+          "explanation_for_user": "Raises enforcement risk and cost for US entity."
+        }
+      ]
+    },
+    {
+      "clause_name": "Return or Destruction of Information",
+      "metadata": {
+        "clause_type": "return_destruction",
+        "criticality": "high",
+        "summary": "Disclosing Party chooses return or destruction; requires written certification.",
+        "related_concepts": ["Information Lifecycle"],
+        "business_justification": "Ensures clean data termination and proof of compliance."
+      },
+      "strategy": "Propose RETURN_100; fallback RETURN_101; escalate on no certification.",
+      "standard_position": {
+        "id": "RETURN_100",
+        "text": "Upon request or termination, Recipient must return or destroy all materials as elected by Discloser and certify completion in writing."
+      },
+      "fallback_position": {
+        "id": "RETURN_101",
+        "text": "Recipient destroys all materials post-termination; may retain one legal copy and automated backups, bound by NDA terms."
+      },
+      "red_flags": [
+        {
+          "id": "RETURN_RF_01",
+          "name": "No Certification Requirement",
+          "severity": "critical",
+          "description": "Lacks written proof of destruction.",
+          "explanation_for_user": "Without certification, compliance cannot be verified."
+        },
+        {
+          "id": "RETURN_RF_02",
+          "name": "Recipient’s Sole Discretion",
+          "severity": "high",
+          "description": "Lets recipient choose return or destruction.",
+          "explanation_for_user": "Discloser loses control; prototypes might be destroyed when return was needed."
+        },
+        {
+          "id": "RETURN_RF_03",
+          "name": "Broad Retention Rights",
+          "severity": "critical",
+          "description": "Permits indefinite retention for 'records'.",
+          "explanation_for_user": "Allows sensitive data to persist on recipient systems indefinitely."
+        }
+      ]
+    },
+    {
+      "clause_name": "Handling of Affiliates",
+      "metadata": {
+        "clause_type": "affiliates",
+        "criticality": "medium",
+        "summary": "Prohibits recipient from sharing with affiliates without consent.",
+        "related_concepts": ["Affiliate", "Disclosure Control"],
+        "business_justification": "Prevents uncontrolled data spread across recipient’s group entities."
+      },
+      "strategy": "Propose AFFL_100; fallback AFFL_101 with escalation.",
+      "standard_position": {
+        "id": "AFFL_100",
+        "text": "Disclosing Party includes its Affiliates; Recipient may not share with its Affiliates without prior written consent."
+      },
+      "fallback_position": {
+        "id": "AFFL_101",
+        "text": "Recipient may share only with need-to-know Affiliates bound by equal confidentiality; Recipient remains jointly liable."
+      },
+      "red_flags": [
+        {
+          "id": "AFFL_RF_01",
+          "name": "Broad Affiliate Rights",
+          "severity": "high",
+          "description": "Allows unrestricted sharing with all Affiliates.",
+          "explanation_for_user": "Expands exposure to entities you can’t monitor or enforce against."
+        }
+      ]
+    },
+    {
+      "clause_name": "Policy: Unrecognized Clauses",
+      "metadata": {
+        "clause_type": "default_handler",
+        "criticality": "high",
+        "summary": "A safety-net policy to handle clauses that are not defined in this playbook.",
+        "related_concepts": ["Scope Limitation", "Manual Escalation"],
+        "business_justification": "Ensures safe fallback for clauses outside NDA scope."
+      },
+      "strategy": "If a contractual clause is parsed but cannot be mapped to a defined clause_type in this playbook, the AI must: (1) Not analyze the clause, (2) Flag the clause as 'High Risk - Manual Review Required', and (3) Escalate to the human lawyer with the 'explanation_for_user'.",
+      "standard_position": {
+        "id": "N/A",
+        "text": "N/A"
+      },
+      "fallback_position": {
+        "id": "N/A",
+        "text": "N/A"
+      },
+      "red_flags": [
+        {
+          "id": "UNR_RF_01",
+          "name": "Unrecognized Clause",
+          "severity": "high",
+          "description": "The clause's content (e.g., 'Non-Solicitation', 'IP Assignment', 'Standstill') is outside the scope of the AI's current knowledge base for NDAs.",
+          "explanation_for_user": "This clause is outside my current knowledge base and requires your manual legal review. I cannot analyze its risk or suggest a replacement. Please review it carefully."
+        }
+      ]
+    }
+  ]
+}

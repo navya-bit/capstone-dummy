@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "Colony Bankcorp, Inc. (CBAN)",
+        "party_b": "Individual Director (Director)",
+        "effective_date": "2018-12-17",
+        "jurisdiction": "Georgia"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 33100000,
+        "outcome_summary": "This agreement was part of Colony Bankcorp's acquisition of LBC Bancshares, Inc. and its subsidiary Calumet Bank. The merger closed in May 2019, with Colony Bank surviving. The restrictive covenants successfully prevented executive flight and client poaching during the critical two-year integration period in the Georgia market."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(c)(ii) defines Confidential Information broadly, including data relating to the business, customer names, and financial projections, regardless of whether it constitutes a trade secret. It matches CI_DEF_100 by protecting information that is not generally known to competitors."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(b)(i) prohibits the use of Confidential Information or Trade Secrets for any purpose other than as required by law. This strictly limits the recipient's ability to leverage the data, aligning with USE_100."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(c)(ii) provides standard exclusions for information disclosed to the public (not by the Director), independently developed by others, or in the public domain. This aligns with the standard EXCL_100 position."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "The confidentiality obligations in Section 1(b)(i) last for as long as the information remains a trade secret or confidential. The overall agreement term is two years (Section 2). This combination ensures long-term protection for sensitive data, meeting the 3-year minimum equivalent for business data and perpetual for trade secrets per TERM_100."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement does not contain a specific clause requiring the return or destruction of materials, nor does it require a written certification of compliance. This triggers RETURN_RF_01 as a critical risk for the Discloser."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 4 selects Georgia law and jurisdiction. Since the playbook mandates Delaware (GOV_100) or New York (GOV_101), this selection of a different US state is flagged as GOV_RF_01."
+        },
+        {
+            "clause_type": "Non-Compete",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 1(b)(iii) contains a 2-year non-compete within a defined Restricted Territory (Georgia counties). This is an unrecognized restrictive covenant outside the scope of a standard NDA playbook and requires manual legal review."
+        },
+        {
+            "clause_type": "Non-Solicitation (Customers)",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 1(b)(ii) prohibits the solicitation of customers for a 2-year period. This is an unrecognized clause type in this playbook, requiring manual verification for enforceability."
+        },
+        {
+            "clause_type": "Non-Solicitation (Employees)",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 1(b)(iv) prohibits the recruitment or solicitation of employees for a 2-year period. This is an unrecognized restrictive covenant in the standard NDA playbook."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 1(b)(i) outlines the process for disclosure required by Law, including notice to CBAN. Per task rules, this is flagged as an unrecognized clause type for manual review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 1(d) grants CBAN the right to seek injunctive relief without posting a bond. This is mapped to UNR_RF_01 for manual validation."
+        }
+    ]
+}

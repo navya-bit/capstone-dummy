@@ -1,0 +1,80 @@
+{
+  "basic_info": {
+    "party_a": "BJ’s Wholesale, Inc.",
+    "party_b": "Leonard Green & Partners, L.P.",
+    "effective_date": "2011-03-21",
+    "jurisdiction": "Delaware"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 2800000000,
+    "outcome_summary": "Shortly after this agreement was signed, Leonard Green & Partners, in conjunction with CVC Capital Partners, executed a take-private acquisition of BJ’s Wholesale Club for approximately $2.8 billion. The deal represented a significant retail sector buyout, utilizing the due diligence enabled by this NDA to structure the final bid."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "The definition of Evaluation Material is broad and inclusive of oral, written, and electronic communications, as well as derived analyses. It does not require a 'confidential' stamp, aligning with the CI_DEF_100 standard."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement mandates that Evaluation Material be used 'solely for the purpose of evaluating a possible negotiated transaction.' This matches the USE_100 standard for pre-deal evaluations."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 1 provides the standard four exclusions (publicly available, prior possession, third-party source, and independent development), consistent with EXCL_100."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement includes specific procedures for legally compelled disclosures, requiring notice and cooperation. Per the protocol, this is mapped to UNR_RF_01 for manual review."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_100",
+      "risk_level": "low",
+      "analysis_summary": "The clause allows for return or destruction at the recipient's option and requires an officer's written certification upon request. It also includes modern exclusions for latent/forensic data, matching RETURN_100/101."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_02",
+      "risk_level": "high",
+      "analysis_summary": "The agreement terminates 18 months from the date of execution. This triggers the TERM_RF_02 red flag as it is significantly shorter than the preferred 3-year minimum for business information."
+    },
+    {
+      "clause_type": "Non-Solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The document contains a one-year non-solicitation and hire restriction for executive officers. This is outside the standard confidentiality playbook and requires manual legal review."
+    },
+    {
+      "clause_type": "Standstill",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement features a complex standstill provision (varying from 9 to 12 months) with 'Most Favored Nation' (MFN) treatment regarding other bidders' standstills. This must be reviewed manually."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement is governed by Delaware law, which is the primary preferred jurisdiction (GOV_100) in the playbook."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement explicitly acknowledges that money damages would be insufficient and entitles the company to equitable relief. Per the task instructions, this is mapped to UNR_RF_01."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "Identified standard provisions for No Representation (Warranty Disclaimer), Entire Agreement, and Counterparts. These are standard administrative terms."
+    }
+  ]
+}

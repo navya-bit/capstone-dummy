@@ -1,0 +1,86 @@
+{
+    "basic_info": {
+        "party_a": "COMVERGE, Inc.",
+        "party_b": "H.I.G. Middle Market, LLC",
+        "effective_date": "2011-11-15",
+        "jurisdiction": "Georgia"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 49000000,
+        "outcome_summary": "Following this NDA, H.I.G. Capital eventually acquired Comverge in May 2012 for approximately $49 million. The deal transitioned Comverge from a public company to a private entity under H.I.G.'s portfolio, focusing on demand response and energy management solutions."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 defines Confidential Information broadly, covering non-public financial, strategic, and operating information. It includes information the recipient 'reasonably ought to know' is confidential, which aligns with the pro-discloser standard CI_DEF_100 by not requiring strict markings."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 restricts the use of Confidential Information 'solely for the purpose of evaluating the Transaction.' This matches the standard position USE_100 for pre-deal evaluation."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 provides standard carve-outs (public domain, prior knowledge, third-party disclosure, and independent development) and requires the receiving party to 'demonstrate' these facts, consistent with EXCL_101."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 and 3 allow disclosure to Representatives (including affiliates and financing sources) on a need-to-know basis, provided they are bound by similar confidentiality terms. Section 23 specifically carves out portfolio companies that do not receive information, which is a common private equity modification of the AFFL_101 position."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 6 details the process for legally required disclosures, requiring prompt notice to the discloser. As an unrecognized clause type in the playbook, it is flagged for manual review."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 10 contains a two-year non-solicitation and non-hire covenant regarding key employees. This is a substantive restrictive covenant outside the scope of the confidentiality playbook (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 9 outlines a one-year standstill period preventing unauthorized acquisitions of securities or attempts to control management. This is a high-risk M&A-specific clause (UNR_RF_01)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Section 11 sets a fixed two-year term for the entire agreement. This triggers TERM_RF_03 because it lacks a perpetual carve-out for trade secrets, meaning all proprietary information loses protection after 24 months."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 7 requires the return or destruction of materials within ten days of a request and mandates a written certificate of compliance. This aligns with the preferred position RETURN_100."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 8 grants the right to seek injunctive relief without posting a bond. This is an unrecognized clause type requiring manual verification (UNR_RF_01)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 17 selects Georgia law. This triggers GOV_RF_01 because the playbook requires Delaware or New York; any other US jurisdiction is flagged as a red flag for unpredictability."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Groups Section 4 (No Export), Section 16 (Attorneys' Fees), Section 18 (Party Status), and Section 21 (No Warranty). These are standard administrative and liability-limiting provisions."
+        }
+    ]
+}

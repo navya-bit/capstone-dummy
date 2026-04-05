@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "Palm, Inc.",
+        "party_b": "PalmSource, Inc.",
+        "effective_date": "2001-12-03",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 250000000,
+        "outcome_summary": "This agreement facilitated the corporate spin-off of PalmSource as an independent entity to manage the Palm OS platform. Following this separation, PalmSource was eventually acquired by Access Co. in 2005 for approximately $324 million, while the hardware division (Palm, Inc.) was later acquired by HP."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition in Section 1.3 is broad, covering technical data, know-how, and business information in any form (written, oral, or learned by inspection). It specifically includes derived information and does not impose a strict marking requirement, aligning with CI_DEF_100."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.4 defines a 5-year term for standard Confidential Information while providing perpetual protection for 'Highly Confidential Information' (source code and PII). This matches the substance of TERM_100 by ensuring trade secrets and sensitive data have no fixed expiration."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2.1(ii) restricts use to the terms defined in the Transaction Agreements (the separation and business services context). This aligns with USE_101 as it governs use for carrying out obligations under a specific, already-defined corporate relationship."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 2.4 contains a 'Residuals' clause allowing the Receiving Party to use information retained in the 'unaided memories' of individuals. This violates the playbook (EXCL_RF_01) as it effectively creates a massive loophole that can nullify confidentiality protections."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement lacks a standard 'Return or Destruction' mandate. Section 5.2 (Survival) implies that parties simply keep the info until the 'Confidentiality Period' expires. This constitutes 'Broad Retention Rights' (RETURN_RF_03) by failing to require the return/deletion of sensitive materials upon request."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 7.6 specifies California law and jurisdiction. While a US forum, the playbook explicitly mandates Delaware or New York; therefore, California is considered an 'Unfavorable Jurisdiction' (GOV_RF_01) for this risk-averse profile."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Receiving/Disclosing party includes Subsidiaries (Section 1.11), and the obligations extend to them. This is consistent with AFFL_101 regarding sharing with need-to-know affiliates while maintaining liability."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2.5 covers compelled disclosure requirements. Per instructions, this is an unrecognized clause type outside the core playbook scope and requires manual legal review."
+        },
+        {
+            "clause_type": "Dispute Resolution",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Article 6 details a complex multi-step dispute resolution process including senior executive meetings, mediation, and mandatory arbitration. This is outside the standard NDA playbook scope (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Export Restrictions",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7.1 imposes technical data export compliance obligations. This is a specialized regulatory clause not covered by the standard NDA playbook (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Standard boilerplate found includes Descriptive Headings (7.7), Notices (7.8), Severability (7.10), No Waiver (7.11), and Counterparts (7.13). These are standard execution mechanics."
+        }
+    ]
+}

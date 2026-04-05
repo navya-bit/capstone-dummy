@@ -1,0 +1,62 @@
+{
+    "basic_info": {
+        "party_a": "Trace Australia Pty Ltd (Company/Distributor)",
+        "party_b": "Advanced ID Corporation (Benefactor)",
+        "effective_date": "2003-01-01",
+        "jurisdiction": "South Dakota, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1200000,
+        "outcome_summary": "This agreement facilitated a cross-border distribution partnership where Trace Australia acted as the regional distributor for Advanced ID's RFID (Radio Frequency Identification) tracking technologies, specifically targeting livestock and tire management industries in the Asia-Pacific region. The 'Benefactor' structure was used because Advanced ID was the primary IP owner providing technology to the Australian 'Distributor' and other 'Participants' in the supply chain."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Confidential Information is extremely broad and technical, specifically covering RFID technologies, source code, and network configurations. It effectively protects both tangible and intangible IP, meeting the CI_DEF_100 standard."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 (Statement of Purpose) and the Confidential Information section restrict use strictly to 'evaluating the possibility of entering into a business relationship.' This is a standard and protective functional constraint."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes the standard four exclusions: public domain, prior knowledge, independent development, and legal requirement (subpoena). This aligns with the EXCL_100 benchmark."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "The receiving party must return or destroy all materials upon request or termination and must provide a written certification of compliance within 30 days. This is a robust return provision."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement utilizes a tiered survival structure: Trade secrets are protected indefinitely, while all other confidential info is protected for 5 years post-termination. This is highly protective and exceeds the 3-year minimum."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Designates the laws of South Dakota, USA. This is a GOV_RF_01 risk flag as it deviates from the preferred Delaware or New York jurisdictions."
+        },
+        {
+            "clause_type": "Jurisdiction",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "While South Dakota is the primary venue, the agreement allows for enforcement in 'any Nation, Country, or State' necessary to protect the Benefactor's rights, which is quite broad for an international distributor."
+        },
+        {
+            "clause_type": "Equitable Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The parties acknowledge that a breach may cause irreparable injury, granting the right to seek injunctive and other equitable relief."
+        }
+    ]
+}

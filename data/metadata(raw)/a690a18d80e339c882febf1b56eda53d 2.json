@@ -1,0 +1,44 @@
+{
+    "basic_info": {
+        "party_a": "Opta Food Ingredients, Inc. (Company), via advisor Adams, Harkness & Hill, Inc.",
+        "party_b": "Sunrich Foods",
+        "effective_date": "2002-05-08",
+        "jurisdiction": "Massachusetts, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 28000000,
+        "outcome_summary": "Following this 2002 agreement, Sunrich Foods (a subsidiary of Stake Technology, now SunOpta Inc.) ultimately acquired Opta Food Ingredients in late 2002 for approximately $28 million. Opta specialized in starch-based food ingredients and fiber. This merger allowed the acquirer to significantly expand its specialty food ingredient portfolio. The standstill and non-solicitation clauses were critical during the due diligence phase, which involved sensitive proprietary food science data."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "Defines Confidential Information broadly to include the company's identity, oral/written information, and the fact that a transaction is being considered. Unlike the 'Marking' requirements in the Mentor Graphics agreement, this one is broader and doesn't explicitly mandate 'Confidential' labels for oral disclosures to be protected."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Restricts use solely to evaluating the transaction. It specifically prohibits use that is 'detrimental to the Company' and bars discussions with potential co-bidders without prior consent."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "STND_100",
+            "risk_level": "high",
+            "analysis_summary": "Includes an 18-month standstill period. It features a 'Competing Offer' exception (Section 4), allowing Sunrich to bid if a third party launches a tender offer for 50% or more of the company, ensuring Sunrich isn't locked out of a bidding war."
+        },
+        {
+            "clause_type": "non_solicitation",
+            "playbook_match_id": "NON_SOL_100",
+            "risk_level": "medium",
+            "analysis_summary": "A 1-year non-solicitation clause for Company personnel with whom Sunrich had contact during negotiations. This is standard to prevent talent poaching during M&A talks."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "low",
+            "analysis_summary": "Confidentiality obligations terminate after 5 years, or upon the execution of a superseding agreement or the consummation of the deal."
+        }
+    ]
+}

@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "BELCAN CORPORATION",
+        "party_b": "ARC COMMUNICATIONS, INC.",
+        "effective_date": "2003-04-01",
+        "jurisdiction": "Ohio"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 12000000,
+        "outcome_summary": "This agreement was a critical ancillary document to Belcan's acquisition of ARC's medical online training business. By securing a 5-year restrictive covenant period, Belcan successfully integrated the technology and customer base without competition from the seller, eventually expanding its technical staffing and engineering services into the healthcare education vertical."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 provides a robust definition of Confidential Information, covering software, marketing, customer lists, and pricing strategies. It protects information 'not readily known to the public,' aligning with CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement implicitly restricts use via Section 1's non-disclosure mandate and Section 3's non-competition constraints, ensuring the seller cannot leverage the data for any purpose other than the benefit of the Company. This meets the intent of USE_100."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "medium",
+            "analysis_summary": "Section 1 includes an exclusion for information 'readily known to the public.' However, it lacks standard exclusions for prior knowledge, third-party disclosure, or independent development. While acceptable in a seller-side covenant, it is narrower than the EXCL_101 standard."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 states the non-disclosure covenant has no geographical or temporal limitation, providing perpetual protection for trade secrets and confidential information. Sections 2 and 3 establish a 5-year term for solicitation and competition, exceeding the TERM_100 minimum requirements."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 requires the immediate delivery of all copies and originals of Confidential Information to Belcan upon Closing, with 'no request being required.' This proactive obligation satisfies RETURN_100."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 8 selects Ohio law. As the playbook specifically mandates Delaware or New York for predictability, the selection of Ohio is flagged as a critical risk under GOV_RF_01."
+        },
+        {
+            "clause_type": "Non-Compete",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3 prohibits ARC from having an ownership interest in or soliciting customers for any 'competing business' across the entire United States for 5 years. This is an unrecognized restrictive covenant requiring manual legal review."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2 prohibits the solicitation or employment of any Company employees for 5 years. As this falls outside the standard NDA playbook scope, it is flagged for manual review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5 grants Belcan the right to an immediate restraining order and injunction without having to prove damages. This is mapped to UNR_RF_01 per the task instructions."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Includes Section 6 (Severability) and Section 7 (Assignment). These are standard administrative provisions requiring no substantive escalation."
+        }
+    ]
+}

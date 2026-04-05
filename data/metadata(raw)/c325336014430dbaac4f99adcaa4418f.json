@@ -1,0 +1,79 @@
+{
+    "basic_info": {
+        "party_a": "BRS-HCC Investment Co., Inc.",
+        "party_b": "Heritage-Crystal Clean, LLC",
+        "additional_parties": [
+            "Bruckmann, Rosser, Sherrill & Co. II, L.P.",
+            "Bruckmann, Rosser, Sherrill & Co., Inc.",
+            "Bruce C. Bruckmann"
+        ],
+        "effective_date": "2004-02-24",
+        "jurisdiction": "Illinois"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 15000000,
+        "outcome_summary": "Following the execution of this agreement, BRS-HCC successfully subscribed for Units in Heritage-Crystal Clean, LLC. The parties proceeded with the anticipated equity investment and debt financing without any reported breaches of the non-competition, non-solicitation, or confidentiality covenants."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 defines confidential information based on the Uniform Trade Secrets Act and specifically includes customer lists and price information. It does not contain strict marking requirements or exclude derived information, aligning adequately with the fallback standard (CI_DEF_101). This securely protects the disclosing party's proprietary data without imposing unreasonable administrative burdens."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Embedded in Section 2, this clause dictates the process for legally required disclosures, mandating prompt notice to the Company. Per playbook instructions, compelled disclosure provisions fall outside the standard NDA scope. This triggers the Unrecognized Clause red flag (UNR_RF_01) and requires manual legal review."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 excludes information in the public domain or reasonably discoverable without access to internal documents. It successfully avoids high-risk residuals or SEC whistleblower impediments, matching the fallback position (EXCL_101). The business impact is a standard, low-risk boundary on what constitutes confidential information."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 permits BRSLP to share information with its investors, provided reasonable confidentiality restrictions are imposed and BRSLP remains liable for breaches. This mirrors the need-to-know sharing and joint liability principles of the fallback standard (AFFL_101). The risk is low as accountability and liability for downstream disclosures are maintained."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 2 requires non-disclosure 'at any time following this date', establishing a perpetual term for all confidential information rather than just trade secrets. This triggers the Indefinite Term for All Information red flag (TERM_RF_01). The business consequence is that over-breadth may render the general confidentiality obligations legally unenforceable in some jurisdictions."
+        },
+        {
+            "clause_type": "Non-Competition",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3 imposes a two-year non-compete restriction on BRS and BCB following the cessation of unit ownership. As a restrictive covenant, this is completely outside the scope of a standard NDA playbook. This triggers the Unrecognized Clause red flag (UNR_RF_01) and requires careful manual review by legal counsel."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 prohibits the solicitation of customers and employees during the Restricted Period. Similar to the non-compete, this restrictive covenant is outside the scope of the AI's current NDA knowledge base. It triggers the Unrecognized Clause red flag (UNR_RF_01) and necessitates manual escalation to evaluate its enforceability."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 6 establishes the right to equitable relief, injunctions, and attorney's fees in the event of a breach. Per the strict playbook instructions, injunctive relief clauses must always be mapped to the Unrecognized Clause red flag (UNR_RF_01). This clause requires manual legal review to assess enforcement mechanisms and prevailing party fee structures."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 9 specifies the laws of the State of Illinois and exclusive jurisdiction in Kane County, Illinois. This triggers the Unfavorable Jurisdiction red flag (GOV_RF_01) because it selects a US state jurisdiction other than the playbook's approved states (Delaware or New York). This introduces unpredictability and potential home-court advantage for the counterparty."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "This entry groups Sections 7, 8, 10, 11, 12, 13, and 14, which cover Severability, No Waiver, Benefit/Assignment, Notices, Modification, Construction, and Entire Agreement. These sections have been confirmed as standard execution mechanics and miscellaneous provisions requiring no substantive review. They are grouped under the standard Boilerplate identifier (UNR_RF_01) at a low risk level."
+        }
+    ]
+}

@@ -1,0 +1,77 @@
+{
+    "basic_info": {
+        "party_a": "BUCA, Inc.",
+        "party_b": "Bay Harbour Management, L.C.",
+        "additional_parties": [
+            "Piper Jaffray & Co. (as Agent)"
+        ],
+        "effective_date": "2008-02-19",
+        "jurisdiction": "Minnesota"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 50000000,
+        "outcome_summary": "This agreement preceded the eventual acquisition of BUCA, Inc. (parent of Buca di Beppo) by Planet Hollywood International, Inc. in late 2008. While Bay Harbour Management evaluated the deal, the standstill and non-solicitation provisions ensured an orderly sale process managed by Piper Jaffray."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of 'Evaluation Material' is exceptionally broad, covering all written or oral information, notes, and analyses derived therefrom. It specifically includes information obtained via access to the Company and does not require marking, aligning with the playbook's most protective standard."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement restricts use of Evaluation Material solely to 'the purpose of evaluating a Transaction.' This matches the playbook's preferred position (USE_100) by strictly prohibiting competitive or non-transactional use."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Disclosure is permitted to 'Agents' (directors, employees, advisors) and 'Lenders' (identified in writing). The recipient must inform these parties of the confidential nature and remains fully responsible for their breaches, consistent with the fallback position (AFFL_101)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "Section 11 explicitly states that confidentiality obligations terminate on the 'second anniversary of the date of this agreement.' This falls below the playbook's required 3-year minimum, triggering the 'Short Duration' red flag (TERM_RF_02)."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Contains standard carve-outs for public domain and non-confidential third-party disclosure. While it omits an explicit 'independent development' exclusion, the overall structure matches the risk level of the fallback position (EXCL_101)."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Mandates the return or destruction of all materials upon request and requires written certification. It includes a standard carve-out for internal/regulatory compliance copies, which is acceptable under the preferred standard (RETURN_100)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement is governed by the laws of Minnesota. As this is not New York or Delaware, it is flagged as an unfavorable jurisdiction (GOV_RF_01) requiring local counsel review."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2 details the process for legally required disclosures, including notice and cooperation for protective orders. As an 'outside scope' clause per the playbook, it is flagged as an unrecognized clause (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Standstill & Non-Solicit",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 (Standstill) and Section 9 (Non-Solicitation of Employees) impose significant 18-month commercial restrictions. These are categorized as unrecognized clauses (UNR_RF_01) needing manual legal sign-off."
+        },
+        {
+            "clause_type": "Injunctive Relief & Fee Shifting",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 10 (Equitable Remedies) and Section 11 (Attorney's Fees) are standard but categorized as unrecognized (UNR_RF_01) under the strict mapping rules."
+        }
+    ]
+}

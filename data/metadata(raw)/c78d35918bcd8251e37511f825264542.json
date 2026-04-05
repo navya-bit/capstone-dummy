@@ -1,0 +1,62 @@
+{
+    "basic_info": {
+        "party_a": "Wizard World, Inc.",
+        "party_b": "Randall S. Malinoff (Employee)",
+        "effective_date": "2016-07-14",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 275000,
+        "outcome_summary": "This agreement accompanied the hiring of Randall Malinoff as COO of Wizard World. It contains a highly unusual intellectual property carve-out (Section 3d) that favored the executive. The relationship concluded in 2017 following a management restructuring; the survival of the non-disclosure obligations remained the primary post-termination protection for Wizard World's convention planning 'know-how'."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3(a) defines 'Proprietary Information' broadly to include proposals, marketing, and source code. It does not require physical marking to be protected, aligning with the CI_DEF_100 standard of protecting all non-public information used in the course of employment."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 3(c) and Section 9 provide that confidentiality obligations survive 'thereafter' and 'survive the termination of employment.' This creates an indefinite term for all information, triggering the TERM_RF_01 red flag as it lacks a typical 5-year expiration for non-trade secret data."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3(c) prohibits the use of Proprietary Information for the Employee's own benefit or purposes, restricting use solely to the conditions of employment. This matches the intent of USE_101."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement contains no explicit requirement for the return or destruction of materials upon termination, nor any exceptions for IT backups. This triggers the RETURN_RF_01 red flag for failing to provide an operational process for data retrieval."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 8 selects New York law and courts. This is a standard, highly predictable jurisdiction for commercial and employment disputes, aligning with the GOV_101 'Gold Standard'."
+        },
+        {
+            "clause_type": "Intellectual Property Ownership",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 3(d) contains a highly unusual 'No Work for Hire' clause, stating that no IP created by the Employee belongs to the Employer until the Employee is 'fully compensated.' This is a significant departure from standard corporate practice and triggers the UNR_RF_01 Unrecognized Clause red flag, as it puts the company's IP ownership at risk."
+        },
+        {
+            "clause_type": "Non-Competition",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2 prohibits the Employee from engaging in any business 'substantially similar' to the Employer during the term of employment. While limited to the employment period, it is a restrictive covenant flagged as UNR_RF_01."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 1 prohibits the solicitation of employees and customers during the employment period. This is a commercial restriction outside the scope of a standard NDA, triggering the UNR_RF_01 red flag."
+        }
+    ]
+}

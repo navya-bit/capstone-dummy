@@ -1,0 +1,71 @@
+{
+    "basic_info": {
+        "party_a": "Naugatuck Valley Financial Corporation",
+        "party_b": "The Stilwell Group",
+        "additional_parties": [
+            "Director"
+        ],
+        "effective_date": "2014-01-01",
+        "jurisdiction": "Connecticut"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 150000000,
+        "outcome_summary": "This agreement was executed as part of a settlement between the Company and the Stilwell Group, an activist investor, allowing for board representation. Following the appointment of the Director and the sharing of nonpublic information under these terms, the Company eventually explored strategic alternatives, leading to its acquisition by Liberty Bank."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement defines protected information broadly as 'all nonpublic information concerning the Company and its subsidiaries.' This aligns with CI_DEF_100 as it protects data based on its nonpublic nature without imposing a strict marking requirement."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "The information is disclosed 'in connection with the Director serving on the Boards' and for 'employees and agents who have a need to know.' This matches USE_101 as the purpose is limited to carrying out obligations within a specific defined relationship."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 8 states that all covenants and agreements 'shall survive the execution and delivery of this Agreement' without specifying an expiration date for confidentiality. This creates an indefinite term for all information, triggering TERM_RF_01."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement specifies Connecticut law and exclusive jurisdiction in Connecticut courts. As this is not Delaware or New York, it is flagged as GOV_RF_01 (Unfavorable Jurisdiction) per the playbook instructions."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The contract omits any provision regarding the return or destruction of information or a requirement for written certification. This triggers RETURN_RF_01 as the Disclosing Party lacks a mechanical right to ensure data is purged."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement explicitly names multiple Stilwell entities and allows information to be shared among their employees and agents who need to know. This follows the sharing and responsibility logic of AFFL_101."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "UNKNOWN",
+            "risk_level": "high",
+            "analysis_summary": "The agreement fails to list the standard four exclusions from confidentiality (public domain, independent development, etc.). This lack of standard carve-outs is highly unusual and creates significant legal risk for the recipient."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 provides for specific performance and injunctive relief without the requirement to post a bond. As an unrecognized clause type in the standard NDA playbook, it is flagged for manual review under UNR_RF_01."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Includes standard sections for Entire Agreement (Section 5), Severability (Section 7), and Counterparts (Section 10). These are standard execution mechanics that do not require substantive risk assessment."
+        }
+    ]
+}

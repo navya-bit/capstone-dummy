@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Cyberlux Corporation",
+        "party_b": "International Consolidated Technologies",
+        "effective_date": "2001-11-30",
+        "jurisdiction": "North Carolina"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 2500000,
+        "outcome_summary": "This NDA supported initial discussions for a manufacturing and tooling services agreement. Following the exchange of proprietary designs, ICT provided specialized hardware components for Cyberlux's early portable lighting systems, establishing a long-term vendor relationship that spanned several product cycles."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "medium",
+            "analysis_summary": "Section 1 defines Proprietary Information as information 'designated as proprietary.' This triggers CI_DEF_101 because it places a marking/designation burden on the Disclosing Party, potentially leaving unmarked but sensitive oral or written data unprotected."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(b) restricts the use of information to 'any joint project between Cyberlux and ICT' and prohibits use for the receiving party's own benefit. This aligns with the USE_101 standard for a specific business relationship."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 includes the standard exclusions for public domain, prior knowledge, independent development, and third-party disclosure. It follows the EXCL_101 framework requiring the recipient to demonstrate the exception."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 2(f) requires the prompt return of materials upon written request but fails to mention destruction as an alternative or require a written certification of compliance. This triggers the RETURN_RF_01 red flag."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(a) provides for a 3-year confidentiality period from the date of disclosure. This meets the minimum duration requirement of the TERM_100 playbook standard."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(c) allows disclosure to Representatives (including affiliates) on a need-to-know basis and requires the receiving party to inform them of the obligations. This aligns with the AFFL_101 fallback position."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 5(b) specifies North Carolina law. As this is not Delaware or New York, it is flagged as GOV_RF_01 (Unfavorable Jurisdiction) per the playbook instructions."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 1(vi) addresses disclosures required by court order or subpoena. This is an unrecognized clause type in the primary NDA playbook and requires manual legal review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 explicitly grants the right to seek injunctive or other equitable relief to remedy a breach. This is mapped to UNR_RF_01 as an unrecognized clause type requiring manual oversight."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Includes standard sections for Entire Agreement (5a), No Waiver (5c), and Severability (5d). These represent standard execution mechanics with no substantive legal risk impact."
+        }
+    ]
+}

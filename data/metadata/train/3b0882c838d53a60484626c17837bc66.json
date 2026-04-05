@@ -1,0 +1,86 @@
+{
+  "basic_info": {
+    "party_a": "CVS Caremark Corporation",
+    "party_b": "Longs Drug Stores Corporation",
+    "effective_date": "2008-07-08",
+    "jurisdiction": "New York"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 2900000000,
+    "outcome_summary": "Following the execution of this NDA, CVS Caremark successfully completed its due diligence of Longs Drug Stores. In August 2008, CVS Caremark announced a definitive agreement to acquire Longs Drug Stores for approximately $2.9 billion, significantly expanding its retail pharmacy footprint in the Western United States."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement defines Confidential Information broadly, encompassing oral, written, and electronic forms regardless of marking. This perfectly aligns with the CI_DEF_100 standard position, ensuring that information shared during fast-paced diligence is protected without creating strict marking burdens."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement outlines standard exceptions to confidentiality, including information that is publicly available or previously known without confidentiality obligations. This adequately satisfies the EXCL_101 fallback standard by omitting harmful residuals clauses, although it lacks an explicit independent development carve-out."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement permits disclosure to Representatives, which includes affiliates, strictly on a need-to-know basis, and explicitly states that the receiving party remains responsible for any breaches by these Representatives. This aligns with the AFFL_101 fallback standard, allowing operational flexibility while maintaining strict liability."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "The permitted use of the Confidential Information is strictly limited to evaluating the possible Transaction. This matches the USE_100 standard position, successfully preventing the recipient from leveraging the data for competitive advantages or other general business purposes."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_RF_02",
+      "risk_level": "high",
+      "analysis_summary": "The clause states that CVS 'shall elect either to destroy or to return' the Confidential Information. This triggers the Recipient's Sole Discretion (RETURN_RF_02) high red flag. Allowing the receiving party to unilaterally choose the method of data remediation deprives the disclosing party of control over its sensitive information lifecycle."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement contains a compelled disclosure mechanism detailing notice requirements and protective order cooperation. Per strict playbook instructions, Compelled Disclosure clauses always trigger the Unrecognized Clause (UNR_RF_01) red flag. A manual review by legal counsel is required to ensure these procedural mechanics adequately protect the disclosing party."
+    },
+    {
+      "clause_type": "Non-Solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement includes an eighteen-month non-solicitation restriction on hiring management-level employees. Because restrictive employment covenants fall outside the scope of the standard NDA playbook, this triggers the Unrecognized Clause (UNR_RF_01) red flag. It necessitates an off-system manual review to confirm enforceability under applicable state laws."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The contract grants the non-breaching party the right to seek injunctive relief and specific performance. As mandated by playbook rules, Injunctive Relief provisions map strictly to the Unrecognized Clause (UNR_RF_01) red flag. A legal professional must manually review this section to confirm its validity under the chosen governing law."
+    },
+    {
+      "clause_type": "No Grant of Rights",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement explicitly reserves all intellectual property rights to the disclosing party and denies any implied licenses. Since intellectual property reservation clauses fall outside the specified scope of the current NDA playbook, this maps to the Unrecognized Clause (UNR_RF_01) red flag. It requires manual review to ensure alignment with corporate IP strategy."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_02",
+      "risk_level": "high",
+      "analysis_summary": "The agreement stipulates the laws of the State of New York as the governing law but entirely omits any clause establishing exclusive jurisdiction. This triggers the Non-Exclusive Jurisdiction (GOV_RF_02) high red flag. The lack of an exclusive forum selection enables forum shopping and significantly increases the cost and unpredictability of potential litigation."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_03",
+      "risk_level": "critical",
+      "analysis_summary": "The agreement stipulates a hard termination date exactly on the third anniversary of the effective date, with absolutely no survival period or carve-out for trade secrets. This triggers the No Trade Secret Carve-Out (TERM_RF_03) critical red flag. Enforcing a hard expiration date creates a massive risk of permanently forfeiting statutory trade secret protections."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement contains standard execution mechanics, including Severability, Modification/Waiver, Assignment, and No Representations or Warranties clauses. These standard administrative provisions have been grouped together as they govern routine contract interpretation and carry no substantive legal risk. They require no individual manual review."
+    }
+  ]
+}

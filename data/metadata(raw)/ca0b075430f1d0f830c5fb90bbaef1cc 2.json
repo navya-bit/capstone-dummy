@@ -1,0 +1,80 @@
+{
+  "basic_info": {
+    "party_a": "Tiffany and Company",
+    "party_b": "Participant (Employee receiving equity awards)",
+    "effective_date": "2014",
+    "jurisdiction": "New York, United States"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "This non-competition and confidentiality covenant was executed as a condition for employees of Tiffany and Company to receive equity awards and deferred compensation benefits. The agreement restricts the employee from competing with the company, soliciting employees or clients, and disclosing confidential business information while also establishing forfeiture penalties if the employee breaches these obligations."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality_definition",
+      "playbook_match_id": "CI_DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential Information is defined broadly to include product designs, marketing strategies, financial information, customer data, vendor information, and internal systems, while excluding information that becomes publicly available or is received from a lawful non-confidential source. This aligns with CI_DEF_101."
+    },
+    {
+      "clause_type": "confidentiality_obligation",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "The participant agrees not to disclose or use confidential information to the detriment of the company. Disclosure is only permitted where legally required and subject to notification and protective measures. This limitation aligns with USE_100."
+    },
+    {
+      "clause_type": "compelled_disclosure",
+      "playbook_match_id": "COMP_DISC_100",
+      "risk_level": "low",
+      "analysis_summary": "If disclosure is required by a court or government authority, the participant must notify Tiffany, assist in obtaining a protective order, and disclose only the portion legally required. This process aligns with COMP_DISC_100."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_100",
+      "risk_level": "low",
+      "analysis_summary": "Confidentiality obligations continue beyond the duration of the non-competition covenant, effectively creating an indefinite confidentiality obligation until information becomes public. This aligns with TERM_100."
+    },
+    {
+      "clause_type": "non_competition",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The participant is restricted from engaging in competing retail or wholesale jewelry businesses for a defined period after employment termination. These non-competition restrictions fall outside the NDA confidentiality clause taxonomy."
+    },
+    {
+      "clause_type": "non_solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement prohibits the participant from soliciting Tiffany employees or customers during the restricted period. Employee and client solicitation restrictions are not part of the NDA confidentiality clause taxonomy."
+    },
+    {
+      "clause_type": "equity_forfeiture",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "If the participant breaches the non-competition covenant, equity awards may be forfeited and previously realized equity proceeds must be repaid. These compensation clawback provisions regulate employee incentives rather than confidentiality obligations."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement provides for injunctive relief and equitable remedies if the participant breaches the restrictive covenants. Enforcement mechanisms fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "arbitration",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "Disputes related to the agreement must be resolved through arbitration under the rules of the American Arbitration Association, with limited exceptions for equitable relief. Arbitration clauses are procedural provisions outside the NDA taxonomy."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_00",
+      "risk_level": "low",
+      "analysis_summary": "The agreement specifies that it is governed by the laws of the State of New York. New York is generally considered a preferred jurisdiction in NDA playbooks due to its developed commercial law framework, aligning with GOV_RF_00."
+    },
+    {
+      "clause_type": "boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes standard administrative provisions such as notice procedures, assignment rights, amendment requirements, and entire agreement clauses. These provisions govern contract administration rather than confidentiality obligations."
+    }
+  ]
+}

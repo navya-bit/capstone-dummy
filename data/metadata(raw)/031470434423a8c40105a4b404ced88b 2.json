@@ -1,0 +1,56 @@
+{
+    "basic_info": {
+        "party_a": "Kite Pharma, Inc. (Kite)",
+        "party_b": "Gilead Sciences, Inc. (Company)",
+        "effective_date": "2017-02-10",
+        "jurisdiction": "California, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 11900000000,
+        "outcome_summary": "This NDA was the precursor to one of the most significant biotech acquisitions in history. In August 2017, just six months after signing this agreement, Gilead acquired Kite Pharma for approximately $11.9 billion. This deal allowed Gilead to enter the cell therapy market, specifically gaining access to Kite's CAR-T therapy (Yescarta), which was nearing FDA approval at the time. The strict 'Chemical Structure' exclusion in Section 1.2 reflects the high stakes of protecting molecular IP during due diligence."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "high",
+            "analysis_summary": "Section 1.2 contains a unique and critical 'Chemical Structure' carve-out. It explicitly excludes chemical structures or protein sequences from the definition of Confidential Information unless a separate written request and agreement are made. This protects both parties from accidental contamination of their core molecular IP."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Standard use restriction to the 'Purpose' (evaluating a business transaction). Section 2.4 includes a robust 'Common Interest' provision to preserve attorney-client privilege during the exchange of legal/regulatory data."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "medium",
+            "analysis_summary": "Standard exclusions apply. However, Section 3.2 adds a protective layer for the Discloser: specific details aren't 'public' just because they are part of a general public concept, and unique 'combinations' of public elements remain confidential."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3.6 allows for return or destruction. It includes standard modern language protecting electronic back-up tapes created by routine archiving, ensuring the IT departments aren't burdened with impossible deletion tasks."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "low",
+            "analysis_summary": "The disclosure period is 5 years (Section 4.1), and the confidentiality obligations survive for 7 years from the Effective Date (Section 4.2). This is a strong, long-term protection suitable for the pharmaceutical industry."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Governed by California law. Both companies were based in California (Santa Monica and Foster City), making this the natural choice for jurisdiction."
+        },
+        {
+            "clause_type": "Non-solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "N/A",
+            "analysis_summary": "Interestingly, this agreement does NOT include a non-solicitation or standstill clause. In large biotech deals, these are often handled in separate, subsequent documents once the 'Purpose' moves from discussion to formal bidding."
+        }
+    ]
+}

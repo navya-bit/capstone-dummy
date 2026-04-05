@@ -1,0 +1,68 @@
+{
+    "basic_info": {
+        "party_a": "General Electric Company (GE)",
+        "party_b": "Clarient, Inc.",
+        "effective_date": "2010-06-06",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 580000000,
+        "outcome_summary": "Following the execution of this agreement, GE Healthcare announced a definitive agreement to acquire Clarient, Inc., a leading molecular diagnostics company, for approximately $580 million in cash. The acquisition was a strategic move to bolster GE's cancer diagnostics capabilities. The robust dispute resolution and confidentiality frameworks provided here successfully governed the due diligence process through to the deal's closure in late 2010."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Background Section C and Section 2 define 'Evaluation Material' broadly, including notes and derivatives, without a marking requirement. This aligns with CI_DEF_100, providing comprehensive coverage for all shared data."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 4 states that the obligations 'shall continue in effect' even after return or destruction of materials, but no sunset date is provided. Per the playbook, this indefinite duration for all information is a critical risk (TERM_RF_01), as it may be unenforceable under New York law for non-trade secret data."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(a) restricts the use of Evaluation Material 'solely for the purpose of evaluating a possible Transaction.' This matches the USE_100 standard, strictly prohibiting competitive or unauthorized use."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 5 includes the four standard exclusions. It also includes a 'no actual knowledge' proviso for third-party disclosures, which is slightly more recipient-friendly but remains within the EXCL_101 standard of shifting the burden of proof to the recipient."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 8 designates New York law. This is a highly favorable and predictable jurisdiction for large-scale corporate transactions, matching GOV_100."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 requires the return or destruction of materials upon request. While it allows a copy to be kept for legal/compliance purposes (a standard institutional carve-out), it satisfies the core RETURN_100 requirement for a definitive purge mechanism."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 holds the Receiving Party responsible for any breach by its Representatives (defined to include affiliates). This aligns with AFFL_101. Notably, Section 2 includes a specific carve-out for GE's then-affiliate NBC Universal to prevent accidental breaches via news dissemination."
+        },
+        {
+            "clause_type": "Dispute Resolution",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Sections 9 and 10 mandate a multi-tiered dispute resolution process: 60 days of mandatory mediation followed by binding arbitration. While structured, the prohibition on punitive or consequential damages and the mandatory mediation period are substantive procedural hurdles flagged as UNR_RF_01."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 9 permits seeking temporary/preliminary injunctive relief specifically to protect against harm during the 60-day mediation window. This is a specialized procedural carve-out requiring manual legal review."
+        }
+    ]
+}

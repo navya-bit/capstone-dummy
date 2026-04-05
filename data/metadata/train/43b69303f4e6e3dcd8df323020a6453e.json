@@ -1,0 +1,86 @@
+{
+    "basic_info": {
+        "party_a": "Xerox Corporation",
+        "party_b": "Global Imaging Systems, Inc.",
+        "effective_date": "2007-02-12",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1500000000,
+        "outcome_summary": "This NDA paved the way for Xerox's strategic acquisition of Global Imaging Systems (GIS) for approximately $1.5 billion shortly after the agreement was signed. The transaction allowed Xerox to significantly expand its distribution reach to small and mid-sized businesses."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 provides a broad definition of Confidential Information including business information in any form, customer data, and derived analyses. This matches CI_DEF_100 as it protects all non-public info without a strict marking requirement, providing maximum protection for the discloser."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Section 8 and Section 22 state the duty to protect information expires two years from the Effective Date, with no carve-out for trade secrets. This matches TERM_RF_03 (No Trade Secret Carve-Out) because it would legally allow the recipient to disclose trade secrets after only two years, effectively destroying their status as trade secrets."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 5 restricts the use of Confidential Information solely for the purpose of evaluating a possible business relationship (a 'Potential Transaction'). This aligns with USE_100 by preventing competitive use and ensuring the data is used only for the intended deal evaluation."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 allows sharing with Representatives (defined in Section 3 to include affiliates) on a need-to-know basis, while holding the Recipient responsible for any breaches by such parties. This matches the AFFL_101 fallback position of sharing with need-to-know affiliates while maintaining liability."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 10 contains a 'Residuals' clause allowing the use of information retained in 'unaided memory' by those having access. This triggers the EXCL_RF_01 (Residuals Clause) red flag, which is critical as it essentially creates a loophole where employees can walk away with and use proprietary concepts without technically violating the NDA."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 9 requires the return or destruction of materials but fails to mention a requirement for a written certification of destruction. This matches the RETURN_RF_01 red flag, leaving the Discloser with no formal proof or legal assurance that the data has actually been purged."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 16 designates the laws of the State of Delaware as the governing law. This matches the GOV_100 standard position, providing a predictable and sophisticated legal forum for resolving potential disputes."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 13 contains a one-year non-solicitation provision regarding officers and management employees. This is an unrecognized clause (UNR_RF_01) outside the standard NDA confidentiality scope, requiring manual review to ensure it doesn't overly restrict HR operations."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 21 contains a 12-month standstill agreement preventing Xerox from hostile acquisitions or proxy contests. This is flagged as UNR_RF_01 (Unrecognized Clause) as it is a complex M&A provision outside the basic NDA playbook scope."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 10 includes detailed procedures for disclosures required by government bodies or courts. As per the task instructions, this is mapped to UNR_RF_01 and requires manual oversight by legal personnel."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 14 provides for equitable relief and specific performance. This is mapped to UNR_RF_01 as an unrecognized clause that, while standard, requires verification against specific corporate litigation preferences."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Includes standard provisions for Severability (17), No Agency/Relationship (18), No Waiver (19), and Counterparts/Facsimile Signatures (20). These are standard execution mechanics and present no substantive legal risk."
+        }
+    ]
+}

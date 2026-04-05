@@ -1,0 +1,116 @@
+{
+  "basic_info": {
+    "party_a": "Innotrac Corporation",
+    "party_b": "Dynamic Response Group, Inc.",
+    "effective_date": "2008-07-09",
+    "jurisdiction": "Georgia, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "Innotrac Corporation and Dynamic Response Group entered into a mutual non-disclosure agreement to facilitate the exchange of confidential technical and business information while evaluating and establishing a business outsourcing relationship."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "purpose_of_disclosure",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential information may be exchanged solely for evaluating and supporting a potential outsourcing business relationship between the parties."
+    },
+    {
+      "clause_type": "definition_of_confidential_information",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential Information includes technical, operational, marketing, financial and personnel information disclosed by one party to the other."
+    },
+    {
+      "clause_type": "exceptions_to_confidential_information",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "Information obtained from third parties without confidentiality obligations, publicly available information, or independently developed information is excluded from confidentiality obligations."
+    },
+    {
+      "clause_type": "restricted_use_and_disclosure",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "The receiving party may use confidential information only for the specified business relationship and must protect it using reasonable care."
+    },
+    {
+      "clause_type": "representative_access_control",
+      "playbook_match_id": "USE_102",
+      "risk_level": "low",
+      "analysis_summary": "Confidential information may be shared only with employees or agents who have a legitimate need to know and who are informed of confidentiality obligations."
+    },
+    {
+      "clause_type": "compelled_disclosure",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "If disclosure is required by law, the receiving party must notify the disclosing party and cooperate in seeking protective measures."
+    },
+    {
+      "clause_type": "copying_and_marking",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Authorized copies of confidential information must contain the same confidentiality notices as the original materials."
+    },
+    {
+      "clause_type": "term_and_survival",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement remains effective during the term of the related services agreement and for two years following its expiration or termination."
+    },
+    {
+      "clause_type": "return_or_destruction_of_information",
+      "playbook_match_id": "RET_101",
+      "risk_level": "low",
+      "analysis_summary": "Upon request or termination, the receiving party must return or destroy all confidential information and copies."
+    },
+    {
+      "clause_type": "independent_development",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement does not prevent the receiving party from independently developing or marketing competing products provided confidential information is not used."
+    },
+    {
+      "clause_type": "no_license_granted",
+      "playbook_match_id": "IP_101",
+      "risk_level": "low",
+      "analysis_summary": "No intellectual property rights or licenses are granted through disclosure of confidential information."
+    },
+    {
+      "clause_type": "confidentiality_of_agreement_terms",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The parties agree not to disclose the existence or terms of the agreement or the sharing of confidential information."
+    },
+    {
+      "clause_type": "assignment",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement may not be assigned without prior consent except in certain cases involving affiliates or successors of the company."
+    },
+    {
+      "clause_type": "governing_law_and_jurisdiction",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement is governed by the laws of the State of Georgia with jurisdiction in the appropriate state or federal courts."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "REM_101",
+      "risk_level": "low",
+      "analysis_summary": "Either party may seek injunctive relief in court to enforce confidentiality obligations."
+    },
+    {
+      "clause_type": "entire_agreement",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement constitutes the entire understanding between the parties regarding confidentiality."
+    },
+    {
+      "clause_type": "publicity_restrictions",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "Neither party may use the other party’s name, trademarks or confidential materials in publicity or promotional activities without consent."
+    }
+  ]
+}

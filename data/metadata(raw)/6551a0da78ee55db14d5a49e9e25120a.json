@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Biosite Incorporated",
+        "party_b": "Beckman Coulter, Inc.",
+        "effective_date": "2006-05-11",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1550000000,
+        "outcome_summary": "Following this confidentiality agreement and subsequent amendments (including a reduction of the standstill period), Beckman Coulter successfully acquired Biosite in 2007 for approximately $1.55 billion. The deal was a significant consolidation in the medical diagnostics sector, specifically bringing Biosite's rapid diagnostic tests for cardiovascular and infectious diseases into Beckman's portfolio."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Confidential Information is broad, covering both disclosed data and derivative materials prepared by the Recipient. It does not require a marking burden, which aligns with CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3(a) limits the use of information strictly to the purpose of evaluating and negotiating a possible transaction. This matches the standard USE_100 position."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 includes the standard four exclusions: public availability, prior possession, third-party disclosure, and independent development. This aligns with EXCL_100."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5(c) provides detailed procedures for legally required disclosures, including a notice requirement and a duty to cooperate. As these specific mechanics are not in the core playbook, they require manual review."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 8 prohibits the solicitation of 'Specified Employees' for a period of 12 months, with standard carve-outs for general advertisements. As a behavioral covenant, this requires manual legal confirmation."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 includes an 18-month standstill (later amended to end in March 2007) preventing hostile acquisitions or proxy contests. This is a substantive M&A provision requiring manual approval."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 6 (as amended by the June 2, 2006 letter) requires return or destruction of materials but allows legal counsel and financial advisors to retain archival sets for compliance. This aligns with the RETURN_101 fallback."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement does not specify a clear expiration for the confidentiality obligations in Section 3, effectively making them perpetual. This triggers the TERM_RF_01 Red Flag."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement is governed by California law. As this is not Delaware or New York, it is flagged as an unfavorable jurisdiction (GOV_RF_01)."
+        },
+        {
+            "clause_type": "Pre-Existing Agreements",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 13(e) explicitly preserves the obligations of several prior development and supply agreements between the parties. This interaction between multiple contracts creates a complex legal web and requires manual review."
+        }
+    ]
+}

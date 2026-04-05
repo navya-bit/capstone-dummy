@@ -1,0 +1,98 @@
+{
+  "basic_info": {
+    "party_a": "Techwell, Inc.",
+    "party_b": "Intersil Corporation",
+    "effective_date": "2010-01-07",
+    "jurisdiction": "California, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "Techwell, Inc. entered into this confidentiality agreement with Intersil Corporation in connection with Intersil’s potential interest in pursuing a strategic transaction or acquisition involving Techwell. The agreement governs the disclosure, use, and protection of confidential information shared during the evaluation process."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "definition_of_confidential_information",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential Information includes written, oral, visual, and electronic information related to the company and the fact that discussions or negotiations regarding a potential transaction are taking place."
+    },
+    {
+      "clause_type": "limited_use_of_information",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "The recipient may use confidential information solely for evaluating a potential transaction with the company."
+    },
+    {
+      "clause_type": "restricted_disclosure",
+      "playbook_match_id": "USE_102",
+      "risk_level": "low",
+      "analysis_summary": "Confidential information may only be shared with employees, directors, officers, agents, and advisors who need the information to evaluate the transaction and who agree to maintain confidentiality."
+    },
+    {
+      "clause_type": "return_or_destruction_of_information",
+      "playbook_match_id": "RET_101",
+      "risk_level": "low",
+      "analysis_summary": "Upon termination of discussions or request by the company, the recipient must return or destroy all confidential materials and certify destruction, with limited retention permitted for legal recordkeeping."
+    },
+    {
+      "clause_type": "exclusions_from_confidential_information",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "Information is excluded from confidentiality obligations if it becomes publicly available or is obtained lawfully from a third party without confidentiality obligations."
+    },
+    {
+      "clause_type": "no_warranty",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The company and its advisors provide confidential information without representations or warranties regarding accuracy or completeness."
+    },
+    {
+      "clause_type": "compelled_disclosure",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "If disclosure is legally required, the recipient must notify the company and cooperate in seeking a protective order or limiting the scope of disclosure."
+    },
+    {
+      "clause_type": "standstill_provision",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "For three years, the recipient may not acquire securities or assets of the company, solicit proxies, form shareholder groups, seek control, or propose transactions without the company's consent."
+    },
+    {
+      "clause_type": "employee_non_solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "For three years, each party agrees not to solicit or hire employees of the other party who were identified during transaction discussions, subject to certain exceptions."
+    },
+    {
+      "clause_type": "tax_disclosure_exception",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement allows disclosure of tax treatment and tax structure information relating to the contemplated transaction."
+    },
+    {
+      "clause_type": "breach_notification",
+      "playbook_match_id": "REM_102",
+      "risk_level": "low",
+      "analysis_summary": "Each party must promptly notify the other party of any prohibited disclosure or breach of the agreement."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "REM_101",
+      "risk_level": "low",
+      "analysis_summary": "The company may seek specific performance or injunctive relief if confidentiality obligations are breached."
+    },
+    {
+      "clause_type": "no_obligation_to_transact",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement does not obligate either party to proceed with a transaction or negotiations."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement is governed by the laws of the State of California."
+    }
+  ]
+}

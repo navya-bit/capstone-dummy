@@ -1,0 +1,96 @@
+{
+  "basic_info": {
+    "party_a": "Shire US Inc.",
+    "party_b": "New River Pharmaceuticals Inc.",
+    "additional_parties": [
+      "Shire Pharmaceutical Inc.",
+      "Shire Biochem Inc.",
+      "Shire LLC",
+      "Shire Pharmaceutical Development Inc.",
+      "Shire US Manufacturing Inc.",
+      "Shire Development Inc.",
+      "Shire Pharmaceutical Development ltd",
+      "Shire Pharmaceutical Group plc",
+      "Shire Regulatory Inc.",
+      "Shire IP Services Corporation",
+      "Susan Hawlk",
+      "Clinical Development Consultants Inc.",
+      "Albany Molecular Research, Inc.",
+      "Patheon Inc."
+    ],
+    "effective_date": "2002-07-16",
+    "jurisdiction": "Virginia"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 150000000,
+    "outcome_summary": "Following the execution of this NDA and subsequent third-party audits, the parties successfully completed their diligence phase. Shire US Inc. ultimately entered into a definitive collaboration agreement to co-develop and commercialize New River's NRP104 product. The resulting pharmaceutical partnership yielded significant market revenue and a successful FDA approval."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_RF_02",
+      "risk_level": "high",
+      "analysis_summary": "Section 1(a)(iii) requires that orally or visually disclosed information be reduced to a tangible form and delivered within ten days to be protected. This violates the playbook by triggering the Exclusion of Oral or Unsummarized Information (CI_RF_02) red flag. It creates a significant administrative burden and a high risk that fast-moving verbal discussions will inadvertently lose confidentiality protections."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_03",
+      "risk_level": "critical",
+      "analysis_summary": "Section 12 dictates that the agreement remains in effect for exactly five years from the Effective Date, with no exception for trade secrets. This triggers the No Trade Secret Carve-Out (TERM_RF_03) critical red flag. By imposing a hard expiration on all data, the disclosing party could permanently forfeit its statutory trade secret rights after five years."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 3(d) restricts the use of Confidential Information strictly to the defined 'Business Purpose' (evaluating a potential business transaction). This directly aligns with the playbook's standard position (USE_100) for pre-deal NDAs. The language successfully prevents the recipient from utilizing the data for competitive advantage or general internal use."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "Section 5 enumerates the standard exceptions to confidentiality and appropriately requires the receiving party to 'demonstrate by competent proof' that an exclusion applies. This satisfies the playbook's EXCL_101 fallback standard. It safely omits problematic residuals rights and does not interfere with regulatory whistleblower capabilities."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 5(e) establishes the procedures for disclosures compelled by a court or governmental authority. As per the strict playbook instructions, compelled disclosure mechanisms fall outside the core established mapping parameters, triggering the Unrecognized Clause (UNR_RF_01) red flag. This requires manual escalation to a legal professional to verify notice periods and protective order mechanics."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "Section 16 designates the laws of the Commonwealth of Virginia and exclusive jurisdiction in the Western District of Virginia. Because this is a US jurisdiction that is neither Delaware nor New York, it triggers the Unfavorable Jurisdiction (GOV_RF_01) red flag. Subjecting the company to this non-standard forum reduces legal predictability and increases the cost of potential litigation."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "Section 7 requires the receiving party to promptly return all materials upon request but completely fails to mandate a written certification of compliance. This omission triggers the No Certification Requirement (RETURN_RF_01) critical red flag. Without written certification, the disclosing party has no documented assurance that sensitive materials have been fully purged from the recipient's possession."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 4 strictly controls disclosures to authorized representatives and prevents broad sharing with corporate affiliates without consent, a fact substantiated by the necessity of the October 2004 amendment adding specific entities. This complies with the AFFL_100 standard position. It effectively limits the exposure profile and maintains tight control over information flow within corporate families."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 11 grants the disclosing party the right to seek immediate injunctive relief without posting a bond in the event of a breach. As mandated by the playbook guidelines, Injunctive Relief provisions map strictly to the Unrecognized Clause (UNR_RF_01) red flag. A human lawyer must manually review this section to confirm its enforceability under the governing law."
+    },
+    {
+      "clause_type": "No Grant of Rights",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Sections 9 and 10 explicitly state that no licenses or rights under any patent, copyright, or trade secret are granted by the disclosure of information. Because detailed intellectual property reservation clauses fall outside the specified scope of the current NDA playbook, this maps to the Unrecognized Clause (UNR_RF_01) red flag. It necessitates an off-system manual review to confirm alignment with broader corporate IP strategy."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes standard execution and administrative clauses across Section 13 (Notice), Section 14 (Integration), Section 15 (Severability), Section 17 (Waiver), Section 18 (Binding Authority), and Section 19 (Multiple Counterparts). These standard sections have been grouped together as they govern routine contract mechanics and require no substantive legal review. They present minimal business risk and facilitate standard contract interpretation."
+    }
+  ]
+}

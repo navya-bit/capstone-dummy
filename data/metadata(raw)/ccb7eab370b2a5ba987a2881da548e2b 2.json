@@ -1,0 +1,80 @@
+{
+  "basic_info": {
+    "party_a": "AOL Inc.",
+    "party_b": "Millennial Media Inc.",
+    "effective_date": "2015-01-16",
+    "jurisdiction": "New York, United States"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "AOL Inc. and Millennial Media Inc. entered into this Confidential Non-Disclosure Agreement in connection with discussions regarding a potential investment or acquisition transaction. The agreement governs the disclosure, use, and protection of confidential information exchanged between the parties while evaluating the potential business relationship."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality_definition",
+      "playbook_match_id": "CI_DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential Information is defined broadly to include business, technical, financial, marketing, product, subscriber, and source code information as well as the existence and terms of the agreement and the contemplated transaction. This aligns with CI_DEF_101."
+    },
+    {
+      "clause_type": "permitted_use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "Recipient may use Confidential Information solely for the purpose of evaluating a potential investment or acquisition transaction between the parties. This limited-purpose use aligns with USE_100."
+    },
+    {
+      "clause_type": "confidentiality_obligation",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "Recipient must protect Confidential Information using at least the same degree of care used for its own confidential information and may disclose it only to employees, affiliates, consultants, or representatives with a need to know who are bound by similar confidentiality obligations."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement excludes information already known to the recipient, publicly available information, information received from a third party without confidentiality obligations, independently developed information, and legally compelled disclosures. These exclusions align with EXCL_101."
+    },
+    {
+      "clause_type": "term_and_survival",
+      "playbook_match_id": "TERM_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement term lasts six months from the effective date, but confidentiality obligations survive for two years after termination. This defined survival period aligns with TERM_100."
+    },
+    {
+      "clause_type": "return_or_destruction",
+      "playbook_match_id": "RETURN_100",
+      "risk_level": "low",
+      "analysis_summary": "Upon request, the recipient must return or destroy materials containing Confidential Information, subject to limited archival and regulatory retention exceptions. This aligns with RETURN_100."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement allows the disclosing party to seek injunctive relief for violations of confidentiality obligations due to potential irreparable harm. Enforcement provisions fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "warranty_disclaimer",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement states that confidential information is provided 'as is' and includes limited warranties regarding the right to disclose such information. Warranty disclaimers fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "ownership_of_information",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement clarifies that no intellectual property rights are transferred except for the limited rights necessary to evaluate the proposed transaction. IP ownership provisions fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement is governed by the laws of the State of New York with jurisdiction in New York courts. New York is typically considered a preferred jurisdiction in many NDA playbooks."
+    },
+    {
+      "clause_type": "boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes standard administrative provisions such as non-waiver, assignment limitations, counterpart execution, severability, and notice procedures. These provisions regulate contract mechanics rather than confidentiality obligations."
+    }
+  ]
+}

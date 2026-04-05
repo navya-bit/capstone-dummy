@@ -1,0 +1,56 @@
+{
+    "basic_info": {
+        "party_a": "Central European Distribution Corporation (CEDC)",
+        "party_b": "W&L Enterprises Ltd. (Recipient)",
+        "effective_date": "2013-02-18",
+        "jurisdiction": "New York, USA (Borough of Manhattan)"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 665200000,
+        "outcome_summary": "This agreement was a precursor to one of the most complex alcohol-industry restructurings in history. CEDC, then the largest vodka producer in Central and Eastern Europe (brands like Żubrówka and Green Mark), was facing a massive liquidity crisis. Following these discussions, the company filed for a 'prepackaged' Chapter 11 bankruptcy in April 2013. The restructuring ultimately wiped out $665.2 million in debt and gave full control of the company to Russian billionaire Roustam Tariko (owner of Russian Standard), while existing equity holders like Mark Kaufman (W&L Enterprises) saw their stakes significantly diluted or cancelled."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "medium",
+            "analysis_summary": "Defines Confidential Information broadly but includes a critical 'Cleansing' provision. Because the Recipient (W&L) was a major shareholder (Schedule 13D filer), the agreement required CEDC to publicly disclose all shared material non-public information (MNPI) by a specific deadline so the Recipient could resume trading."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Usage is strictly limited to evaluating and implementing the 'Restructuring.' Notably, Section 2.1 acknowledges that the Recipient is engaged in similar businesses, which is a common protection for investment firms to avoid 'tainting' their unrelated operations."
+        },
+        {
+            "clause_type": "cleansing",
+            "playbook_match_id": "CLEAN_702",
+            "risk_level": "high",
+            "analysis_summary": "Section 7.2 is a high-stakes 'Cleansing Document' clause. If CEDC failed to file the MNPI publicly by March 5, 2013, the Recipient was granted the right to issue its own press release to 'cleanse' itself of the information to allow for legal trading of securities."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Standard return/destroy language with practical exceptions for electronic backups and regulatory compliance requirements."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement had an extremely short lifespan, terminating on March 5, 2013 (less than one month after signing). This reflects the urgency of the restructuring and the need for shareholders to be able to trade."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "New York law governs, with exclusive jurisdiction in the Southern District of New York (Manhattan). This is the gold standard for financial restructuring agreements."
+        },
+        {
+            "clause_type": "Remedies",
+            "playbook_match_id": "REM_100",
+            "risk_level": "low",
+            "analysis_summary": "Includes the right to seek injunctive relief without the need to prove actual damages or post a bond, which is standard for NDAs involving public company secrets."
+        }
+    ]
+}

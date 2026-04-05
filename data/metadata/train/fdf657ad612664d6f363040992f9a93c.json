@@ -1,0 +1,90 @@
+{
+    "basic_info": {
+        "party_a": "99¢ Only Stores",
+        "party_b": "Leonard Green & Partners, L.P.",
+        "additional_parties": [
+            "Gold family",
+            "LGP Management, Inc."
+        ],
+        "effective_date": "2011-01-27",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1600000000,
+        "outcome_summary": "This NDA laid the groundwork for the 2011 take-private acquisition of 99¢ Only Stores by Leonard Green & Partners and the Gold family for approximately $1.6 billion. The standstill and non-solicitation provisions were essential to maintaining stability during the competitive bidding process."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.1(d) defines 'Review Material' broadly to include all information furnished by the Company, as well as analyses prepared by the Counterparty. This aligns with the playbook's standard for broad protection without requiring specific markings."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2.1(b) restricts the use of Review Material 'solely for the purpose of evaluating a Possible Transaction.' This meets the standard requirement for a narrow, purpose-driven limitation on information use."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "While Section 1.1(c) defines a 18-month 'Restriction Period' for non-solicit and standstill actions, Section 2.3 notes that confidentiality obligations continue 'notwithstanding the return or destruction' of materials, implying an indefinite term. This creates an 'Indefinite' obligation for all data, which is a risk for non-trade secret information."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.1(d) includes the four standard exclusions (public domain, prior possession, third-party disclosure, independent development). The 'knowledge' qualifier for third-party sources matches the fallback position for reasonable recipient diligence."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2.3 requires the prompt return or destruction of materials and explicitly mandates that destruction be 'certified in writing to the Company.' This aligns with the preferred standard position for verified compliance."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2.5 and Section 2.1(a) hold the Counterparty responsible for any breach by its Representatives (including Affiliates). This follows the fallback position of shared liability for the conduct of those receiving information."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 4.8 selects California law and Los Angeles venue. Per the playbook, this is a critical risk as it deviates from the mandatory Delaware/New York governing law requirement."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3.2 contains an 18-month standstill prohibiting the acquisition of securities or assets. This is an M&A-specific restrictive covenant outside the scope of a standard NDA, requiring manual review for strategic impact."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3.1 prohibits the solicitation or hiring of employees for 18 months. This non-standard NDA clause requires manual verification against California's strict limits on employee mobility restrictions."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2.2 outlines requirements for compelled disclosure (notice, cooperation, legal opinion). It is categorized as unrecognized for manual verification of the notice and cooperation mechanics."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4.1 explicitly grants the right to seeking an injunction without a bond. This is a standard enforcement mechanic flagged as unrecognized for manual escalation."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Includes Section 2.4 (No Warranty), Section 2.6 (No Commitment), Section 4.2 (Entire Agreement), and Section 4.3 (Severability). These are administrative execution terms with no substantive risk."
+        }
+    ]
+}

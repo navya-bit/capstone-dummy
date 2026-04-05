@@ -1,0 +1,86 @@
+{
+    "basic_info": {
+        "party_a": "Avanir Pharmaceuticals, Inc.",
+        "party_b": "Otsuka Pharmaceutical Co., Ltd.",
+        "effective_date": "2013-05-13",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 120000000,
+        "outcome_summary": "The NDA was executed to enable Avanir Pharmaceuticals and Otsuka Pharmaceutical to evaluate a potential global research, development, and commercial partnership involving the drug NUEDEXTA and compound AVP-786. During the evaluation period, both parties exchanged proprietary research, clinical, and commercial data to assess collaboration potential. The discussions ultimately supported broader strategic collaboration considerations in the central nervous system therapeutics market."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement limits use of Confidential Information solely to evaluating a potential global research, development, and commercial partnership related to specific drug compounds. This language clearly ties use of confidential information to evaluating a defined transaction or collaboration. Therefore the clause matches USE_100 under the playbook."
+        },
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The definition of Confidential Information requires written information to be marked 'CONFIDENTIAL' and oral disclosures to be summarized in writing within thirty days to qualify for protection. This strict marking and procedural requirement risks excluding information that is not properly labeled. Under the playbook rules, this triggers CI_RF_01 for a strict marking requirement."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement allows disclosure to employees, officers, directors, consultants, or affiliates who need access to evaluate the partnership, provided they are bound by confidentiality obligations at least as protective as those in the agreement. The receiving party remains responsible for enforcing those obligations. This aligns with AFFL_101."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes standard exclusions such as information previously known, publicly available information, or information obtained from third parties without confidentiality obligations. The receiving party must demonstrate these exclusions with written evidence. This aligns with EXCL_101."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement requires the receiving party to return or destroy confidential materials upon termination or request, but it does not require a written certification confirming destruction or return. Because certification is absent, the clause fails to meet the RETURN_100 or RETURN_101 standard. This triggers RETURN_RF_01."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement terminates after two years, but confidentiality obligations survive for five years following termination. Although slightly longer than the playbook’s standard three-year survival, the structure provides a defined survival period for confidentiality obligations. Therefore it aligns most closely with TERM_101."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement specifies California law and California courts as the governing law and jurisdiction. The playbook standard prefers Delaware or New York law to ensure predictable commercial interpretation. Selecting another U.S. jurisdiction triggers GOV_RF_01."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement allows disclosure of confidential information when required by law or government order provided the disclosing party is notified beforehand. Compelled disclosure provisions fall outside the NDA playbook clause categories. Therefore the clause is categorized as UNR_RF_01."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement includes a five-year restriction on acquiring voting securities, influencing governance, or initiating corporate control transactions involving the other party. These standstill provisions regulate takeover activity rather than confidentiality obligations. Therefore the clause is categorized as UNR_RF_01."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement restricts solicitation of employees involved in the collaboration for one year following the agreement. Employee solicitation restrictions regulate workforce protection rather than confidential information handling. Accordingly, the clause is categorized as UNR_RF_01."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement provides that monetary damages would be insufficient for breach and allows the injured party to seek injunctive or equitable relief. While typical for confidentiality agreements, remedy provisions are outside the NDA playbook taxonomy. Therefore the clause is mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes standard boilerplate provisions including entire agreement language, assignment restrictions, severability, export controls, signature provisions, and notice requirements. These provisions are administrative execution mechanics rather than substantive confidentiality risk. Under the playbook rule they are grouped into a single Boilerplate entry."
+        }
+    ]
+}

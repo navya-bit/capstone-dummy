@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "Central European Distribution Corporation",
+        "party_b": "W&L Enterprises Ltd.",
+        "effective_date": "2013-02-18",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 936600000,
+        "outcome_summary": "This Agreement was executed as part of high-stakes debt restructuring negotiations involving $936.6M in notes. Following the disclosure period, CEDC filed for Chapter 11 bankruptcy in April 2013 as part of a pre-packaged plan. The 'Cleansing Document' provisions in Section 7.2 were critical in allowing the Recipient (a major shareholder) to avoid 'cleansing' risks under US securities laws once the public restructuring plan was launched."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Confidential Information in Section 1.1 is broad and covers non-public information regardless of whether it is disclosed orally or in writing. It does not require a formal 'confidential' stamp, aligning with the standard protective position."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.2 includes standard exclusions for public domain, prior possession, independent development, and third-party disclosure. It clarifies that general public disclosure does not exclude more specific related information, which is a pro-discloser refinement."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2.1 limits the use of Confidential Information solely and exclusively to evaluating, negotiating, and implementing a Restructuring. This matches the USE_101 position of limiting use to a specific defined purpose."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "The Agreement has an extremely short duration (Section 7.1), terminating upon the filing of an exchange offer or on March 5, 2013 (less than one month). This is highly specific to the restructuring context and poses low risk of indefinite baggage."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3.2 allows for return or destruction at the Recipient's option. It contains reasonable carve-outs for legal/regulatory retention and technically impractical electronic deletion, which is consistent with standard business practices."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 5.1 specifies New York law and exclusive jurisdiction in the U.S. District Court for the Southern District of New York. This aligns with the preferred GOV_101 position."
+        },
+        {
+            "clause_type": "Cleansing Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7.2 contains a 'Cleansing' provision, which mandates that the Company publicize material non-public information to allow the Recipient to trade securities after a certain date. This is an unrecognized, high-stakes clause typical in distressed debt/restructuring NDAs."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2.3 provides for notice and protective order procedures for legally required disclosures, but includes an exception where notice is not required for routine regulatory audits. This variation is an unrecognized clause requiring manual review."
+        },
+        {
+            "clause_type": "Jury Trial Waiver",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 5.1 includes a waiver of the right to a jury trial. This is a common boilerplate mechanic in New York-governed commercial contracts."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 entitles the Discloser to seek injunctive relief and specific performance without the need to post a bond. This is a standard enforcement mechanic."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Standard provisions regarding No Representations (Section 3.1), Third Party Beneficiaries (Section 5.3), and Severability (Section 5.3) are included as standard execution mechanics."
+        }
+    ]
+}

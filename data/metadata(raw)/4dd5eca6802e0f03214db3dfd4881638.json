@@ -1,0 +1,87 @@
+{
+  "basic_info": {
+    "party_a": "Morton's Restaurant Group, Inc.",
+    "party_b": "Landry's, Inc.",
+    "additional_parties": ["Tilman J. Fertitta and his affiliates"],
+    "effective_date": "2011-07-14",
+    "jurisdiction": "New York"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 150000000,
+    "outcome_summary": " Landry's successfully completed its comprehensive due diligence on Morton's Restaurant Group during the highly structured evaluation period. The strict standstill and non-solicitation parameters ensured a secure environment, ultimately facilitating Landry's successful acquisition of Morton's and expanding its portfolio of high-end dining properties."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 1 defines Evaluation Material broadly to encompass all written and oral information concerning the business, finances, and the potential Transaction. This completely aligns with playbook standard CI_DEF_100 as it ensures comprehensive protection for all disclosed data without imposing a strict marking or summarization burden on the disclosing party."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 2 explicitly limits the Recipient to using the Evaluation Material solely in connection with its consideration of a Transaction and for no other purpose. This matches the playbook standard USE_100 for evaluating a pre-deal specific transaction. It effectively prevents the counterparty from legally leveraging the proprietary data for its own competitive advantage."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_03",
+      "risk_level": "critical",
+      "analysis_summary": "Section 14 mandates that the entire agreement will terminate two years from the effective date, completely omitting any perpetual carve-out for trade secrets. This triggers the No Trade Secret Carve-Out red flag (TERM_RF_03). Imposing a hard expiration date on all confidentiality obligations legally compromises and destroys the status of any shared trade secrets after the two-year mark."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "Section 3 lists the standard carve-outs, including an exclusion for information independently developed by the Recipient without using the Evaluation Material. This aligns with playbook fallback EXCL_101. While it lacks a strict requirement for written records, it properly places the burden on the recipient to demonstrate the independent nature of the development without the inclusion of dangerous residuals clauses."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_RF_02",
+      "risk_level": "high",
+      "analysis_summary": "Section 7 stipulates that the Recipient agrees to either return or destroy the Evaluation Material upon concluding the evaluation or upon request. As dictated by the disambiguation rules, giving the recipient the choice triggers the Recipient Sole Discretion red flag (RETURN_RF_02). This removes vital post-deal control from the disclosing party, meaning sensitive physical assets might be destroyed when their return was preferred."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_101",
+      "risk_level": "low",
+      "analysis_summary": "Section 13.a specifies that the agreement is governed by the laws of the State of New York and mandates exclusive venue in the state or federal courts sitting in the City of New York. This perfectly matches the playbook fallback GOV_101. It guarantees legal certainty and predictable enforcement within a highly sophisticated commercial jurisdiction."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "low",
+      "analysis_summary": "Section 3 permits the Recipient to share the Evaluation Material with its directors, officers, employees, partners, agents, and advisors purely on a need-to-know basis, while making the Recipient fully responsible for any breach by these Representatives. This closely aligns with playbook fallback AFFL_101. It balances the practical need for M&A evaluation with strict joint liability for the receiving entity."
+    },
+    {
+      "clause_type": "Standstill",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 4 imposes a comprehensive one-year standstill period that prevents the recipient and its affiliates from acquiring securities, seeking to influence management, or proposing business combinations without an explicit invitation. This maps to the Unrecognized Clause red flag (UNR_RF_01). Standstill provisions fall outside the standard NDA confidentiality playbook and require specialized manual review by M&A legal counsel."
+    },
+    {
+      "clause_type": "Non-Solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 6 restricts the recipient from hiring or soliciting any officer or management-level employee of the company for a period of eighteen months. This maps to the Unrecognized Clause red flag (UNR_RF_01). As an aggressive restrictive covenant, it falls outside standard data protection parameters and must be escalated to evaluate its enforceability and operational scope."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 3(c) outlines the procedures for disclosing information as required by law or regulation, mandating prompt prior notice to the Company to seek a protective order. In strict accordance with the playbook rules, compelled disclosure clauses must be mapped to the Unrecognized Clause red flag (UNR_RF_01). This requires legal escalation to verify the structural integrity of the protective order framework."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 11 acknowledges that money damages are insufficient for a breach and entitles the non-breaching party to equitable relief without the requirement of posting a bond. Per the critical instructions, all injunctive relief clauses must map to the Unrecognized Clause red flag (UNR_RF_01). This provision requires manual legal review to assess the specific strategic implications of the waived bond requirement."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The contract features standard administrative and execution clauses, specifically Section 8 (No Representation or Warranty), Section 10 (Integration), Section 13.b (No Obligation), Section 13.c (Headings), Section 13.d (Binding Effect), Section 13.e (Counterparts), and Section 15 (Waiver of Trial by Jury). These standard contracting mechanics are confirmed to be grouped here and require no substantive review as they present negligible risk to the core confidentiality framework."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+    "basic_info": {
+        "party_a": "Wynn Resorts, Limited (Company)",
+        "party_b": "Elaine P. Wynn (Requesting Stockholder)",
+        "effective_date": "2018-04-20",
+        "jurisdiction": "Nevada"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1700000000,
+        "outcome_summary": "This agreement was a tactical component of a high-profile proxy battle. Elaine Wynn, holding approximately 9.2% of the company (9,539,077 shares), used this Records demand under Nevada law to obtain the 'NOBO' (Non-Objecting Beneficial Owner) list and other internal documents. This fueled her 'Withhold' campaign against legacy director John J. Hagenbuch. Ultimately, Hagenbuch withdrew his candidacy just before the 2018 Annual Meeting, marking a significant victory for Elaine Wynn in her efforts to overhaul the board following the resignation of Steve Wynn."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "medium",
+            "analysis_summary": "Confidential Information is narrowly defined as the 'Records' identified in the Demand (primarily shareholder lists and internal governance documents). While standard for a stockholder inspection, it lacks the breadth of general commercial NDAs."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 restricts the use of Records strictly to the 'Permitted Purpose' defined in the demand (the proxy solicitation and board reconstitution efforts). This is a standard functional constraint."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(a-c) provides standard exclusions for prior possession, third-party disclosure without duty, and public domain status, matching the EXCL_100 benchmark."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "medium",
+            "analysis_summary": "Section 4 requires the destruction of records within ten business days following the 2018 annual meeting. This is a highly specific, event-based destruction clause rather than a general 'upon request' provision."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement is effectively perpetual regarding the confidentiality of the records, as Section 4 mandates destruction rather than the expiration of confidentiality obligations."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Designates Nevada law and exclusive jurisdiction in Nevada courts. Given the company is a Nevada corporation, this is a standard and appropriate jurisdiction (GOV_100)."
+        },
+        {
+            "clause_type": "Attorneys' Fees",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5 includes a prevailing party clause for attorneys' fees. This is a deviation from the standard American Rule and increases the financial stakes of any dispute."
+        },
+        {
+            "clause_type": "Permitted Disclosure",
+            "playbook_match_id": "DISC_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 allows disclosure to 'Representatives' on a need-to-know basis, provided they are advised of the confidentiality restrictions. The stockholder remains liable for any breaches by these representatives."
+        }
+    ]
+}

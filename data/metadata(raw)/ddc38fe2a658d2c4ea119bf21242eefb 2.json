@@ -1,0 +1,128 @@
+{
+  "basic_info": {
+    "party_a": "XIUS (Division of Megasoft Limited)",
+    "party_b": "Boston Communications Group, Inc.",
+    "effective_date": "2005-11-22",
+    "jurisdiction": "India"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "XIUS and Boston Communications Group entered into a non-disclosure agreement to facilitate confidential information exchange while exploring a potential telecommunications business collaboration involving joint service offerings to mobile carriers in the American region."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "definition_of_confidential_information",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential Information includes all proprietary business, financial, marketing, technical and operational information disclosed in any form relating to the disclosing party."
+    },
+    {
+      "clause_type": "exceptions_to_confidential_information",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "Public information, independently developed information, previously known information and information lawfully obtained from third parties are excluded."
+    },
+    {
+      "clause_type": "limited_purpose_use",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential information may only be used for evaluating a potential joint business relationship in telecommunications services."
+    },
+    {
+      "clause_type": "non_disclosure_and_restricted_access",
+      "playbook_match_id": "USE_102",
+      "risk_level": "low",
+      "analysis_summary": "Confidential information may only be shared with affiliates, employees, directors or advisors on a need-to-know basis who agree to equivalent confidentiality obligations."
+    },
+    {
+      "clause_type": "standard_of_care",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "The receiving party must protect confidential information using at least the same level of care as its own confidential information."
+    },
+    {
+      "clause_type": "no_obligation_or_license",
+      "playbook_match_id": "IP_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement does not require either party to disclose information, enter into transactions or grant licenses or rights to intellectual property."
+    },
+    {
+      "clause_type": "no_warranty",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "All confidential information is provided 'as is' without warranties and the disclosing party is not responsible for decisions based on the information."
+    },
+    {
+      "clause_type": "indemnification",
+      "playbook_match_id": "REM_101",
+      "risk_level": "medium",
+      "analysis_summary": "Each party must indemnify the other for losses caused by breaches of confidentiality obligations."
+    },
+    {
+      "clause_type": "return_or_destruction_of_information",
+      "playbook_match_id": "RET_101",
+      "risk_level": "low",
+      "analysis_summary": "Upon termination or request, confidential information must be returned and all derivative materials destroyed with certification."
+    },
+    {
+      "clause_type": "competitive_protection",
+      "playbook_match_id": "USE_101",
+      "risk_level": "medium",
+      "analysis_summary": "Confidential information may not be used in a manner that harms the disclosing party’s competitive or strategic advantage."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "REM_101",
+      "risk_level": "low",
+      "analysis_summary": "The non-breaching party may seek injunctive relief where monetary damages are inadequate."
+    },
+    {
+      "clause_type": "arbitration",
+      "playbook_match_id": "DISP_101",
+      "risk_level": "medium",
+      "analysis_summary": "Disputes will be resolved by arbitration under the Indian Arbitration and Conciliation Act, 1995, conducted in Hyderabad."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement is governed by the laws of India with jurisdiction in courts located in Hyderabad."
+    },
+    {
+      "clause_type": "assignment_restrictions",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement cannot be assigned or transferred without written consent of the other party."
+    },
+    {
+      "clause_type": "term_and_survival",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement remains valid for three years and confidentiality obligations continue for three years after termination, with indefinite protection for trade secrets."
+    },
+    {
+      "clause_type": "cost_allocation",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "Each party bears its own costs related to activities conducted under the agreement."
+    },
+    {
+      "clause_type": "no_third_party_rights",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement does not grant rights or remedies to third parties."
+    },
+    {
+      "clause_type": "entire_agreement",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "This agreement constitutes the complete understanding between the parties regarding confidential information."
+    },
+    {
+      "clause_type": "severability",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "Invalid provisions do not affect the enforceability of the remaining provisions."
+    }
+  ]
+}

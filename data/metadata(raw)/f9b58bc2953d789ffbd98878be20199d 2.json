@@ -1,0 +1,68 @@
+{
+    "basic_info": {
+        "party_a": "Myogen, Inc.",
+        "party_b": "Gilead Sciences, Inc.",
+        "effective_date": "2006-05-19",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 2500000000,
+        "outcome_summary": "The NDA was executed as part of discussions between Myogen and Gilead Sciences regarding a potential pharmaceutical collaboration or transaction involving drug development programs. The agreement enabled the exchange of clinical, scientific, and commercial information related to Myogen’s cardiovascular drug portfolio. Later in 2006, Gilead acquired Myogen in a multi-billion-dollar transaction to expand its cardiovascular and pulmonary drug pipeline."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement defines Confidential Information broadly to include research programs, clinical data, drug candidates, intellectual property, technical strategies, and commercial information disclosed in any form. The definition relies on a reasonable-understanding standard rather than strict marking. This aligns with playbook standard CI_DEF_100 because it protects confidential information regardless of format or labeling."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement limits the use of Confidential Information solely to evaluating, discussing, negotiating, and potentially entering into a business relationship between the parties. The clause explicitly prohibits other uses beyond this defined purpose. This corresponds to the playbook’s standard USE_100, where use is restricted solely to evaluating or consummating a defined transaction."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "The NDA includes the four standard exclusions from confidentiality obligations: prior knowledge, publicly available information, lawful third-party disclosure, and independently developed information. The clause requires written records demonstrating the applicability of the exclusions. This aligns with the playbook’s standard EXCL_100."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Disclosure is permitted to employees and agents who need access to Confidential Information to evaluate the transaction and who are bound by confidentiality obligations at least as protective as those in the agreement. The recipient remains responsible for any misuse by such individuals. This aligns with playbook position AFFL_101 permitting controlled need-to-know sharing with affiliated personnel."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_101",
+            "risk_level": "low",
+            "analysis_summary": "Upon request or completion of the evaluation, the recipient must cease use of Confidential Information and either return or destroy all materials and certify completion in writing. The clause allows retention of one archival copy for legal monitoring of obligations. This corresponds to the playbook fallback position RETURN_101 allowing limited legal retention."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The confidentiality obligations expire five years from the effective date without including a trade secret carve-out that would extend protection while the information remains a trade secret. Under the playbook this triggers TERM_RF_03 because trade secrets should remain protected indefinitely while they qualify as such. Without this carve-out, highly sensitive proprietary information could lose protection prematurely."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement specifies California law as the governing jurisdiction. Because the company playbook strongly prefers Delaware or New York law for predictability and enforceability, choosing another U.S. state triggers GOV_RF_01. This creates potential litigation and enforcement risk compared with the preferred jurisdictions."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement states that the disclosing party may seek injunctive relief for actual or threatened breaches of confidentiality obligations. While common in NDAs, remedy provisions such as injunction rights are not part of the defined NDA clause categories in the playbook. Under the instructions, such clauses must be mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes standard boilerplate provisions such as assignment restrictions, ownership of confidential information, severability, termination rights for negotiations, and contract execution language. These provisions govern contractual administration rather than substantive confidentiality protections. Under the playbook grouping rule, they are consolidated into a single Boilerplate entry."
+        }
+    ]
+}

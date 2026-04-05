@@ -1,0 +1,68 @@
+{
+    "basic_info": {
+        "party_a": "Cardiac Science Corporation",
+        "party_b": "Criticare Systems/Opto (CSI/Opto Circuits)",
+        "effective_date": "2010-06-25",
+        "jurisdiction": "Washington"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 55000000,
+        "outcome_summary": "Shortly after this agreement was signed, Cardiac Science Corporation was acquired by Opto Circuits (India) Ltd. (the parent company of Criticare Systems) for approximately $55 million. The deal integrated Cardiac Science's automated external defibrillator (AED) and cardiac monitoring products into Opto Circuits' global portfolio."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Confidential Information is broad and covers both identified info and info that 'should reasonably be known' to be confidential. It includes a derivative materials catch-all (notes, analyses), aligning with CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 strictly limits the use of information to the 'Authorized Purpose' (exploration of a business opportunity), which is the standard restrictive position (USE_100)."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 provides the standard four exclusions: public domain, subsequent public disclosure (no fault), prior possession, and independent development. This matches the EXCL_100 standard."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3 details the procedural requirements for legally compelled disclosure, including a duty to notify and cooperate to narrow the scope. Since these procedural mechanics are not in the core playbook, they require manual review."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 8 requires the prompt return of all documents and tangible objects representing Confidential Information upon written request or termination. This is the preferred standard position (RETURN_100)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 10 sets a 'Confidentiality Term' of five years from the date of receipt. This falls within the preferred 3-to-5-year window for confidentiality obligations (TERM_100)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement is governed by Washington state law. As this is not Delaware or New York, it is flagged as an unfavorable jurisdiction (GOV_RF_01) requiring manual legal approval."
+        },
+        {
+            "clause_type": "Non-Circumvention/Reverse Engineering",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 contains an explicit prohibition against reverse engineering, disassembling, or decompiling any Confidential Information or prototypes. This is a technical protection clause that requires manual review to ensure it doesn't stifle legitimate internal R&D."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Standard provisions for No Warranty ('As Is'), No License, and Equitable Relief are included. These are standard mechanical terms for an M&A-focused NDA."
+        }
+    ]
+}

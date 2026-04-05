@@ -1,0 +1,80 @@
+{
+  "basic_info": {
+    "party_a": "Orthovita Inc.",
+    "party_b": "Maarten Persenaire",
+    "effective_date": "2007-07-03",
+    "jurisdiction": "Pennsylvania, United States"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "Orthovita Inc. and its employee Maarten Persenaire entered into this confidentiality and non-disclosure agreement in connection with an increase in the employee’s salary and bonus opportunity. The agreement establishes confidentiality obligations, ownership of inventions and work product, and post-employment restrictive covenants such as non-competition and non-solicitation to protect the company’s proprietary business and technical information."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality_definition",
+      "playbook_match_id": "CI_DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Proprietary Information is broadly defined to include financial data, business plans, marketing strategies, product designs, processes, inventions, know-how and other confidential business information belonging to the company or its affiliates. This broad definition aligns with CI_DEF_101."
+    },
+    {
+      "clause_type": "confidentiality_obligation",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "The employee agrees to hold proprietary information in strict confidence and not disclose or use such information except as required in the course of employment or when legally required. This limitation on disclosure and use aligns with USE_100."
+    },
+    {
+      "clause_type": "compelled_disclosure",
+      "playbook_match_id": "COMP_DISC_100",
+      "risk_level": "low",
+      "analysis_summary": "If disclosure is required by law or legal proceedings, the employee must notify the company and assist the company in resisting disclosure or obtaining protective relief. This procedure aligns with COMP_DISC_100."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_100",
+      "risk_level": "low",
+      "analysis_summary": "The confidentiality obligations apply during employment and continue indefinitely thereafter with respect to proprietary information, effectively creating an indefinite confidentiality period. This aligns with TERM_100."
+    },
+    {
+      "clause_type": "non_competition",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The employee is restricted from engaging in competing business activities during employment and for nine months after termination. Non-competition restrictions fall outside the NDA confidentiality clause taxonomy."
+    },
+    {
+      "clause_type": "non_solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement prohibits solicitation of company employees, consultants, and customers during the term and post-employment restriction period. These employment and customer solicitation provisions fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "invention_assignment",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement assigns ownership of inventions and work product created during employment to the company. Intellectual property assignment clauses regulate employment-related innovation rights rather than confidentiality structure."
+    },
+    {
+      "clause_type": "return_of_property",
+      "playbook_match_id": "RETURN_100",
+      "risk_level": "low",
+      "analysis_summary": "The employee must return all company property and confidential documents upon termination of employment or upon request by the company. This return-of-materials requirement aligns with RETURN_100."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement allows the company to seek injunctive relief and specific performance to enforce restrictive covenants if breached. Enforcement provisions fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The agreement specifies that it is governed by the laws of the Commonwealth of Pennsylvania. Because Pennsylvania is not a preferred jurisdiction in many NDA playbooks compared with Delaware or New York, this triggers GOV_RF_01."
+    },
+    {
+      "clause_type": "boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement contains standard contractual provisions including waiver, severability, notice requirements, amendment restrictions, and counterpart execution. These administrative clauses regulate contract mechanics rather than confidentiality obligations."
+    }
+  ]
+}

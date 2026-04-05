@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "OPNET Technologies, Inc.",
+        "party_b": "Riverbed Technology, Inc.",
+        "effective_date": "2012-01-11",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1000000000,
+        "outcome_summary": "Following this NDA and the subsequent Addendum (dated November 13, 2012), Riverbed successfully acquired OPNET for approximately $1 billion ($43 per share). The transaction merged Riverbed's WAN optimization tools with OPNET's application performance management (APM) software. The Addendum was specifically used to manage 'clean room' integration planning before the deal closed to avoid antitrust concerns."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition includes all business and technical information regardless of form. It does not require specific marking for protection, aligning with preferred standards (CI_DEF_100)."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 restricts use solely to considering, evaluating, and negotiating the transaction. The Addendum further restricts use post-signing to 'integration planning' (USE_100)."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 12 contains standard exclusions: public domain, prior possession, third-party disclosure, and independent development (EXCL_100)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 14(h) sets a general 3-year term but explicitly states that trade secrets must be protected indefinitely until they fall into the public domain. This is a high-protection standard (TERM_100)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 11 designates Delaware law and exclusive jurisdiction, the primary preferred choice for M&A (GOV_100)."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Section 5 allows the Recipient to retain copies of Confidential Information for archival purposes, backup, and to demonstrate compliance with law/board documents. This creates a broad, permanent archival loophole (RETURN_RF_03)."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Includes subsidiaries and holds the Recipient responsible for breaches by Representatives, matching the fallback position (AFFL_101)."
+        },
+        {
+            "clause_type": "Residuals",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 allows the Recipient to use 'residuals' (information in intangible form retained in unaided memory). This can potentially allow technical teams to use learned concepts without technically breaching the NDA. Requires manual review (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Fee Shifting",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 10 entitles the non-breaching party to recover reasonable legal fees in the event of litigation. This increases financial risk for the defendant (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Clean Room Integration",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The Addendum creates a highly restrictive 'Integration Team' and requires antitrust counsel review for sharing information. This is a specialized 'Clean Room' provision (UNR_RF_01)."
+        }
+    ]
+}

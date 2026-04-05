@@ -1,0 +1,62 @@
+{
+    "basic_info": {
+        "party_a": "Motorola, Inc.",
+        "party_b": "Iridium Satellite LLC",
+        "effective_date": "Undated (2010 Template)",
+        "jurisdiction": "Illinois"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 2000000000,
+        "outcome_summary": "This NDA was a foundational 'Exhibit D' within the 2010 'Iridium NEXT' agreements. It governed the exchange of highly sensitive satellite and subscriber equipment technology as Iridium transitioned from its first-generation constellation to its multi-billion dollar second-generation system. Motorola, the original architect of the Iridium system, utilized this agreement to protect decades of aerospace IP while enabling Iridium to manufacture and design new hardware. The agreement remained active through the successful deployment of the NEXT constellation."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "medium",
+            "analysis_summary": "Section B uses a 'hybrid' definition. It covers information marked with a legend/marking, but also includes a 'reasonable recognition' standard. This ensures that even if a technician fails to stamp a satellite schematic, it remains protected if its confidential nature is obvious (CI_DEF_100)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section D sets an exceptionally long protection period: ten (10) years following the termination of the underlying IP Agreements. Given the long lifecycle of satellite constellations, this extended 'tail' is appropriate for high-value aerospace technology (TERM_100)."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section C restricts use strictly to the purposes permitted by the referenced 'IP Agreements' (First Gen IPR, SETA, etc.). This creates a tight nexus between the NDA and the specific technical licenses, fulfilling the USE_100 standard."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section E contains standard exclusions: public domain, third-party receipt, and independent development. The phrasing 'without the use of PROPRIETARY INFORMATION' for independent development is a standard protective benchmark (EXCL_101)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section J designates Illinois law. While Motorola is headquartered there, the playbook flags non-DE/NY jurisdictions as GOV_RF_01 due to potential variations in how restrictive covenants are interpreted compared to core financial hubs."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement is notably silent on a general requirement to return or destroy information upon request. While Section D discusses preservation, the lack of a 'Purge' clause is flagged as RETURN_RF_01, as the Discloser cannot contractually force the deletion of data."
+        },
+        {
+            "clause_type": "export_control",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section I contains a rigorous Export Control provision, requiring written consent and government licenses before any cross-border transfer. This is critical for satellite technology (ITAR/EAR) but is an 'unrecognized' addition to a standard commercial NDA (UNR_RF_01)."
+        },
+        {
+            "clause_type": "No Warranty / As-Is",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section L explicitly states information is provided 'AS IS' with no warranty of accuracy. This protects Motorola from liability if technical data contains errors that lead to manufacturing defects (UNR_RF_01)."
+        }
+    ]
+}

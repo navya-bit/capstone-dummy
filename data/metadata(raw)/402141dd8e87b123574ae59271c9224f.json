@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "3M Company",
+        "party_b": "Cogent, Inc.",
+        "effective_date": "2008-07-31",
+        "jurisdiction": "Minnesota"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 943000000,
+        "outcome_summary": "Following extensive due diligence facilitated by this agreement and its subsequent 2010 amendment, 3M Company successfully completed the acquisition of Cogent, Inc. in late 2010. The transaction significantly expanded 3M's biometric identification and security solutions portfolio."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.1 defines 'Proprietary Information' broadly to include all disclosed materials and 'Derived Information' created by the Receiving Party. This aligns with CI_DEF_100 as it protects all forms of data without requiring specific markings or summaries of oral disclosures."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2.1 stipulates that Proprietary Information must be used solely to evaluate or consummate the Proposed Transaction. This is a clean match for USE_100, ensuring the data is restricted to the specific M&A evaluation."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.1(i-iii) contains the standard four exclusions for public domain, prior knowledge, and independent development. It matches EXCL_101 as it requires the Receiving Party to know or demonstrate that the source was not prohibited from disclosing the info."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.2 and 2.1 allow sharing with Representatives (including financing sources and advisors) on a need-to-know basis, with the Receiving Party remaining responsible for any breaches. This follows the joint liability framework of AFFL_101."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2.4 outlines the procedures for mandatory legal disclosures, including notification requirements and narrowing the scope of disclosure. This is an Unrecognized Clause (UNR_RF_01) as it involves procedural legal compliance outside standard NDA definitions."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3.1 (as modified by Amendment No. 1) imposes a three-year non-solicitation obligation regarding key personnel. This is flagged as UNR_RF_01 because non-solicitation restrictions are outside the scope of the current NDA risk playbook."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 6 (as modified by Amendment No. 1) sets a four-year term for confidentiality obligations, but Section 5 explicitly states all Proprietary Information remains the property of the Discloser. This functionally serves as a TERM_100 match by preserving ownership rights and trade secret protection via the survival clause."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 8 requires the return or destruction of materials at the Discloser's election and specifically mandates a written certification of destruction. This aligns perfectly with the standard RETURN_100 position."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 9.4 designates Minnesota law, while Section 9.5 points to California courts. Because the governing law is not Delaware or New York, it is flagged as GOV_RF_01 (Unfavorable Jurisdiction), creating potential enforcement uncertainty."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 acknowledges that unauthorized use causes irreparable injury and grants the right to seek an injunction. As an enforcement mechanism, this is mapped to UNR_RF_01 for manual review."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 9 contains standard boilerplate including Entire Agreement, Amendments, Severability, and Counterparts. These are standard execution mechanics found in Sections 9.1, 9.3, 9.7, and 9.9."
+        }
+    ]
+}

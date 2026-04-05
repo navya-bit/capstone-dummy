@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "KBS (Multiple Entities including KBS Strategic Opportunity REIT, Inc.)",
+        "party_b": "Recipient (To be named)",
+        "effective_date": "To be named",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 50000000,
+        "outcome_summary": "This Agreement serves as the foundational confidentiality framework for KBS Strategic Opportunity REIT as it evaluates potential real estate acquisitions or joint venture partnerships. By consolidating multiple KBS entities as the 'Disclosing Party,' it streamlines the flow of sensitive leasing strategies and financial projections essential for valuing commercial property portfolios."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.1 defines Confidential Information broadly to include non-public, confidential, and proprietary information across various business and technical categories (plans, data, financial positions, etc.) regardless of form. It does not require marking, which aligns with the standard CI_DEF_100 position."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2.2 prohibits the use of Confidential Information without permission, and the Recitals specify the intent is for discussions where the Recipient may be exposed to KBS property. This restricted use for evaluation purposes matches USE_100."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.1 contains the four standard exclusions: public availability (W), prior knowledge (X), third-party disclosure (Y), and independent development (Z). This matches the standard EXCL_101 criteria."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2.3 permits disclosure to Representatives (including agents and consultants) on a need-to-know basis and explicitly states the Recipient is liable for any breach by its Representatives. This satisfies the AFFL_101 requirement."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "Section 5 sets a general survival period of two (2) years for confidentiality obligations. While it contains a proper perpetual carve-out for Trade Secrets, the 2-year term for standard business information falls short of the playbook's 3-year minimum requirement (TERM_RF_02)."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 2.6 requires destruction upon request and allows for regulatory/compliance retention. However, it fails to require the Recipient to provide a written certification of destruction to KBS. Per the playbook, this omission triggers a critical risk (RETURN_RF_01)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 10.2 selects California law and exclusive jurisdiction in California courts. Since the playbook mandates Delaware or New York, this selection is flagged as GOV_RF_01."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 addresses disclosures required by operation of law or legal process. This is an unrecognized clause type in this playbook and requires manual legal review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 9 explicitly entitles KBS to seek specific performance and injunctive relief, acknowledging that monetary damages would be inadequate. This is mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Includes Section 10.1 (Severability), 10.5 (Counterparts), and 10.6 (Merger/Entire Agreement). These are standard administrative provisions."
+        }
+    ]
+}

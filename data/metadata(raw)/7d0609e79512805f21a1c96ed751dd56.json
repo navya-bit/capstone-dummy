@@ -1,0 +1,86 @@
+{
+  "basic_info": {
+    "party_a": "Flexsteel Industries, Inc.",
+    "party_b": "DMI Furniture, Inc.",
+    "effective_date": "2003-05-14",
+    "jurisdiction": "Minnesota"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 45000000,
+    "outcome_summary": "Following the execution of this Mutual Confidentiality Agreement, Flexsteel Industries and DMI Furniture engaged in preliminary discussions regarding a potential joint venture in furniture manufacturing and distribution. The exchange of confidential strategic and marketing plans allowed the parties to assess synergies. The highly specific confidentiality terms necessitated careful tracking of marked documents throughout the negotiation phase."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The contract restricts Confidential Information strictly to materials identified as 'Confidential' in writing by the Disclosing Party at the time of disclosure. This violates the playbook by triggering the CI_RF_01 (Strict Marking Requirement) red flag. Employees frequently share sensitive information verbally or without formal markings, leaving significant amounts of proprietary data unprotected."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "The contract lists standard exclusions from confidentiality for information that is public, already in possession prior to disclosure, or received from a third party without restriction. While it omits the independent development exclusion entirely, it appropriately avoids dangerous loopholes like residuals. This safely maps to the EXCL_101 fallback position, keeping reasonable boundaries around the protected scope."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The permitted use provision allows the Receiving Party to use the information for considering a 'potential business relationship' and 'as necessary in the course of the parties' business relationship.' This triggers the USE_RF_01 (Broad or Vague Purpose) red flag. A vague permitted purpose allows the recipient too much leeway, potentially enabling them to reuse the data for other internal business uses."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "low",
+      "analysis_summary": "The clause permits sharing with representatives on a need-to-know basis provided they are informed of the confidentiality and are under an obligation of confidentiality to the Receiving Party. This maps to the AFFL_101 fallback position. Ensuring downstream recipients are bound by confidentiality mitigates the risk of uncontrolled data spread."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement includes a provision granting both parties the right to seek injunctive relief to prevent breaches without posting a bond. Following the critical formatting rules, Injunctive Relief clauses are unconditionally mapped to the UNR_RF_01 (Unrecognized Clause) red flag. This requires manual escalation to guarantee the equitable remedies align with overarching corporate litigation strategy."
+    },
+    {
+      "clause_type": "Non-Solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The contract prohibits both parties from hiring any current employees of the other party for a period of two years. Since non-solicitation covenants are not covered by the predefined playbook categories, this triggers the UNR_RF_01 (Unrecognized Clause) red flag. This requires manual legal escalation to assess the implications for human resources."
+    },
+    {
+      "clause_type": "Attorney Fees",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement contains a fee-shifting provision entitling the non-breaching party to recover reasonable attorney's fees and court costs in enforcement actions. Since fee-shifting mechanisms are not covered by the current NDA playbook parameters, this triggers the UNR_RF_01 (Unrecognized Clause) red flag. This procedural clause requires manual legal review to assess its impact on dispute resolution."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The return provision mandates that written Confidential Information must be returned or destroyed upon request, but it completely lacks a requirement for written certification of destruction. Per the playbook disambiguation rules, this triggers the RETURN_RF_01 (No Certification Requirement) red flag. Without formal certification, the disclosing party cannot effectively audit compliance or verify that data access has been fully terminated."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement details procedures for situations where the receiving party is requested or required to disclose confidential information, requiring prompt notice to the disclosing party. Following the strict instructions, Compelled Disclosure clauses must unconditionally map to the UNR_RF_01 (Unrecognized Clause) red flag. This section requires a manual legal review by a human attorney to align with corporate litigation strategies."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement stipulates that the covenants shall survive termination and remain in full force and effect indefinitely until the information ceases to be defined as Confidential Information. This triggers the TERM_RF_01 (Indefinite Term for All Information) red flag. Over-broad, perpetual confidentiality terms for non-trade secret information can be deemed unreasonable by courts, potentially rendering the NDA unenforceable."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The contract designates the laws of the State of Minnesota as the governing law. According to the disambiguation rules, selecting a US state jurisdiction other than Delaware or New York triggers the GOV_RF_01 (Unfavorable Jurisdiction) red flag. Utilizing an unapproved local jurisdiction erodes legal predictability and introduces potential complications in enforcing the agreement."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The contract contains standard execution mechanics and integration language regarding a prior 2002 confidentiality agreement between the parties. These represent routine administrative provisions requiring no substantive review. They carry no material legal risk and have been consolidated into a single boilerplate entry as mandated by the playbook grouping instructions."
+    }
+  ]
+}

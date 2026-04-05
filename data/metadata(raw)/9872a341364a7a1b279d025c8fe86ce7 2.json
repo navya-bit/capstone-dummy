@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Compass Group USA, Inc.",
+        "party_b": "Creative Host Services, Inc.",
+        "effective_date": "2003-12-02",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 15000000,
+        "outcome_summary": "Following the execution of this agreement, Compass Group USA (through its subsidiary, SSC Service Solutions) successfully completed the acquisition of Creative Host Services in 2004. The acquisition allowed Compass to strengthen its presence in the airport concessions and dining sector, integrating Creative Host's portfolio of airport-based brands and operations into its North American hospitality footprint."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 provides a standard, broad definition of Confidential Information including technical data, financial projections, and the fact that discussions are occurring. It includes a 'reasonable person' catch-all for naturally confidential info, matching CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3(a) restricts the use of Confidential Information solely for evaluating and undertaking a negotiated business combination approved by the boards of both parties, consistent with USE_100."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 contains standard exclusions: prior possession, public knowledge, third-party approval for release, and independent development. Matches EXCL_100."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 5 requires the return or destruction of materials upon request, with a standard carve-out allowing legal counsel to retain one copy for record-keeping purposes (RETURN_101)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "Section 10 specifies that the covenants and commitments survive for only two years following the date of the Agreement. This is shorter than the preferred 3-year minimum, triggering a TERM_RF_02 risk flag."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 12 designates Delaware law, which is a primary preferred jurisdiction (GOV_100)."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 8 prohibits the solicitation, induction, or recruitment of employees for one year. It includes a standard carve-out for general public advertisements. Mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 9 imposes a one-year standstill on Compass, preventing stock/asset acquisitions or proxy contests. Notably, it includes a 'fall-away' provision if Creative Host enters a deal with another person for >50% of assets/equity. Mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Dispute Resolution",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 12 mandates a multi-step resolution process: senior-level negotiations, followed by formal mediation, then binding arbitration in Wilmington, DE. Mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Tax Treatment Carve-out",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 4(c) contains a specific provision allowing disclosure of tax treatment and structure of the Transaction, which was a common inclusion for compliance with certain IRS regulations at the time. Mapped to UNR_RF_01."
+        }
+    ]
+}

@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "MapInfo Corporation",
+        "party_b": "Pitney Bowes Inc. (PBI)",
+        "effective_date": "2006-12-19",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 408000000,
+        "outcome_summary": "Following this agreement, Pitney Bowes announced in March 2007 that it would acquire MapInfo for approximately $408 million in cash. The acquisition allowed Pitney Bowes to integrate MapInfo’s location intelligence and GIS (Geographic Information Systems) software into its mail and document management solutions. The deal closed in April 2007, significantly expanding PBI's software segment."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(b) defines Evaluation Material broadly to include all furnished information and derived notes/analyses, regardless of form or marking. This aligns with CI_DEF_100, ensuring maximum coverage for the Disclosing Party."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 5 sets a three-year survival period for confidentiality obligations from the date of disclosure. This is a standard, reasonable duration (TERM_100) for commercial and technical information in an M&A context."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(a)(i) mandates that Evaluation Material be used 'solely for the purpose of evaluating, negotiating and implementing a possible Transaction.' This satisfies USE_100, preventing misuse for competitive purposes."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(b)(i-iv) contains the standard four exclusions (public, prior possession, third-party, independent development). Consistent with EXCL_101, it uses a standard of 'without reference to or reliance upon' for independent development."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 11(a) designates New York law. This is the preferred jurisdiction under the playbook (GOV_100) due to its sophisticated commercial law and predictability."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 provides a clear mechanism for the return or destruction of materials within five business days, including a requirement for written certification. It allows a single copy for legal/compliance oversight, which is a standard institutional exception."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(c) defines Representatives to include parents, subsidiaries, and affiliates. Section 2(c) holds the Receiving Party liable for any breach by its Representatives, fulfilling the AFFL_101 requirement."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 6 introduces an 18-month non-solicitation covenant. While it includes standard carve-outs for general recruitment and self-initiated contact, this is a restrictive covenant not covered by the core NDA playbook and requires manual legal review."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 7 imposes an 18-month standstill on PBI, preventing hostile bids or proxy contests. This is a high-stakes M&A provision categorized as UNR_RF_01, requiring alignment with corporate M&A strategy."
+        },
+        {
+            "clause_type": "Privilege / Common Interest",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(d) contains a common interest/joint defense provision to protect attorney-client privilege during due diligence. This is a specialized legal clause (UNR_RF_01) designed to prevent inadvertent waiver of privilege."
+        }
+    ]
+}

@@ -1,0 +1,91 @@
+{
+  "basic_info": {
+    "party_a": "eBay Inc.",
+    "party_b": "Gmarket Inc.",
+    "additional_parties": [
+      "Interpark Corporation",
+      "Ki-Hyung Lee"
+    ],
+    "effective_date": "2008-10-30",
+    "execution_date": "2009-01-17",
+    "jurisdiction": "Delaware, United States"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 1200000000,
+    "outcome_summary": "Following execution of the confidentiality agreement, eBay conducted due diligence on Gmarket and its shareholders in connection with a proposed investment and potential merger involving Internet Auction Co., Ltd. The information exchange enabled evaluation of Gmarket’s financial performance, technology platform and strategic position in the South Korean e-commerce market. These discussions ultimately resulted in eBay acquiring a controlling stake in Gmarket, expanding its presence in the Asian online marketplace sector."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement defines Proprietary Information broadly to include all data, documents, analyses, notes and studies derived from information disclosed by the disclosing party, as well as information relating to negotiations and transaction discussions. The definition covers information in any form including written, oral or derived materials. Because it protects derivative work product and does not require formal marking, the clause aligns with CI_DEF_100."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement restricts the recipient to using proprietary information solely for evaluating the proposed transaction involving Gmarket and related entities. The clause clearly limits use to transaction evaluation and prohibits other uses or disclosures except as permitted under the agreement. This structure aligns with the preferred playbook clause USE_100."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement allows disclosure of proprietary information to affiliates, staff and representatives who have a need to know for the purpose of evaluating the proposed transaction. The receiving party remains responsible for breaches by these individuals. This aligns with the playbook fallback clause AFFL_101 permitting controlled sharing with representatives."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes the four standard confidentiality exclusions: information that becomes public, information obtained from a third party without confidentiality obligations, independently developed information, and information previously known to the recipient. Because the recipient must demonstrate that these conditions apply, the clause aligns with EXCL_101."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_101",
+      "risk_level": "low",
+      "analysis_summary": "Upon request by the disclosing party, the recipient must return or destroy proprietary information and may retain only limited archival copies for evidentiary purposes or to comply with professional obligations. Because limited archival retention is permitted while confidentiality obligations continue, the clause aligns with RETURN_101."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement terminates upon the earlier of two years after completion of the transaction or three years after the effective date. This defined confidentiality period aligns with the playbook fallback standard TERM_101 for fixed confidentiality durations. Trade-secret-like information may remain protected through other applicable laws."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement specifies that it is governed by the laws of the State of Delaware and disputes must be resolved in Delaware courts. Delaware is a preferred jurisdiction under the playbook due to its well-developed corporate and commercial legal framework. Accordingly the clause matches GOV_100."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement permits disclosure of proprietary information when required by courts, regulators or applicable law, provided the disclosing party is notified and given an opportunity to seek protective orders. While common in NDAs, compelled disclosure provisions fall outside the NDA playbook taxonomy. Accordingly the clause is categorized as UNR_RF_01 and escalated for manual legal review."
+    },
+    {
+      "clause_type": "Standstill",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement contains a standstill provision restricting either party from acquiring securities, soliciting proxies or attempting corporate control actions involving the other party for a specified period. Standstill provisions regulate takeover conduct rather than confidentiality obligations. Therefore this clause falls outside the NDA playbook categories and is labeled UNR_RF_01."
+    },
+    {
+      "clause_type": "Non-Solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement includes a non-solicitation clause preventing the parties from recruiting specified employees of the other party for a defined period. Employment-related restrictions fall outside the NDA clause taxonomy used in the playbook. As a result the clause is categorized as UNR_RF_01 for manual review."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement states that monetary damages may be inadequate and allows parties to seek equitable remedies such as injunctions and specific performance for breaches of the agreement. While standard enforcement language, injunctive relief provisions fall outside the NDA playbook categories and are therefore labeled UNR_RF_01."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes administrative provisions covering execution in counterparts, waiver rules, amendment procedures, and interpretation clauses. These provisions govern contract mechanics rather than substantive confidentiality protections. Accordingly they are grouped together under the Boilerplate category."
+    }
+  ]
+}

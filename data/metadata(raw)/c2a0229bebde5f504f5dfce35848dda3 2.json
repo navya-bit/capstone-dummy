@@ -1,0 +1,83 @@
+{
+    "basic_info": {
+        "party_a": "Spark Therapeutics, Inc.",
+        "party_b": "Roche Holdings Inc.",
+        "additional_parties": [
+            "Chugai Pharmaceutical Co., Ltd."
+        ],
+        "effective_date": "2018-10-09",
+        "jurisdiction": "Delaware, United States"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 4800000000,
+        "outcome_summary": "Following execution of the NDA, Roche conducted due diligence regarding Spark Therapeutics’ gene therapy pipeline and related intellectual property. The information exchange enabled Roche to evaluate Spark’s clinical assets and commercial prospects in the gene therapy market. These discussions ultimately contributed to Roche acquiring Spark Therapeutics in a major biotechnology transaction."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement restricts the receiving party to using Confidential Information solely for evaluating a possible transaction relating to Spark’s gene therapy product candidates or assets. The clause clearly limits use to evaluating a defined transaction and prohibits any other use of the information. This aligns directly with the playbook’s preferred standard USE_100."
+        },
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Confidential Information is broad and includes scientific, technical, financial, and business information disclosed in any form, including derived materials and research-related data. It explicitly covers biological materials, gene sequences, clinical data, and business relationships. Because the clause protects derived materials and does not impose strict marking requirements, it aligns with CI_DEF_100."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement allows disclosure of Confidential Information to employees, consultants, representatives, and affiliates who have a need to know for the transaction evaluation and who are bound by confidentiality obligations. The receiving party remains responsible for breaches by these individuals. This matches the playbook fallback position AFFL_101 allowing controlled affiliate sharing with joint liability."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes the four standard confidentiality exclusions: prior knowledge, public domain information, information obtained from third parties, and independently developed information. The receiving party must demonstrate these conditions with competent evidence if relying on an exclusion. This structure matches the playbook fallback position EXCL_101."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_101",
+            "risk_level": "low",
+            "analysis_summary": "Upon termination or request, the receiving party must destroy or return confidential materials but may retain a single archival copy for legal or compliance purposes. External advisors may also retain copies consistent with professional obligations. This structure aligns with RETURN_101, which allows limited retention of a legal copy while preserving confidentiality obligations."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement terminates one year after the effective date but confidentiality obligations survive for five years after termination. Trade secret–type protections effectively continue while the information remains confidential. This aligns with the playbook’s preferred TERM_100 structure providing extended confidentiality protection with implicit long-term protection for trade secrets."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement specifies that it will be governed by the laws of the State of Delaware and that disputes may be brought in Delaware state or federal courts. Delaware is the preferred jurisdiction under the playbook due to its sophisticated corporate jurisprudence. Accordingly, the clause matches GOV_100."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement contains provisions addressing disclosure required by subpoenas, regulatory requests, or legal processes, including notification and cooperation in seeking protective orders. Although standard in many NDAs, compelled disclosure provisions fall outside the playbook’s enumerated clause categories. Therefore the clause must be classified as UNR_RF_01 and escalated for manual review."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement includes a detailed standstill clause restricting Roche from acquiring shares, launching proxy contests, or proposing business combinations involving Spark during a defined restricted period. Standstill provisions govern takeover conduct and corporate control actions rather than confidentiality obligations. Because this clause lies outside the NDA playbook scope, it is categorized as UNR_RF_01 and requires manual legal review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement allows the disclosing party to seek equitable remedies including injunctions and specific performance if the receiving party breaches the NDA. While typical in confidentiality agreements, injunctive relief clauses are outside the defined NDA clause taxonomy of the playbook. As a result, this clause is categorized as UNR_RF_01 and flagged for manual review."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes standard boilerplate provisions such as notice procedures, entire agreement language, waiver and amendment requirements, severability, assignment restrictions, export control compliance, and execution in counterparts. These clauses relate to contract mechanics and execution rather than substantive confidentiality protections. They are therefore grouped together as Boilerplate under the playbook."
+        }
+    ]
+}

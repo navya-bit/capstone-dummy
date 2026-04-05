@@ -1,0 +1,80 @@
+{
+  "basic_info": {
+    "party_a": "Amgen Inc.",
+    "party_b": "Micromet, Inc.",
+    "effective_date": "2011-08-11",
+    "jurisdiction": "Delaware, United States"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 1160000000,
+    "outcome_summary": "Amgen and Micromet entered into this confidentiality agreement to facilitate discussions regarding a potential business combination between the two biotechnology companies. The agreement allowed Micromet to provide Amgen with sensitive technical, intellectual property and business information while imposing strict confidentiality, standstill and non-solicitation obligations during the transaction evaluation period."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement defines Confidential Information broadly to include business information, research data, technical materials, patent applications, financial information and derivative analyses prepared by the receiving party. The definition covers both written and non-written disclosures and does not require strict labeling requirements. This comprehensive definition aligns with CI_DEF_100."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "Confidential Information may only be used for evaluating and negotiating a potential transaction between Amgen and Micromet. Any other use or disclosure is prohibited unless permitted under the agreement. This clear purpose limitation aligns with USE_100."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes typical exclusions from confidential information such as publicly available information, information already possessed by the receiving party, independently developed information and information obtained from third parties without confidentiality restrictions. These exclusions align with EXCL_101."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "medium",
+      "analysis_summary": "Amgen may disclose Confidential Information to its representatives including affiliates, officers, directors, employees, consultants, advisors and professional service providers who have a need to know and are bound by confidentiality obligations. Because disclosure extends beyond internal employees to advisors and affiliates, the clause aligns with AFFL_101."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_101",
+      "risk_level": "medium",
+      "analysis_summary": "Upon request, Amgen must return or destroy confidential information, although certain advisors may retain archival copies and backup electronic files may be retained under automated backup procedures. Because limited retention exceptions are permitted, the clause aligns with RETURN_101."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_02",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement establishes different survival periods for different categories of confidential information. General confidential information survives for six years after termination, IP-related information survives for ten years and collaboration information may survive longer depending on third-party obligations. Because confidentiality duration varies by information category, it triggers TERM_RF_02."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement specifies that it is governed by the laws of the State of Delaware and that disputes will be resolved in Delaware courts. Delaware is a preferred jurisdiction under the playbook due to its strong corporate law framework. Therefore the clause aligns with GOV_100."
+    },
+    {
+      "clause_type": "standstill",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement includes extensive standstill provisions preventing Amgen from acquiring Micromet securities, initiating takeover proposals, influencing corporate control or engaging in proxy contests during the standstill period. Standstill provisions regulate corporate control actions rather than confidentiality protections and therefore fall outside the NDA playbook taxonomy."
+    },
+    {
+      "clause_type": "non_solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement restricts Amgen from soliciting Micromet employees with certain seniority levels for twelve months. Non-solicitation provisions regulate employment relationships rather than confidentiality obligations and therefore fall outside the NDA playbook classification."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement permits Micromet to seek equitable remedies including injunctions and specific performance if Amgen breaches confidentiality obligations. Although common in NDAs, remedy clauses govern enforcement rather than confidentiality structure and therefore fall outside the NDA playbook taxonomy."
+    },
+    {
+      "clause_type": "boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes standard administrative provisions such as waiver rules, assignment provisions, privilege protections, entire agreement clauses and definitions of affiliates and representatives. These provisions regulate contract administration rather than confidentiality protections and are categorized as Boilerplate."
+    }
+  ]
+}

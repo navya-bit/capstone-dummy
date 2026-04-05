@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Applied Micro Circuits Corporation (APM)",
+        "party_b": "MACOM Technology Solutions Inc.",
+        "effective_date": "2016-07-26",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 770000000,
+        "outcome_summary": "This Mutual NDA preceded MACOM's acquisition of AppliedMicro in late 2016 for approximately $770 million. The deal was strategically driven by MACOM's desire to integrate AppliedMicro's Connectivity business (OTN framing, MAC, and PHY devices) into its portfolio, while subsequently divesting AppliedMicro's ARM-based Compute business to a third party."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 5(b) provides a 'reasonableness' standard for identifying confidential information even if not marked. This is a favorable 'catch-all' that protects information disclosed in context, aligning with CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 limits the use of information solely for the evaluation of a potential business transaction. It also includes an explicit restriction on discussing the opportunity with third parties or soliciting financing without consent (USE_100)."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 6 contains the standard exclusions: prior possession, public knowledge, third-party disclosure, and independent development. This meets the EXCL_100 standard."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 6(e) outlines specific notice and 'reasonable effort' requirements for legally required disclosures. These procedural mandates fall outside the standard playbook and require manual review."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 10 imposes a 12-month non-solicitation obligation for employees first learned of during the exchange. This is a behavioral covenant that requires manual legal confirmation."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 8 mandates the prompt return or certified destruction of all information upon request. This is a standard, strong position (RETURN_100)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 establishes a 1-year term with a 3-year survival period for confidentiality obligations after the end of the term. This total 4-year window is within the preferred range (TERM_100)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement is governed by California law. As this is not Delaware or New York, it is flagged as an unfavorable jurisdiction (GOV_RF_01)."
+        },
+        {
+            "clause_type": "Non-Compete / Reverse Engineering",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 8 explicitly prohibits reverse engineering, disassembling, or decompiling any prototypes or software. This is a technical restriction not covered by the standard NDA playbook."
+        },
+        {
+            "clause_type": "Export Control",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 15 includes detailed U.S. export and import compliance obligations, particularly regarding 'prohibited countries.' This regulatory clause requires manual oversight."
+        }
+    ]
+}

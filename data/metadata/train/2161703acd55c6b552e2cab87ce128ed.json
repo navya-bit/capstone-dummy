@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Calpine Corporation",
+        "party_b": "LS Power Equity Advisors, LLC",
+        "effective_date": "2014-02-19",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1570000000,
+        "outcome_summary": "This agreement facilitated the multi-stage divestiture of Calpine's power plants to LS Power. Following the due diligence enabled by this NDA, LS Power successfully acquired six power plants from Calpine in early 2014, significantly expanding their independent power producer (IPP) portfolio."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.a provides an expansive definition of Confidential Information, specifically listing source code, object code, and flow diagrams alongside financial and operational data. This broad scope is standard for infrastructure and energy asset deals."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 prohibits use for any purpose other than the Proposed Transaction and adds a specific restriction against use 'detrimental to the Disclosing Party’s shareholders,' which is common in public company transactions."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 includes the standard four exclusions: prior knowledge, public domain, third-party disclosure, and independent development. It places the burden of proof on written records for independent development."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2.a allows disclosure to Representatives actively participating in the evaluation. The Receiving Party assumes full responsibility for any breach by its Representatives, aligning with AFFL_101."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3 requires the 'earliest notice possible' and reasonable cooperation in protecting the info if legally compelled to disclose. This is mapped to UNR_RF_01 due to the specific cooperation requirements."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2.c requires the return or destruction of all materials within 30 days of a written request. Unlike the SunPower or CEDC agreements, this lacks specific archival or electronic backup exceptions."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 6 sets a 1-year expiration for the agreement and all obligations. This is a relatively short duration compared to other M&A NDAs we have analyzed today."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 9 designates New York law and jurisdiction, which is the preferred standard for high-value corporate transactions (GOV_101)."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 10 entitles parties to equitable relief and explicitly prohibits the defense that an adequate remedy at law exists. This is a strong enforcement provision mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Non-Publicity",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 11 requires mutual coordination and approval for any media releases or promotional materials relating to the agreement. This ensures message control during sensitive negotiations."
+        }
+    ]
+}

@@ -1,0 +1,68 @@
+{
+    "basic_info": {
+        "party_a": "Energizer Holdings, Inc.",
+        "party_b": "J. Patrick Mulcahy",
+        "effective_date": "2005-01-25",
+        "jurisdiction": "Missouri"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1500000,
+        "outcome_summary": "This agreement was executed as part of a high-level executive retirement package involving a significant grant of 10,000 restricted stock equivalents. The non-compete and confidentiality provisions successfully restricted the executive from joining a direct competitor in the battery or wet-shave industries through 2010."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition in Section 4 is exceptionally broad, covering information systems, market share, and planned acquisitions. It aligns with CI_DEF_100 as it protects all proprietary information known to the employee without an administrative marking requirement."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 4 states that the obligation to protect Confidential Information is 'on-going and does not expire.' This creates an indefinite term for all information, matching red flag TERM_RF_01, which may face enforceability challenges in some courts."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_RF_02",
+            "risk_level": "medium",
+            "analysis_summary": "Section 4 prohibits disclosure to unauthorized persons or use for the employee's own account. However, it lacks the word 'solely' to strictly limit the permitted use to a specific defined transaction or relationship, triggering USE_RF_02."
+        },
+        {
+            "clause_type": "Non-Competition",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2 contains a 5-year global non-competition covenant. This is a highly restrictive post-employment covenant that falls outside the scope of a standard NDA playbook and requires specific labor law review."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3 prohibits the solicitation of employees, customers, and suppliers for five years. These restrictive covenants are outside the standard NDA scope and are flagged for manual review under UNR_RF_01."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement specifies Missouri law in Section 10. This is a red flag (GOV_RF_01) because it is neither Delaware nor New York, which are the only approved jurisdictions per the company playbook."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "UNKNOWN",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement lacks any provision requiring the return or destruction of physical or electronic confidential materials upon termination. This is a critical omission that leaves data lifecycle management unaddressed."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5 grants Energizer the right to specific performance and injunctive relief. As an enforcement mechanism, this is mapped to UNR_RF_01 per the instructions."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Includes standard execution mechanics: Savings and Severability (Section 8), Burden and Benefit (Section 9), Notices (Section 13), and Entire Agreement (Section 15). These are standard and require no substantive review."
+        }
+    ]
+}

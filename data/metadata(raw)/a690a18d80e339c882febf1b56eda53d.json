@@ -1,0 +1,71 @@
+{
+    "basic_info": {
+        "party_a": "Opta Food Ingredients, Inc.",
+        "party_b": "Sunrich Foods",
+        "additional_parties": [
+            "Adams, Harkness & Hill, Inc."
+        ],
+        "effective_date": "2002-05-08",
+        "jurisdiction": "Massachusetts"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 30000000,
+        "outcome_summary": "Following the execution of this NDA, the parties engaged in detailed due diligence regarding Opta's food stabilization technology. While a direct merger did not immediately materialize, Opta was eventually acquired by Stake Technology (now SunOpta) later that year in a transaction valued at approximately $28 million."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition covers the identity of the company and all oral or written information furnished by or on behalf of the company. It lacks a strict marking requirement for protection, aligning with the broad standard position CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 mandates that Confidential Information be used 'solely' for the purpose of evaluating a possible negotiated transaction. This is a standard risk-averse position that prevents the recipient from using the data for competitive or collateral purposes."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "The confidentiality obligations terminate five years from the date of the agreement. While it does not explicitly mention trade secrets in the termination section, a 5-year fixed term is considered a standard acceptable duration under TERM_100."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 3 requires the redelivery of all copies of Confidential Information within three business days of a request. However, it fails to require a written certification of compliance, triggering red flag RETURN_RF_01."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement specifies the laws of the Commonwealth of Massachusetts. Because this is neither Delaware nor New York, it is flagged as an Unfavorable Jurisdiction under GOV_RF_01 due to decreased predictability compared to preferred forums."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 contains an eighteen-month standstill provision restricting the acquisition of securities and attempts to influence management. This is outside the standard NDA playbook scope and requires manual legal review."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3 includes a one-year non-solicitation clause regarding company personnel. As this is a restrictive covenant outside the core confidentiality protections, it is flagged for manual review under UNR_RF_01."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 8 stipulates that the Company is entitled to specific performance and injunctive relief. This is a standard unrecognized clause that requires manual verification of enforceability (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes standard provisions for Entire Agreement (Section 9), No Representation as to Accuracy (Section 6), and No Binding Agreement (Section 7). These are typical execution mechanics."
+        }
+    ]
+}

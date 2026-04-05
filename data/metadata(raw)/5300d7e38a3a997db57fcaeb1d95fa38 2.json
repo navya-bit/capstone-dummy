@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Cardiac Science Corporation",
+        "party_b": "Criticare Systems/Opto",
+        "effective_date": "2010-06-25",
+        "jurisdiction": "Washington"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 65000000,
+        "outcome_summary": "Following the execution of this agreement, Cardiac Science Corporation was eventually acquired by Opto Circuits (India) Ltd., the parent company of Criticare Systems, in a deal valued at approximately $65 million. This NDA facilitated the exchange of clinical and technical specifications for automated external defibrillators (AEDs) and cardiac monitoring systems that formed the basis of the final acquisition valuation."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Confidential Information covers information identified as confidential or that should reasonably be known to be so, including oral communications. This aligns with the CI_DEF_100 standard."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 restricts use 'solely for the Authorized Purpose' and prohibits use for any third party's benefit, matching the USE_100 standard."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 includes the standard five exclusions (public domain, subsequent public disclosure, prior possession, third-party disclosure, and independent development), which is consistent with EXCL_100."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3 outlines procedures for legally compelled disclosures, requiring notice and cooperation with the Owner to seek a protective order. Per the protocol, this is mapped to UNR_RF_01 for manual review."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 8 requires the prompt return of documents and tangible objects upon written request or termination. While it does not explicitly mention 'destruction' as a default recipient option, it aligns with the core requirements of RETURN_100."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 10 sets a five-year confidentiality term from the date of receipt. This exceeds the 3-year minimum preference, matching the TERM_100 standard."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 13 designates Washington state law. This triggers the GOV_RF_01 red flag as it deviates from the preferred Delaware or New York jurisdictions."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 11 entitles the harmed party to seek injunctive or other equitable relief for breaches. Mapped to UNR_RF_01 for manual legal confirmation."
+        },
+        {
+            "clause_type": "Reverse Engineering",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 contains an express prohibition against reverse engineering, disassembling, or decompiling any software or tangible objects provided. This is an additional restriction requiring review."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Standard provisions for No Warranty (Section 7), No License (Section 9), and Entire Agreement (Section 13) were identified."
+        }
+    ]
+}

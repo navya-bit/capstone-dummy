@@ -1,0 +1,86 @@
+{
+  "basic_info": {
+    "party_a": "Raytheon Company",
+    "party_b": "Applied Signal Technology, Inc.",
+    "effective_date": "2010-10-19",
+    "jurisdiction": "California"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 490000000,
+    "outcome_summary": "Following the execution of this NDA, Raytheon successfully completed its due diligence on Applied Signal Technology. The parties subsequently negotiated and signed a definitive merger agreement, resulting in Raytheon acquiring the company to bolster its space and airborne systems capabilities."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "The contract defines Evaluation Material broadly to include all notes, analyses, and derivatives without imposing a strict marking requirement. This aligns perfectly with the playbook's preferred standard position (CI_DEF_100). The business risk is minimized as all disclosed data remains protected regardless of its form or marking."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement restricts the Recipient to use the Evaluation Material solely for the purpose of evaluating a Possible Transaction. This perfectly matches the playbook's standard position (USE_100) for pre-deal evaluation. It effectively mitigates the risk of the counterparty using the shared information for unauthorized competitive purposes."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "The clause outlines the standard four exclusions from confidentiality and requires the Recipient to reasonably demonstrate that independent development occurred without use or reference to the Provider's materials. This aligns with the fallback position (EXCL_101) as it mandates the recipient to demonstrate the exclusion. It successfully prevents the unaided memory loophole without triggering any red flags."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_101",
+      "risk_level": "low",
+      "analysis_summary": "The contract stipulates that the Recipient must destroy all materials upon request or termination, but allows the retention of one copy for record-keeping and automated backups. It also explicitly requires a certificate of compliance. This aligns with the playbook fallback position (RETURN_101), ensuring a clean data termination process while permitting standard legal retention."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The contract designates California as the governing law and jurisdiction, which deviates from the playbook's required Delaware or New York standard. This triggers the Unfavorable Jurisdiction red flag (GOV_RF_01). This represents a critical risk as it subjects the company to potentially unpredictable state-specific interpretations of restrictive covenants and trade secrets."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_03",
+      "risk_level": "critical",
+      "analysis_summary": "The agreement establishes a hard termination of confidentiality obligations two years from the effective date with no explicit carve-out for trade secrets. This triggers the No Trade Secret Carve-Out red flag (TERM_RF_03) as the most severe violation. This is a critical business risk because it would completely eliminate trade secret protection for highly sensitive intellectual property once the two-year term expires."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "This section governs legally required disclosures and subpoena handling. As per the strict playbook instructions, Compelled Disclosure clauses fall outside the standard AI knowledge scope and trigger the Unrecognized Clause flag (UNR_RF_01). It requires manual legal review to ensure it does not create undue compliance exposure."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The remedies section acknowledges that monetary damages may be insufficient and allows the non-breaching party to seek equitable relief. Per the explicit playbook directives, Injunctive Relief clauses must map to the Unrecognized Clause flag (UNR_RF_01). Manual escalation is required to verify the litigation posture and specific performance standards."
+    },
+    {
+      "clause_type": "Non-Solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The contract includes an 18-month non-solicitation restriction on hiring the Provider's employees. This concept is outside the core scope of the AI's current knowledge base for NDAs and triggers the Unrecognized Clause flag (UNR_RF_01). It mandates human escalation to evaluate the competitive hiring constraints."
+    },
+    {
+      "clause_type": "Standstill",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement incorporates an extensive 18-month standstill provision preventing unsolicited takeover attempts or proxy solicitations. This constitutes an Unrecognized Clause (UNR_RF_01) outside the standard confidentiality scope. A legal professional must manually review this to guarantee it aligns with the company's strategic M&A defense policies."
+    },
+    {
+      "clause_type": "Compliance with Securities Laws",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "This section restricts the use of Evaluation Material in violation of applicable securities laws as a preventative measure against insider trading. It maps to the Unrecognized Clause category (UNR_RF_01) under the playbook rules. It necessitates manual review by a human lawyer to confirm the exact regulatory obligations imposed."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "This entry groups the standard boilerplate clauses found in the contract: Section 10 (Not a Transaction Agreement), Section 11 (Modifications and Waiver), Section 14 (Severability), Section 15 (Construction), Section 17 (Entire Agreement), and Section 18 (Counterparts). We confirm these are standard execution mechanics that carry no substantive legal risk and require no further substantive review."
+    }
+  ]
+}

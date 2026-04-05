@@ -1,0 +1,86 @@
+{
+  "basic_info": {
+    "party_a": "Creative Insurance Managers, Inc.",
+    "party_b": "Sub-Contracting Concepts, Inc.",
+    "effective_date": "Not Specified",
+    "jurisdiction": "Georgia"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 5000000,
+    "outcome_summary": "Following the execution of this NDA, Creative Insurance Managers and Sub-Contracting Concepts explored a potential engagement for brokering insurance products. The discussions successfully led to a long-term service agreement where the Agent provided tailored insurance solutions for the Customer's independent contractor network. The confidentiality provisions ensured that sensitive client lists and financial data were protected throughout the engagement."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement defines Confidential Information broadly, encompassing trade secrets, product specifications, and business affairs, regardless of how they are documented. This aligns with the CI_DEF_100 standard position by protecting all shared proprietary data without imposing a strict administrative marking burden."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "The permitted use provision restricts the receiving party to utilizing the Confidential Information solely for evaluating a possible engagement, brokering product procurement, or performing services under schedules. This aligns with the USE_101 standard position, as it limits use to carrying out obligations under a specifically defined relationship."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement allows the sharing of Confidential Information with Permitted Representatives who need to know the information for evaluating the engagement and agree to be bound by the terms. Furthermore, the indemnification clause holds the receiving party fully liable for unauthorized disclosures by its Representatives, aligning with the AFFL_101 fallback position."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_RF_02",
+      "risk_level": "high",
+      "analysis_summary": "The exclusions clause outlines standard exceptions for public information and prior knowledge but completely omits an exception for independent development. This triggers the EXCL_RF_02 (Weak Independent Development Language) red flag. Failing to carve out and strictly define independent development creates ambiguity and restricts the receiving party's ability to innovate cleanly."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_100",
+      "risk_level": "low",
+      "analysis_summary": "The return and destruction provision dictates that upon request by the disclosing party, the receiving party must destroy all written Confidential Information and provide a specific written certification of such destruction. This aligns with the RETURN_100 standard position, ensuring a verifiable and clean termination of data access."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement details procedures for situations where a party is required by legal process or law to disclose confidential information, mandating prompt written notice. Following the strict critical rules of the playbook, Compelled Disclosure clauses must unconditionally map to the UNR_RF_01 (Unrecognized Clause) red flag for manual legal review."
+    },
+    {
+      "clause_type": "Indemnification",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement includes an indemnification clause where each party agrees to indemnify and hold harmless the other party against damages, losses, and legal fees arising from unauthorized use or disclosure. Indemnification provisions are outside the scope of the standard NDA playbook, triggering the UNR_RF_01 (Unrecognized Clause) red flag. This shifts significant liability and requires manual legal review."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The contract includes a provision explicitly acknowledging that money damages are inadequate and granting the disclosing party the right to seek equitable relief, including injunctive relief and specific performance, without posting a bond. Following the critical formatting rules, Injunctive Relief clauses are unconditionally mapped to the UNR_RF_01 (Unrecognized Clause) red flag."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The preamble references the 'Term of this Agreement', but the text fails to specify an expiration date or duration for the confidentiality obligations, rendering the term indefinite. This triggers the TERM_RF_01 (Indefinite Term for All Information) red flag. Over-broad, perpetual confidentiality terms for non-trade secret information can be deemed unreasonable by courts, potentially threatening enforceability."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The contract designates the laws of the State of Georgia as the governing law. According to the disambiguation rules, selecting a US state jurisdiction other than Delaware or New York triggers the GOV_RF_01 (Unfavorable Jurisdiction) red flag. Utilizing an unapproved local jurisdiction erodes legal predictability and introduces potential complications in enforcing the agreement."
+    },
+    {
+      "clause_type": "No Obligation to Proceed",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement explicitly states that the furnishing of Confidential Information creates no obligation on the part of either party to furnish any information or proceed with an engagement. This procedural stipulation falls outside the recognized standard clauses of the current NDA playbook, triggering the UNR_RF_01 (Unrecognized Clause) red flag requiring manual escalation."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The contract contains standard execution mechanics, including a Severability provision in Section 9. This represents routine administrative language requiring no substantive legal review. It carries no material legal risk and has been grouped into a single boilerplate entry as mandated by the playbook grouping instructions."
+    }
+  ]
+}

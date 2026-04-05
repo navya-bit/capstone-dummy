@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "OP-TECH Environmental Services, Inc.",
+        "party_b": "J.F. Lehman & Company",
+        "effective_date": "2013-01-25",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 75000000,
+        "outcome_summary": "Following the execution of this NDA, J.F. Lehman & Company conducted extensive due diligence on OP-TECH Environmental Services, Inc. Ultimately, JFL successfully acquired the company to expand its environmental and technical services portfolio, utilizing the shared evaluation material to close the deal."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The contract contains a broad definition of Evaluation Material that encompasses all information provided by the parties, including analyses and compilations prepared by the recipient. It avoids any strict marking requirements, aligning with the playbook's standard position (CI_DEF_100) to protect all disclosed data regardless of its form or marking."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The permitted use is explicitly restricted solely to the purpose of evaluating the proposed Transaction between the parties. It specifically prohibits using the material to obtain a competitive advantage, fully aligning with the playbook's standard position (USE_100) for pre-deal evaluations."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "The contract includes the four standard exclusions to confidentiality, including independent development without reliance on the Evaluation Material. While it does not explicitly demand written records for proof, it meets the acceptable fallback standard (EXCL_101) without triggering critical red flags like residuals."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement permits sharing Evaluation Material with subsidiaries, lenders, and other Representatives who need to know the information to evaluate the transaction. The receiving party is explicitly held jointly responsible for any breach by its Representatives, effectively aligning with the fallback position (AFFL_101)."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The contract contains a detailed Compelled Disclosure clause outlining notice requirements and protective order procedures for legally mandated disclosures. Per critical playbook rules, this clause type falls outside the core NDA scope and requires manual escalation to a human lawyer for review."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement specifies a short twelve-month term from the date of the agreement and completely lacks a carve-out for trade secrets. This violates the playbook by failing to protect trade secrets perpetually (triggering TERM_RF_03), effectively destroying their legal protection upon expiration of the one-year term."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "The contract designates the laws of the State of New York and the exclusive jurisdiction of the federal or state courts in the Southern District of New York. This aligns with the playbook's acceptable fallback position (GOV_101) for governing law and ensures an exclusive, predictable US forum."
+        },
+        {
+            "clause_type": "Limitation of Liability",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The contract includes a mutual waiver of special, consequential, indirect, punitive, or exemplary damages, including loss of profits. As this clause dictates specific liability parameters outside the standard NDA playbook scope, it is flagged as an unrecognized concept requiring manual legal review."
+        },
+        {
+            "clause_type": "No Representations or Warranties",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "A clause disclaiming any representations or warranties regarding the accuracy or completeness of the Evaluation Material is present. Because this concept is outside the primary knowledge base for the AI's standard NDA review, it triggers an unrecognized clause alert for manual attorney escalation."
+        },
+        {
+            "clause_type": "No Obligation to Negotiate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement explicitly states that neither party is under any legal obligation to negotiate or consummate a transaction until a definitive agreement is executed. This falls outside the primary NDA scope and requires a manual legal review to verify the impact on the parties' broader business relationship."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Found standard boilerplate clauses including an Entire Agreement/Integration provision and a Counterparts execution clause. These are standard execution mechanics that carry no substantive legal risk and require no further substantive review."
+        }
+    ]
+}

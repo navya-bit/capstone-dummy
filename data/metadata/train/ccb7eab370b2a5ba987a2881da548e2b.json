@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "AOL Inc.",
+        "party_b": "Millennial Media Inc.",
+        "effective_date": "2015-01-16",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 250000000,
+        "outcome_summary": "This NDA served as the foundational agreement for the due diligence process regarding AOL's potential acquisition of Millennial Media. The discussions were successful, leading to AOL acquiring the company in late 2015 for approximately $238 million to bolster its mobile advertising capabilities."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 defines Confidential Information as either information that should be reasonably understood as confidential or information prominently marked with a 'confidential' legend. This aligns with standard position CI_DEF_101 by providing a dual-path identification method."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Section 5 provides that obligations survive for only two years after the initial six-month term, with no perpetual carve-out for trade secrets. This violates TERM_RF_03 and poses a critical risk because trade secret protection would be lost once the fixed survival period expires."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 restricts the use of Confidential Information solely for the purpose of discussing and evaluating a possible business relationship or acquisition. This matches standard position USE_100 as it limits the use to the evaluation of a specific defined transaction."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 7(iv) includes a residuals clause allowing the use of general conceptual information retained in the unaided memories of personnel. This triggers EXCL_RF_01 and is a critical red flag because it effectively permits the recipient to reuse the discloser's ideas without violating the agreement."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 14(c) designates New York law and exclusive jurisdiction in New York County courts. This matches fallback position GOV_101, which is acceptable under the playbook as it provides a predictable and sophisticated legal forum."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 11 allows for the return or destruction of materials but does not require the recipient to provide a written certification of such destruction. This triggers RETURN_RF_01, creating a risk where the discloser has no formal proof that their sensitive data has been purged."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 6 allows the recipient to share information with Affiliates who have a 'need to know' and are bound by similar confidentiality terms. This aligns with fallback position AFFL_101 and is common in M&A contexts to facilitate broad team review."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7(vi) outlines the process for disclosures required under operation of law. This clause is identified as UNR_RF_01 and requires manual review to ensure the notice and 'reasonable efforts' requirements meet the company's specific regulatory safety standards."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 12 contains an acknowledgement that breaches may cause irreparable harm and grants the discloser the right to seek injunctive relief. This is flagged as UNR_RF_01 for manual legal review as it is outside the substantive risk-scoring scope of the NDA playbook."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Standard boilerplate terms found throughout Sections 8, 9, 10, 13, and 14 (Warranty, Ownership, Non-waiver, etc.) have been grouped. These represent standard execution mechanics that require no substantive legal review under the current mandate."
+        }
+    ]
+}

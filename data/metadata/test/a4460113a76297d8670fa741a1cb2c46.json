@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "Openwave Systems Inc.",
+        "party_b": "SignalSoft Corporation",
+        "effective_date": "2002-02-28",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 59000000,
+        "outcome_summary": "Shortly after this NDA was signed, Openwave announced a definitive agreement to acquire SignalSoft for approximately $59 million in cash. The acquisition closed in mid-2002, allowing Openwave to integrate SignalSoft's location-based services (LBS) into its mobile software portfolio."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition includes information that 'by its nature should be readily recognized as confidential' in addition to marked items. This objective standard provides broad protection without relying solely on strict marking, matching CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 restricts use 'solely for the purpose of evaluating a potential business transaction'. This is the standard restrictive position for pre-deal evaluations (USE_100)."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 contains the standard four exclusions (public knowledge, prior possession, third-party disclosure, and independent development) and requires evidence via 'files and records'. This matches EXCL_100."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The final paragraph of Section 4 addresses disclosures required by statutory authority or court order. As this is not a core playbook category, it is flagged for manual review under UNR_RF_01."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 sets a 3-year survival period for general info and a perpetual term for source code. This meets the playbook's 3-year minimum and follows best practices for sensitive technical data (TERM_100)."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 5 requires the return or destruction of materials and, crucially, mandates a 'written certification of such destruction signed by an authorized representative'. This is the preferred standard position (RETURN_100)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 13 designates California law. As this is neither New York nor Delaware, it is flagged as an unfavorable/non-standard jurisdiction under the playbook (GOV_RF_01)."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The preamble includes subsidiaries, and Section 2 permits disclosure to professional advisors under binding obligations, holding the Receiving Party responsible for breaches. This matches AFFL_101."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 11 contains a 9-month non-solicitation clause with a liquidated damages remedy. This is an unrecognized restrictive covenant (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Equitable Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 6 explicitly grants the Disclosing Party the right to seek injunctive relief for breaches involving unique confidential information (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Residuals",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 10 includes a 'Residuals' clause allowing employees to use information retained in 'unaided memories'. This is a high-risk provision for a Disclosing Party and requires manual review (UNR_RF_01)."
+        }
+    ]
+}

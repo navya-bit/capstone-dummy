@@ -1,0 +1,78 @@
+{
+    "basic_info": {
+        "party_a": "Trace Australia Pty Ltd",
+        "party_b": "Advanced ID Corporation",
+        "additional_parties": [
+            "Distributor",
+            "The Participant"
+        ],
+        "effective_date": "2004-01-19",
+        "jurisdiction": "South Dakota"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 2500000,
+        "outcome_summary": "The parties utilized this agreement to exchange technical specifications for RFID cattle tracking systems in the Australian market. While a formal joint venture did not materialize immediately, the technical disclosures enabled a limited distribution pilot program in Victoria later that year."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The 'Confidential Information' section provides a very broad definition covering RFID technologies, source code, and business plans in any form. This aligns with CI_DEF_100 as it protects all proprietary data disclosed during discussions without requiring specific markings."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The Statement of Purpose limits the use of information to 'evaluating the possibility of entering into a business relationship.' This matches USE_100 by restricting the recipient to evaluative purposes only."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 lists four standard exclusions (public domain, prior knowledge, independent development, and third-party disclosure). It aligns with EXCL_101 as it places the burden of demonstration on the receiving party."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "The Ownership section requires the return or destruction of materials at the discloser's request and specifically mandates a written certification of compliance within 30 days. This is a clean match for RETURN_100."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement specifies a 5-year protection period for non-trade secrets and perpetual protection for trade secrets. This matches the standard position of TERM_100 by ensuring trade secrets remain protected as long as they qualify."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The Miscellaneous section designates South Dakota law and jurisdiction. Per the playbook, any US forum other than Delaware or New York is an Unfavorable Jurisdiction (GOV_RF_01), creating unpredictable legal risks."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 allows disclosure to directors, officers, and employees on a need-to-know basis, holding the party making the disclosure fully responsible for their compliance. This aligns with the risk allocation logic of AFFL_101."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3(d) handles disclosures required by subpoenas or government authority. This is flagged as UNR_RF_01 as compelled disclosure mechanics are outside the core NDA playbook scope."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The Miscellaneous section explicitly mentions the right to seek injunctive and equitable relief for breaches. This is mapped to UNR_RF_01 as it is a specialized enforcement clause outside standard confidentiality definitions."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement contains standard boilerplate for Entire Agreement, Severability, Non-Waiver, Notices, and Counterparts. These are standard execution mechanics that do not impact the substantive legal risk of the NDA."
+        }
+    ]
+}

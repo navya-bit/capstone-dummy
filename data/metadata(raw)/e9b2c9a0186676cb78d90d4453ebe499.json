@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "VTech Holdings Limited",
+        "party_b": "Leapfrog Enterprises, Inc.",
+        "effective_date": "2015-12-16",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 72000000,
+        "outcome_summary": "This agreement facilitated the due diligence process that led to VTech's acquisition of LeapFrog for approximately $72 million in early 2016. The structured confidentiality tiers in Section 3 were critical in protecting LeapFrog's New Platform product secrets and sensitive source code during the integration discussions."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 1 limits 'Confidential Information' to materials that are marked 'CONFIDENTIAL.' This triggers red flag CI_DEF_RF_01, as it places a heavy administrative burden on the Disclosing Party and risks losing protection for sensitive information shared orally or accidentally left unmarked."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3(iii) restricts the use of Confidential Information solely to the 'assessment of the Opportunity.' This aligns with USE_100 by limiting the recipient's ability to use data for any purpose other than evaluating the potential business relationship."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 utilizes a tiered survival approach: 1 year for general info, 2 years for specific product/marketing plans, and perpetuity for source code and personally identifiable information. This matches the intent of TERM_100 by ensuring long-term protection for core IP and regulatory data."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 includes standard exclusions (public domain, prior possession, third-party disclosure, independent development). It aligns with EXCL_101 by placing the burden of proof on the Receiving Party."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 7 allows for return or destruction but permits the Receiving Party to retain a copy for legal/dispute purposes. However, it fails to require a written certification of destruction/return, triggering the RETURN_RF_01 red flag."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 9 designates Delaware law and the exclusive jurisdiction of Delaware courts. This is the preferred jurisdiction under GOV_100, providing high legal predictability."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement uses the term 'Related Group' to include parent, subsidiaries, and related companies. Section 3 holds the Receiving Party responsible for any breach by these parties, consistent with the joint liability standards of AFFL_101."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3 includes a one-year non-solicitation covenant regarding officers and employees contacted during the process. This is a substantive restrictive covenant outside the scope of a standard NDA and requires manual review."
+        },
+        {
+            "clause_type": "Common Interest / Privilege",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3 contains detailed 'Privileged Material' language regarding attorney-client privilege and the joint defense doctrine. This is an unrecognized clause type for the AI and requires specialized legal review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 10 explicitly states the parties are entitled to seek equitable relief, including injunctions and specific performance. Per the instructions, this is flagged as UNR_RF_01 for manual review."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 outlines the notice and protective order process for disclosures required by subpoena or court order. This is a standard but unrecognized clause in this framework, requiring manual check."
+        }
+    ]
+}

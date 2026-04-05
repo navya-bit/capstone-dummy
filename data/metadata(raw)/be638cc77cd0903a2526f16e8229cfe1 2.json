@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Solar Turbines Incorporated",
+        "party_b": "Capstone Turbine Corp.",
+        "effective_date": "2000-08-02",
+        "jurisdiction": "California, United States"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 25000000,
+        "outcome_summary": "Following the execution of the NDA, Solar Turbines disclosed proprietary recuperator technology and manufacturing knowledge to Capstone Turbine as part of a broader transition of production responsibilities. The collaboration supported Capstone’s effort to internalize manufacturing capabilities for microturbine generator components. The information exchange enabled the termination of prior supply arrangements and facilitated technology transfer under the amended licensing structure."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement requires that proprietary technical information be identified in writing and marked as proprietary to receive protection. Oral disclosures must also be reduced to writing and marked within thirty days to remain protected. This constitutes a strict marking requirement, triggering CI_RF_01 (Strict Marking Requirement), which creates risk that unmarked or informally shared confidential information may not be protected."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_RF_02",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement restricts the receiving party from using proprietary information for purposes other than those allowed under the Amended and Restated License Agreement and the related transaction. However, the clause does not explicitly state that the information may be used solely for the defined purpose. The omission of the term 'solely' weakens the exclusivity of the permitted use and therefore triggers USE_RF_02 under the playbook."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "The NDA includes the typical four exclusions from confidentiality: public information, previously known information, information independently developed, and information obtained from third parties without restrictions. It also includes disclosure permitted with written approval and disclosures required by law. Because the recipient must demonstrate these conditions through documentation, the clause aligns with EXCL_101 under the playbook."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement restricts disclosure of proprietary information to employees within the organization who require access to perform the limited purpose of the agreement. It does not broadly permit sharing with external affiliates or related entities. This structure aligns with the stricter standard AFFL_100 because sharing is limited internally and controlled through employee access restrictions."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The NDA states that the agreement automatically expires ten years after the effective date, and confidentiality obligations continue only for the specified ten-year period. The clause does not include any carve-out preserving indefinite protection for trade secrets. Because trade secrets lose protection after the fixed term, this triggers TERM_RF_03 (No Trade Secret Carve-Out), which creates significant risk for long-term proprietary technology."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement requires the receiving party to return all proprietary information and copies within thirty days of termination and provide a written statement confirming that the return has been completed. This clause ensures the disclosing party maintains control over the information lifecycle and includes certification of compliance. It therefore aligns with the standard RETURN_100 position in the playbook."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement specifies that it will be governed by the laws of the State of California. Under the playbook, Delaware or New York law is preferred for predictability and enforceability. Because California is neither Delaware nor New York, the clause triggers GOV_RF_01 (Unfavorable Jurisdiction), which introduces increased legal uncertainty relative to the playbook’s preferred forums."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement allows disclosure of proprietary information when required by judicial action or governmental regulations, provided the disclosing party is notified. Compelled disclosure provisions fall outside the defined NDA clause taxonomy within the playbook. Under the playbook rules, this clause must therefore be categorized as UNR_RF_01 and escalated for manual legal review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement provides that unauthorized disclosure may entitle the injured party to seek injunctive relief in addition to other remedies if monetary damages are insufficient. Although common in NDAs, injunctive relief clauses are not part of the playbook’s enumerated clause set. Consequently, this clause must be flagged as UNR_RF_01 and escalated for manual legal review."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes standard contract mechanics such as modification requirements, notice provisions, non-assignment, severability, entire agreement, independent contractor status, and non-creation of joint ventures. These provisions govern administrative execution and interpretation of the contract rather than substantive confidentiality obligations. They are therefore grouped as a single Boilerplate entry requiring no substantive legal review."
+        }
+    ]
+}

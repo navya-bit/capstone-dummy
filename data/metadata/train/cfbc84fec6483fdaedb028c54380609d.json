@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "BioMarin Pharmaceutical Inc.",
+        "party_b": "Prosensa Holding N.V.",
+        "effective_date": "2014-07-31",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 680000000,
+        "outcome_summary": "Following this NDA, BioMarin announced in November 2014 that it would acquire Prosensa for up to $840 million (approx. $680 million upfront) to gain access to Drisapersen, a late-stage drug candidate for Duchenne muscular dystrophy. The deal successfully closed in early 2015."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 defines Confidential Information broadly, including technical data, clinical protocols, and business plans, without a strict marking requirement. This aligns with CI_DEF_100 by protecting information that should reasonably be understood as confidential."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 provides a five-year survival period for confidentiality obligations after the one-year term expires. This is a standard industry position (TERM_100) that provides a reasonable duration of protection for pharmaceutical data."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4(a) restricts the use of Confidential Information 'solely for the Purpose' of evaluating a potential collaboration. This matches USE_100 by explicitly prohibiting any other use, including competitive development or regulatory submissions."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4(c) contains the four standard exclusions (prior possession, independent development, public availability, and third-party disclosure). It also includes a helpful definition of 'publicly available,' aligning with EXCL_100."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 5(f) designates California law and venue. While standard for many tech firms, the playbook flags non-Delaware/New York jurisdictions as GOV_RF_01 (Unfavorable) due to the lack of specialized corporate litigation predictability required by the policy."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4(f) requires the Receiving Party to return or destroy materials and, crucially, provide a certificate of destruction. This matches the standard RETURN_100 position, with a modern exclusion for historical backup media."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 4(a) allows sharing with Affiliates and advisors on a need-to-know basis, provided they are bound by written obligations no less stringent than this Agreement. This aligns with AFFL_101."
+        },
+        {
+            "clause_type": "Securities Laws",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 4(h) includes a reminder of insider trading prohibitions. While legally accurate, this is considered an unrecognized provision (UNR_RF_01) in a standard NDA and should be reviewed for consistency with corporate compliance standards."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5(g) entitles the Disclosing Party to seek injunctive relief without the mention of waiving a bond. Per playbook guidelines, specific equitable remedy clauses are flagged as UNR_RF_01 for manual review."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 5 includes standard clauses for Assignment, Severability, and Waivers. These are categorized as UNR_RF_01 for grouping but represent low-risk, standard execution mechanics."
+        }
+    ]
+}

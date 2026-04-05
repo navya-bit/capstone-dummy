@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "Vertex Pharmaceuticals Incorporated",
+        "party_b": "Jeffrey M. Leiden, M.D., Ph.D.",
+        "effective_date": "2011-12-14",
+        "jurisdiction": "Massachusetts"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1000000,
+        "outcome_summary": "This agreement was executed as part of Dr. Jeffrey Leiden's appointment as CEO of Vertex Pharmaceuticals. It successfully protected Vertex's proprietary cystic fibrosis research and market strategy during his tenure, which saw the company transform into a global biotech leader. The non-compete and IP assignment clauses ensured that the massive R&D investments made by Vertex remained secure during and after his executive leadership."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 and 8(b) define Confidential Information broadly, including research, products, costs, and strategic plans. It aligns with CI_DEF_100 as it covers information that 'if disclosed... would assist in competition' regardless of marking."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 specifies that 'these restrictions shall continue to apply after his employment with the Company terminates, regardless of the reason.' This perpetual obligation for confidential information and trade secrets aligns with TERM_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 limits use of Confidential Information to what is 'required for the proper performance of his duties and responsibilities.' This matches the USE_101 standard for employee/executive 'carrying out obligations' purpose."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 includes standard carve-outs for information that is generally known or readily available to the public. It correctly excludes information made public through 'wrongful acts,' aligning with EXCL_101."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 15 specifies Massachusetts law. Since the playbook mandates Delaware (GOV_100) or New York (GOV_101), any other US jurisdiction is flagged as a critical risk under GOV_RF_01."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 2 requires the surrender of all documents and property upon termination but fails to include a requirement for a written certification of compliance/destruction. This omission is a high-risk violation of RETURN_RF_01."
+        },
+        {
+            "clause_type": "Non-Competition",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4(a) imposes an 18-month post-termination non-compete. As a restrictive covenant outside the core scope of an NDA, it is flagged for manual review under UNR_RF_01."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Sections 4(c) and 4(d) prohibit solicitation of customers and employees for 18 months. These restrictive covenants are categorized as unrecognized (UNR_RF_01) in this NDA-specific playbook."
+        },
+        {
+            "clause_type": "Invention Assignment",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3 requires the prompt disclosure and assignment of all Intellectual Property created during employment. IP assignment is a substantive legal transfer that requires manual review outside the NDA playbook (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The language in Section 1 regarding disclosures 'required by applicable law' is mapped to UNR_RF_01 for manual assessment of the notice and opportunity to seek protection requirements."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Includes standard sections for Injunctive Relief (Section 6), Severability (Section 10), and Entire Agreement (Section 13). These are low-risk execution and enforcement mechanics."
+        }
+    ]
+}

@@ -1,0 +1,68 @@
+{
+    "basic_info": {
+        "party_a": "root9B Technologies, Inc.",
+        "party_b": "Dan Wachtler",
+        "effective_date": "2015-02-09",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 15000000,
+        "outcome_summary": "The agreement was executed in connection with root9B Technologies’ acquisition of IPSA International through a merger transaction. As part of the merger closing conditions, IPSA’s former CEO Dan Wachtler agreed to confidentiality, non-compete, and non-solicitation obligations to protect root9B’s acquired intellectual property and customer relationships. The restrictions helped ensure continuity of the business and protection of sensitive operational information following the merger."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement defines Confidential Information broadly to include proprietary business information, trade secrets, data, business models, strategies, and operational details whether conveyed orally or in written form. The definition also includes competitive information and other sensitive internal information developed at substantial expense. This aligns with playbook standard CI_DEF_100 because it provides a broad definition without imposing strict marking requirements."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement restricts use of Confidential Information solely in connection with Wachtler’s employment and board observer role with the acquiring entity following the merger. Because the permitted use relates to carrying out obligations within an ongoing employment and corporate relationship rather than evaluating a transaction, the clause aligns with playbook position USE_101."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "The confidentiality definition excludes publicly available information, information received from lawful third-party sources, information authorized for release, information disclosed without restriction by the company, and independently developed information. These exclusions reflect the typical four-category carve-outs. This matches the playbook fallback position EXCL_101, where the recipient must demonstrate the applicability of the exclusion."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The confidentiality obligation does not include a fixed time limitation within the agreement itself and instead appears tied to ongoing employment and merger-related restrictions. Because the clause does not clearly limit the duration for general confidential information and does not explicitly structure protection as a five-year term with trade secret carve-out, the clause triggers TERM_RF_01. Indefinite obligations for all information can be considered overbroad and potentially unenforceable."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement provides that Delaware law governs the interpretation and enforcement of the agreement, with exclusive jurisdiction in Delaware courts. Delaware is the preferred governing law in the company playbook because of its sophisticated corporate courts and predictable jurisprudence. Accordingly, the clause matches GOV_100."
+        },
+        {
+            "clause_type": "Non-Competition",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement contains a broad non-competition clause restricting Wachtler from participating in businesses competing with the company during the restricted period. Non-compete provisions are outside the NDA playbook scope because they regulate employment and competitive conduct rather than confidentiality protections. Under the playbook rules, the clause must be mapped to UNR_RF_01 and escalated for manual legal review."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement includes a non-solicitation covenant preventing Wachtler from soliciting customers or employees of the company for a defined period. This type of restriction governs employment and commercial relationships rather than the handling of confidential information. As a result, it falls outside the NDA playbook scope and is flagged as UNR_RF_01 requiring manual review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement provides that the company may seek injunctive relief and specific performance if Wachtler breaches the covenants. While common in confidentiality and employment agreements, injunctive relief clauses are outside the defined NDA clause set in the playbook. Per the instructions, such clauses must be mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement contains standard boilerplate provisions including entire agreement, amendment requirements, assignment provisions, attorneys’ fees, counterpart execution, and severability (blue pencil clause). These provisions regulate contract administration and enforcement mechanics rather than confidentiality obligations. Under the playbook rule, they are grouped into a single Boilerplate entry and require no substantive review."
+        }
+    ]
+}

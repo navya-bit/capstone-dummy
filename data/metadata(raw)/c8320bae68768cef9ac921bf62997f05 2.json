@@ -1,0 +1,86 @@
+{
+  "basic_info": {
+    "party_a": "Blyth, Inc.",
+    "party_b": "Carlyle Investment Management L.L.C.",
+    "effective_date": "2015-05-18",
+    "jurisdiction": "New York, United States"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "Blyth, Inc. and Carlyle Investment Management entered into this confidentiality agreement to facilitate Carlyle’s evaluation of a potential transaction involving Blyth. The agreement governs the handling of confidential evaluation materials, disclosure restrictions, standstill obligations, and procedures for due diligence communications during the potential acquisition process."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality_definition",
+      "playbook_match_id": "CI_DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement defines 'Evaluation Material' broadly to include information disclosed by the company and derivative materials such as analyses, memoranda, forecasts, and summaries prepared by the recipient or its representatives. The definition also includes clear carve-outs for publicly available information, independently developed information, and previously possessed information, aligning with CI_DEF_101."
+    },
+    {
+      "clause_type": "use_restriction",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "The recipient may use the Evaluation Material solely for evaluating the potential transaction and must maintain strict confidentiality. Disclosure is limited to representatives who need the information for transaction evaluation. This aligns with USE_100, which reflects strong restrictions limiting use strictly to evaluation of the contemplated transaction."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement provides standard exclusions from confidential information including publicly available information, information independently developed without reference to the disclosed material, and information lawfully obtained from third parties. These comprehensive exclusions align with EXCL_101."
+    },
+    {
+      "clause_type": "affiliates_and_representatives",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "low",
+      "analysis_summary": "Disclosure of Evaluation Material is permitted to affiliates, advisors, financing sources, and other representatives who require the information for evaluating the transaction and who are bound by confidentiality obligations. The recipient remains liable for breaches by its representatives, which aligns with AFFL_101."
+    },
+    {
+      "clause_type": "compelled_disclosure",
+      "playbook_match_id": "COMP_DISC_100",
+      "risk_level": "low",
+      "analysis_summary": "If disclosure is required by law, regulation, or governmental request, the recipient must notify the company and cooperate with efforts to obtain protective orders. Only the legally required portion of information may be disclosed. This standard compelled disclosure framework aligns with COMP_DISC_100."
+    },
+    {
+      "clause_type": "return_or_destruction",
+      "playbook_match_id": "RETURN_101",
+      "risk_level": "medium",
+      "analysis_summary": "Upon request by the company, the recipient must return, destroy, or erase evaluation materials. However, exceptions allow retention of archival electronic copies and materials needed for legal or regulatory compliance, aligning with RETURN_101."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "low",
+      "analysis_summary": "The confidentiality obligations last until the earlier of two years from the agreement date or completion of the transaction, while certain enforcement provisions survive longer. This defined confidentiality period aligns with TERM_101."
+    },
+    {
+      "clause_type": "standstill",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement contains a six-month standstill provision preventing Carlyle from acquiring securities, launching takeover proposals, soliciting proxies, or influencing company governance without approval. Standstill provisions regulate takeover conduct rather than confidentiality obligations and therefore fall outside the NDA playbook taxonomy."
+    },
+    {
+      "clause_type": "communications_restriction",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement restricts Carlyle from contacting the company's employees, directors, or customers regarding the transaction without prior approval. These deal-process restrictions relate to due diligence protocol rather than confidentiality classification."
+    },
+    {
+      "clause_type": "remedies",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement provides that the parties may seek equitable relief such as injunctions or specific performance in the event of breach, in addition to other remedies. These enforcement provisions fall outside the confidentiality clause taxonomy."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_00",
+      "risk_level": "low",
+      "analysis_summary": "The agreement specifies that it is governed by the laws of the State of New York and subject to jurisdiction in New York courts. New York is a preferred jurisdiction under most NDA playbooks, aligning with GOV_RF_00."
+    },
+    {
+      "clause_type": "boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes typical contractual provisions such as severability, amendment procedures, waiver provisions, assignment restrictions, and jury trial waivers. These clauses govern contract administration rather than confidentiality protections."
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "MAXIMUS, Inc.",
+        "party_b": "Richard A. Montoni",
+        "effective_date": "2006-05-01",
+        "jurisdiction": "Virginia, United States"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 10000000,
+        "outcome_summary": "Following execution of the agreement, Richard A. Montoni was appointed Chief Executive Officer of MAXIMUS, Inc. The agreement established executive compensation, equity awards, severance rights, and post-employment restrictions related to confidentiality, non-competition, and non-solicitation. The arrangement was designed to protect MAXIMUS’s proprietary government services business and strategic client relationships while aligning the executive’s incentives with long-term corporate performance."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The confidentiality clause defines confidential information primarily as trade secrets and proprietary information of the corporation, including client lists, contracts, and business practices. However, the clause does not explicitly protect derivative analyses, internal summaries, or other materials created from confidential information. Because derived information is not explicitly covered, the clause triggers CI_RF_03 (Exclusion of Derived Information)."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement prohibits disclosure of confidential information but does not clearly restrict the executive’s internal use of the information to a defined transaction or evaluation purpose. Instead, the clause broadly allows use in furtherance of corporate business without defining boundaries of permissible internal use. This ambiguity triggers USE_RF_01 (Broad or Vague Purpose)."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement excludes information that is publicly available or generally known to the public from the definition of confidential information. These exclusions are typical confidentiality carve-outs and align with common NDA practices. Because the exclusions rely on demonstrating that information is public or otherwise non-confidential, the clause aligns with EXCL_101."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "UNKNOWN",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement does not contain an explicit clause requiring the return or destruction of confidential information upon termination of employment. Without such lifecycle controls, the handling of proprietary information following termination may be unclear. Because the absence of this clause does not map directly to a defined playbook pattern, it is categorized as UNKNOWN."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The confidentiality obligation applies both during employment and indefinitely after termination of the agreement. While indefinite protection may be appropriate for trade secrets, applying it broadly to all categories of information may create enforceability risks in some jurisdictions. This structure triggers TERM_RF_01 (Indefinite Term for All Information)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement states that it is governed by the laws of the Commonwealth of Virginia with jurisdiction in Virginia courts. The playbook prefers Delaware or New York law due to predictability and established corporate jurisprudence. Because Virginia is not among the preferred jurisdictions, the clause triggers GOV_RF_01 (Unfavorable Jurisdiction)."
+        },
+        {
+            "clause_type": "Non-Competition",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement includes a non-compete clause prohibiting the executive from engaging in activities that compete with the corporation for one year following termination of employment. Non-competition provisions regulate post-employment conduct rather than confidentiality protections. Because such clauses fall outside the NDA playbook taxonomy, they are categorized as UNR_RF_01 and escalated for manual review."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement includes restrictions preventing the executive from soliciting employees or interfering with business relationships of the corporation. These employment-related restrictive covenants govern competitive conduct rather than confidentiality obligations. Therefore the clause falls outside the NDA playbook categories and is mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement allows the corporation to seek injunctive relief if the executive breaches the agreement because monetary damages may be inadequate. Injunctive relief provisions address remedies rather than confidentiality scope. Because such provisions are outside the NDA playbook taxonomy, they are categorized as UNR_RF_01 and flagged for manual legal review."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes standard administrative provisions such as notice requirements, assignment rights, severability, waiver provisions, amendment requirements, and entire agreement clauses. These provisions relate to contract execution and interpretation rather than confidentiality protections. They are therefore grouped together under Boilerplate."
+        }
+    ]
+}

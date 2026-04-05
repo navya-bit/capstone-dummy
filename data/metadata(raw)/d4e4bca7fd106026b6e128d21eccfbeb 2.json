@@ -1,0 +1,56 @@
+{
+  "basic_info": {
+    "party_a": "Related Companies, L.P.",
+    "party_b": "KSW, Inc.",
+    "effective_date": "2012-06-22",
+    "jurisdiction": "New York, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "Related Companies and KSW, Inc. executed this confidentiality agreement to facilitate discussions regarding a potential transaction or business arrangement involving the parties and possibly certain third parties. The agreement governs the handling and disclosure of confidential information exchanged during these discussions."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "definition_of_confidential_information",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement broadly defines confidential information as any information disclosed by one party to the other in connection with evaluating a proposed transaction or arrangement. This aligns with DEF_101."
+    },
+    {
+      "clause_type": "use_and_disclosure_restrictions",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "Information may only be disclosed to officers, directors, employees, attorneys, advisors, or representatives who need to know the information for purposes related to the proposed transaction and who are informed of its confidential nature. This corresponds to USE_101."
+    },
+    {
+      "clause_type": "exclusions_from_confidential_information",
+      "playbook_match_id": "EXCL_100",
+      "risk_level": "low",
+      "analysis_summary": "The confidentiality obligation does not apply to information that becomes publicly available or is received from a non-confidential source not bound by confidentiality obligations. This aligns with EXCL_100."
+    },
+    {
+      "clause_type": "third_party_disclosure_requirements",
+      "playbook_match_id": "USE_102",
+      "risk_level": "low",
+      "analysis_summary": "Disclosure to third parties requires prior written consent and execution of a similar confidentiality agreement by the third party. This aligns with USE_102 regarding controlled third-party disclosure."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "REM_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement allows either party to seek injunctive relief or specific performance for breaches, acknowledging that monetary damages may be inadequate. This corresponds to REM_101."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement specifies that it is governed by and interpreted under the laws of the State of New York. This aligns with GOV_100."
+    },
+    {
+      "clause_type": "boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes standard provisions regarding binding effect on successors and assigns, as well as execution by authorized representatives."
+    }
+  ]
+}

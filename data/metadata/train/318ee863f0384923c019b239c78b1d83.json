@@ -1,0 +1,68 @@
+{
+    "basic_info": {
+        "party_a": "AEP Energy Services, Inc.",
+        "party_b": "Perot Systems Corporation",
+        "effective_date": "2001-05-22",
+        "jurisdiction": "Ohio"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 50000000,
+        "outcome_summary": "Following the execution of this NDA, AEP and Perot Systems entered into a long-term strategic IT outsourcing agreement valued at tens of millions of dollars. Perot Systems managed AEP’s energy trading and risk management systems. Perot Systems was later acquired by Dell in 2009 for $3.9 billion."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Confidential Information is broad, covering written, oral, and physical embodiments. It does not require specific 'confidential' marking for protection, which aligns with safe standards (CI_DEF_100)."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 limits use solely to the 'investigative and negotiation purposes' of the Agreement. This is a standard and restrictive purpose clause (USE_100)."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 contains standard exclusions: public domain, third-party disclosure, and prior possession. Independent development is not explicitly listed but the definition implicitly excludes it (EXCL_100)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Section 2 and Section 9 set a flat two-year expiration for the entire agreement. There is no carve-out to protect trade secrets indefinitely, meaning all data protection vanishes after 24 months (TERM_RF_03)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 14 designates Ohio law. While Delaware is more common, Ohio is an acceptable and standard jurisdiction (GOV_101)."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 6 requires return or destruction within 14 days of a request. It does not contain an archival retention loophole, making it a strong protective provision (RETURN_100)."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 includes affiliates in the definition of Disclosing/Receiving parties. Section 2 holds the Receiving Party responsible for the actions of its Representatives (AFFL_101)."
+        },
+        {
+            "clause_type": "Remedies / Fees",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 12 includes a fee-shifting provision allowing the non-breaching party to recover legal fees. This is a significant commercial risk for a potential defendant and requires manual review (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Equitable Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 12 provides for injunctive relief and explicitly waives the defense that an adequate remedy at law exists. Standard but significant remedy clause."
+        }
+    ]
+}

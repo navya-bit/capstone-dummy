@@ -1,0 +1,68 @@
+{
+    "basic_info": {
+        "party_a": "Spark Therapeutics, Inc.",
+        "party_b": "Roche Holdings Inc.",
+        "effective_date": "2018-10-09",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 4800000000,
+        "outcome_summary": "This NDA served as the foundational agreement for Roche's due diligence of Spark Therapeutics. The evaluation of Spark's gene therapy portfolio led to Roche's successful acquisition of Spark in 2019 for approximately $4.8 billion. The 'Standstill' and 'Most Favored Nation' standstill provisions were critical in managing the competitive bidding process."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 provides a comprehensive definition of Confidential Information that explicitly includes 'visual or oral' disclosures regardless of form. It aligns with CI_DEF_100 by not requiring strict marking or written summaries for oral disclosures, ensuring maximum protection for the disclosing party in high-stakes biotech discussions."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Section 9 dictates that confidentiality obligations survive for only five years after termination/expiration. There is no perpetual carve-out for trade secrets. This triggers the TERM_RF_03 No Trade Secret Carve-Out red flag, which is particularly risky given that gene sequences and manufacturing processes mentioned in Section 2(f) are often intended to be protected as trade secrets indefinitely."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 and 3(a) strictly limit use of the information to evaluating a possible transaction relating to gene therapy candidates ('the Purpose'). This matches the USE_101 standard, preventing the receiving party from using scientific data for their own internal R&D programs."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 5 allows the receiving party to retain one copy in its legal department for 'archival and compliance purposes.' This maps to RETURN_101 and is a standard, acceptable fallback that accounts for corporate governance requirements."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 11 selects Delaware law and Delaware courts. This is the 'Gold Standard' for corporate agreements, providing high predictability and matching GOV_101."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 7 contains a highly detailed 12-month standstill provision preventing Roche from acquiring Spark stock or launching a hostile bid. This is a heavy commercial restriction that triggers the UNR_RF_01 Unrecognized Clause red flag, requiring M&A legal specialist review to ensure the 'fall away' (automatic termination) triggers are sufficient."
+        },
+        {
+            "clause_type": "Most Favored Nation (MFN)",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 includes an 'Other Standstill Agreement' clause, stating if Spark gives another party a better standstill deal, Roche automatically gets those better terms. This is an MFN clause, which is an Unrecognized Clause (UNR_RF_01) requiring tracking of all other NDAs signed by the company during this period."
+        },
+        {
+            "clause_type": "Passive Investments",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 8 creates a 'safe harbor' for Roche to own up to 5% of Spark's shares or for pension plans to invest. This is a specific carve-out to the standstill and triggers the UNR_RF_01 Unrecognized Clause red flag for compliance monitoring."
+        },
+        {
+            "clause_type": "No Rights/Non-Use",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 6 explicitly prohibits the receiving party from making, using, or selling any product 'derived from' the Confidential Information. While protective, this 'derived from' language is broad and triggers the UNR_RF_01 Unrecognized Clause red flag due to the risk of blocking independent R&D."
+        }
+    ]
+}

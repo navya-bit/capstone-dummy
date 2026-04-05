@@ -1,0 +1,50 @@
+{
+    "basic_info": {
+        "party_a": "Nike, Inc.",
+        "party_b": "Charlie Denson",
+        "effective_date": "2003-03-04",
+        "jurisdiction": "Oregon (Implied by headquarters address)"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 0,
+        "outcome_summary": "This amendment modified the non-compete terms for Charlie Denson, who served as the long-time President of the Nike Brand. The specific inclusion of 'Annual Nike Income' (base plus 100% target bonus) as the basis for non-compete payments ensured Denson was heavily compensated during any restrictive period, a common practice for top-tier apparel executives to prevent talent drain to competitors like Adidas."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "As an amendment, this document incorporates the original 2001 Non-Disclosure Agreement by reference. However, the specific confidentiality definitions are not reproduced here, requiring manual verification of the underlying 2001 agreement per UNR_RF_01."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The amendment does not explicitly define 'Use' restrictions, relying on the original 2001 agreement. This triggers a manual review requirement to ensure the underlying 'purpose' of the disclosure remains valid for this executive role."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "The amendment specifies that 'All other terms and conditions... shall remain in effect.' In an employment context for a C-suite executive, this typically implies survival of confidentiality for trade secrets indefinitely, matching the gold standard (TERM_100)."
+        },
+        {
+            "clause_type": "Non-Competition",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 1(c) introduces a 'Waiver of Non-Compete' which requires employee consent unless terminated for cause. This is a highly specific executive benefit that limits the employer's flexibility to unilaterally release the employee from the covenant to avoid paying severance. This is outside standard NDA scope and requires manual M&A/Employment legal review."
+        },
+        {
+            "clause_type": "Consideration/Severance",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 1(d) outlines a 'pay-to-play' model where Nike must pay 1/12th of annual income (if terminated by Nike) or 1/24th (if voluntary) to enforce the non-compete. This high-value financial obligation is a significant departure from standard NDAs and must be reviewed against local (Oregon) non-compete statutes which often require such payments for enforceability."
+        },
+        {
+            "clause_type": "For Cause Definition",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement narrowly defines 'for cause' as 'continual and repeated neglect of duties and acts of dishonesty.' This is a very employee-friendly definition that makes it harder for the Company to avoid non-compete payments, requiring manual review."
+        }
+    ]
+}

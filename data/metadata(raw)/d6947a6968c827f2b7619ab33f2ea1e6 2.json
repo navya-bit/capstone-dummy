@@ -1,0 +1,134 @@
+{
+  "basic_info": {
+    "party_a": "Project REDHAWK (Supreme Industries, Inc.)",
+    "party_b": "Wabash National Corporation",
+    "effective_date": "2017-04-24",
+    "jurisdiction": "Indiana, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "Project REDHAWK (Supreme Industries, Inc.) entered into a confidentiality agreement with Wabash National Corporation to facilitate due diligence and evaluation of a potential acquisition transaction involving the Company. The agreement governs the protection, use and disclosure of confidential information during transaction discussions."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "definition_of_confidential_information",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Evaluation Material includes all confidential business, financial, operational and analytical information relating to the Company provided during evaluation of the transaction."
+    },
+    {
+      "clause_type": "exceptions_to_confidential_information",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "Information that becomes public or is lawfully obtained from third parties without confidentiality obligations is excluded from confidentiality requirements."
+    },
+    {
+      "clause_type": "restricted_use_and_disclosure",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "Evaluation material may only be used to evaluate the potential transaction and must remain confidential."
+    },
+    {
+      "clause_type": "representatives_definition",
+      "playbook_match_id": "USE_102",
+      "risk_level": "low",
+      "analysis_summary": "Representatives include employees, officers, advisors and financing sources who may access the evaluation material for transaction evaluation."
+    },
+    {
+      "clause_type": "responsibility_for_representatives",
+      "playbook_match_id": "USE_102",
+      "risk_level": "low",
+      "analysis_summary": "The receiving party is responsible for ensuring its representatives comply with the confidentiality obligations."
+    },
+    {
+      "clause_type": "non_disclosure_of_transaction",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The parties agree not to disclose the existence of evaluation materials, negotiations or transaction discussions."
+    },
+    {
+      "clause_type": "compelled_disclosure",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "If disclosure is required by law, the recipient must notify the company and limit disclosure to what is legally required."
+    },
+    {
+      "clause_type": "return_or_destruction_of_information",
+      "playbook_match_id": "RET_101",
+      "risk_level": "low",
+      "analysis_summary": "Upon request or termination of discussions, the receiving party must return or destroy all evaluation materials within fourteen days."
+    },
+    {
+      "clause_type": "no_warranty",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The company provides evaluation materials without warranties regarding accuracy or completeness."
+    },
+    {
+      "clause_type": "ownership_of_information",
+      "playbook_match_id": "IP_101",
+      "risk_level": "low",
+      "analysis_summary": "Evaluation materials remain the property of the company and no intellectual property rights are granted."
+    },
+    {
+      "clause_type": "non_solicitation",
+      "playbook_match_id": "NON_101",
+      "risk_level": "medium",
+      "analysis_summary": "The receiving party agrees not to solicit or hire employees of the company for eighteen months."
+    },
+    {
+      "clause_type": "securities_law_compliance",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The parties acknowledge restrictions under U.S. securities laws regarding trading on material non-public information."
+    },
+    {
+      "clause_type": "standstill",
+      "playbook_match_id": "NON_102",
+      "risk_level": "high",
+      "analysis_summary": "The receiving party agrees not to acquire securities, seek control of the company, or initiate acquisition activities for eighteen months without board consent."
+    },
+    {
+      "clause_type": "communication_restrictions",
+      "playbook_match_id": "USE_102",
+      "risk_level": "medium",
+      "analysis_summary": "All communications related to the transaction must be directed through the designated financial advisor coordinating the due diligence process."
+    },
+    {
+      "clause_type": "no_transaction_obligation",
+      "playbook_match_id": "REL_101",
+      "risk_level": "low",
+      "analysis_summary": "Neither party is obligated to complete a transaction unless a definitive agreement is executed."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "REM_101",
+      "risk_level": "low",
+      "analysis_summary": "The company may seek equitable remedies such as injunctions if confidentiality obligations are breached."
+    },
+    {
+      "clause_type": "legal_costs",
+      "playbook_match_id": "REM_101",
+      "risk_level": "low",
+      "analysis_summary": "The breaching party must reimburse reasonable legal fees incurred to enforce the agreement."
+    },
+    {
+      "clause_type": "governing_law_and_jurisdiction",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement is governed by the laws of Indiana with jurisdiction in Indiana state or federal courts."
+    },
+    {
+      "clause_type": "assignment",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "Assignment of the agreement without prior written consent of the company is prohibited."
+    },
+    {
+      "clause_type": "entire_agreement",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "This agreement represents the entire understanding regarding confidentiality between the parties."
+    }
+  ]
+}

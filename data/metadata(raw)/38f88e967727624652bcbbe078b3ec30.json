@@ -1,0 +1,44 @@
+{
+    "basic_info": {
+        "party_a": "CHORDIANT SOFTWARE, INC.",
+        "party_b": "PEGASYSTEMS INC.",
+        "effective_date": "2009-02-16",
+        "jurisdiction": null
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 150000000,
+        "outcome_summary": "Following the execution of this NDA, Pegasystems and Chordiant engaged in extensive due diligence and strategic discussions. Ultimately, Pegasystems successfully acquired Chordiant in a transaction that significantly expanded its customer relationship management software offerings."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(a) restricts the use of Confidential Information solely to considering, evaluating, and negotiating a possible transaction between the parties. This perfectly aligns with the USE_100 playbook standard. Consequently, there is no substantive business risk of the counterparty misusing the data to develop competing products."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4(c) outlines the procedures for handling legally required disclosures or subpoenas. Per the strict playbook rules, this triggers the UNR_RF_01 (Unrecognized Clause) red flag because it sits outside the defined AI knowledge scope. The consequence is that standard automated safety guarantees cannot be applied, requiring a manual legal review."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "Section 5 grants the Recipient the choice to destroy the materials in lieu of returning them. This violates the playbook by triggering the RETURN_RF_02 (Recipient's Sole Discretion) red flag, as it actively deprives the Disclosing Party of the election right. The business impact is a loss of control over the data lifecycle, potentially resulting in the destruction of unique physical prototypes or critical documents that the Discloser urgently needed returned."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 6 establishes a one-year restriction on soliciting or hiring the other party's employees. This triggers the UNR_RF_01 (Unrecognized Clause) red flag because such commercial restrictions fall outside the strict boundaries of this NDA playbook. The business risk involves binding the company's HR and recruitment practices unnecessarily, mandating a manual legal escalation."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 introduces a one-year standstill provision that restricts corporate actions such as securities acquisitions or proxy solicitations. This triggers the UNR_RF_01 (Unrecognized Clause) red flag as M&A standstill agreements are outside the predefined AI evaluation scope. The business consequence involves severe limitations on corporate strategy, necessitating immediate human review."
+        }
+    ]
+}

@@ -1,0 +1,86 @@
+{
+    "basic_info": {
+        "party_a": "QLogic Corporation",
+        "party_b": "Cavium, Inc.",
+        "effective_date": "2016-04-19",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1360000000,
+        "outcome_summary": "Following the execution of this mutual NDA, Cavium acquired QLogic for approximately $1.36 billion in a cash and stock transaction. The deal combined Cavium’s ARM-based processors with QLogic’s connectivity and storage networking technology, creating a powerhouse in the data center and cloud infrastructure market."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of 'Information' is mutual and broad, covering oral and written data. It acknowledges Cavium's pre-existing Ethernet technology, which helps prevent future disputes over whether Cavium's own tech was 'Information' derived from QLogic."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(ii) strictly limits the use of Information 'other than in connection with the Transaction.' This is a standard and effective protection for both parties during strategic combination talks."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Standard exclusions for public availability, prior possession from non-prohibited sources, and independent development are present. There is no 'Residuals' clause, providing high protection for the disclosing party's IP."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 requires destruction of tangible information and written confirmation. It includes standard carve-outs for legal departments to keep a copy for record-keeping and for automatic electronic back-ups, which is market-standard."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement is silent on its own expiration, effectively making it perpetual, BUT it does not explicitly carve out trade secrets for protection beyond a general term. This triggers the 'Missing Term/Expiration' red flag, creating ambiguity on how long the confidentiality duties survive after the purpose ends."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 makes each party responsible for any breach of the agreement by their respective Representatives. This ensures accountability for third-party advisors like bankers or lawyers."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement is governed by California law. As both companies were based in California at the time, this is a highly predictable and standard choice of law."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 8 includes a two-year non-solicitation/no-hire provision. This is an Unrecognized Clause that requires specific review for compliance with California's strict laws regarding non-competes and employee mobility (e.g., Cal. Bus. & Prof. Code § 16600)."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 contains a two-year standstill preventing hostile acquisition attempts by Cavium. This is an Unrecognized Clause that requires M&A legal oversight to ensure it doesn't overly restrict future business strategy."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3 outlines the process for responding to legal subpoenas. This is categorized as an Unrecognized Clause requiring manual verification of the notice and cooperation obligations."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 11 grants the right to seek injunctive relief without proof of actual damages. This is an Unrecognized Clause that must be reviewed for specific local court enforceability."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Sections 5, 6, 9, 10, 12, and 14 contain standard 'mechanics' (No Warranty, Securities Laws, Communications protocol, No License, No Waiver, Entire Agreement). These are procedural and low risk."
+        }
+    ]
+}

@@ -1,0 +1,118 @@
+{
+  "document_id": "optech_environmental_services_jfl_confidentiality_nondisclosure_agreement_2013",
+  "document_type": "Confidentiality and Non-Disclosure Agreement",
+  "basic_information": {
+    "party_a": "OP-TECH Environmental Services, Inc.",
+    "party_b": "J.F. Lehman & Company",
+    "effective_date": "2013-01-25",
+    "jurisdiction": "New York, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "context_summary": "Mutual NDA governing disclosure of confidential information during evaluation of a potential acquisition, investment, or loan transaction involving OP-TECH Environmental Services."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "definition_evaluation_material",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Evaluation Material includes all confidential information and related analyses shared for the purpose of evaluating a potential transaction."
+    },
+    {
+      "clause_type": "exclusions_from_confidential_information",
+      "playbook_match_id": "DEF_102",
+      "risk_level": "low",
+      "analysis_summary": "Information already possessed, publicly available, independently developed, or obtained legally from third parties is excluded."
+    },
+    {
+      "clause_type": "permitted_use",
+      "playbook_match_id": "USE_101",
+      "risk_level": "medium",
+      "analysis_summary": "Evaluation Material may only be used to assess the potential transaction and not for competitive advantage."
+    },
+    {
+      "clause_type": "confidentiality_obligation",
+      "playbook_match_id": "CONF_101",
+      "risk_level": "medium",
+      "analysis_summary": "Parties must keep Evaluation Material confidential and disclose only to authorized representatives who need the information."
+    },
+    {
+      "clause_type": "representatives_liability",
+      "playbook_match_id": "CONF_103",
+      "risk_level": "medium",
+      "analysis_summary": "Each party is responsible for breaches committed by its representatives."
+    },
+    {
+      "clause_type": "portfolio_company_exception",
+      "playbook_match_id": "CONF_105",
+      "risk_level": "low",
+      "analysis_summary": "Portfolio companies of JFL investment funds are not bound by the agreement unless they receive Evaluation Material."
+    },
+    {
+      "clause_type": "non_disclosure_of_transaction",
+      "playbook_match_id": "CONF_102",
+      "risk_level": "medium",
+      "analysis_summary": "Parties may not disclose that discussions are occurring or details of the potential transaction."
+    },
+    {
+      "clause_type": "required_disclosure",
+      "playbook_match_id": "CONF_104",
+      "risk_level": "medium",
+      "analysis_summary": "Disclosure may occur if legally required, provided notice is given so the disclosing party can seek protective remedies."
+    },
+    {
+      "clause_type": "limitation_of_liability",
+      "playbook_match_id": "LIA_101",
+      "risk_level": "medium",
+      "analysis_summary": "Parties waive claims for consequential, indirect, punitive or lost profit damages for breaches."
+    },
+    {
+      "clause_type": "no_representation_or_warranty",
+      "playbook_match_id": "REP_101",
+      "risk_level": "low",
+      "analysis_summary": "The Company makes no representations about the accuracy or completeness of the evaluation material."
+    },
+    {
+      "clause_type": "definitive_agreement_requirement",
+      "playbook_match_id": "TXN_101",
+      "risk_level": "low",
+      "analysis_summary": "No binding obligation to complete a transaction exists unless a final definitive agreement is executed."
+    },
+    {
+      "clause_type": "communication_channel",
+      "playbook_match_id": "PROC_101",
+      "risk_level": "low",
+      "analysis_summary": "All transaction-related communications must be directed to the Company’s CEO."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "Agreement is governed by New York law with jurisdiction in courts located in the Southern District of New York."
+    },
+    {
+      "clause_type": "term_of_confidentiality",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidentiality obligations remain in effect for 12 months unless replaced by another agreement."
+    },
+    {
+      "clause_type": "entire_agreement",
+      "playbook_match_id": "MISC_103",
+      "risk_level": "low",
+      "analysis_summary": "Agreement supersedes prior understandings regarding the evaluation material."
+    },
+    {
+      "clause_type": "counterparts",
+      "playbook_match_id": "MISC_104",
+      "risk_level": "low",
+      "analysis_summary": "Agreement may be executed in counterparts."
+    }
+  ],
+  "notable_restrictions": {
+    "confidentiality_duration": "12 months",
+    "use_limitation": "Only for evaluation of potential transaction",
+    "public_disclosure_restriction": "Disclosure of negotiations or transaction details prohibited",
+    "representatives_liability": "Receiving party responsible for representative breaches"
+  }
+}

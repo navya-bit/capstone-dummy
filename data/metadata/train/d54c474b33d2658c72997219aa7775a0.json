@@ -1,0 +1,83 @@
+{
+    "basic_info": {
+        "party_a": "Westway Group, Inc.",
+        "party_b": "EQT Infrastructure II Limited Partnership",
+        "additional_parties": [
+            "EQT Infrastructure II GP B.V."
+        ],
+        "effective_date": "2012-10-30",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 300000000,
+        "outcome_summary": "Following this agreement, EQT Infrastructure II successfully acquired Westway Group's bulk liquid storage business for approximately $300 million in 2013. The company was subsequently rebranded and integrated into EQT's infrastructure portfolio."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of 'Proprietary Information' is broad, covering oral, written, and electronic information, as well as the fact that discussions are taking place. It includes derived materials (notes, analyses) and does not require specific marking, aligning with CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement restricts use of the information solely to evaluating or consummating the Proposed Transaction and explicitly prohibits use for competition. This matches the standard USE_100 position."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "The letter agreement does not specify an expiration date for the general confidentiality obligations and lacks a perpetual carve-out for trade secrets. Under the 'Indefinite' rule, this fails to properly protect trade secrets once the information might otherwise be deemed 'stale' (TERM_RF_03)."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement requires the recipient to return or destroy all Proprietary Information upon request or if the transaction is not consummated, including a requirement for written certification of destruction. This aligns with RETURN_100."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "The clause contains the three standard exclusions: information that becomes public (no fault of recipient), information already possessed, and information received from a non-obligated third party. This matches EXCL_100."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement specifies Delaware law and exclusive jurisdiction in Delaware courts, which is the preferred 'Golden' standard in the playbook (GOV_100)."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The recipient is permitted to share with 'Representatives' (defined to include affiliates) and is held responsible for any breach by those representatives. This matches the joint liability standard in AFFL_101."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Contains a comprehensive 1-year standstill provision (clauses a-h) restricting the acquisition of securities, proxy solicitations, and hostile actions. This is an M&A-specific clause requiring manual legal review (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Includes a 2-year non-solicitation period with a specific 'Exhibit A' list of protected employees. This is outside the standard NDA scope and requires manual review (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Details the process for disclosures required by law, including notice and the advice of legal counsel. Per critical rules, this is mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Expressly states that money damages are insufficient and allows for equitable relief without the requirement for a bond. This is mapped to UNR_RF_01 for manual confirmation."
+        }
+    ]
+}

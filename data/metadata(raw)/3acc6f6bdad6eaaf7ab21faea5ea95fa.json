@@ -1,0 +1,92 @@
+{
+  "basic_info": {
+    "party_a": "IXIA",
+    "party_b": "CATAPULT COMMUNICATIONS CORPORATION",
+    "effective_date": "2009-03-25",
+    "jurisdiction": "California"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 105000000,
+    "outcome_summary": "Following the execution of this mutual NDA, IXIA conducted extensive due diligence on Catapult Communications' proprietary testing systems and financial models. Ultimately, IXIA successfully acquired Catapult Communications for approximately $105 million, integrating their operations and intellectual property."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_RF_02",
+      "risk_level": "high",
+      "analysis_summary": "Section 2 dictates that oral information must be summarized in writing and delivered to the Disclosing Party within ten days to be treated as Confidential Information. This triggers the Exclusion of Oral or Unsummarized Information (CI_RF_02) red flag. It imposes a severe administrative burden and creates a high risk that fast-moving verbal discussions regarding sensitive technology or financial data will inadvertently lose confidentiality protections."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "Section 3 outlines the standard exclusions to confidentiality, including independent development without use of or access to the Confidential Information. The receiving party also appropriately bears the burden of showing that an exclusion applies. This aligns with the playbook's EXCL_101 fallback standard, safely omitting residuals clauses and maintaining strong independent development criteria."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 3(vii) includes a carve-out for information required to be disclosed by law or court order, requiring the receiving party to advise the disclosing party in sufficient time to seek legal protection. As mandated by the strict playbook rules, Compelled Disclosure mechanics must map to the Unrecognized Clause (UNR_RF_01) red flag. This requires an immediate manual legal review to verify the adequacy of the notice periods."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 4 and Attachment A restrict the use of Confidential Information solely to enabling the parties to engage in general business discussions regarding potential business relationships, including a possible acquisition. This aligns with the USE_100 standard position for pre-deal NDAs. It explicitly prevents either party from taking advantage of corporate opportunities or using the data for competitive purposes."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "low",
+      "analysis_summary": "Section 4 permits disclosure to Representatives (which Section 2 defines to include affiliates) who have a legitimate need to know, provided they are informed of the confidential nature and the Receiving Party remains responsible for any breach by them. This aligns with the AFFL_101 fallback standard. It allows necessary operational sharing while ensuring the primary receiving party remains strictly liable for its affiliates' compliance."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_101",
+      "risk_level": "low",
+      "analysis_summary": "Section 6 mandates the return or destruction of materials at the disclosing party's election and requires written confirmation of destruction. It includes a specific carve-out permitting the retention of electronic copies created pursuant to standard archival and back-up procedures, provided they remain subject to confidentiality obligations. This satisfies the RETURN_101 fallback standard by safely managing routine IT backup realities while ensuring active data is purged."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 8 grants the disclosing party the explicit right to seek equitable relief, including injunction and specific performance, for breaches or threatened breaches. Following playbook instructions, Injunctive Relief provisions always map strictly to the Unrecognized Clause (UNR_RF_01) red flag. A human lawyer must manually review this section to confirm its enforceability under California law."
+    },
+    {
+      "clause_type": "Insider Trading",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 9 dictates that the parties must advise their Representatives of the restrictions imposed by United States securities laws regarding insider trading and material non-public information. Because securities compliance clauses fall outside the standard NDA playbook scope, this triggers the Unrecognized Clause (UNR_RF_01) red flag. A legal professional must manually review this provision to ensure it aligns with corporate SEC compliance policies."
+    },
+    {
+      "clause_type": "Standstill",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 10 establishes a highly restrictive two-year Standstill Period preventing either party from acquiring voting securities, engaging in proxy solicitations, or attempting hostile takeovers. Because standstill provisions are complex M&A terms outside the basic NDA playbook, this maps to the Unrecognized Clause (UNR_RF_01) red flag. It requires immediate escalation to corporate development counsel."
+    },
+    {
+      "clause_type": "Non-Solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 11 imposes a three-year non-solicitation restriction preventing either party from hiring or soliciting the other's employees who became known during the transaction evaluation. As restrictive covenants fall outside the core scope of the standard NDA playbook, this triggers the Unrecognized Clause (UNR_RF_01) red flag. A human attorney must manually review this section to confirm its compliance with California employment laws."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "Section 16 establishes that the agreement shall be governed by the laws of the State of California and assigns jurisdiction to Santa Clara County or Los Angeles County. Because this specifies a US state jurisdiction other than Delaware or New York, it triggers the Unfavorable Jurisdiction (GOV_RF_01) critical red flag. Litigating in this non-standard forum reduces legal predictability."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "low",
+      "analysis_summary": "Section 17 states the agreement terminates after one year, but obligations regarding received Confidential Information survive for three years following termination. This three-year post-termination duration aligns with the TERM_101 fallback standard. While it lacks explicit perpetual protection for trade secrets, the three-year post-termination window is an acceptable fallback duration for general confidential information."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes standard execution clauses across Section 1 (Recitals), Section 7 (No Representations), Section 12 (No Obligation to Proceed), Section 13 (Assignment), Section 14 (No Implied Rights), Section 15 (No Joint Venture), and Section 18 (Authority). These routine provisions govern basic contract mechanics and administration. They present minimal legal risk and require no further individual manual review."
+    }
+  ]
+}

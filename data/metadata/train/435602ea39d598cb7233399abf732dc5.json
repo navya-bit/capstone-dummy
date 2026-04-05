@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Georgia-Pacific Corporation",
+        "party_b": "Koch Industries, Inc.",
+        "effective_date": "2005-10-12",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 21000000000,
+        "outcome_summary": "Following the execution of this agreement, Koch Industries moved forward with a full acquisition of Georgia-Pacific. The deal closed in late 2005, making Georgia-Pacific a wholly-owned subsidiary of Koch and representing one of the largest private acquisitions in U.S. history at the time."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of 'Information' covers all oral and written data provided for the 'Project,' as well as derived materials. It also includes historical data from a 2004 transaction, providing broad protection consistent with CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 restricts the use of Information solely for the purpose of 'evaluating the Project.' This aligns with USE_100, preventing the use of sensitive corporate data for competitive or unauthorized purposes."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 contains standard exclusions for public information, prior possession, independent development, and information from third-party sources. This is a standard match for EXCL_101."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 allows disclosure to Representatives on a need-to-know basis, requiring third-party representatives to agree in writing to the terms. Koch remains responsible for breaches by its representatives, matching AFFL_101."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 6 details the process for handling legally compelled disclosures, including notice and cooperation requirements. This is an Unrecognized Clause (UNR_RF_01) as it covers specialized litigation procedures."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 requires Koch to either destroy or return information at its option if no transaction is consummated. This provides clear closure for data handling, matching RETURN_100."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 12 sets a clear two-year expiration for the obligations under the agreement. This defined sunset period is a standard match for TERM_100."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 13 designates Delaware law and jurisdiction. This is one of the preferred jurisdictions for high-value corporate agreements, aligning with GOV_101."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 9 explicitly permits Provider to seek equitable relief, including injunctions and specific performance. This is mapped to UNR_RF_01 for manual enforcement review."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Sections 7, 8, 10, and 11 contain standard boilerplate for non-waiver, successors and assigns, no-obligation (definitive agreement requirement), and ownership. These are standard administrative provisions."
+        }
+    ]
+}

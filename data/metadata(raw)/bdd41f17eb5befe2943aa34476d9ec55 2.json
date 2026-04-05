@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "Central European Distribution Corporation",
+        "party_b": "W&L Enterprises Ltd.",
+        "effective_date": "2013-02-18",
+        "jurisdiction": "New York, United States"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 900000000,
+        "outcome_summary": "Following execution of the NDA, the parties entered into negotiations concerning a restructuring of Central European Distribution Corporation’s outstanding notes and equity holdings. Confidential financial and restructuring plans were shared to evaluate potential recapitalization alternatives. The discussions contributed to broader debt restructuring efforts involving noteholders and major shareholders."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement defines Confidential Information broadly to include business, financial, legal, and operational information disclosed orally or in writing by the CEDC Group, including proprietary data and trade secrets. It also extends protection to information disclosed through affiliates and representatives. Because the definition is expansive and does not impose a strict marking requirement, it aligns with the playbook’s standard CI_DEF_100 for broad confidential information definitions."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "The contract includes four standard confidentiality exclusions: public information, previously known information, independently developed information, and information received from third parties without confidentiality obligations. The recipient must effectively demonstrate that an exclusion applies. This structure aligns with the fallback playbook position EXCL_101 because the burden of demonstrating the applicability of exclusions rests with the recipient."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement restricts the Recipient to using Confidential Information solely for evaluating, negotiating, and implementing a restructuring of the company's debt and equity securities. The clause clearly defines the transaction purpose and prohibits any other use of the information. This aligns with the playbook’s standard permitted use clause USE_100, which limits usage exclusively to evaluating or consummating a defined transaction."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement allows disclosure of Confidential Information to the Recipient’s affiliates, agents, advisors, and representatives only for purposes related to the restructuring discussions. The Recipient must ensure those representatives comply with equivalent confidentiality obligations and remains liable for their breaches. This matches the playbook fallback position AFFL_101 permitting controlled affiliate sharing with joint liability."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "Upon request, the Recipient may choose either to return or destroy Confidential Information at its own option, rather than at the election of the disclosing party. The clause also allows retention of copies required by law, professional standards, or internal compliance policies. Because the recipient controls the decision whether to return or destroy the materials, this triggers RETURN_RF_02 (Recipient’s Sole Discretion), which weakens the discloser’s control over sensitive information."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "The agreement terminates on March 5, 2013 or upon the occurrence of certain restructuring filings, meaning the confidentiality obligations could last only a few weeks after execution. This duration is significantly shorter than the playbook minimum acceptable term of three years. Because the confidentiality protection period is less than three years, the clause triggers TERM_RF_02 (Short Duration <3 Years), creating a risk that sensitive restructuring data becomes unprotected too quickly."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement specifies that New York law governs and that disputes must be resolved in the United States District Court located in Manhattan. The jurisdiction language establishes a clear and exclusive forum. This matches the playbook fallback standard GOV_101, which recognizes New York law with exclusive Manhattan jurisdiction as an acceptable alternative to Delaware."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement permits disclosure of Confidential Information when required by law, court order, or governmental authority, subject to notice and efforts to obtain protective orders. While standard in many NDAs, compelled disclosure provisions are not included in the NDA playbook clause taxonomy. Under the playbook policy, this clause must therefore be flagged as UNR_RF_01 and escalated for manual legal review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The remedies section allows the disclosing party to seek injunctive relief or specific performance in the event of a breach without needing to prove damages or post a bond. Although common in NDAs, injunctive relief provisions fall outside the playbook’s defined clause scope. Accordingly, the clause must be categorized as UNR_RF_01 and escalated for manual review."
+        },
+        {
+            "clause_type": "Securities Laws",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement includes a clause addressing securities law obligations and insider trading restrictions related to material non-public information. This provision governs trading behavior under U.S. securities laws rather than confidentiality protections within the NDA framework. Because the clause lies outside the NDA playbook scope, it must be classified as UNR_RF_01 and flagged for manual legal review."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement contains standard boilerplate provisions including notices, counterparts, entire agreement, waiver, severability, amendments, successors and assigns, and procedural mechanics for correspondence. These clauses govern execution and administration of the contract rather than confidentiality obligations. As such, they are grouped under a single Boilerplate entry and require no substantive legal risk review."
+        }
+    ]
+}

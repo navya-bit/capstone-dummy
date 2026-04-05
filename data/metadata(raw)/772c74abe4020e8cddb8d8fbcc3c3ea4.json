@@ -1,0 +1,56 @@
+{
+    "basic_info": {
+        "party_a": "Jazz Pharmaceuticals plc (\"Jazz Pharmaceuticals\")",
+        "party_b": "Celator Pharmaceuticals, Inc. (\"Celator\")",
+        "effective_date": "2014-12-22",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1500000000,
+        "outcome_summary": "Following this NDA, Jazz Pharmaceuticals entered into an agreement to acquire Celator for approximately $1.5 billion in cash (roughly $30.25 per share) in May 2016. The primary driver was Celator's lead oncology candidate, Vyxeos, which was later approved by the FDA for certain types of acute myeloid leukemia."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Broad definition of 'Confidential Information' including data, technology, samples, and product concepts. It covers both written and oral disclosures without requiring specific marking, which is the preferred standard for protection (CI_DEF_100)."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 limits the use of information strictly to evaluating and negotiating a possible business relationship. This is a standard and secure 'Permitted Use' clause (USE_100)."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_RF_02",
+            "risk_level": "medium",
+            "analysis_summary": "Section 1(d) requires the Receiving Party to prove independent development by 'clear and convincing evidence.' This is a higher evidentiary burden than the standard 'preponderance of evidence,' making it more difficult for a party to claim it developed similar tech on its own (EXCL_RF_02)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement has a 3-year term, but the confidentiality obligations survive for 7 years post-termination. Totaling 10 years of protection, this is highly robust for the life sciences sector where R&D cycles are long (TERM_100)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Governed by New York law. While the parties are based in Ireland and New Jersey, New York is a common, sophisticated neutral choice (GOV_100)."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 requires return or destruction upon request, with a standard carve-out allowing for one archival copy to be kept for legal monitoring (RETURN_100)."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_100",
+            "risk_level": "low",
+            "analysis_summary": "Explicitly includes Affiliates within the scope of permitted disclosure, provided they are bound by equivalent confidentiality terms (AFFL_100)."
+        }
+    ]
+}

@@ -1,0 +1,116 @@
+{
+  "basic_info": {
+    "party_a": "Borland Software Corporation",
+    "party_b": "Starbase Corporation",
+    "effective_date": "2001-09-17",
+    "jurisdiction": "California, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "Borland Software Corporation and Starbase Corporation entered into a mutual nondisclosure agreement to facilitate discussions regarding a potential strategic business transaction. The agreement governs the exchange and protection of confidential technical, business, and intellectual property information during evaluation of possible collaboration or acquisition-related opportunities."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "definition_of_confidential_information",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential Information includes technical, business, financial, intellectual property and strategic information disclosed by either party in connection with potential business discussions."
+    },
+    {
+      "clause_type": "limited_use_of_information",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential information may only be used for evaluating a potential strategic business opportunity or transaction between the parties."
+    },
+    {
+      "clause_type": "confidentiality_obligation",
+      "playbook_match_id": "USE_102",
+      "risk_level": "low",
+      "analysis_summary": "The receiving party must use reasonable care to prevent unauthorized disclosure and may not disclose confidential information without prior written consent."
+    },
+    {
+      "clause_type": "reverse_engineering_prohibition",
+      "playbook_match_id": "IP_101",
+      "risk_level": "medium",
+      "analysis_summary": "The receiving party is prohibited from reverse engineering, decompiling, or disassembling software or hardware provided as confidential information."
+    },
+    {
+      "clause_type": "ownership_of_information",
+      "playbook_match_id": "IP_101",
+      "risk_level": "low",
+      "analysis_summary": "All confidential information remains the exclusive property of the disclosing party and no license rights are granted unless explicitly stated."
+    },
+    {
+      "clause_type": "exceptions_to_confidentiality",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential information excludes information that becomes public, was previously known, is obtained from lawful third parties, or is independently developed."
+    },
+    {
+      "clause_type": "non_disclosure_of_negotiations",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The parties agree not to disclose the existence or status of negotiations or that confidential information has been exchanged."
+    },
+    {
+      "clause_type": "required_disclosure",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "If disclosure is legally required by governmental authorities, the receiving party must notify the disclosing party and attempt to secure confidential treatment."
+    },
+    {
+      "clause_type": "personnel_access_control",
+      "playbook_match_id": "USE_102",
+      "risk_level": "low",
+      "analysis_summary": "Access to confidential information is limited to employees and representatives who have a legitimate need to know."
+    },
+    {
+      "clause_type": "return_or_destruction_of_information",
+      "playbook_match_id": "RET_101",
+      "risk_level": "low",
+      "analysis_summary": "Upon request, confidential information must be returned or destroyed within ten business days."
+    },
+    {
+      "clause_type": "independent_development",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement does not prevent either party from independently developing similar products or technologies without using the confidential information."
+    },
+    {
+      "clause_type": "non_solicitation",
+      "playbook_match_id": "NON_101",
+      "risk_level": "medium",
+      "analysis_summary": "The parties agree not to hire or solicit certain key employees involved in negotiations for a defined period."
+    },
+    {
+      "clause_type": "securities_law_compliance",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The parties acknowledge obligations under U.S. securities laws regarding the use of material non-public information."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "REM_101",
+      "risk_level": "low",
+      "analysis_summary": "The disclosing party may seek injunctive relief in addition to other remedies if confidential information is improperly disclosed."
+    },
+    {
+      "clause_type": "relationship_disclaimer",
+      "playbook_match_id": "REL_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement clarifies that no partnership, joint venture, or agency relationship is created between the parties."
+    },
+    {
+      "clause_type": "term_and_survival",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement remains in force for three years, with confidentiality obligations surviving for an additional two years after termination."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement is governed by the laws of the State of California with jurisdiction in Santa Clara County courts."
+    }
+  ]
+}

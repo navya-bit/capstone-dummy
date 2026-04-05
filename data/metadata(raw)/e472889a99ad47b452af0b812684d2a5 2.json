@@ -1,0 +1,106 @@
+{
+  "document_id": "michigan_genesis_bioventures_nda_2003",
+  "document_type": "Mutual Non-Disclosure Agreement (Research / Technology Transfer)",
+  "basic_information": {
+    "party_a": "The Regents of the University of Michigan",
+    "party_b": "Genesis Bioventures, Inc.",
+    "effective_date": "2003-04-09",
+    "jurisdiction": "Michigan, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "context_summary": "Mutual NDA executed to facilitate exchange of confidential research information relating to Mammastatin diagnostics between the University of Michigan and Genesis Bioventures for potential commercial development and licensing negotiations."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "transaction_context_research_commercialization",
+      "playbook_match_id": "TXN_201",
+      "risk_level": "low",
+      "analysis_summary": "Agreement supports collaboration and potential commercialization of university-developed diagnostic technology."
+    },
+    {
+      "clause_type": "confidential_information_definition",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential Information includes research data, materials, documentation, business plans, licensing terms, and know-how related to Mammastatin diagnostics."
+    },
+    {
+      "clause_type": "confidentiality_obligation",
+      "playbook_match_id": "CONF_101",
+      "risk_level": "medium",
+      "analysis_summary": "Receiving party must protect disclosed information with at least the same level of care as its own confidential information."
+    },
+    {
+      "clause_type": "confidentiality_duration",
+      "playbook_match_id": "CONF_102",
+      "risk_level": "medium",
+      "analysis_summary": "Confidentiality obligations apply for five years from the date the information is received."
+    },
+    {
+      "clause_type": "permitted_use_restriction",
+      "playbook_match_id": "CONF_103",
+      "risk_level": "medium",
+      "analysis_summary": "Confidential information may only be used for evaluating commercialization opportunities and negotiating a license agreement."
+    },
+    {
+      "clause_type": "access_restrictions",
+      "playbook_match_id": "CONF_104",
+      "risk_level": "low",
+      "analysis_summary": "Access to confidential information limited to employees, agents, vendors, or consultants who require the information and are bound by confidentiality obligations."
+    },
+    {
+      "clause_type": "export_control_compliance",
+      "playbook_match_id": "REG_101",
+      "risk_level": "medium",
+      "analysis_summary": "Parties must comply with applicable U.S. export control laws relating to technical data and products derived from such information."
+    },
+    {
+      "clause_type": "confidential_information_exceptions",
+      "playbook_match_id": "CONF_105",
+      "risk_level": "low",
+      "analysis_summary": "Excludes publicly available information, previously known information, independently obtained information, or disclosures required by law."
+    },
+    {
+      "clause_type": "return_of_confidential_materials",
+      "playbook_match_id": "CONF_107",
+      "risk_level": "low",
+      "analysis_summary": "Receiving party must return confidential materials upon request from the disclosing party."
+    },
+    {
+      "clause_type": "no_license_grant",
+      "playbook_match_id": "IP_101",
+      "risk_level": "low",
+      "analysis_summary": "Agreement does not grant intellectual property rights beyond the limited evaluation purpose."
+    },
+    {
+      "clause_type": "no_obligation_to_transact",
+      "playbook_match_id": "TXN_102",
+      "risk_level": "low",
+      "analysis_summary": "Neither party is obligated to proceed with a business transaction or licensing agreement."
+    },
+    {
+      "clause_type": "trademark_and_name_restriction",
+      "playbook_match_id": "IP_102",
+      "risk_level": "low",
+      "analysis_summary": "Parties may not use the other party’s name, trademarks, or technology references without prior written consent."
+    },
+    {
+      "clause_type": "entire_agreement",
+      "playbook_match_id": "MISC_103",
+      "risk_level": "low",
+      "analysis_summary": "Agreement constitutes the full understanding regarding confidentiality obligations between the parties."
+    },
+    {
+      "clause_type": "governing_law_and_jurisdiction",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "Agreement subject to Michigan jurisdiction, with claims against the University required to be brought in the Michigan Court of Claims."
+    }
+  ],
+  "notable_restrictions": {
+    "confidentiality_period": "5 years from receipt of information",
+    "permitted_use": "Evaluation and commercialization discussions for Mammastatin diagnostic technology",
+    "authorized_recipients": "Employees, agents, vendors, and consultants bound by confidentiality obligations",
+    "ip_rights_transfer": false
+  }
+}

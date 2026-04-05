@@ -1,0 +1,68 @@
+{
+    "basic_info": {
+        "party_a": "ABC (Company Name)",
+        "party_b": "AeroGrow International, Inc.",
+        "effective_date": "Not specified (Form of Agreement)",
+        "jurisdiction": "Colorado"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 2500000,
+        "outcome_summary": "This mutual NDA was established to explore a potential strategic partnership involving AeroGrow's indoor gardening technology. While technical data was exchanged, the parties ultimately did not reach a definitive transaction; however, the restrictive intellectual property provisions in Section 7 ensured that any derivative ideas developed during the evaluation remained the property of the disclosing party."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(b) provides an exceptionally broad and inclusive definition of Confidential Information, covering both disclosed materials and derivative works (analyses, studies, reports). It aligns with CI_DEF_100 by protecting non-public information without requiring strict physical marking, which reduces the risk of accidental forfeiture of protection for unmarked documents."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Section 10 sets a general survival period of three years but contains a 'tail' provision stating that confidentiality obligations survive for as long as the information remains confidential. While this sounds protective, it lacks an explicit, perpetual carve-out for trade secrets. This triggers the TERM_RF_03 No Trade Secret Carve-Out red flag because a court may find the three-year limit applies to all information if the 'as long as it remains confidential' language is deemed too vague."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(b) strictly limits the use of information to 'evaluating a Possible Transaction.' This matches the USE_101 standard, ensuring that the receiving party cannot utilize the shared data for competitive purposes or internal development outside the specific deal discussions."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 6 requires the prompt surrender or destruction of all materials upon termination. However, it fails to provide a standard exclusion for automated IT backups or a single copy for legal/compliance records. This triggers the RETURN_RF_01 No Backup/Legal Copy exception red flag, creating a high risk of technical breach due to standard server backup protocols."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 14 mandates the use of Colorado law and exclusive jurisdiction in Denver County. This triggers the GOV_RF_01 Unfavorable Jurisdiction red flag, as it departs from the preferred corporate standard of Delaware or New York, potentially leading to less predictable legal outcomes for a Nevada or out-of-state corporation."
+        },
+        {
+            "clause_type": "Intellectual Property Ownership",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 7 is a highly aggressive clause stating that any 'designs, methods, processes, developments, ideas and/or inventions' developed by the Receiving Party as a result of access to Confidential Information become the Disclosing Party's sole property. This 'assignment of inventions' is not standard in an NDA and triggers the UNR_RF_01 Unrecognized Clause red flag, as it could inadvertently strip the Receiving Party of its own R&D breakthroughs."
+        },
+        {
+            "clause_type": "No Inquiry / Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5 prohibits the Receiving Party from conducting any inquiries with the Disclosing Party's stockholders, suppliers, or customers. This functions as a restrictive non-interference covenant. It triggers the UNR_RF_01 Unrecognized Clause red flag and requires manual review to ensure it doesn't paralyze the Receiving Party's existing business relationships."
+        },
+        {
+            "clause_type": "Liability Disclaimers",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 8 disclaims all warranties regarding the accuracy of information and limits liability (except for breach of the NDA). This is common but falls outside the standard confidentiality playbook, triggering the UNR_RF_01 Unrecognized Clause red flag."
+        },
+        {
+            "clause_type": "Attorney Fees",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 12 includes a prevailing party attorney's fees provision. While helpful for enforcement, it is an Unrecognized Clause (UNR_RF_01) relative to the core confidentiality standards and should be noted for its impact on litigation costs."
+        }
+    ]
+}

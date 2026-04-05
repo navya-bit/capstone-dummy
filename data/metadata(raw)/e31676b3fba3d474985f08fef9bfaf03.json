@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Microsoft Corporation",
+        "party_b": "Digital River, Inc.",
+        "effective_date": "2006-09-01",
+        "jurisdiction": "Washington"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 50000000,
+        "outcome_summary": "This NDA supported a major digital distribution partnership where Digital River managed the e-commerce infrastructure for Microsoft's software downloads. The agreement successfully protected pre-release software code and marketing strategies, facilitating a multi-year global rollout of Microsoft's direct-to-consumer digital sales."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(a) defines Confidential Information broadly, including non-public information that 'ought to be treated as confidential.' It covers both tangible and intangible forms and explicitly includes pre-release software/hardware, aligning with standard position CI_DEF_100."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(a)(i) establishes a five-year non-disclosure period following the date of first disclosure. This meets the fallback position TERM_101, which is considered a reasonable duration for commercial sensitive information."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(a)(iii) restricts the use of Confidential Information to 'pursuance of Receiving Party’s business relationship with Disclosing Party.' This purpose-driven limitation aligns with the requirements of USE_101."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(b) lists the four standard exclusions: public availability, prior knowledge, third-party disclosure, and independent development. This aligns with standard position EXCL_100."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(e) requires the return of materials or, at the Disclosing Party's option, a certification of destruction. This complies with the strict security and verification requirements of RETURN_100."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 4(f) specifies the laws of the State of Washington and venue in King County. This is a red flag (GOV_RF_01) as the playbook requires New York or Delaware law for US-based agreements."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(a) defines 'Disclosing Party' and 'Receiving Party' to include all Affiliates. Section 2(c) holds the Receiving Party responsible for ensuring third parties (consultants/employees) are bound by similar terms, matching AFFL_101."
+        },
+        {
+            "clause_type": "Non-Reverse Engineering",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2(a)(iv) explicitly prohibits reverse engineering, decompiling, or disassembling software code or pre-release hardware. This is a substantive restriction outside the standard NDA scope and is flagged for manual review under UNR_RF_01."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3 provides for injunctive or equitable relief, acknowledging that monetary damages may be insufficient. Per instructions, this enforcement mechanic is mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Export Controls",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 4(c) requires compliance with U.S. Export Administration Regulations. This is a regulatory compliance clause flagged as unrecognized but standard for technology-sector agreements."
+        }
+    ]
+}

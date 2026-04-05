@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Commercial Consolidators Corp. (Purchaser)",
+        "party_b": "American Way Importing, Inc. (Company) and individual Stockholders",
+        "effective_date": "2002-01-01",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 12500000,
+        "outcome_summary": "This agreement was a critical ancillary document to Commercial Consolidators Corp.'s acquisition of American Way Importing, Inc., a cellular device distributor. By locking the Javidzad and Melamed families into four-year non-competes, the Purchaser protected the company's wholesale relationships. However, Commercial Consolidators Corp. itself faced significant financial restructuring shortly thereafter, and the restrictive covenants were eventually tested as the principals sought to return to the telecommunications market via their excluded affiliates, Wireless Lines and Platinum Wireless."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(b)(i) defines confidential information to include business contacts, technology, and trade secrets. It applies to stockholders who previously owned the company, ensuring post-sale protection of the acquired goodwill."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "While not explicitly under a 'Use' heading, Section 1(b)(i) prohibits the 'divulging or transmitting' of information at any time, which effectively restricts use to the benefit of the Purchaser/Company only."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(b)(i) includes standard exclusions for common knowledge, industry-wide knowledge, and information already known to the recipient. Matches EXCL_100."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement notably lacks a return or destruction provision. In a stock purchase context, this is a risk (RETURN_RF_01) as the Seller/Stockholders may retain sensitive legacy data without a contractual obligation to purge it."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "The confidentiality obligations (Section 1(b)(i)) apply 'at any time from and after the date hereof' (perpetual), which exceeds the 3-year minimum for high-value trade secrets."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 5 designates California law. This triggers the GOV_RF_01 red flag as it deviates from the preferred Delaware or New York jurisdictions."
+        },
+        {
+            "clause_type": "Non-Competition",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 1(b)(ii) imposes a strict non-compete until February 28, 2006 (approx. 4 years) regarding the sale of cellular phones and pagers. This is a significant restrictive covenant mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Non-Compete Exclusions",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 1(b)(iii) specifically allows Stockholders to continue owning interests in Wireless Lines/Platinum Wireless, provided they do not sell more than 5,000 phones per year on a bulk basis. This is a highly specific deal-point risk."
+        },
+        {
+            "clause_type": "Legal Fees",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3 provides for the prevailing party to recover reasonable attorneys' fees and costs in any dispute. This is an additional financial risk clause."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2 entitles the Purchaser to seek injunctive relief without posting a bond in the event of a breach of the restrictive covenants. Mapped to UNR_RF_01."
+        }
+    ]
+}

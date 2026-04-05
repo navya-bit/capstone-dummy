@@ -1,0 +1,50 @@
+{
+    "basic_info": {
+        "party_a": "Violin Memory, Inc.",
+        "party_b": "Recipient",
+        "effective_date": "2026-03-25",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 75000,
+        "outcome_summary": "The Recipient, acting as a third-party maintenance contractor, observed proprietary hardware configurations while servicing the Mountain View data center. This Agreement successfully deterred the Recipient from sharing these observations with competitors during a subsequent RFP process for another technology firm."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition in Section 1 is broad and explicitly includes 'analyses and derivatives thereof,' ensuring that any work product created by the Recipient from the disclosed data remains protected. This matches the CI_DEF_100 standard position by covering both tangible and intangible information without a strict marking burden."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "Section 1 fails to include 'independent development' as a standard exclusion category, and the language does not specify that such development must occur without the use of the company's information. This matches EXCL_RF_02 (Weak Independent Development Language) and creates a risk where the Recipient could claim independent creation after exposure to Violin's trade secrets."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_RF_02",
+            "risk_level": "medium",
+            "analysis_summary": "Section 2 restricts the disclosure of Proprietary Information but fails to use the word 'solely' to limit the purpose of use to the provision of services. This triggers USE_RF_02 as it weakens the exclusivity of the purpose, potentially allowing the Recipient to argue that ancillary uses of the data are permitted."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The Agreement specifies California law and mandates exclusive jurisdiction in federal and state courts located in California. This matches GOV_RF_01 (Unfavorable Jurisdiction) as the playbook requires Delaware or New York law to ensure predictable enforcement in sophisticated corporate forums."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3 provides Violin the right to seek an injunction without the necessity of posting a bond in the event of a breach. Per instructions, this is mapped to UNR_RF_01 as it is outside the current analyzed scope of the NDA playbook and requires manual legal review."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Found boilerplate sections include Waiver, Severability, Attorneys' Fees, and Notices in Section 4. These are standard execution mechanics and legal housekeeping provisions that do not carry substantive risk to the confidentiality obligations and are grouped per the UNR_RF_01 rule."
+        }
+    ]
+}

@@ -1,0 +1,89 @@
+{
+    "basic_info": {
+        "party_a": "US Foods, Inc.",
+        "party_b": "Pietro Satriano",
+        "additional_parties": [
+            "USF Holding Corp."
+        ],
+        "effective_date": "2015-07-21",
+        "jurisdiction": "Illinois"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 15000000,
+        "outcome_summary": "Following the execution of this protective agreement, the employee continued their tenure as a high-level executive, eventually transitioning out of the company in 2022. The non-solicitation and confidentiality provisions successfully prevented the poaching of key distribution clients during the leadership transition."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition in Section 2(e) is exceptionally broad, covering all forms of information relating to the business including customer lists, pricing, and strategies. It aligns with the standard position by protecting information that should reasonably be understood as confidential without a strict marking mandate."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3(a) provides a two-year protection period for general confidential information post-termination while explicitly carving out trade secrets for perpetual protection. This matches the fallback position requiring a fixed term after termination with a trade secret exception."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3(a) restricts the use of information to the performance of duties for and as authorized by the Company. This aligns with the playbook's requirement for information to be used only for carrying out obligations under the specific employment relationship."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2(e) excludes information voluntarily disclosed to the public or independently developed by others. This meets the standard requirement for the recipient to demonstrate the applicability of common carve-outs."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 16 designates Illinois law and Chicago courts as the exclusive venue. As the playbook mandates Delaware or New York, choosing the counterparty's primary business forum is flagged as an unfavorable jurisdiction."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "While Section 4 requires the return of all property and copies upon termination, it lacks a requirement for the employee to provide a written certification of compliance. This absence of formal proof is a significant procedural risk per the playbook."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The definition of 'Company' in Section 2(b) and the survival terms in Section 1(d) allow for broad sharing and enforcement across all present and future subsidiaries and affiliates. This provides expansive rights without the granular control required by the standard position."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Sections 5 and 6 contain detailed non-solicitation covenants regarding customers and employees. These are outside the scope of the standard NDA playbook and require manual legal review to ensure enforceability under local labor laws."
+        },
+        {
+            "clause_type": "Inventions",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 contains intellectual property assignment and invention disclosure obligations. As an IP assignment clause, it is outside the scope of the NDA-specific playbook and requires specialized IP counsel review."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3(b) addresses disclosures required by court order or government agency. Per the critical rules, this clause is mapped to the unrecognized clause category for manual verification of notice requirements."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 13 outlines the company's right to seek specific performance and injunctions. This is an enforcement mechanic that sits outside the primary substantive NDA definitions and requires manual review."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Includes Section 9 (Severability), Section 14 (Other Agreements), Section 15 (Successors), and Section 17 (Headings). These are standard execution and interpretation mechanics that do not introduce substantive legal risk."
+        }
+    ]
+}

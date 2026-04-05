@@ -1,0 +1,62 @@
+{
+    "basic_info": {
+        "party_a": "Social Reality, Inc.",
+        "party_b": "Erin DeRuggiero",
+        "effective_date": "2015-10-19",
+        "jurisdiction": "California"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 450000,
+        "outcome_summary": "Following the execution of this employment-linked NDA, the Executive transitioned into a high-level operational role. The company successfully protected its proprietary advertising algorithms during the Executive's tenure and subsequent departure, as the indefinite term prevented the competitive use of non-public marketing strategies."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Confidential Information in Section 2 is broad, covering oral, written, and tangible disclosures without a strict marking requirement. It specifically incorporates trade secrets as defined by California law, aligning with the standard CI_DEF_100 position."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 provides standard exclusions for public domain information and pre-existing knowledge. It places the burden of proof on the Executive to demonstrate an exclusion applies through written records, matching the requirements of EXCL_101."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 restricts the use of Confidential Information solely to the performance of job duties during employment. This aligns with USE_101, as it limits use to carrying out obligations under a specific, defined ongoing relationship (employment)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 8 states the Agreement survives until all Confidential Information becomes publicly known, creating an indefinite term for all information regardless of trade secret status. This triggers TERM_RF_01, as indefinite durations for general business information can be found unenforceable in certain courts."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 6 requires the return of materials upon request but does not include a requirement for the Executive to provide a written certification of compliance. This lack of verified destruction or return triggers the red flag RETURN_RF_01."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The Agreement references the Uniform Trade Secrets Act of California in Section 2, implying California jurisdiction. Because this is a US forum other than Delaware or New York, it is flagged as an unfavorable jurisdiction under GOV_RF_01."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 9 stipulates that Employer is entitled to seek injunctive relief for violations. Per the boilerplate grouping and unrecognized clause rules, this is flagged as a standard mechanic requiring no substantive risk adjustment under UNR_RF_01."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The Agreement contains standard provisions regarding Purpose (Section 1), Ownership (Section 5), and No License (Section 7). These sections confirm the underlying intent and property rights of the parties and represent standard execution mechanics."
+        }
+    ]
+}

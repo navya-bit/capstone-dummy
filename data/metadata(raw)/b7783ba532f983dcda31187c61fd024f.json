@@ -1,0 +1,61 @@
+{
+    "basic_info": {
+        "party_a": "Allendale Pharmaceuticals, Inc.",
+        "party_b": "Radiant Technologies, Inc.",
+        "additional_parties": [
+            "Today’s WomenCare Company",
+            "Synova Healthcare Group, Inc.",
+            "Pathfinder Management, Inc."
+        ],
+        "effective_date": "2007-05-31",
+        "jurisdiction": "New Jersey"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1500000,
+        "outcome_summary": "The parties successfully settled their multi-year litigation involving distribution and credit disputes. Following the transfer of 1,000,000 shares and the $100,000 payment, the lawsuit was dismissed with prejudice, allowing Synova to fully integrate Allendale's assets without the overhang of Radiant's counterclaims."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section E.1 provides a broad definition of confidential information including the terms and negotiations of the agreement itself. It aligns with CI_DEF_100 by allowing necessary disclosures for legal compliance and business operations (SEC filings, accountants, attorneys) while maintaining a high shield over the settlement details."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section J specifies New Jersey law as the governing authority. While a sophisticated US forum, it is neither Delaware nor New York, which triggers the GOV_RF_01 Unfavorable Jurisdiction red flag according to the risk-averse policy of the company."
+        },
+        {
+            "clause_type": "Non-Disparagement",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section E.2 contains a mutual non-disparagement covenant prohibiting public negative statements about either party's officers or operations. This is an 'Unrecognized Clause' (UNR_RF_01) outside the standard NDA scope, common in settlement agreements but requiring manual legal review for operational impact."
+        },
+        {
+            "clause_type": "Mutual Release",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section B constitutes a comprehensive mutual general release of all past, present, and future claims. This is a critical settlement mechanic that falls under the UNR_RF_01 'Unrecognized Clause' category for the NDA-specific playbook, mandating manual verification that all intended claims are captured."
+        },
+        {
+            "clause_type": "Indemnification",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section A.4 requires Allendale to indemnify Radiant for product liability and retailer claims. This significant shift of third-party risk is an 'Unrecognized Clause' (UNR_RF_01) that goes far beyond non-disclosure and represents a substantive financial commitment that must be reviewed by risk management."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The confidentiality and non-disparagement obligations in Section E do not specify an expiration date, effectively creating a perpetual obligation. This triggers the TERM_RF_01 'Indefinite Term for All Information' red flag, as it lacks the 5-year cap preferred in the standard playbook."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "This entry groups Section G (Further Assurances), H (Representations and Warranties), I (Entire Agreement), K (Severability), and L (Headings). These are standard execution mechanics that ensure the validity and finality of the settlement and carry no substantive legal risk."
+        }
+    ]
+}

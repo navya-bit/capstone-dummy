@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "NeuBase Therapeutics, Inc. (the Company)",
+        "party_b": "Sam Backenroth (Employee)",
+        "effective_date": "2019-05-18",
+        "jurisdiction": "Pennsylvania"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 0,
+        "outcome_summary": "This agreement was executed as part of the reverse merger between Ohr Pharmaceutical and NeuBase Therapeutics. Sam Backenroth transitioned to CFO of the combined entity. The robust IP assignment and non-solicitation clauses ensured that NeuBase's peptide nucleic acid (PNA) antisense platform remained fully protected during the transition to a publicly traded company on the NASDAQ."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.2 defines Proprietary Information broadly, including trade secrets, technical data, research, and business plans. It specifically includes information regarding employee compensation and business negotiations, which is comprehensive and aligns with CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.1 restricts use of Proprietary Information to the 'specific purpose of my work for the Company Group,' unless authorized in writing. This aligns with the restrictive use requirements of USE_100."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 1.4 includes a narrow exclusion for information 'generally known and used' or 'in the public domain.' However, the agreement lacks standard exclusions for information already in the employee's possession or obtained from third parties without confidentiality breaches, and the IP assignment in Section 2.3 is extremely broad. This creates a critical risk of over-claiming personal or third-party knowledge (EXCL_RF_01)."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.1 defines the 'Company Group' to include any parent or subsidiary. The employee's obligations extend to the entire Group, and the Company is the primary enforcer, satisfying the intent of AFFL_101."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.1 states that non-disclosure obligations apply 'at all times during my employment... and thereafter.' This effectively provides perpetual protection for trade secrets and confidential information, exceeding the TERM_100 requirements."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 6 requires the delivery of all property and documents containing proprietary information upon leaving the Company and mandates a written certification of compliance. It also includes specific requirements for deleting data from personal devices, meeting the RETURN_100 standard."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 10.1 selects Pennsylvania law and venue in Allegheny County. As the playbook mandates Delaware or New York, this selection of a different US state is a critical risk (GOV_RF_01)."
+        },
+        {
+            "clause_type": "IP Assignment",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2.3 contains an 'assignment of future inventions' clause, and Section 2.8 includes a power of attorney for the Company to sign IP documents. These are standard in employment but unrecognized in a standard NDA playbook and require manual legal review."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 includes a 1-year post-employment non-solicitation of employees and contractors, and a conditional non-solicitation of customers. This is an unrecognized restrictive covenant requiring manual review."
+        },
+        {
+            "clause_type": "Prior Inventions",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 2.2 handles 'Prior Inventions' and grants the Company a broad license if such inventions are used during employment. This is an unrecognized clause type for an NDA."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 grants the Company the right to seek an injunction and specific performance without bond. This is mapped to UNR_RF_01."
+        }
+    ]
+}

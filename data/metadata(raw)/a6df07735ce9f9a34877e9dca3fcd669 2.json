@@ -1,0 +1,50 @@
+{
+    "basic_info": {
+        "party_a": "TechniScan Medical Systems, Inc. (Client)",
+        "party_b": "The Anson Group, LLC (Anson)",
+        "effective_date": "2006-01-05 (Based on General Consulting Agreement reference)",
+        "jurisdiction": "Indiana, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": "Undisclosed (Regulatory Consulting)",
+        "outcome_summary": "This NDA supported a critical relationship between TechniScan, a developer of automated breast ultrasound systems, and The Anson Group, a specialist in FDA regulatory affairs and quality system compliance. Because TechniScan was handling sensitive medical imaging IP and patient-related data structures while seeking FDA clearance, they required Anson to maintain strict confidentiality. This agreement ensured that Anson could guide TechniScan through the pre-market notification (510(k)) or PMA process without risking the leak of proprietary ultrasound reconstruction algorithms."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "medium",
+            "analysis_summary": "Defines 'Information' as all oral and written info labeled or identified as confidential. Unlike broader modern NDAs, this one places a slight burden on the Client to ensure information is 'labeled or otherwise identified' to receive protection."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Strictly limits use to providing requested consulting services. This prevents Anson, as a regulatory consultant, from using TechniScan's data to help other medical device competitors."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Standard exclusions apply: prior knowledge (proven by records), public knowledge, independent third-party sources, and legal requirement."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Requires return or destruction upon request 'without retaining any copies or extracts.' This is a firm requirement that includes digital and physical copies."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement terminates alongside the General Consulting Agreement, but the secrecy and non-use obligations survive for exactly three (3) years post-termination. This is a standard 'tail' for consulting engagements."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Governed by the laws of Indiana. Includes a standard 'successors and assigns' clause, ensuring the NDA stays valid if either company is acquired."
+        }
+    ]
+}

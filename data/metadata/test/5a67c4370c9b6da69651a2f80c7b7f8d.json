@@ -1,0 +1,74 @@
+{
+  "basic_info": {
+    "party_a": "Common Sense Ltd.",
+    "party_b": "Synova Healthcare, Inc.",
+    "effective_date": "2005-07-03",
+    "jurisdiction": "New York"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 8500000,
+    "outcome_summary": "Following the execution of this Non-Disclosure Agreement, Synova Healthcare and Common Sense engaged in technical negotiations regarding the Amniocheck product line . The robust confidentiality framework successfully protected Common Sense's proprietary diagnostic methodologies, ultimately leading to a formalized commercialization partnership."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 1.1 defines Confidential Information broadly to include all data, know-how, and biological materials disclosed in any form, without imposing a strict marking or summarization burden. This aligns perfectly with playbook standard CI_DEF_100, ensuring maximum protection for all proprietary data shared during the evaluation."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 1.1 outlines exceptions for information in the public domain, previously known, or received from third parties, explicitly requiring 'documentary evidence' or 'appropriate documentation' to prove these exceptions. This strict evidentiary requirement closely aligns with playbook standard EXCL_100, mitigating the risk of undocumented loopholes."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "The Recitals establish that the information is received 'solely in order to efficiently conduct the negotiations between the parties', and Section 2.1 strictly limits use to this intended purpose. This matches playbook standard USE_100, effectively restricting the recipient from leveraging the data for independent competitive advantage."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 2.1 limits disclosure strictly to 'Associates' (defined as agents, representatives, advisors, employees, directors, or officers) with a need to know, without granting broad rights to share with corporate affiliates. This aligns with playbook standard AFFL_100, preventing unauthorized lateral distribution across corporate entities."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 4 mandates that upon request, the recipient will return all tangible information and provide certification that any other copies, notes, or summaries have been destroyed. This perfectly matches playbook standard RETURN_100, granting the disclosing party definitive proof of compliance and post-deal data control."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_03",
+      "risk_level": "critical",
+      "analysis_summary": "Section 5 dictates that the agreement remains in effect for a period of five years, but completely omits a perpetual carve-out for trade secrets. This triggers the No Trade Secret Carve-Out red flag (TERM_RF_03). Terminating confidentiality obligations after a fixed period destroys the legal protection of any shared trade secrets or biological processes."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_02",
+      "risk_level": "high",
+      "analysis_summary": "Section 9 stipulates that the agreement is governed by the laws of the State of New York, but it completely fails to designate an exclusive jurisdiction for dispute resolution. This triggers the Non-Exclusive Jurisdiction red flag (GOV_RF_02). Without exclusive jurisdiction, the company is exposed to the risk of forum shopping and unpredictable out-of-state litigation."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 2.2 dictates the procedures for compelled disclosures, requiring immediate notice to the disclosing party to assist in objecting to the demand. As strictly required by the playbook instructions, this maps to the Unrecognized Clause red flag (UNR_RF_01). It requires manual escalation to ensure the protective order framework is legally robust."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 6 acknowledges irreparable harm and entitles the disclosing party to an injunction and specific performance without the necessity of showing actual damages. Per the critical rules, all injunctive relief clauses map to the Unrecognized Clause red flag (UNR_RF_01). This requires manual legal review to verify the scope of equitable remedies and the specific attorney's fees provision."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes standard administrative clauses, including Section 3.3 (Disclaimer), Section 7 (Assignment), Section 8 (No Waiver), Section 10 (Severability), and Section 11 (Entire Agreement). These standard contracting mechanics are grouped here as they present negligible risk to the core confidentiality framework and require no substantive legal review."
+    }
+  ]
+}

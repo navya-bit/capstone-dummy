@@ -1,0 +1,74 @@
+{
+  "basic_info": {
+    "party_a": "Heritage-Crystal Clean, LLC",
+    "party_b": "BRS-HCC Investment Co., Inc.; Bruckmann, Rosser, Sherrill & Co. II, L.P.; Bruckmann, Rosser, Sherrill & Co., Inc.; Bruce C. Bruckmann",
+    "effective_date": "2004-02-24",
+    "jurisdiction": "Illinois, United States"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "This agreement was executed as a condition of BRS-affiliated entities investing in and receiving ownership units in Heritage-Crystal Clean, LLC. The agreement imposes confidentiality obligations and post-investment restrictions including non-competition and non-solicitation covenants designed to protect the company’s proprietary information, customer relationships, and competitive position during and after the investor’s ownership period."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality_definition",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "Confidential information is defined as proprietary information protected under the Uniform Trade Secrets Act, including customer lists and pricing information. The definition is focused on trade secret–type information and aligns with CI_DEF_100."
+    },
+    {
+      "clause_type": "confidentiality_obligation",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement prohibits disclosure of confidential information relating to the company's business except when required by law or regulation. The restriction is broad and aligns with USE_100, which limits the use and disclosure of confidential information."
+    },
+    {
+      "clause_type": "disclosure_to_investors",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "medium",
+      "analysis_summary": "Disclosure is permitted to investors of the investment entity, provided confidentiality obligations are imposed on those investors and the investment entity remains liable for breaches. This extension beyond internal personnel aligns with AFFL_101."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_100",
+      "risk_level": "low",
+      "analysis_summary": "Confidential information excludes information that becomes public through no fault of the receiving party or information reasonably discoverable without access to internal documents. These standard exclusions align with EXCL_100."
+    },
+    {
+      "clause_type": "non_competition",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement includes a restrictive covenant prohibiting the investor and associated parties from engaging in competing parts-cleaning service businesses in the United States or Canada during the ownership period and for two years after termination. Non-competition restrictions fall outside the NDA confidentiality taxonomy."
+    },
+    {
+      "clause_type": "non_solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement prevents solicitation of the company’s customers and employees during the restricted period. These employment and customer solicitation restrictions are not part of the standard NDA clause taxonomy."
+    },
+    {
+      "clause_type": "remedies",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement allows the company to seek injunctive relief and recover enforcement costs in the event of breach. Enforcement provisions fall outside the NDA clause classification system."
+    },
+    {
+      "clause_type": "severability",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes severability provisions allowing invalid terms to be modified or severed while preserving the remainder of the contract. These administrative provisions fall outside confidentiality clause taxonomy."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The agreement specifies that it is governed by the laws of the State of Illinois and disputes must be brought in courts located in Kane County, Illinois. Because Illinois is not a preferred jurisdiction in the NDA playbook compared with Delaware or New York, the clause triggers GOV_RF_01."
+    },
+    {
+      "clause_type": "boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes standard contract administration clauses such as notice requirements, modification provisions, entire agreement clauses, and assignment provisions. These provisions govern contract mechanics rather than confidentiality obligations."
+    }
+  ]
+}

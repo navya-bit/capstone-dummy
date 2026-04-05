@@ -1,0 +1,50 @@
+{
+    "basic_info": {
+        "party_a": "Jeanne Jackson (Employee)",
+        "party_b": "NIKE, Inc. (Employer)",
+        "effective_date": "2009-03-04",
+        "jurisdiction": "Oregon, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": "Executive Compensation Structure",
+        "outcome_summary": "This agreement secured the services of Jeanne Jackson, a high-level retail executive who eventually became NIKE's President of Product and Merchandising. Given her access to global product launch plans and footwear technologies (like Flyknit or Air Max innovations), NIKE utilized this agreement to prevent her from moving to a primary competitor like Adidas or Under Armour. The agreement is notable for its 'Pay-to-Sit' provision, ensuring the employee is financially supported during the non-compete period, which strengthens its enforceability in Oregon courts."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "non_compete",
+            "playbook_match_id": "NC_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 1(a) imposes a 1-year global restriction on working for any competitor in athletic footwear, apparel, or sports technology. This is exceptionally broad but is balanced by Section 1(d), which provides payment during the restricted period."
+        },
+        {
+            "clause_type": "compensation",
+            "playbook_match_id": "COMP_101",
+            "risk_level": "low",
+            "analysis_summary": "If NIKE enforces the non-compete after a 'no-cause' termination, they pay 100% of the base salary. If the employee resigns, they pay 50%. This 'Garden Leave' style payment is a key strategy for making non-competes legally binding."
+        },
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "Defines 'Protected Information' broadly, including product launch plans, manufacturing processes, and design concepts. Section 3(b) allows a rare exclusion for original artwork in a personal portfolio, provided it's already in the public domain."
+        },
+        {
+            "clause_type": "non_solicitation",
+            "playbook_match_id": "NON_SOL_100",
+            "risk_level": "medium",
+            "analysis_summary": "Section 6 prevents the employee from hiring away any NIKE employees or independent contractors for 1 year after leaving the company. This prevents 'talent raiding' where an executive moves to a rival and brings their entire team."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Requires immediate return of all protected information, including digital files and drawings, upon termination. No certification of destruction is explicitly required, but the return obligation is absolute."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Governed by Oregon law. This is significant because Oregon has specific statutes (ORS 653.295) that regulate how and when non-competes can be enforced, including the 'two-week notice' requirement mentioned in Recital A."
+        }
+    ]
+}

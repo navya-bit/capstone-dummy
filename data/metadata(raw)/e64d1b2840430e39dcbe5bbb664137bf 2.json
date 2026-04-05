@@ -1,0 +1,113 @@
+{
+  "document_id": "jcrew_group_nondisclosure_nonsolicitation_noncompetition_agreement_2006",
+  "document_type": "Non-Disclosure, Non-Solicitation and Non-Competition Agreement",
+  "basic_information": {
+    "party_a": "J. Crew Group, Inc.",
+    "party_b": "Libby Wadle",
+    "effective_date": "2006-08-08",
+    "jurisdiction": "New York, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "context_summary": "Employment restrictive covenant agreement governing confidentiality, non-competition, non-solicitation, and severance obligations for a senior executive at J. Crew."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidential_information_definition",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential Information includes proprietary financial, marketing, product design, vendor, operational, and strategic business information."
+    },
+    {
+      "clause_type": "confidentiality_obligation",
+      "playbook_match_id": "CONF_101",
+      "risk_level": "medium",
+      "analysis_summary": "Employee must maintain confidentiality during employment and for three years after termination."
+    },
+    {
+      "clause_type": "return_of_company_property",
+      "playbook_match_id": "RET_101",
+      "risk_level": "low",
+      "analysis_summary": "Employee must return all materials containing confidential information upon termination or upon request."
+    },
+    {
+      "clause_type": "non_compete_restriction",
+      "playbook_match_id": "NON_102",
+      "risk_level": "high",
+      "analysis_summary": "Employee may not work for or provide services to competitors listed in Schedule A during employment and for 12 months after termination."
+    },
+    {
+      "clause_type": "non_compete_duration",
+      "playbook_match_id": "NON_103",
+      "risk_level": "high",
+      "analysis_summary": "Non-compete restriction applies for twelve months after termination."
+    },
+    {
+      "clause_type": "employee_non_solicitation",
+      "playbook_match_id": "NON_101",
+      "risk_level": "medium",
+      "analysis_summary": "Employee may not recruit or solicit company employees or consultants for employment elsewhere."
+    },
+    {
+      "clause_type": "competitor_list_restriction",
+      "playbook_match_id": "NON_104",
+      "risk_level": "high",
+      "analysis_summary": "Non-compete applies to a defined list of competing retail apparel companies including Gap, Ralph Lauren, Coach, and Urban Outfitters."
+    },
+    {
+      "clause_type": "severance_pay_conditions",
+      "playbook_match_id": "COMP_101",
+      "risk_level": "medium",
+      "analysis_summary": "If employment is terminated without cause or for good reason, the employee receives prorated bonus, 12 months salary, and COBRA reimbursement."
+    },
+    {
+      "clause_type": "severance_termination_condition",
+      "playbook_match_id": "COMP_102",
+      "risk_level": "medium",
+      "analysis_summary": "Severance payments terminate if the employee accepts employment elsewhere during the restricted period."
+    },
+    {
+      "clause_type": "termination_for_cause",
+      "playbook_match_id": "EMP_102",
+      "risk_level": "low",
+      "analysis_summary": "Termination for cause eliminates eligibility for severance while maintaining restrictive covenants."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "REM_101",
+      "risk_level": "medium",
+      "analysis_summary": "Company may seek injunctive relief and equitable remedies to enforce confidentiality and non-compete provisions."
+    },
+    {
+      "clause_type": "attorneys_fees",
+      "playbook_match_id": "REM_103",
+      "risk_level": "medium",
+      "analysis_summary": "Employee may be responsible for reimbursing legal fees incurred by the company to enforce the agreement."
+    },
+    {
+      "clause_type": "severability",
+      "playbook_match_id": "MISC_102",
+      "risk_level": "low",
+      "analysis_summary": "Invalid provisions may be narrowed by courts to remain enforceable."
+    },
+    {
+      "clause_type": "at_will_employment",
+      "playbook_match_id": "EMP_101",
+      "risk_level": "low",
+      "analysis_summary": "Agreement does not alter the at-will nature of employment."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "Agreement governed by the laws of the State of New York."
+    }
+  ],
+  "notable_restrictions": {
+    "confidentiality_duration": "3 years after termination",
+    "non_compete_period": "12 months",
+    "employee_non_solicitation_period": "12 months",
+    "competitor_scope": "Major global apparel retailers listed in Schedule A",
+    "severance_period": "12 months salary continuation plus COBRA reimbursement"
+  }
+}

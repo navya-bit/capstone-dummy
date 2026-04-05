@@ -1,0 +1,95 @@
+{
+  "basic_info": {
+    "party_a": "ALTIMO HOLDINGS & INVESTMENTS LIMITED",
+    "party_b": "TELENOR ASA",
+    "additional_parties": [
+      "OPEN JOINT STOCK COMPANY \"VIMPEL-COMMUNICATIONS\""
+    ],
+    "effective_date": "2009-09-23",
+    "jurisdiction": "New York"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 5000000000,
+    "outcome_summary": "Following the execution of this agreement, Altimo, Telenor, and VimpelCom engaged in extensive negotiations regarding their overlapping telecom assets. This resulted in the successful restructuring of their investments and the eventual formation of a combined multinational telecom group. The stringent confidentiality rules successfully prevented market leaks during the highly sensitive arbitration and merger evaluation phases."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 1 defines Information broadly to include the fact of discussions, terms, and any non-public data regardless of form or whether it is specifically identified as confidential. This aligns perfectly with the CI_DEF_100 standard position. It protects all shared data without imposing an administrative marking burden."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "Section 1 outlines the four standard exclusions, including information developed independently without the supplied Information. While it lacks strict 'written proof' requirements, it functions as an acceptable fallback (EXCL_101). It safely defines the boundaries of confidentiality without creating an egregious loophole."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_RF_02",
+      "risk_level": "medium",
+      "analysis_summary": "Section 2 permits disclosure to Representatives who 'need to know such Information for the purpose of facilitating the Transaction', but notably omits the critical modifier 'solely'. This triggers the Omission of 'Solely' red flag (USE_RF_02). The missing modifier weakens the strict exclusivity of the permitted purpose and increases the risk of broader usage."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "low",
+      "analysis_summary": "Section 2 permits sharing with subsidiaries and affiliates on a need-to-know basis, while Section 3 makes each Party responsible for any breach by its Representatives. This aligns with the AFFL_101 fallback standard. It allows necessary operational flow for the transaction while ensuring joint liability remains intact."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 4 dictates the procedures, notice requirements, and regulatory exceptions if a Party is legally compelled to disclose Information. Following strict playbook instructions, Compelled Disclosure clauses map to the Unrecognized Clause designation (UNR_RF_01). Manual legal review is required to ensure adequate time is given to seek a protective order."
+    },
+    {
+      "clause_type": "Insider Trading",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 5 acknowledges US securities laws and explicitly forbids Altimo and Telenor from trading equity securities of VimpelCom during the negotiation period. As this constitutes a specialized securities regulation restriction outside the core NDA ontology, it maps to UNR_RF_01. It requires manual compliance evaluation."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 6 confirms that money damages are insufficient for a breach and preserves the right to seek equitable relief. Per mandatory playbook mapping rules, Injunctive Relief is flagged as an Unrecognized Clause (UNR_RF_01). Counsel must manually review this to ensure it aligns with corporate litigation strategies."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_02",
+      "risk_level": "high",
+      "analysis_summary": "Sections 7 and 8 state that New York law governs the agreement, but delegates dispute resolution to arbitration in London and gives the Commercial Court in London varying exclusive and non-exclusive jurisdictional rights. Because the chosen jurisdiction is highly fragmented and not exclusive to a predictable US forum like Manhattan, it triggers the Non-Exclusive Jurisdiction red flag (GOV_RF_02)."
+    },
+    {
+      "clause_type": "Arbitration",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 8 introduces a highly complex, multi-page UNCITRAL arbitration framework seated in London. Because detailed international arbitration mechanisms fall completely outside the playbook's standard governing law scope, it maps to UNR_RF_01. This requires specialized cross-border dispute resolution review."
+    },
+    {
+      "clause_type": "Preservation of Disputes",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 9 explicitly protects the Parties' rights to continue prosecuting or defending existing litigations and arbitrations across multiple countries without interference from this NDA. This is a highly bespoke, deal-specific clause mapping to UNR_RF_01. It must be manually reviewed to prevent accidental waivers of existing legal claims."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_03",
+      "risk_level": "critical",
+      "analysis_summary": "Section 12 sets the agreement term to 12 months and limits the confidentiality of disclosed Information to just two years post-termination, critically lacking any carve-out for trade secrets. This triggers the No Trade Secret Carve-Out red flag (TERM_RF_03). It is a severe risk because it legally extinguishes protection for highly valuable trade secrets after a maximum of three years."
+    },
+    {
+      "clause_type": "Marketing Restrictions",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 13 restricts the disclosure of information in connection with the marketing of securities, including during road shows or rating agency appearances. As this targets specific public-market capital activities outside standard NDA scopes, it triggers the Unrecognized Clause flag (UNR_RF_01). Requires manual review by corporate finance counsel."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "This entry consolidates the standard administrative provisions including No Waiver (Section 6), Severability (Section 10), Assignment and Third Party Beneficiaries (Section 11), and Notices (Section 14). These sections are standard execution mechanics that carry no substantive legal risk and require no further individual review."
+    }
+  ]
+}

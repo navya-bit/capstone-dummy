@@ -1,0 +1,68 @@
+{
+    "basic_info": {
+        "party_a": "TopSight Corporation",
+        "party_b": "United Lumicon Exhibition Services, Inc.",
+        "effective_date": "2015-05-21",
+        "jurisdiction": "Nevada"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1250000,
+        "outcome_summary": "Following the execution of this NDA and consulting agreement, TopSight facilitated the issuance of 4,675,000 shares of common stock as a consulting fee. However, the relationship soured over the non-circumvention terms when United Lumicon attempted to engage directly with introduced market makers, leading to a settlement regarding the $1,250 administrative fees and out-of-pocket costs."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement protects methods, concepts, ideas, and contact information revealed during discussions. This aligns with the broad definition of Confidential Information in CI_DEF_100, ensuring protection for both tangible and intangible data without a strict marking mandate."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "While the 5-year term matches the standard duration, the contract fails to provide a perpetual carve-out for trade secrets. Under TERM_RF_03, this is a critical risk as it could legally terminate protection for proprietary algorithms or methods once the 5-year period expires."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_RF_02",
+            "risk_level": "medium",
+            "analysis_summary": "The clause restricts use to 'discussion or observation' but omits the word 'solely' when defining the permitted purpose. Per USE_RF_02, this creates ambiguity that could allow the recipient to argue for ancillary uses of the disclosed information beyond the primary transaction."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The contract specifies Nevada law and ignores the preferred Delaware or New York forums. This triggers GOV_RF_01 because Nevada is the home state of both parties, which may lead to unpredictable outcomes for a risk-averse US public tech company."
+        },
+        {
+            "clause_type": "Non-Circumvent",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement contains extensive non-circumvention and fee-protection language regarding 'contacts' (vendors, brokers, banks). These provisions fall outside the scope of a standard NDA and require manual legal review per UNR_RF_01."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "UNKNOWN",
+            "risk_level": "critical",
+            "analysis_summary": "The contract completely omits any language regarding the return or destruction of confidential information upon termination. This leaves the disclosing party with no contractual mechanism to recover sensitive data, posing a severe security and compliance risk."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement explicitly binds 'associates, corporations, joint ventures, partnerships, divisions, subsidiaries' to the terms upon execution. This constitutes broad affiliate rights under AFFL_RF_01, expanding the surface area of potential data exposure without controlled consent."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Found standard boilerplate sections including Severability, Entire Agreement, Amendments (integration clause), and Facsimile Execution. These are standard mechanics and do not introduce substantive legal risk."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The contract mentions legal proceedings and attorney fees but lacks a specific injunctive relief clause; however, the enforcement mechanics are outside the core NDA scope and trigger UNR_RF_01 for manual review."
+        }
+    ]
+}

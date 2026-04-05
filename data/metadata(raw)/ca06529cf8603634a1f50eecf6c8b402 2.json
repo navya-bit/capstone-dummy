@@ -1,0 +1,86 @@
+{
+  "basic_info": {
+    "party_a": "Synovus Financial Corp.",
+    "party_b": "Total System Services, Inc.",
+    "effective_date": "2007-11-30",
+    "jurisdiction": "Georgia, United States"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "Synovus Financial Corp. and Total System Services, Inc. entered into this Master Confidential Disclosure Agreement in connection with a corporate distribution transaction under which Synovus planned to distribute shares of TSYS to its shareholders. The agreement governs the handling, use, and protection of confidential business information exchanged between the parties to support implementation of the distribution and related commercial arrangements."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality_definition",
+      "playbook_match_id": "CI_DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential Information is defined broadly to include technical data, business information, trade secrets, customer data, financial data, and other operational information disclosed in connection with transaction or commercial agreements. This comprehensive definition aligns with CI_DEF_101."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement excludes information that was previously known to the receiving party, independently developed, publicly available, or received lawfully from third parties without confidentiality obligations. These standard carve-outs align with EXCL_101."
+    },
+    {
+      "clause_type": "use_restriction",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "Confidential Information may only be used for the defined 'Express Purpose', which includes performing obligations under the distribution agreement, ancillary agreements, or related commercial agreements. This limitation aligns with USE_100."
+    },
+    {
+      "clause_type": "disclosure_to_representatives",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "low",
+      "analysis_summary": "Disclosure to representatives such as employees, advisors, contractors, affiliates, and subsidiaries is permitted only when necessary for the Express Purpose and subject to confidentiality obligations at least as protective as those in the agreement. This aligns with AFFL_101."
+    },
+    {
+      "clause_type": "compelled_disclosure",
+      "playbook_match_id": "COMP_DISC_100",
+      "risk_level": "low",
+      "analysis_summary": "If compelled by law or regulatory requirement, the receiving party must provide notice to the disclosing party, cooperate with protective efforts, and disclose only the minimum amount of information required. This aligns with COMP_DISC_100."
+    },
+    {
+      "clause_type": "information_security",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement imposes obligations to implement reasonable information security measures to protect customer data, including safeguards against unauthorized access and breach notification requirements. These cybersecurity obligations fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidentiality obligations last five years for general confidential information and continue longer for trade secrets until they lose trade secret status. This structured confidentiality period aligns with TERM_101."
+    },
+    {
+      "clause_type": "return_or_destruction",
+      "playbook_match_id": "RETURN_101",
+      "risk_level": "medium",
+      "analysis_summary": "Upon termination of related agreements or upon request, the receiving party must return or destroy confidential information within thirty days and certify compliance. This return-and-destruction requirement aligns with RETURN_101."
+    },
+    {
+      "clause_type": "warranty_disclaimer",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement provides that confidential information is supplied 'as is' without warranties regarding accuracy, completeness, merchantability, or fitness for a particular purpose. Such disclaimers fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "limitation_of_liability",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement limits liability for special, indirect, incidental, or consequential damages and lost profits. Liability limitation provisions regulate contractual risk allocation rather than confidentiality obligations."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The agreement specifies that it is governed by the laws of the State of Georgia. Because Georgia is not typically considered a preferred jurisdiction compared with Delaware or New York in many NDA playbooks, this triggers GOV_RF_01."
+    },
+    {
+      "clause_type": "boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes standard administrative provisions such as assignment restrictions, severability, amendment requirements, notices, and counterparts. These clauses regulate contract administration rather than confidentiality obligations."
+    }
+  ]
+}

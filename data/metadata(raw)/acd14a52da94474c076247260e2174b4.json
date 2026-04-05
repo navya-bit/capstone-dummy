@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "Can-Fite BioPharma, Ltd.",
+        "party_b": "Fuji Techno Interface Ltd",
+        "effective_date": "2006-09-22",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 5000000,
+        "outcome_summary": "This NDA supported a strategic consulting partnership where Fuji Techno Interface advised Can-Fite on its major licensing deal with Seikagaku Corporation (SKK) for the drug candidate CF101 in the Japanese market. The relationship eventually led to a milestone-based licensing agreement worth several million dollars in upfront and clinical success payments."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 provides an extremely broad definition of Confidential Information, covering technical, financial, and business data. It does not require a 'confidential' mark to be protected, which aligns with the protective standard CI_DEF_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3(a) limits the use of information 'solely to the extent necessary for the purpose of the Project' (advising on the SKK relationship). This is a standard restrictive use-case matching USE_100."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 lists standard exclusions (public knowledge, prior knowledge, independent development). It places the burden of proof on the Receiving Party via 'appropriate documentation,' matching fallback position EXCL_101."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 10 addresses disclosures required by law, requiring the disclosing party to give 'maximum feasible prior notice.' This is flagged as an unrecognized clause type (UNR_RF_01)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 provides for a term of seven years or project completion, with confidentiality obligations surviving for an additional five years thereafter. This exceeds the playbook's 3-year minimum (TERM_100)."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 7 requires the return of tangible forms of information upon request but does not mention the destruction of electronic copies or require a written certification of destruction. This triggers red flag RETURN_RF_01."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 9 designates the laws and exclusive jurisdiction of the State of New York. This is a preferred jurisdiction under the playbook (GOV_100)."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 explicitly includes disclosures by and to Affiliates. Section 3 holds the Receiving Party jointly liable for breaches by its employees, satisfying the accountability requirements of AFFL_101."
+        },
+        {
+            "clause_type": "Equitable Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 9 explicitly grants the Disclosing Party entitlement to injunctive relief for threatened or continuing breaches, acknowledging that monetary damages would be insufficient (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Non-Circumvention",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5 includes a provision stating the Receiving Party will not 'infringe, contest, dispute or question' the Disclosing Party's right/title to the technology. This acts as a protective non-challenge clause (UNR_RF_01)."
+        }
+    ]
+}

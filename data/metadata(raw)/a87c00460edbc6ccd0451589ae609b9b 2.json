@@ -1,0 +1,44 @@
+{
+    "basic_info": {
+        "party_a": "Innoveda, Inc.",
+        "party_b": "Mentor Graphics Corporation (Company)",
+        "effective_date": "2001-10-05",
+        "jurisdiction": "Not specified (Federal/State standards apply)"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 160000000,
+        "outcome_summary": "This agreement preceded Mentor Graphics' acquisition of Innoveda in 2002 for approximately $160 million. Both companies were leaders in Electronic Design Automation (EDA) software. The acquisition allowed Mentor to integrate Innoveda’s printed circuit board (PCB) and wire harness design tools into its portfolio. The 'Marking Requirement' in Section 1.7 was particularly critical as both companies were engineers of similar software architectures, and clear labeling was needed to prevent accidental IP contamination."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "medium",
+            "analysis_summary": "Broadly defines information but includes a strict 'tangible marking' requirement (Section 1.7). Oral disclosures must be summarized in writing within 15 days to be protected. This is a high-discipline clause often found in early 2000s tech agreements."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Restricts use solely to 'considering various business relationships' between the parties. It prohibits both direct and indirect use of the disclosed information for any other purpose."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Contains standard exclusions (public domain, prior knowledge, third-party disclosure). It also includes a robust 'Independent Development' exception (Section 1.6), allowing the recipient to keep working on similar software if they can prove they didn't use the disclosed data."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "medium",
+            "analysis_summary": "Requires the return of all 'tangible form' information promptly after termination. Notably, it lacks a modern 'destruction' option or a carve-out for electronic backups, making it a bit more rigid for IT departments."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "medium",
+            "analysis_summary": "Survival of obligations lasts for five years after the termination of the agreement. The agreement itself can be terminated with just 10 days' notice."
+        }
+    ]
+}

@@ -1,0 +1,66 @@
+{
+    "basic_info": {
+        "party_a": "eBay Inc.",
+        "party_b": "Gmarket Inc.",
+        "additional_parties": [
+            "Interpark Corporation",
+            "Mr. Ki-Hyung Lee"
+        ],
+        "effective_date": "2008-10-30",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1200000000,
+        "outcome_summary": "This agreement facilitated eBay's high-profile acquisition of Gmarket, South Korea's leading e-commerce site. The transaction, valued at approximately $1.2 billion, was finalized in 2009. The strict standstill and non-solicitation clauses were critical in managing the integration of Gmarket with eBay’s existing Korean subsidiary, Internet Auction Co."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 defines Proprietary Information broadly, including any form of information the Discloser considers confidential. It specifically includes 'Transaction Information' (the fact that talks are happening). It does not require a written 'legend' or marking for oral disclosures, meeting the CI_DEF_100 standard."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 11 sets the expiration at the earlier of two years after completion or three years after the Effective Date. While not indefinite, a 3-year term for all data (including trade secrets) triggers the TERM_RF_01 red flag for being shorter than the preferred 5-year default in many risk playbooks."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 explicitly restricts the use of Proprietary Information 'other than in connection with its evaluation of the Proposed Transaction.' This aligns perfectly with USE_101 to prevent the misuse of competitive data."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 7 allows the Recipient to keep one archival set with outside counsel for evidentiary purposes and allows advisors to keep copies required by professional standards. This matches the RETURN_101 'Gold Standard' for modern corporate compliance."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 12 selects Delaware law and Delaware courts. This is the preferred jurisdiction for M&A transactions, matching GOV_101."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 9 contains mutual non-solicitation covenants for 'Specified Employees' for a period of one year. This is a significant commercial restriction on hiring that triggers the UNR_RF_01 Unrecognized Clause red flag."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 14 imposes an 18-month standstill preventing both parties from hostile takeovers, asset purchases, or proxy solicitations. This is a heavy M&A restriction and triggers the UNR_RF_01 Unrecognized Clause red flag."
+        },
+        {
+            "clause_type": "Residuals",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 7 includes a provision allowing individual representatives to work on future projects related to similar subject matters even after access to Proprietary Information. This acts as a subtle 'Residuals' or 'Non-contamination' clause, flagged as UNR_RF_01."
+        }
+    ]
+}

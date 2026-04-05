@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "Orthovita Inc.",
+        "party_b": "Maarten Persenaire",
+        "effective_date": "2007-07-03",
+        "jurisdiction": "Pennsylvania"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 250000,
+        "outcome_summary": "This agreement served as a restrictive covenant update tied to a compensation increase. Orthovita Inc. was eventually acquired by Stryker Corporation in 2011 for approximately $315 million, at which point these proprietary information and invention protections protected the value of the acquired IP."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of 'Proprietary Information' in Section 1(e) is broad, covering financial matters, business plans, and 'know-how.' It aligns with CI_DEF_100 as it protects all proprietary knowledge without requiring specific markings."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1(e) mandates confidentiality 'at all times during the Term and at all times thereafter.' This effectively provides perpetual protection for trade secrets/proprietary info, aligning with the intent of TERM_100."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "The clause restricts use except 'in connection with the Employee’s work for the Company.' This is a standard 'carrying out obligations' purpose limitation matching USE_101."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 3(a) selects Pennsylvania law and Section 2 selects the Eastern District of Pennsylvania. Because the playbook mandates Delaware (GOV_100) or New York (GOV_101), this US forum is flagged as unfavorable under GOV_RF_01."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 1(g) requires the return of property upon termination but fails to include a requirement for the employee to provide a written certification of compliance. This lack of verified enforcement triggers RETURN_RF_01."
+        },
+        {
+            "clause_type": "Non-Competition",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 1(a) includes a 9-month post-employment non-compete. This is a highly restrictive covenant outside the scope of a standard NDA and requires manual legal review under UNR_RF_01."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Sections 1(b) and 1(c) prohibit solicitation of personnel and customers. These restrictive covenants are not covered by the NDA playbook and are flagged as UNR_RF_01."
+        },
+        {
+            "clause_type": "Invention Assignment",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 1(f) requires the assignment of all 'Work Product' and inventions to the Company. IP assignment clauses are outside the scope of the NDA playbook and require manual review (UNR_RF_01)."
+        },
+        {
+            "clause_type": "Non-Disparagement",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 1(d) contains a broad non-disparagement clause. This is an unrecognized clause type in the standard NDA playbook, triggered as UNR_RF_01."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The language in Section 1(e) regarding disclosures required by law or judicial proceedings is mapped to UNR_RF_01 per the instructions."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Standard boilerplate including Severability, Waiver, Counterparts, and Notices are found and confirmed as low-risk execution mechanics."
+        }
+    ]
+}

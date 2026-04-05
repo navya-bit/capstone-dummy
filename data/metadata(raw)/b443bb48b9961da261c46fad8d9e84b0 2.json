@@ -1,0 +1,44 @@
+{
+    "basic_info": {
+        "party_a": "Destination Maternity Corporation (Company)",
+        "party_b": "Orchestra-Prémaman, S.A. (Recipient)",
+        "effective_date": "2016-03-15",
+        "jurisdiction": "Delaware, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 100000000,
+        "outcome_summary": "This agreement followed a period of 'hostile' pressure from Orchestra-Prémaman, a French maternity retailer that already held a significant stake in Destination Maternity. The NDA allowed for a 'friendly' evaluation period. Despite the negotiations, the companies failed to reach a final deal by the January 1, 2017 deadline. Destination Maternity eventually faced severe headwinds in the retail sector and filed for Chapter 11 bankruptcy in late 2019, eventually being liquidated and sold to Marquee Brands."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "medium",
+            "analysis_summary": "Broad definition including 'Evaluation Material' and 'Notes.' Interestingly, it explicitly excludes the 'fact' that discussions are taking place (Section 1), allowing the parties to be transparent about the process while keeping the data private."
+        },
+        {
+            "clause_type": "standstill_proxy_contest",
+            "playbook_match_id": "PROXY_STND_100",
+            "risk_level": "extreme",
+            "analysis_summary": "Section 8 prohibits Orchestra from engaging in proxy solicitations or nominating directors. This was crucial because Orchestra was an activist shareholder. The 'Restricted Period' ends if a third party makes a bid for >50% of the company, effectively acting as a 'Fall-Away' provision."
+        },
+        {
+            "clause_type": "non_disparagement",
+            "playbook_match_id": "DISPARAGE_100",
+            "risk_level": "medium",
+            "analysis_summary": "Section 17 contains a mutual non-disparagement clause. This is rare in standard NDAs but common when dealing with hostile or activist shareholders to prevent 'war in the press' during due diligence."
+        },
+        {
+            "clause_type": "communication_firewall",
+            "playbook_match_id": "COMM_101",
+            "risk_level": "high",
+            "analysis_summary": "Section 11 forces all logistical communications through **Guggenheim Securities**. However, it carves out a 'direct line' for formal offers or waiver requests to be sent directly to the Board of Directors, acknowledging Orchestra's status as a major stakeholder."
+        },
+        {
+            "clause_type": "employment_discussion_ban",
+            "playbook_match_id": "EMP_DISC_100",
+            "risk_level": "high",
+            "analysis_summary": "Section 13 strictly forbids Orchestra from discussing future employment or compensation with the Company's executives. This prevents 'side deals' that could compromise the Board's fiduciary duty to other stockholders."
+        }
+    ]
+}

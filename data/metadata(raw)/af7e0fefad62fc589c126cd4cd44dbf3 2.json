@@ -1,0 +1,44 @@
+{
+    "basic_info": {
+        "party_a": "HTE, Inc. (HTE)",
+        "party_b": "SunGard Data Systems Inc. (SunGard)",
+        "effective_date": "2002-09-05",
+        "jurisdiction": "Florida, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 120000000,
+        "outcome_summary": "Following this NDA, SunGard Data Systems successfully acquired HTE, Inc. for approximately $120 million in cash in early 2003. HTE was a leading provider of enterprise software for local government agencies (public safety, utility billing). SunGard used the 'Source Codes' and 'Business Plans' protected here to evaluate HTE’s GovTech market share. The acquisition allowed SunGard to expand its public sector presence, a move that remained a core part of its business until SunGard itself was later acquired by FIS in 2015."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "high",
+            "analysis_summary": "Extremely broad definition that explicitly includes 'source codes' and 'inventions.' Unlike standard business NDAs, this covers information obtained through 'inspection of HTE’s facilities,' which is critical for software firms evaluating server hardware and physical security."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "STND_100",
+            "risk_level": "medium",
+            "analysis_summary": "A 2-year standstill (Page 2) preventing SunGard from acquiring more than 5% of HTE securities or participating in proxy solicitations. This is a classic 'anti-hostile' provision common in tech M&A."
+        },
+        {
+            "clause_type": "non_solicitation",
+            "playbook_match_id": "NON_SOL_100",
+            "risk_level": "medium",
+            "analysis_summary": "An 18-month non-solicit for employees identified during the evaluation process. Standard carve-out for general advertisements exists."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Requires return or destruction upon request. Uniquely, SunGard’s Legal Department is allowed to retain 'one confidential copy' of Board materials for archival purposes—a common compromise for large corporate compliance."
+        },
+        {
+            "clause_type": "remedy",
+            "playbook_match_id": "REMEDY_100",
+            "risk_level": "medium",
+            "analysis_summary": "Includes a fee-shifting provision (Page 3) where the breaching party must reimburse the non-breaching party for legal fees and litigation costs."
+        }
+    ]
+}

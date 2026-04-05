@@ -1,0 +1,68 @@
+{
+    "basic_info": {
+        "party_a": "Sybase, Inc.",
+        "party_b": "SAP AG",
+        "effective_date": "2010-04-02",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 5800000000,
+        "outcome_summary": "This Mutual NDA laid the groundwork for SAP's acquisition of Sybase in May 2010. The transaction, valued at approximately $5.8 billion, was a landmark deal that allowed SAP to integrate Sybase's mobile and database technology into its enterprise software suite. The standstill provisions in Section 19 were critical during the short 6-week window between this agreement and the definitive merger announcement."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 defines Confidential Information to include both written designations and information that 'should be reasonably understood' to be confidential. This provides a balanced standard that protects the Discloser even if a specific 'confidential' stamp is omitted, aligning with CI_DEF_101."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 6 contains a 'Residuals' clause that allows the Receiving Party to use information retained in the 'unaided memory' of its personnel. This creates a significant risk that proprietary trade secrets or technical concepts could be used by the other party without technical breach, matching red flag USE_RF_01."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 provides the standard four exclusions (independent development, public availability, prior knowledge, and third-party disclosure). It correctly places the burden on the Recipient to show the info was 'lawfully received' or 'independently developed', matching EXCL_101."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 18 provides that confidentiality obligations survive the termination or expiration of the Agreement. Unlike the previous three examples, this does not set a fixed 2 or 5-year expiration for the duty of secrecy, which is the preferred 'gold standard' for protecting long-term trade secrets (TERM_100)."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 9 requires return or destruction at the Disclosing Party's request and specifically mandates that destruction 'shall be certified by a duly authorized Representative'. This satisfies the playbook's requirement for verifiable data disposal (RETURN_100)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 16 designates New York law. This is one of the two preferred jurisdictions in the playbook (GOV_100), offering high predictability and a sophisticated body of commercial case law."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 defines Representatives broadly to include employees of entities owned by the Receiving Party (subsidiaries) and makes the Receiving Party responsible for their breaches. This matches the preferred standard for affiliate sharing (AFFL_100)."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 19 contains a detailed one-year standstill provision with complex 'fall-away' triggers (the '40% rule'). This is outside the scope of a standard NDA and requires specialized M&A legal review per UNR_RF_01."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Includes standard provisions for Compelled Disclosure (7), Common Interest Privilege (8), and Export Compliance (15). These are execution-standard mechanics."
+        }
+    ]
+}

@@ -1,0 +1,86 @@
+{
+    "basic_info": {
+        "party_a": "VIASYS Healthcare Inc.",
+        "party_b": "Cardinal Health, Inc.",
+        "effective_date": "2007-04-19",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 1500000000,
+        "outcome_summary": "Following this NDA, Cardinal Health moved forward with the acquisition of VIASYS Healthcare Inc. for approximately $1.5 billion in cash. The transaction successfully closed in June 2007, integrating VIASYS's clinical technologies into Cardinal's medical products segment."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 restricts the use of Evaluation Material solely for the purpose of evaluating and negotiating a possible Transaction. This aligns with the standard USE_100 position for pre-deal evaluations."
+        },
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Evaluation Material in the preamble is broad and covers oral, written, and electronic forms without requiring specific marking. This matches the CI_DEF_100 standard position."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 contains the standard exclusions for public knowledge, non-confidential third-party disclosure, and independent development. It requires that independent development occur without reference to the Evaluation Material, consistent with EXCL_101."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 allows disclosure to Representatives (including affiliates) who need to know for the Permitted Purpose and holds the recipient responsible for any breach by such Representatives. This aligns with the joint liability model in AFFL_101."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_03",
+            "risk_level": "critical",
+            "analysis_summary": "Section 19 provides that all restrictions and covenants terminate after two years. Because there is no perpetual carve-out for trade secrets, this triggers TERM_RF_03, risking the loss of trade secret status upon the NDA's expiration."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 14 specifies New York law and exclusive jurisdiction in New York state or federal courts. This matches the GOV_101 standard position."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 12 allows the recipient the option to return or destroy materials but specifically requires that such action be 'certified by you' in writing. This matches the certification requirement of RETURN_100."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5 contains an 18-month non-solicitation covenant regarding the Company's employees. This is a substantive restrictive covenant outside the scope of a standard NDA playbook and requires manual review."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 includes a one-year standstill provision preventing the acquisition of securities or attempts to control management. This is a high-risk M&A provision requiring expert legal analysis beyond the NDA scope."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 3 outlines the process for disclosures required by legal process or NYSE Rules. This is a standard but specialized clause that must be manually reviewed per the playbook policy."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 13 stipulates that the parties are entitled to specific performance and injunctive relief. This clause is designated for manual review under the UNR_RF_01 classification."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes standard boilerplate sections: Severability (Section 16), Entire Agreement (Section 17), Counterparts/Electronic Signatures (Section 18), and Successors and Assigns (Section 15). These are standard execution mechanics."
+        }
+    ]
+}

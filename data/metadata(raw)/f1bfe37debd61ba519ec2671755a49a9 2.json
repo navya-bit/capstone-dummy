@@ -1,0 +1,80 @@
+{
+    "basic_info": {
+        "party_a": "BJ’s Wholesale, Inc.",
+        "party_b": "Leonard Green & Partners, L.P.",
+        "effective_date": "2011-03-21",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 2800000000,
+        "outcome_summary": "The NDA was executed during Leonard Green & Partners’ evaluation of a potential acquisition of BJ’s Wholesale Club. Following due diligence and negotiations, Leonard Green & Partners ultimately participated in a leveraged buyout that took BJ’s Wholesale Club private later in 2011. The NDA enabled confidential sharing of financial, operational, and strategic information during the transaction process."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement defines 'Evaluation Material' broadly to include oral, written, electronic, and observed information, as well as analyses, studies, and notes derived from such information. The definition applies regardless of form and covers information disclosed before or after the agreement date. This aligns with playbook standard CI_DEF_100 because it protects confidential information broadly without requiring formal marking."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The recipient agrees to use the Evaluation Material solely for evaluating a possible negotiated transaction with the Company. The clause explicitly restricts disclosure and use beyond the evaluation purpose and requires representatives to adhere to the same confidentiality obligations. This matches USE_100 because the permitted use is limited exclusively to evaluating or consummating a defined transaction."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "The NDA provides the standard four exclusions from confidentiality obligations: publicly available information, prior possession, third-party sources not bound by confidentiality, and independently developed information. The clause requires the recipient to establish that the information meets these exclusion criteria. This corresponds with playbook standard EXCL_100."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement permits disclosure of Evaluation Material to directors, officers, employees, and advisors who need to know the information for evaluating the transaction. These representatives must agree to keep the information confidential and the recipient remains responsible for any breach by them. This aligns with AFFL_101 because sharing is limited to need-to-know representatives and liability remains with the primary recipient."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Upon request or termination of discussions, the recipient must return or destroy all Evaluation Material and copies within five business days. The agreement also allows the disclosing party to require written certification of destruction by an authorized officer. This matches the playbook’s preferred position RETURN_100 because it gives the discloser control over return or destruction and requires written certification."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_02",
+            "risk_level": "high",
+            "analysis_summary": "The NDA specifies that the agreement will terminate 18 months from the date of execution. This duration is shorter than the playbook’s recommended minimum confidentiality term of three years. Accordingly, the clause triggers TERM_RF_02 because it ends confidentiality protection too quickly for sensitive business and strategic information."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement states that it is governed by the laws of the State of Delaware. Delaware is the preferred jurisdiction in the playbook due to its sophisticated corporate law framework and predictable enforcement of commercial agreements. This aligns with the standard playbook position GOV_100."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement contains a detailed standstill provision restricting the recipient from acquiring securities, initiating takeover attempts, or influencing company governance for a defined period. Standstill provisions are typically associated with M&A negotiations and fall outside the NDA playbook scope. Under the playbook policy, this clause must be flagged as UNR_RF_01 and escalated for manual legal review."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement includes a restriction preventing the recipient from soliciting executive employees of the Company for one year. This employment restriction goes beyond standard confidentiality protections and regulates workforce mobility between the parties. As such, the clause falls outside the NDA playbook scope and is mapped to UNR_RF_01 requiring manual review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement provides that the Company may seek equitable remedies such as injunction or specific performance in the event of a breach. While common in NDAs, this clause is not part of the defined NDA clause set in the playbook. Under the instructions, injunctive relief provisions must be mapped to UNR_RF_01 for manual review."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes standard boilerplate provisions such as entire agreement, assignment rights, waiver provisions, property ownership statements, execution in counterparts, and amendment requirements. These clauses relate to contract administration and execution mechanics rather than substantive confidentiality protections. Following the playbook rule, these provisions are grouped into a single Boilerplate entry."
+        }
+    ]
+}

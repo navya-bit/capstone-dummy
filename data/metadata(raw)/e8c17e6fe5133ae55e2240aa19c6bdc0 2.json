@@ -1,0 +1,119 @@
+{
+  "document_id": "cognizant_ex101_severance_noncompete_mehta",
+  "document_type": "Severance and Non-Competition Agreement",
+  "basic_information": {
+    "party_a": "Cognizant Technology Solutions Corporation",
+    "party_b": "Rajeev Mehta (Employee)",
+    "effective_date": "2007-07-23",
+    "jurisdiction": "New York, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "context_summary": "Agreement governing confidentiality, intellectual property ownership, non-solicitation, non-competition, and severance obligations between Cognizant Technology Solutions Corporation and employee Rajeev Mehta."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "ownership_of_proprietary_information",
+      "playbook_match_id": "IP_101",
+      "risk_level": "low",
+      "analysis_summary": "All proprietary information and works created during employment are assigned to and owned by the company, including works made for hire and copyrights."
+    },
+    {
+      "clause_type": "confidentiality_obligation",
+      "playbook_match_id": "USE_101",
+      "risk_level": "medium",
+      "analysis_summary": "Employee must not disclose or use proprietary information during employment and for three years after termination."
+    },
+    {
+      "clause_type": "trade_secret_protection",
+      "playbook_match_id": "IP_102",
+      "risk_level": "high",
+      "analysis_summary": "Trade secrets may never be disclosed or used outside authorized company duties, even after the three-year confidentiality period."
+    },
+    {
+      "clause_type": "definition_proprietary_information",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Proprietary Information includes software, algorithms, processes, financial information, customer information, and business methods."
+    },
+    {
+      "clause_type": "return_of_company_records",
+      "playbook_match_id": "RET_101",
+      "risk_level": "low",
+      "analysis_summary": "Employee must return all records, notes, drawings, data, and other company materials upon request or termination."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "REM_101",
+      "risk_level": "low",
+      "analysis_summary": "Company may seek injunctions because monetary damages alone would be insufficient for breach of confidentiality obligations."
+    },
+    {
+      "clause_type": "prior_employer_representations",
+      "playbook_match_id": "EMP_104",
+      "risk_level": "low",
+      "analysis_summary": "Employee confirms that joining Cognizant does not violate any prior confidentiality obligations and agrees not to use prior employer secrets."
+    },
+    {
+      "clause_type": "non_solicitation_employees",
+      "playbook_match_id": "NON_101",
+      "risk_level": "medium",
+      "analysis_summary": "Employee cannot solicit or encourage company employees to leave for one year following termination."
+    },
+    {
+      "clause_type": "non_compete_restriction",
+      "playbook_match_id": "NON_102",
+      "risk_level": "high",
+      "analysis_summary": "Employee cannot work for or invest in competing enterprises for one year after termination within a defined territory."
+    },
+    {
+      "clause_type": "non_compete_territory",
+      "playbook_match_id": "NON_103",
+      "risk_level": "high",
+      "analysis_summary": "The restricted territory is global, covering the United States, Canada, India, the European Union, and other regions."
+    },
+    {
+      "clause_type": "severance_payment",
+      "playbook_match_id": "EMP_102",
+      "risk_level": "medium",
+      "analysis_summary": "If terminated without cause, the employee receives one year of base salary and full bonus assuming 100% performance target achievement."
+    },
+    {
+      "clause_type": "termination_for_cause_definition",
+      "playbook_match_id": "EMP_103",
+      "risk_level": "medium",
+      "analysis_summary": "Cause includes misconduct, failure to perform duties, policy violations, or criminal conduct."
+    },
+    {
+      "clause_type": "change_in_control_stock_acceleration",
+      "playbook_match_id": "COMP_101",
+      "risk_level": "medium",
+      "analysis_summary": "All stock options held by the employee immediately vest upon a company change in control."
+    },
+    {
+      "clause_type": "entire_agreement",
+      "playbook_match_id": "MISC_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement constitutes the entire understanding between the parties and can only be modified in writing."
+    },
+    {
+      "clause_type": "severability",
+      "playbook_match_id": "MISC_102",
+      "risk_level": "low",
+      "analysis_summary": "If any provision is unenforceable, courts may reform it while leaving the remaining provisions valid."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement is governed by the laws of the State of New York."
+    }
+  ],
+  "notable_restrictions": {
+    "confidentiality_period": "3 years post-employment (indefinite for trade secrets)",
+    "non_compete_period": "1 year",
+    "non_solicitation_period": "1 year",
+    "territory_scope": "Global (US, EU, Canada, India and other regions)",
+    "severance_if_terminated_without_cause": "1 year base salary + full bonus"
+  }
+}

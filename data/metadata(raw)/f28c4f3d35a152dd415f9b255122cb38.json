@@ -1,0 +1,90 @@
+{
+    "basic_info": {
+        "party_a": "Orthovita, Inc.",
+        "party_b": "Stryker Corporation",
+        "additional_parties": [
+            "King & Spalding LLP",
+            "Lerner, David, Littenberg, Krumholz & Mentlik LLP"
+        ],
+        "effective_date": "2011-01-18",
+        "jurisdiction": "New York"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 315000000,
+        "outcome_summary": "Following this heavily negotiated NDA and its multiple amendments regarding specific bone graft substitute trade secrets, Stryker Corporation successfully acquired Orthovita in June 2011. The deal strengthened Stryker's orthobiolics portfolio and the integration was completed within the following fiscal year."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The definition of Evaluation Materials is broad and includes oral, written, and derived information regardless of whether it is specifically marked as confidential. This aligns with the standard position CI_DEF_100 to protect all disclosed data without administrative marking burdens."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "The clause restricts the use of Evaluation Materials to the 'exclusive purpose of evaluating a Possible Transaction'. This matches USE_100 by limiting the recipient's utility of the data solely to the pre-deal evaluation phase."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_101",
+            "risk_level": "low",
+            "analysis_summary": "The contract allows sharing with 'need-to-know' affiliates and representatives for the purpose of evaluation, provided they are informed of the confidential nature and the recipient remains responsible for breaches. This matches the fallback position AFFL_101."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement requires the recipient to deliver or destroy materials upon request and provide a written certification of such action. This complies with RETURN_100 by ensuring verified data termination at the discloser's election."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The February 25, 2011 amendment introduces language allowing the use of 'residual knowledge retained in intangible form in the unaided memories' of personnel. This triggers EXCL_RF_01 as it essentially creates a loophole that can nullify trade secret protections by allowing employees to reuse remembered data."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "While the base agreement had a 2-year term (a red flag), the February 25 amendment extended protection for trade secrets for as long as they qualify as such under US law. This alignment with perpetual trade secret protection satisfies the intent of TERM_100."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_101",
+            "risk_level": "low",
+            "analysis_summary": "The original agreement specifies New York law and exclusive jurisdiction in Manhattan courts. This matches fallback position GOV_101, providing a sophisticated and predictable legal forum."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The contract contains a 18-month non-solicitation covenant regarding executive and management-level employees. This is flagged as UNR_RF_01 because non-solicitation is outside the core scope of the NDA playbook and requires manual legal review."
+        },
+        {
+            "clause_type": "Standstill",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement includes an 18-month standstill provision restricting the recipient's ability to acquire securities or influence control of the Company. This is flagged as UNR_RF_01 as standstill provisions are outside the standard NDA knowledge base."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Provisions regarding legally compelled disclosure and the process for seeking protective orders are present. Per instructions, these are mapped to UNR_RF_01 for manual review."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The 'Legal Remedy' section confirms the Company's entitlement to injunctive relief and specific performance. Per instructions, this is mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Includes Counterparts, Severability, Entire Agreement, and No Waiver clauses. These are standard execution mechanics and require no substantive legal review."
+        }
+    ]
+}

@@ -1,0 +1,74 @@
+{
+  "basic_info": {
+    "party_a": "PACKETEER, INC.",
+    "party_b": "Blue Coat Systems, Inc.",
+    "effective_date": "2007-10-28",
+    "jurisdiction": "California"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 268000000,
+    "outcome_summary": "Following the execution of this NDA, Blue Coat Systems successfully evaluated and subsequently acquired Packeteer. The acquisition allowed Blue Coat to integrate Packeteer's WAN optimization technology into its existing application delivery and web security product lines, significantly expanding its market share."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The definition of Confidential Information requires written materials to be labeled or marked 'Confidential' and mandates that oral disclosures be reduced to writing within 30 days. This triggers the 'Strict Marking Requirement' red flag (CI_RF_01). It creates severe administrative traps, leaving unmarked documents and unsummarized verbal disclosures completely unprotected."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "Section 3 explicitly grants the Recipient the right to freely use residuals retained in the unaided memory of its personnel. This directly triggers the 'Residuals Clause' red flag (EXCL_RF_01). Permitting residuals essentially nullifies the NDA by allowing the receiving party to legally reuse sensitive trade secrets simply by claiming they were remembered rather than copied."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement restricts the use of Confidential Information solely to evaluating the possibility of entering into a business relationship (defined as the Purpose). This aligns with the playbook standard (USE_100) for a pre-deal evaluation phase. It properly prevents the receiving party from utilizing the proprietary data for competitive or unrelated internal business purposes."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_02",
+      "risk_level": "high",
+      "analysis_summary": "Section 3 limits the confidentiality obligations for non-technical information to expire just one year from the date of disclosure. This triggers the 'Short Duration (<3 Years)' red flag (TERM_RF_02). Ending confidentiality too quickly for sensitive business, financial, and marketing plans leaves the disclosing party highly vulnerable to competitive misuse."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_RF_02",
+      "risk_level": "high",
+      "analysis_summary": "Section 4 mandates the return or certified destruction of materials upon request, but explicitly grants the Recipient the option to choose which method to employ. This triggers the 'Recipient Sole Discretion' red flag (RETURN_RF_02). By allowing the recipient to choose, the disclosing party loses control over the specific disposition of its highly sensitive materials."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement restricts disclosure strictly to employees and contractors with a need to know, prohibiting disclosure to any 'third party' (which implicitly includes affiliates) without the Discloser's prior written consent. This aligns with the playbook's standard position (AFFL_100). It effectively prevents the uncontrolled lateral spread of sensitive information across corporate structures."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "Section 7 specifies the laws of the State of California as the governing law. This directly violates the playbook's strict requirement for Delaware or New York law, triggering the 'Unfavorable Jurisdiction' red flag (GOV_RF_01). Relying on California law introduces significant legal unpredictability, particularly regarding the state's strict public policies against restrictive covenants."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 3 includes a provision allowing disclosure pursuant to a judicial or governmental order, provided written notice is given. As instructed by the playbook, compelled disclosure clauses fall outside the core defined NDA scope, triggering the Unrecognized Clause policy (UNR_RF_01). Manual review by legal counsel is required to ensure these provisions comply with SEC whistleblower protections."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 7 acknowledges that no remedy at law is adequate and grants the Discloser the right to seek specific performance and equitable relief. Remedies and injunctive relief clauses are outside the core playbook parameters, mapping to an Unrecognized Clause (UNR_RF_01). Manual escalation is necessary to confirm alignment with the company's litigation strategy."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "This entry groups the standard execution mechanics and miscellaneous provisions found in the contract, including Rights/No License (Section 5), Term and Termination (Section 6), Entire Agreement, and Severability (Section 7). These are standard execution mechanics and miscellaneous provisions that carry no substantive legal risk (UNR_RF_01). They do not require substantive playbook review or active negotiation."
+    }
+  ]
+}

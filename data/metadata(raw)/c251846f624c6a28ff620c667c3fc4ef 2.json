@@ -1,0 +1,86 @@
+{
+  "basic_info": {
+    "party_a": "Intel Corporation",
+    "party_b": "Cloudera, Inc.",
+    "effective_date": "2014-03-21",
+    "jurisdiction": "Delaware, United States"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "Intel Corporation and Cloudera entered into this confidentiality agreement in connection with Intel’s position as a shareholder and board participant in Cloudera, as well as potential future strategic transactions between the companies. The agreement governs the handling of board-level confidential information, shareholder information rights disclosures, and information exchanged during potential acquisition or investment discussions."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality_definition",
+      "playbook_match_id": "CI_DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement defines Confidential Information broadly to include board confidential information, shareholder confidential information, and proposed transaction information, along with derivative materials prepared by Intel or its representatives. The definition includes structured exclusions for publicly available, pre-existing, and independently developed information, aligning with CI_DEF_101."
+    },
+    {
+      "clause_type": "use_restriction",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "Intel may use Confidential Information solely for defined business purposes including monitoring its investment, fulfilling board responsibilities, or evaluating potential transactions with Cloudera. The clause restricts other uses and therefore aligns with USE_100."
+    },
+    {
+      "clause_type": "disclosure_to_representatives",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "low",
+      "analysis_summary": "Confidential Information may be disclosed to representatives such as directors, employees, advisors, and consultants who need the information for legitimate business purposes and who are bound by confidentiality obligations. Intel is responsible for breaches by its representatives, aligning with AFFL_101."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes standard exclusions for publicly available information, information obtained from third parties not bound by confidentiality, and information independently developed without reference to confidential information. These provisions align with EXCL_101."
+    },
+    {
+      "clause_type": "compelled_disclosure",
+      "playbook_match_id": "COMP_DISC_100",
+      "risk_level": "low",
+      "analysis_summary": "If disclosure is required by subpoena, regulation, or other legal requirement, Intel must notify Cloudera and cooperate in seeking a protective order. Only the legally required portion may be disclosed, which aligns with COMP_DISC_100."
+    },
+    {
+      "clause_type": "return_or_destruction",
+      "playbook_match_id": "RETURN_101",
+      "risk_level": "medium",
+      "analysis_summary": "Confidential Information must be returned or destroyed upon certain events such as loss of shareholder rights or Cloudera’s request. However, retention is permitted for accounting, regulatory reporting, or audit purposes, aligning with RETURN_101."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement does not specify a single fixed confidentiality period but provides continuing confidentiality obligations and event-based destruction requirements tied to shareholder rights and transaction status. This structure aligns with TERM_101 where obligations persist until specific triggering events."
+    },
+    {
+      "clause_type": "insider_trading_compliance",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement requires Intel to comply with securities laws and avoid trading while in possession of material nonpublic information about Cloudera. These insider trading compliance provisions regulate securities law obligations rather than confidentiality taxonomy."
+    },
+    {
+      "clause_type": "corporate_opportunity_disclaimer",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement includes a corporate opportunity disclaimer allowing Intel to pursue investment opportunities without obligation to share them with Cloudera. These strategic investment protections fall outside the NDA playbook classification."
+    },
+    {
+      "clause_type": "remedies",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement provides that the non-breaching party may seek injunctive relief in addition to other legal remedies in case of breach. Enforcement provisions fall outside the NDA clause taxonomy."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_00",
+      "risk_level": "low",
+      "analysis_summary": "The agreement specifies that it is governed by the laws of the State of Delaware and disputes must be resolved in Delaware courts. Delaware is a preferred jurisdiction in most NDA playbooks, aligning with GOV_RF_00."
+    },
+    {
+      "clause_type": "boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement includes standard contractual provisions including severability, notice procedures, counterparts, amendment procedures, and dispute resolution mechanisms. These clauses govern contract administration rather than confidentiality obligations."
+    }
+  ]
+}

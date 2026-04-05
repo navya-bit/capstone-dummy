@@ -1,0 +1,92 @@
+{
+  "basic_info": {
+    "party_a": "Yahoo! Inc.",
+    "party_b": "Interclick, Inc.",
+    "effective_date": "2011-07-02",
+    "jurisdiction": "California"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 270000000,
+    "outcome_summary": "Following the execution of this agreement, Yahoo and Interclick successfully completed their due diligence process and strategic evaluation. This ultimately resulted in Yahoo acquiring Interclick to enhance its ad targeting network capabilities. The executed terms provided sufficient legal protection to ensure no proprietary source code or financial models were improperly disclosed during the pre-merger phase."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "The contract defines Evaluation Material broadly to encompass all furnished information, notes, and analyses derived from the disclosing party. This aligns with playbook standard CI_DEF_100 by avoiding strict marking constraints. It successfully protects both written and oral disclosures inherently tied to the transaction."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_100",
+      "risk_level": "low",
+      "analysis_summary": "Section 2 mandates that the receiving party use the Evaluation Material solely for the purpose of evaluating a possible Transaction. This matches the USE_100 standard position flawlessly. By including the restrictive language, the business prevents the counterparty from exploiting the data for competitive gains."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_101",
+      "risk_level": "low",
+      "analysis_summary": "The preamble and Section 2 restrict the disclosure of information to subsidiaries and Representatives solely on a need-to-know basis and makes the receiving party fully responsible for their breaches. This corresponds to the AFFL_101 fallback standard. It effectively limits unmonitored data proliferation while preserving practical operational flow."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "Section 5 explicitly permits the recipient to utilize 'Residual Information' retained in the unaided memory of personnel, triggering the Residuals Clause red flag (EXCL_RF_01). This is a critical violation of corporate policy, as it creates a profound loophole that essentially permits the undocumented reuse of trade secrets. This severely undermines the overall enforceability of the confidentiality regime."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "While Section 6 allows the disclosing party to request the return or destruction of materials, it omits any requirement for a written certification of compliance. This triggers the No Certification Requirement red flag (RETURN_RF_01). The lack of certification strips the company of essential audit rights and definitive proof that its data has been securely purged."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "Section 10 stipulates that the agreement is governed by the laws of the State of California, triggering the Unfavorable Jurisdiction red flag (GOV_RF_01). As California is neither Delaware nor New York, and historically disfavors certain restrictive covenants, this introduces a high degree of unpredictability. Furthermore, the clause fails to establish an exclusive judicial forum."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_02",
+      "risk_level": "high",
+      "analysis_summary": "Section 11 sets the expiration of confidentiality obligations to just one year from the date of the agreement. This triggers the Short Duration (<3 Years) red flag (TERM_RF_02). While it successfully includes a perpetual carve-out for trade secrets, a one-year general term is insufficient to protect sensitive business strategies and product roadmaps that hold value far longer."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 4 outlines the procedures required if a party is legally compelled to disclose information. Per strict operational directives, Compelled Disclosure clauses map directly to the Unrecognized Clause designation (UNR_RF_01). This requires manual escalation to verify that notification protocols adequately protect the company's ability to seek protective orders."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 9 defines equitable remedies and specific performance rights in the event of a breach. Following mandatory playbook instructions, this maps to the Unrecognized Clause red flag (UNR_RF_01). Legal counsel must manually review this provision to confirm it meets corporate standards for pursuing damages and restraining orders."
+    },
+    {
+      "clause_type": "Non-Disclosure of Discussions",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 3 prohibits the parties from acknowledging that negotiations are actively taking place. Because this specific standstill condition is not codified in the standard NDA playbook, it triggers an Unrecognized Clause flag (UNR_RF_01). The business must manually assess this to ensure it aligns with any required SEC reporting or public relations strategies."
+    },
+    {
+      "clause_type": "No Representation of Accuracy",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 7 disclaims all liability regarding the accuracy or completeness of the shared Evaluation Material. This falls outside the recognized clauses in the playbook, resulting in an Unrecognized Clause flag (UNR_RF_01). It demands manual scrutiny to prevent conflicts with binding representations that might be introduced in parallel due diligence activities."
+    },
+    {
+      "clause_type": "No Further Obligations",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "Section 8 clarifies that the agreement does not obligate the parties to enter into a definitive transaction and reserves the right to terminate discussions unilaterally. This operates outside the defined playbook ontology and is flagged as an Unrecognized Clause (UNR_RF_01). Manual counsel review is recommended to ensure business optionality is preserved."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "This entry consolidates the standard administrative provisions found in Section 12 (Counterparts) and Section 13 (Miscellaneous, covering interpretation, non-waiver, severability, and integration). These sections confirm standard execution mechanics and structural safeguards. They present no substantive legal risk and require no further specialized review."
+    }
+  ]
+}

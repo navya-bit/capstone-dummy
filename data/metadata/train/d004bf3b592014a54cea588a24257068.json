@@ -1,0 +1,68 @@
+{
+    "basic_info": {
+        "party_a": "Kikkoman Corporation",
+        "party_b": "Allergy Research Group, Inc.",
+        "effective_date": "2008-03-12",
+        "jurisdiction": "California (Alameda County)"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 12000000,
+        "outcome_summary": "This NDA supported the exploration of a strategic partnership involving Kikkoman’s specialized enzyme and fermentation technology for use in Allergy Research Group’s high-end dietary supplements. Shortly after the agreement was signed, the relationship progressed toward a supply and distribution arrangement. In late 2008, Allergy Research Group (then a subsidiary of KIYES) was involved in further consolidation within the health and wellness sector, with this NDA ensuring the protection of Kikkoman’s proprietary product formulations during the transition."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 provides a comprehensive definition including intellectual property, formulations, and test data. It explicitly states that information is protected regardless of whether it is marked 'Confidential' or disclosed orally, aligning with the standard protection for sensitive technical data (CI_DEF_100)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 establishes a three-year term for the agreement with a survival period of two years from the date of disclosure. This total potential window of protection (up to five years) is consistent with the TERM_100 standard for commercial and technical information."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 3(c) restricts use 'solely' to the business relationship. Crucially for a food/supplement deal, Section 3 also includes a specific prohibition against reverse engineering or chemical analysis of formulations, which provides strong protection for the Discloser's trade secrets."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 2 lists the four standard exceptions (publicly available, prior knowledge, third-party disclosure, and independent development). The phrasing 'which the Receiving Party can show' places the burden of proof on the recipient, consistent with EXCL_101."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 9 designates California law and Alameda County jurisdiction. While common for West Coast deals, the playbook flags non-NY/DE jurisdictions as GOV_RF_01 due to potential lack of specialized corporate predictability required by internal policy."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 6 requires the return of materials but notably omits the option for 'destruction' and does not require a written certificate of compliance. This is flagged as RETURN_RF_01 as it lacks the standard verification protocols preferred by the Discloser."
+        },
+        {
+            "clause_type": "Securities Laws",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The final paragraph of Section 3 includes an explicit agreement to comply with SEC Regulation FD and a trading prohibition. While legally prudent, this is an 'unrecognized' provision (UNR_RF_01) in a standard mutual NDA and should be reviewed for consistency with corporate disclosure policies."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 allows the Disclosing Party to seek equitable relief but does not include the standard waiver of the bond requirement. This is flagged as UNR_RF_01 for manual review as it may increase the cost/difficulty of obtaining an injunction."
+        },
+        {
+            "clause_type": "Attorneys' Fees",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 9 includes a 'prevailing party' clause for attorneys' fees. This is typical in California contracts but is categorized as UNR_RF_01 as it is not part of the base NDA template and affects litigation risk profiles."
+        }
+    ]
+}

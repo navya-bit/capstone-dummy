@@ -1,0 +1,51 @@
+{
+    "basic_info": {
+        "party_a": "TESARO, Inc. (TESARO)",
+        "party_b": "GlaxoSmithKline LLC (GSK)",
+        "party_c": "Ajinomoto Althea, Inc. (ABPS)",
+        "effective_date": "2018-11-15",
+        "jurisdiction": "Delaware, USA"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 5100000000,
+        "outcome_summary": "This rare 3-way NDA was the final technical hurdle before GSK's $5.1 billion acquisition of TESARO in December 2018. Because TESARO relied on ABPS for 'fill/finish' (the final stage of manufacturing) for their oncology drugs like Zejula, GSK needed to audit ABPS's sterile facilities and cGMP compliance before closing the deal. This agreement allowed the acquirer (GSK) to talk directly to the target's manufacturer (ABPS) without breaching existing bilateral NDAs."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_101",
+            "risk_level": "low",
+            "analysis_summary": "Broad definition of Confidential Information that includes licensing negotiations and collaboration status. Crucially, it covers information whether or not marked as 'confidential,' which is vital in fast-paced M&A due diligence."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Use is strictly limited to the 'Stated Purpose': background due diligence regarding sterile cGMP fill/finish services. This prevents GSK from using ABPS's proprietary manufacturing methods for its own non-TESARO products."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Standard exclusions apply. Section 2(v) requires 'contemporaneous records' for independent development, a high evidentiary bar that protects the Disclosing Party."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 8 requires return or destruction upon request, with standard 'archival copy' and 'electronic backup' carve-outs. This acknowledges the reality of modern IT infrastructure."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_101",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement term is 2 years (Section 11), but the confidentiality obligations survive for 5 years after termination. This provides a total 7-year protection window, which is robust for pharmaceutical manufacturing IP."
+        },
+        {
+            "clause_type": "Independent Activities",
+            "playbook_match_id": "NON_COMP_RE_01",
+            "risk_level": "low",
+            "analysis_summary": "Section 10 is a 'Non-Muzzle' clause. It explicitly allows GSK and ABPS to continue their own independent research and commercialization in similar areas, as long as they don't use the specific info shared under this 3-way deal."
+        }
+    ]
+}

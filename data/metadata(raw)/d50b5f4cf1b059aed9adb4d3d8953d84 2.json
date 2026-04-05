@@ -1,0 +1,98 @@
+{
+  "basic_info": {
+    "party_a": "Parallel Petroleum Corporation",
+    "party_b": "Apollo Management VII, L.P.",
+    "effective_date": "2009-06-30",
+    "jurisdiction": "Texas, USA"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": null,
+    "outcome_summary": "Parallel Petroleum Corporation entered into this confidentiality agreement with Apollo Management VII, L.P. in connection with Apollo’s evaluation of a potential investment or acquisition transaction involving Parallel Petroleum. The agreement governs the protection and permitted use of confidential evaluation materials during the due diligence process."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "definition_of_evaluation_material",
+      "playbook_match_id": "DEF_101",
+      "risk_level": "low",
+      "analysis_summary": "Evaluation Material includes all information, data, and analyses provided by the company as well as derivative materials created by the buyer during transaction evaluation."
+    },
+    {
+      "clause_type": "limited_use_and_confidentiality",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "Evaluation materials may only be used to evaluate the potential transaction and must be kept confidential."
+    },
+    {
+      "clause_type": "restricted_disclosure_to_representatives",
+      "playbook_match_id": "USE_102",
+      "risk_level": "low",
+      "analysis_summary": "Confidential information may be disclosed to the buyer’s representatives such as employees, lenders, and advisors who need the information to evaluate the transaction."
+    },
+    {
+      "clause_type": "non_disclosure_of_transaction_discussions",
+      "playbook_match_id": "USE_103",
+      "risk_level": "medium",
+      "analysis_summary": "The parties must not disclose the existence or status of transaction discussions or negotiations without prior written consent."
+    },
+    {
+      "clause_type": "compelled_disclosure",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "If legally required to disclose evaluation materials, the buyer must notify the company and cooperate in seeking protective measures."
+    },
+    {
+      "clause_type": "return_or_destruction_of_information",
+      "playbook_match_id": "RET_101",
+      "risk_level": "low",
+      "analysis_summary": "Upon termination of discussions or request by the company, the buyer must destroy evaluation materials, with limited retention permitted for archival compliance purposes."
+    },
+    {
+      "clause_type": "standstill_provision",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "For one year, the buyer may not acquire more than 5% of company securities, propose transactions, solicit proxies, or attempt to influence company management without consent."
+    },
+    {
+      "clause_type": "employee_non_solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "For one year, the buyer may not solicit or hire employees of the company identified during the transaction evaluation process."
+    },
+    {
+      "clause_type": "no_obligation_to_complete_transaction",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement clarifies that neither party is obligated to proceed with or complete a transaction."
+    },
+    {
+      "clause_type": "no_warranty",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The company provides evaluation materials without warranties regarding accuracy or completeness."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "REM_101",
+      "risk_level": "low",
+      "analysis_summary": "The company may seek equitable remedies such as injunctions or specific performance for breaches of the agreement."
+    },
+    {
+      "clause_type": "term_of_confidentiality",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "medium",
+      "analysis_summary": "The confidentiality obligations under the agreement remain in effect for one year from the date of the agreement."
+    },
+    {
+      "clause_type": "entire_agreement_and_severability",
+      "playbook_match_id": "BOIL_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement constitutes the entire understanding between the parties and includes severability provisions to preserve enforceability."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement is governed by the laws of the State of Texas."
+    }
+  ]
+}

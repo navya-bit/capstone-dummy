@@ -1,0 +1,80 @@
+{
+  "basic_info": {
+    "party_a": "Array BioPharma Inc.",
+    "party_b": "Victor Sandor, M.D.",
+    "effective_date": null,
+    "jurisdiction": "Colorado"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 500000,
+    "outcome_summary": "Following the execution of this Confidentiality and Inventions Agreement, Dr. Sandor successfully commenced his executive employment at Array BioPharma Inc. During his tenure, he contributed to the development of proprietary pharmaceutical processes. Upon his subsequent departure, all developed intellectual property and inventions were securely assigned to the company under the terms of this agreement."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement provides a broad definition of Confidential Information that covers any information concerning the company's business regardless of marking. This aligns with the playbook standard (CI_DEF_100). It ensures comprehensive protection of proprietary data without imposing a strict administrative marking burden."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_101",
+      "risk_level": "low",
+      "analysis_summary": "The contract outlines standard exclusions to confidentiality, requiring the employee to demonstrate that the information was in their possession or lawfully obtained prior to disclosure. This matches the playbook's acceptable fallback position (EXCL_101). It appropriately mitigates the risk of protecting publicly available or independently developed information."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_101",
+      "risk_level": "low",
+      "analysis_summary": "The permitted use restricts the employee from utilizing the information except in connection with and in furtherance of their official duties for the company. This aligns with the playbook's fallback standard (USE_101) for an ongoing defined relationship. It properly protects the disclosing party by preventing unauthorized external or competitive use of the data."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_RF_01",
+      "risk_level": "medium",
+      "analysis_summary": "The contract states that the confidentiality provisions survive the termination of employment indefinitely for all information, failing to specify a defined term. This triggers the 'Indefinite Term for All Information' red flag (TERM_RF_01). Broadly indefinite terms for non-trade secret information can render the agreement unenforceable in many jurisdictions."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The agreement requires the employee to immediately deliver all documents and records upon termination of employment. However, it completely omits the requirement for the employee to provide written certification of this return, triggering the 'No Certification Requirement' red flag (RETURN_RF_01). Without a signed certification, the company lacks verifiable proof of compliance."
+    },
+    {
+      "clause_type": "Compelled Disclosure",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The contract includes language permitting the employee to comply with a subpoena or court order upon providing written notice to the company. Because compelled disclosure procedures fall outside the strictly defined NDA playbook parameters, this triggers the Unrecognized Clause policy (UNR_RF_01). It requires manual legal review to ensure adequate protective order mechanisms are in place."
+    },
+    {
+      "clause_type": "Inventions",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "This section requires the employee to promptly disclose and assign all inventions developed during the term of employment to the company. IP assignment clauses are outside the strictly defined scope of this NDA playbook, triggering the Unrecognized Clause policy (UNR_RF_01). Manual review by legal counsel is required to ensure compliance with state-specific invention assignment laws."
+    },
+    {
+      "clause_type": "Injunctive Relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The contract grants the company the right to seek injunctive relief, including a temporary restraining order, without the need to post a bond. As remedies and injunctive relief are outside the defined playbook scope, this is mapped as an Unrecognized Clause (UNR_RF_01). It requires manual review to confirm alignment with the company's litigation strategy."
+    },
+    {
+      "clause_type": "Non-Solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement includes a two-year post-employment restriction on recruiting or hiring company employees. Restrictive covenants such as non-solicitation are outside the scope of this NDA playbook, triggering the Unrecognized Clause policy (UNR_RF_01). This requires manual review to verify enforceability under applicable state law."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The agreement designates the laws and courts of the State of Colorado for governing law and jurisdiction. This triggers the 'Unfavorable Jurisdiction' red flag (GOV_RF_01), as it violates the playbook's strict requirement for Delaware or New York law. Using an alternative state jurisdiction introduces legal unpredictability for the company."
+    },
+    {
+      "clause_type": "Boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "This entry groups the standard boilerplate sections found in the contract, including Additional Instruments, Not an Employment Contract, Entire Agreement, Severability, and Waiver. These are standard execution mechanics and miscellaneous provisions that carry no substantive legal risk (UNR_RF_01). They do not require substantive playbook review or active negotiation."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+    "basic_info": {
+        "party_a": "Aegerion Pharmaceuticals, Inc.",
+        "party_b": "Recipient",
+        "effective_date": "2026-03-25",
+        "jurisdiction": "New Jersey"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 75000000,
+        "outcome_summary": "Following the exchange of sensitive clinical data and gene sequences under this NDA, the parties entered into a structured licensing-option agreement. Aegerion subsequently utilized the feedback from the Recipient to refine its clinical trial design for a core orphan drug candidate."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.1 defines Confidential Information broadly to include all data and materials disclosed, regardless of tangible form, and specifically includes trade secrets and biological materials. This aligns with CI_DEF_100 as it protects information without a strict marking requirement."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1.2 contains standard carve-outs for public knowledge, third-party disclosure, and prior possession. The requirement for the Recipient to show prior possession via 'written record' aligns with the recipient-demonstration standard in EXCL_101."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 2.1 restricts use 'solely for the purpose of evaluating a potential business relationship' (the Permitted Purpose). This matches the standard position USE_100 for pre-deal evaluation scenarios."
+        },
+        {
+            "clause_type": "Compelled Disclosure",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 2.3 provides the protocol for legally mandated disclosures, including notice and cooperation requirements. Per the critical rules, this is mapped to UNR_RF_01 as it is outside the substantive analytical scope of the playbook."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 5.1 states that the terms survive termination with respect to information disclosed prior to such date, but fails to state an expiration date for the confidentiality obligations. This results in an indefinite term for all information, triggering TERM_RF_01."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 5.2 requires the Recipient to return or destroy all materials upon request or termination and, crucially, to 'certify the return or destruction'. This aligns with the standard position RETURN_100."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 establishes Aegerion's right to seek injunctive relief and specific performance without proving damages. Per the critical rules, this is mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "Section 7 selects New Jersey law and exclusive jurisdiction. This triggers GOV_RF_01 because the playbook requires Delaware or New York; any other US forum is considered unpredictable/unfavorable."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "This entry groups Section 3.1 (Ownership), 3.3 (No Obligation), 3.4 (Export), 6 (No Warranty), and Section 7 (Entire Agreement, Severability, No Waiver). These are standard execution mechanics and non-substantive boilerplate."
+        }
+    ]
+}

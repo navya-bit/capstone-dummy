@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "root9B Technologies, Inc.",
+        "party_b": "Dan Wachtler",
+        "effective_date": "2015-02-09",
+        "jurisdiction": "Delaware"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 12500000,
+        "outcome_summary": "This agreement was executed as a key condition of the merger between root9B and IPSA International. Following the merger, Wachtler transitioned into a senior leadership role within the combined entity, but the relationship eventually became strained, leading to a negotiated separation in 2017 where these restrictive covenants were heavily cited during the settlement."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 provides a broad definition of Confidential Information including trade secrets, business models, and customer data, regardless of whether it is oral or tangible. This aligns with CI_DEF_100, ensuring comprehensive protection without a strict marking burden."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 3 restricts use solely to Wachtler's employment by Merger Sub and his service as a board observer. This matches USE_101, as it limits the use of information to carrying out obligations under a specific, defined professional relationship."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_101",
+            "risk_level": "low",
+            "analysis_summary": "Section 1 lists standard exclusions for public information, third-party disclosure, and independent development. The structure implies the recipient must show these conditions are met, aligning with the playbook position EXCL_101."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The confidentiality obligations in Section 3 do not specify an expiration date, creating an indefinite term for all confidential information. This triggers red flag TERM_RF_01, which may lead to enforceability issues in certain courts that disfavor perpetual restrictions on non-trade secret data."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 8(b) designates Delaware law and exclusive jurisdiction in New Castle County. This is the preferred 'gold standard' under the playbook (GOV_100), providing maximum legal certainty for a US public company."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement entirely omits a section dedicated to the return or destruction of information upon termination or request. This triggers red flag RETURN_RF_01 because there is no mechanism to verify the removal of data or receive written certification of compliance."
+        },
+        {
+            "clause_type": "Non-Compete",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 4 contains a broad non-compete restriction. As this is outside the scope of a standard NDA playbook, it is flagged as UNR_RF_01 for manual legal review to ensure compliance with shifting labor laws."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 5 restricts the solicitation of customers and employees. This is an unrecognized clause type in this playbook context, requiring manual review under UNR_RF_01."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement contains standard Boilerplate including Entire Agreement (8a), Attorneys' Fees (8c), Assignment (8d), and Counterparts (8e). These represent standard execution mechanics."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Section 7 details the right to injunctive relief without proof of actual damage. Per the critical rules, this is mapped to UNR_RF_01 for manual validation."
+        }
+    ]
+}

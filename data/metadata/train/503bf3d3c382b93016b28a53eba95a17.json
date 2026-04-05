@@ -1,0 +1,62 @@
+{
+    "basic_info": {
+        "party_a": "Piercing Pagoda, Inc. (“PPI”)",
+        "party_b": "Zale Corporation (“Company”)",
+        "effective_date": "2000-03-28",
+        "jurisdiction": "Pennsylvania"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 203000000,
+        "outcome_summary": "This NDA preceded the acquisition of Piercing Pagoda by Zale Corporation for approximately $203 million in cash. The deal allowed Zale (a major jewelry retailer) to enter the kiosk-based jewelry market and consolidate its position as a dominant force in mall-based specialty retail. Piercing Pagoda now operates as a brand under the Signet Jewelers umbrella (after Signet acquired Zale)."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 3 requires Confidential Information disclosed in writing to be 'marked as Confidential Information.' This is a higher-risk 'marking requirement' for the Discloser, as failure to stamp a document could result in loss of protection (CI_DEF_RF_01)."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 5(b) restricts use solely to the 'Stated Purpose' (considering a business transaction) and explicitly prohibits insider trading while in possession of the data (USE_100)."
+        },
+        {
+            "clause_type": "exclusions",
+            "playbook_match_id": "EXCL_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 4 contains the four standard exclusions: public knowledge, legal requirement, prior possession, and third-party disclosure (EXCL_100)."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement is silent on a specific termination date or duration for the confidentiality obligations. Under Pennsylvania law, silence can sometimes be interpreted as an indefinite term or a 'reasonable' term, which creates legal ambiguity (TERM_RF_01)."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 10 designates Pennsylvania law. While Pennsylvania is a stable jurisdiction, it is less common for M&A than Delaware (GOV_RF_01)."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_100",
+            "risk_level": "low",
+            "analysis_summary": "Section 6 requires prompt return or destruction of materials upon request and requires written confirmation of such action. It lacks the broad 'archival loopholes' found in more modern PE-style NDAs (RETURN_100)."
+        },
+        {
+            "clause_type": "affiliates",
+            "playbook_match_id": "AFFL_100",
+            "risk_level": "low",
+            "analysis_summary": "The preamble includes 'affiliates' in the definitions of both parties, ensuring they are bound by and benefit from the agreement (AFFL_100)."
+        },
+        {
+            "clause_type": "No Representation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "Section 8 explicitly disclaims all warranties regarding the accuracy of the information provided, which is standard sell-side protection (UNR_RF_01)."
+        }
+    ]
+}

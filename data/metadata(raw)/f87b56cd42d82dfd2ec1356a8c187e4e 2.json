@@ -1,0 +1,74 @@
+{
+    "basic_info": {
+        "party_a": "CVS Pharmacy, Inc.",
+        "party_b": "Employee (signatory employee of CVS Pharmacy, Inc.)",
+        "effective_date": "UNKNOWN",
+        "jurisdiction": "Rhode Island"
+    },
+    "synthetic_business_context": {
+        "deal_value_usd": 300000,
+        "outcome_summary": "The agreement was executed as part of CVS’s executive and employee compensation program tied to restricted stock units and employment responsibilities. It was designed to protect CVS’s proprietary business information, relationships, and intellectual property during and after employment. The agreement ensured that employees receiving equity incentives would be subject to non-competition, confidentiality, and non-solicitation restrictions."
+    },
+    "clause_mapping": [
+        {
+            "clause_type": "confidentiality",
+            "playbook_match_id": "CI_DEF_100",
+            "risk_level": "low",
+            "analysis_summary": "The agreement defines Confidential Information broadly to include trade secrets, software, pricing arrangements, operating strategies, patient records, customer lists, financial methods, and third-party confidential information. The definition applies regardless of format and does not require marking for protection. This aligns with CI_DEF_100 because it establishes a broad definition of confidential information."
+        },
+        {
+            "clause_type": "use",
+            "playbook_match_id": "USE_101",
+            "risk_level": "low",
+            "analysis_summary": "The agreement restricts employees from using Confidential Information for any purpose other than performing duties for the Corporation during employment. Post-employment use that could harm the company is prohibited. This corresponds to USE_101 because the permitted use is tied to carrying out obligations under an employment relationship."
+        },
+        {
+            "clause_type": "duration",
+            "playbook_match_id": "TERM_100",
+            "risk_level": "low",
+            "analysis_summary": "Confidentiality obligations apply during employment and continue indefinitely for trade secrets, while non-trade secret information may have time-limited restrictions depending on state law. This structure effectively preserves trade secret protection for as long as the information qualifies as a trade secret. That approach aligns with TERM_100, which allows long-term protection with a trade secret carve-out."
+        },
+        {
+            "clause_type": "return_destruction",
+            "playbook_match_id": "RETURN_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "Employees must return all corporate property and documents upon termination of employment. However, the clause does not require written certification confirming the return or destruction of confidential materials. The absence of a certification mechanism triggers RETURN_RF_01 under the playbook."
+        },
+        {
+            "clause_type": "governing_law",
+            "playbook_match_id": "GOV_RF_01",
+            "risk_level": "critical",
+            "analysis_summary": "The agreement specifies Rhode Island law as the governing law. Because the playbook strongly prefers Delaware or New York law for predictability and enforceability, using another U.S. jurisdiction triggers GOV_RF_01. This introduces increased litigation risk compared to preferred venues."
+        },
+        {
+            "clause_type": "Non-Competition",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "high",
+            "analysis_summary": "The agreement contains extensive non-competition restrictions preventing the employee from working for competitors for 18 months after termination within a broad geographic scope. These provisions regulate post-employment competition rather than confidentiality protections. Under the playbook instructions, such clauses are categorized as UNR_RF_01."
+        },
+        {
+            "clause_type": "Non-Solicitation",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement includes restrictions on soliciting the corporation’s employees, contractors, and business partners for 18 months following termination. Non-solicitation provisions are employment covenant terms outside the NDA playbook classification. Accordingly, the clause is mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Intellectual Property Assignment",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement requires employees to assign inventions and intellectual property developed during employment to the corporation and assist with patent filings. Intellectual property assignment provisions govern ownership of inventions rather than confidentiality terms. Therefore they fall outside the NDA playbook and are categorized as UNR_RF_01."
+        },
+        {
+            "clause_type": "Injunctive Relief",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "medium",
+            "analysis_summary": "The agreement provides that CVS may seek injunctive relief or specific performance if the employee breaches the agreement. Such remedy provisions are typical in restrictive covenant agreements but are not part of the NDA clause taxonomy. Under the instructions they are mapped to UNR_RF_01."
+        },
+        {
+            "clause_type": "Boilerplate",
+            "playbook_match_id": "UNR_RF_01",
+            "risk_level": "low",
+            "analysis_summary": "The agreement includes standard administrative provisions such as severability, waiver, assignment, entire agreement language, cooperation clauses, and notice provisions. These clauses relate to contract administration rather than confidentiality risk. Under the playbook grouping rule they are consolidated into a single Boilerplate entry."
+        }
+    ]
+}

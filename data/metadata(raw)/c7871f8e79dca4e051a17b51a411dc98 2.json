@@ -1,0 +1,80 @@
+{
+  "basic_info": {
+    "party_a": "Hub City Industries, L.L.C.",
+    "party_b": "John M. Egle",
+    "effective_date": "2011-05-01",
+    "jurisdiction": "Louisiana, United States"
+  },
+  "synthetic_business_context": {
+    "deal_value_usd": 244000,
+    "outcome_summary": "Hub City Industries and John M. Egle entered into this employment, confidentiality, and non-compete agreement governing the terms of Egle’s employment as a market advisor and special assistant. The agreement includes compensation terms, confidentiality obligations, non-compete and non-solicitation restrictions, and protections relating to proprietary business information of the employer."
+  },
+  "clause_mapping": [
+    {
+      "clause_type": "confidentiality",
+      "playbook_match_id": "CI_DEF_100",
+      "risk_level": "low",
+      "analysis_summary": "The agreement defines Confidential Information broadly to include trade secrets, business strategies, financial information, technical data, customer lists, research information, and derivative analyses created from such information. The definition is comprehensive and does not require strict labeling conditions, aligning with CI_DEF_100."
+    },
+    {
+      "clause_type": "use",
+      "playbook_match_id": "USE_101",
+      "risk_level": "medium",
+      "analysis_summary": "The employee is prohibited from disclosing confidential information and must hold such information in confidence during employment and for two years following the employment period. However, the clause focuses primarily on nondisclosure rather than explicitly restricting all forms of use beyond employment duties, resulting in alignment with USE_101."
+    },
+    {
+      "clause_type": "exclusions",
+      "playbook_match_id": "EXCL_100",
+      "risk_level": "medium",
+      "analysis_summary": "The agreement includes a limited exclusion where confidential information does not apply to information that becomes publicly available other than through disclosure by the employee. However, the clause does not include several common exclusions such as independently developed information or information previously possessed by the receiving party. Therefore it aligns with EXCL_100."
+    },
+    {
+      "clause_type": "affiliates",
+      "playbook_match_id": "AFFL_100",
+      "risk_level": "low",
+      "analysis_summary": "Disclosure of confidential information is tightly restricted and generally limited to the employer, and the employee is prohibited from sharing such information without written consent. Because the clause restricts disclosure and does not broadly authorize sharing with third-party affiliates or advisors, it aligns with AFFL_100."
+    },
+    {
+      "clause_type": "return_destruction",
+      "playbook_match_id": "RETURN_101",
+      "risk_level": "medium",
+      "analysis_summary": "Upon termination of employment or request by the employer, the employee must return all proprietary materials and confidential information. However, the agreement allows certain archival retention by legal counsel. Because limited retention exceptions exist, the clause aligns with RETURN_101."
+    },
+    {
+      "clause_type": "duration",
+      "playbook_match_id": "TERM_101",
+      "risk_level": "low",
+      "analysis_summary": "The agreement states that confidentiality obligations apply during employment and for two years following termination. This clearly defined confidentiality period aligns with TERM_101."
+    },
+    {
+      "clause_type": "governing_law",
+      "playbook_match_id": "GOV_RF_01",
+      "risk_level": "critical",
+      "analysis_summary": "The agreement specifies that it is governed by the laws of the State of Louisiana. Under the playbook, preferred governing law jurisdictions generally include Delaware or New York. Because Louisiana is not a preferred jurisdiction, the clause triggers GOV_RF_01."
+    },
+    {
+      "clause_type": "non_compete",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement includes extensive non-compete provisions restricting the employee from working for competing businesses, soliciting customers, or interfering with the employer’s business for two years following termination. Non-compete clauses regulate employment competition rather than confidentiality protections and therefore fall outside the NDA playbook taxonomy."
+    },
+    {
+      "clause_type": "non_solicitation",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "high",
+      "analysis_summary": "The agreement restricts the employee from soliciting the employer’s customers and employees during employment and for the defined post-employment period. These employment restrictions are outside the scope of the NDA playbook classification."
+    },
+    {
+      "clause_type": "injunctive_relief",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement provides that the employer may seek injunctive relief and equitable remedies in the event of breach of confidentiality or non-compete obligations. While common in employment agreements, remedy provisions regulate enforcement rather than confidentiality structure and therefore fall outside the NDA playbook taxonomy."
+    },
+    {
+      "clause_type": "boilerplate",
+      "playbook_match_id": "UNR_RF_01",
+      "risk_level": "low",
+      "analysis_summary": "The agreement contains standard contractual provisions including waiver rules, severability, jurisdiction clauses, attorney fee provisions, notice requirements and execution mechanics. These provisions govern contract administration rather than confidentiality protections and are categorized as Boilerplate."
+    }
+  ]
+}
